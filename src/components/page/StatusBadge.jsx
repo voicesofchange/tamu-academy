@@ -2,8 +2,7 @@ import React from 'react';
 
 /**
  * StatusBadge — the single badge for course, module and content availability.
- * Labels always come from src/lib/course-status.js so the wording is
- * identical everywhere a status appears.
+ * Callers pass the label already worded (and translated) for their page.
  */
 export default function StatusBadge({ label, tone = 'dark' }) {
   const isLight = tone === 'light';
