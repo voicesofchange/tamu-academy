@@ -27,8 +27,8 @@ const CONTENT = {
     },
     {
       audience: 'Institutions',
-      title: 'Institutional cohort enrolment',
-      desc: 'We enrol your students, staff or members in an open Tamu Academy course. Your learners study through the platform at their own pace and receive certificates, and we provide progress and completion reporting for your cohort.',
+      title: 'Institutional cohort enrollment',
+      desc: 'Your students, staff or members join an open Tamu Academy course with free accounts, study at their own pace, and earn QR-verified certificates. We help you get your group started and can share progress and completion updates for your cohort on request.',
       cta: 'Discuss Institutional Access',
       to: '/contact?type=partnership',
     },
@@ -44,7 +44,7 @@ const CONTENT = {
   steps: [
     'Tell us about your learners and what you want them to gain, using the partnership inquiry form.',
     'We review your inquiry and reply using the contact details you provide. If it looks like a good fit, we agree the format together.',
-    'We prepare the materials, enrolment or pilot and confirm what will be delivered before anything begins.',
+    'We prepare the materials, enrollment or pilot and confirm what will be delivered before anything begins.',
   ],
   note: 'Tamu Academy is an emerging organisation, and partnership inquiries are reviewed as capacity allows. Submitting an inquiry does not guarantee a partnership, admission or funding.',
 };

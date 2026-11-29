@@ -38,7 +38,7 @@ export const EVENT_REMINDER_COPY = {
   speakerLabel: 'Speaker',
   coverLabel: "What we'll cover",
   cover1: 'A welcome from Voices of Change and Tamu Academy, and how the two work together.',
-  cover2: 'The courses that are open now, what each one teaches and how to enrol.',
+  cover2: 'The courses that are open now, what each one teaches and how to enroll.',
   cover3: 'What is being built next, including the programmes still in development.',
   cover4: 'Time for your questions, and how to keep studying after the session.',
   joinCta: 'Join on Google Meet',
@@ -47,7 +47,7 @@ export const EVENT_REMINDER_COPY = {
   noteBody:
     'The event is free and open to all. Nothing needs to be prepared beforehand, and there is no cost to attend.',
   coursesNote:
-    'Every course on the platform is free to read. To enrol and work through the lessons, create a free learner account at {site}.',
+    'Every course on the platform is free to read. To enroll and work through the lessons, create a free learner account at {site}.',
   closing: 'We look forward to seeing you there.',
   regards: 'Warm regards,',
   signoff: 'Tex Wambui, MPA',

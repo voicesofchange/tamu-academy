@@ -96,7 +96,7 @@ export const EVENT_INVITATION_COPY = {
   summary5: 'Seven modules built with young market vendors in Kiambu.',
   accountLabel: 'Your free account',
   accountBody:
-    'The course pages are open to read. To enrol and work through the lessons, create a free learner account.',
+    'The course pages are open to read. To enroll and work through the lessons, create a free learner account.',
   accountCta: 'Create a free account',
   guideNote: 'Once you are signed in, the {guide} walks you through the platform and how to study.',
   guideLinkText: "Learner's Guide",

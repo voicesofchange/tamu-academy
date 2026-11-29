@@ -967,7 +967,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           {
             heading: 'Growth at the centre',
             paragraphs: [
-              'A national GDP figure summarises a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrolment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
+              'A national GDP figure summarises a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrollment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
             ],
           },
           {

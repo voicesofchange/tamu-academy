@@ -1,7 +1,7 @@
 /**
  * sendHistoricalCourseInvitation — reconnects with people who were written
  * to about Tamu Academy's first two courses before those courses were
- * complete, and who never went on to enrol.
+ * complete, and who never went on to enroll.
  *
  * The audience is derived entirely on the server, never from the request
  * body. It is the union of:

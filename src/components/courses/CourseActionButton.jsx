@@ -15,7 +15,7 @@ const primary = {
 /**
  * CourseActionButton — a course page's one primary action:
  *  - signed out, or signed in and not enrolled: Start Learning → (the free
- *    Module 1 preview when signed out; enrol and open Module 1 when signed in);
+ *    Module 1 preview when signed out; enroll and open Module 1 when signed in);
  *  - enrolled with modules left: Continue Learning → to the next module, with
  *    "Next: Module 3 · title" and the module count done;
  *  - enrolled and finished: Review Course → (the completion page, or Module 1
