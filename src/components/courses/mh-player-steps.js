@@ -95,7 +95,7 @@ export const MH_KEY_LABEL_KEYS = {
 };
 
 /**
- * The completion state the player knows for this module, normalised from
+ * The completion state the player knows for this module, normalized from
  * either shape the progress components report:
  *   Modules 2–7: { completionKeys, completedKeys, moduleCompleted }
  *   Module 1:    { requirements: { key: true|false }, moduleCompleted }

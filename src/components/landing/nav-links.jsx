@@ -69,7 +69,7 @@ export const linkBaseStyle = {
   textDecoration: 'none',
 };
 
-// One icon per tab, so every destination is recognisable at a glance.
+// One icon per tab, so every destination is recognizable at a glance.
 export const NavIcon = ({ icon: Icon, active = false, size = 15 }) => (
   <Icon size={size} strokeWidth={active ? 2.1 : 1.75} aria-hidden="true" style={{ flexShrink: 0 }} />
 );

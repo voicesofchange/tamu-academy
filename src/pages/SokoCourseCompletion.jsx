@@ -64,7 +64,7 @@ const COURSE_PATH = `/courses/${SAUTI_ZA_SOKO_COURSE_SLUG}`;
 /**
  * SokoCourseCompletion — the core-course completion page. It shows every
  * module and every course-level requirement, holds the final reflection,
- * and finalises the course once the server confirms everything is done.
+ * and finalizes the course once the server confirms everything is done.
  */
 export default function SokoCourseCompletion() {
   const { content: uiText } = useTranslatedContent('ui-pages-sokocoursecompletion', UI_TEXT);

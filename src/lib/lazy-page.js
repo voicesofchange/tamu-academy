@@ -19,7 +19,7 @@ import { lazy } from 'react';
 
 const RELOAD_FLAG = 'tamu-page-reload-attempt';
 
-/** Recognises the errors thrown when a page's JavaScript file cannot be fetched. */
+/** Recognizes the errors thrown when a page's JavaScript file cannot be fetched. */
 function isModuleLoadError(error) {
   const signature = `${error?.name || ''} ${error?.message || error || ''}`;
   return /dynamically imported module|module script failed|Loading chunk|ChunkLoadError/i.test(signature);

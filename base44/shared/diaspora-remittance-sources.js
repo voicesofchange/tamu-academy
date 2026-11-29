@@ -92,7 +92,7 @@ export const DIASPORA_REMITTANCE_SOURCES = {
       },
       {
         claim:
-          'A transfer can travel through an informal channel — a traveller, a community collector or a trust-based network — and these routes are often cheaper and faster than banks for small sums.',
+          'A transfer can travel through an informal channel — a traveler, a community collector or a trust-based network — and these routes are often cheaper and faster than banks for small sums.',
         ...UN_DESA_INFORMAL,
       },
       {

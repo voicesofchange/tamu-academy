@@ -108,7 +108,7 @@ export const COURSE_REGISTRY = {
       extraRequirements: 'none',
       finalizesEnrollment: false,
       completionPendingMessage:
-        'Your course is not yet marked complete. Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalise your course.',
+        'Your course is not yet marked complete. Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalize your course.',
     },
   },
   [SOKO_PEER_COURSE_SLUG]: {
@@ -126,7 +126,7 @@ export const COURSE_REGISTRY = {
       extraRequirements: 'none',
       finalizesEnrollment: false,
       completionPendingMessage:
-        'Your course is not yet marked complete. Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalise your course.',
+        'Your course is not yet marked complete. Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalize your course.',
     },
   },
   // The Waiyaki wa Hinga Heritage and Leadership Collection course. Its

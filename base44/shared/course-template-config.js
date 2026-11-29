@@ -75,7 +75,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     pillar: 'Course Template',
     track: 'Template Course',
     completionStatement:
-      'This certifies that the learner named below has completed every module of the Template Example Course, including the module lessons, activities, knowledge checks and reflections. This certificate confirms completion of an educational course. It does not constitute professional licensing, accreditation or authorisation to provide financial, legal or business advice.',
+      'This certifies that the learner named below has completed every module of the Template Example Course, including the module lessons, activities, knowledge checks and reflections. This certificate confirms completion of an educational course. It does not constitute professional licensing, accreditation or authorization to provide financial, legal or business advice.',
     // Demo only: closed to learners (administrators can still enroll to
     // review it) and left out of public course lists.
     internal: true,
@@ -115,7 +115,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     pillar: 'Economics and Development',
     track: 'African Economic Literacy and Systems Analysis',
     completionStatement:
-      'This certifies that the learner named below has completed every module of The Diaspora Remittance Economy, including the module lessons, activities, knowledge checks and reflections. This certificate confirms completion of an educational course. It does not constitute financial, investment, legal or migration advice, and it does not authorise the holder to provide such advice.',
+      'This certifies that the learner named below has completed every module of The Diaspora Remittance Economy, including the module lessons, activities, knowledge checks and reflections. This certificate confirms completion of an educational course. It does not constitute financial, investment, legal or migration advice, and it does not authorize the holder to provide such advice.',
     enrollmentOpen: true,
     certificate: {
       includeEnrollmentId: true,

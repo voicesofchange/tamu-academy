@@ -41,7 +41,7 @@ const REFERRAL_OPTIONS = [
   'Friend or colleague',
   'School or university',
   'Youth or community organization',
-  'Event or programme',
+  'Event or program',
   'Other',
 ];
 

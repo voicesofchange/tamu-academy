@@ -5,7 +5,7 @@ import WaiyakiEvidenceLabel from '@/components/courses/waiyaki/WaiyakiEvidenceLa
  * WaiyakiModuleBody — renders the blocks of one module section.
  *
  * The module content is authored as a small, typed block list so the guide's
- * own shape survives: labelled paragraphs, bulleted points, sub-headings,
+ * own shape survives: labeled paragraphs, bulleted points, sub-headings,
  * primary-source callouts, and the tables the guide uses to set two accounts
  * side by side. The section heading and its frame come from the shared lesson
  * section that wraps this, so only the body renders here.

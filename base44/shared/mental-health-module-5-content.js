@@ -790,7 +790,7 @@ export const MENTAL_HEALTH_MODULE_5_LESSON = {
   sourcesFurtherLearning: {
     heading: 'Sources and further learning',
     items: [
-      { citation: 'World Health Organization. Global Traditional Medicine Strategy 2025 to 2034.', url: 'https://www.who.int/teams/who-global-traditional-medicine-centre/traditional-medicine-strategy-2025-2034' },
+      { citation: 'World Health Organization. Global Traditional Medicine Strategy 2025 to 2034.', url: 'https://www.who.int/teams/who-global-traditional-medicine-center/traditional-medicine-strategy-2025-2034' },
       { citation: 'World Health Organization. Guidance on Community Mental Health Services: Promoting Person-Centred and Rights-Based Approaches. 2021.', url: 'https://www.who.int/publications/i/item/9789240025707' },
       { citation: 'World Health Organization. Key Technical Issues of Herbal Medicines with Reference to Interaction with Other Medicines. 2021.', url: 'https://www.who.int/publications/i/item/9789240019140' },
       { citation: 'Ministry of Health Ghana and World Health Organization. WHO-AIMS Report on Ghana\u2019s Mental Health System. 2022.', url: 'https://www.afro.who.int/sites/default/files/2022-11/WHO%20AIMS%202020%20Report%20on%20Ghana%27s%20mental%20health%20system.pdf' },

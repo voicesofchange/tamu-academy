@@ -2,7 +2,7 @@
  * Course-wide learner journey and quality-assurance review — audit record.
  *
  * This file records what a cross-course review found. It changes no course
- * content and no learner-facing behaviour: it holds the result of the audit,
+ * content and no learner-facing behavior: it holds the result of the audit,
  * the evidence behind each row, and what still needs a browser or
  * accessibility check.
  *
@@ -251,9 +251,9 @@ export const FINDINGS = [
     id: 'F10',
     priority: 'P2',
     category: 'Functional and access',
-    title: 'Accessibility labelling is uneven across the shared components',
+    title: 'Accessibility labeling is uneven across the shared components',
     impact: 'Screen reader and keyboard users may not get labels on video and interactive blocks, even though the mental-health lessons label theirs.',
-    evidence: 'The mental-health module lessons carry many labelling attributes; several shared components, including the video player and some Sauti za Soko panels, carry none.',
+    evidence: 'The mental-health module lessons carry many labeling attributes; several shared components, including the video player and some Sauti za Soko panels, carry none.',
     action: 'Add labels to the shared video and interactive components, then test with a screen reader.',
     retest: 'Keyboard-only and screen-reader pass on one module per course.',
   },

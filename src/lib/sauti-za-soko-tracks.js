@@ -34,16 +34,16 @@ export const SAUTI_ZA_SOKO_COURSE = {
   description:
     'Sauti za Soko treats a market as an economy and a trader as an expert, developing the ability to read markets, manage cash, anticipate weather risk, engage county government, organize collectively and plan for the long term.',
   descriptionLong: [
-    'Sauti za Soko, the voice of the market, begins from a simple position: young market vendors already hold detailed working knowledge of how markets function, how prices move, how credit works and how risk lands. The course gives that knowledge a written, analysable shape rather than replacing it.',
-    'Across seven connected modules, learners examine a market as an economy, analyse their own enterprise, manage cash and credit in a household where business and family money mix, read weather and season as economic risk, engage county government and public participation, organize collectively for savings and bargaining, and produce a written plan for a market that lasts.',
-    'The pathway is grounded in Kiambu County, Kenya, and taught from Kenyan institutions, seasons and trading realities. Local terms such as biashara, soko, chama and county government are introduced and explained plainly on first use, and each module carries an optional international comparison prompt so that learners in the United States and elsewhere can understand the Kenyan case and recognise its parallels without treating either system as interchangeable.',
+    'Sauti za Soko, the voice of the market, begins from a simple position: young market vendors already hold detailed working knowledge of how markets function, how prices move, how credit works and how risk lands. The course gives that knowledge a written, analyzable shape rather than replacing it.',
+    'Across seven connected modules, learners examine a market as an economy, analyze their own enterprise, manage cash and credit in a household where business and family money mix, read weather and season as economic risk, engage county government and public participation, organize collectively for savings and bargaining, and produce a written plan for a market that lasts.',
+    'The pathway is grounded in Kiambu County, Kenya, and taught from Kenyan institutions, seasons and trading realities. Local terms such as biashara, soko, chama and county government are introduced and explained plainly on first use, and each module carries an optional international comparison prompt so that learners in the United States and elsewhere can understand the Kenyan case and recognize its parallels without treating either system as interchangeable.',
     'Every module includes a short lesson, a Kiambu market case, key concepts, an optional international comparison, a saved section of the My Soko Action Plan, a Kiswahili discussion prompt, a five-question knowledge check and reflection prompts. An optional eighth module prepares learners to facilitate a peer vendor circle.',
   ],
   whoThisCourseIsFor:
     'This course is designed for young market traders and vendors, members of traders\u2019 associations and savings groups, community and youth organizers, county and civic officials working with informal markets, educators, diaspora learners, and anyone who wants to understand how informal markets actually function.\n\nNo previous economics training is required. The pathway is written for learners in Kenya and for learners elsewhere in equal measure.',
   learningOutcomes: [
     'Read a market as an economy: producers, traders, prices, rules, credit, value and risk.',
-    'Analyse one\u2019s own enterprise as a system, including hidden costs and the decisions that matter most.',
+    'Analyze one\u2019s own enterprise as a system, including hidden costs and the decisions that matter most.',
     'Manage cash, credit and savings in a business whose money also serves a household.',
     'Assess weather and climate risk across a trading year and adapt stock, storage and timing.',
     'Engage county government constructively, and prepare an evidenced traders\u2019 case.',
@@ -101,7 +101,7 @@ export const SAUTI_ZA_SOKO_COURSE = {
     {
       number: 'Module 5',
       route: 'module-5',
-      title: 'Sauti na Nguvu: County Government, Licences and Public Decisions',
+      title: 'Sauti na Nguvu: County Government, Licenses and Public Decisions',
       description:
         'How county decisions shape a trading day, and how a traders\u2019 case is prepared, presented and followed up through public participation.',
       status: 'Available now',

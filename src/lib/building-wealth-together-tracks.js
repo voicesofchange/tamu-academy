@@ -144,7 +144,7 @@ export const BUILDING_WEALTH_TOGETHER_COURSE = {
       trackLabel: 'Track 1: The Shared Core',
       title: 'Debt vs. Productive Capital',
       description:
-        'The test that tells you whether a debt builds your future or drains it, how to recognise predatory lending, and how to compare borrowing options using simple math.',
+        'The test that tells you whether a debt builds your future or drains it, how to recognize predatory lending, and how to compare borrowing options using simple math.',
       status: 'Available now',
       estimatedTime: 'About 2\u20133 hours, including the activity and dilemma',
     },

@@ -203,7 +203,7 @@ export async function createCertificateRecord(
 /**
  * Issue (or return) a certificate for the signed-in learner.
  *
- * Order of checks follows each course's existing behaviour exactly: the
+ * Order of checks follows each course's existing behavior exactly: the
  * module and extra-requirement checks, the profile-name check, the
  * idempotent lookup, and — for a course that requires it — the completed
  * enrollment.

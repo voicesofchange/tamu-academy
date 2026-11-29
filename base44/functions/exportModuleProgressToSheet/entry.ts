@@ -72,7 +72,7 @@ export default async function (req: Request): Promise<Response> {
       return Response.json({ error: 'Forbidden' }, { status: 403 });
     }
 
-    // An optional course filter is honoured only for a course we actually run.
+    // An optional course filter is honored only for a course we actually run.
     if (requestedCourse && !getCourseConfig(requestedCourse)) {
       return Response.json({ error: 'Unknown course' }, { status: 400 });
     }

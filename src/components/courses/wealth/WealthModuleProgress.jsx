@@ -97,7 +97,7 @@ const STEPS = [
  * Inside the course player the footer's "Mark Complete & Continue" completes
  * the module, so the player passes showCompleteButton={false}; `onChange`
  * tells the player when a step was saved so its outline and footer refresh.
- * Both default to the standalone behaviour.
+ * Both default to the standalone behavior.
  */
 // Step labels, by step key, in the reader's language; keys and actions stay as they are.
 const STEP_TEXT = Object.fromEntries(STEPS.map(({ key, label }) => [key, label]));

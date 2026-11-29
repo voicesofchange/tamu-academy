@@ -17,7 +17,7 @@ const chipStyle = (isActive) => ({
 
 /**
  * DashboardGroupFilter — the optional view filter. Choosing a group here only
- * changes what the dashboard emphasises; it never rewrites the learner's saved
+ * changes what the dashboard emphasizes; it never rewrites the learner's saved
  * learner group, and it never touches course access or progress.
  */
 export default function DashboardGroupFilter({ groups, activeId, isPreviewing, onSelect, onReset, labels }) {

@@ -42,7 +42,7 @@ const UI_TEXT = {
   yourWrittenProject: 'Your Written Project',
   assessmentAndProject: 'Assessment and Project',
   finishTheModulesFirst: 'Finish the Modules First',
-  theFinalAssessmentAndThe: 'The final assessment and the written project open once all five modules are complete. That order matters: the assessment covers the whole course, and the project asks you to use the evidence labels you have practised.',
+  theFinalAssessmentAndThe: 'The final assessment and the written project open once all five modules are complete. That order matters: the assessment covers the whole course, and the project asks you to use the evidence labels you have practiced.',
   privacy: 'Privacy',
   aboutYourCertificate: 'About Your Certificate',
   yourCertificateOfCompletionWill: 'Your certificate of completion will display your verified profile name, the course title, and the completion date. It will include a unique certificate identifier.',

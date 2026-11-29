@@ -11,7 +11,7 @@
  *
  * The email congratulates the learner, links to their certificate and to
  * My Courses for the PDF, invites them to share their experience, and
- * points them at the rest of the catalogue.
+ * points them at the rest of the catalog.
  *
  * Invocation modes:
  *   1. Admin (dashboard): authenticated admin can run a dry_run to preview.

@@ -36,7 +36,7 @@ const CONTENT = {
   disclosure: 'The Tamu Intercultural AI Leadership Lab is a proposed program concept currently under development. It is not yet an active Tamu Academy program.',
   heroHeading: 'Tamu Intercultural AI Leadership Lab',
   heroSubtitle: 'Human connection, cultural dignity, and responsible leadership in the age of artificial intelligence.',
-  heroBody: 'Artificial intelligence is changing how young people communicate, learn, receive information, understand other communities, and participate in public life. This proposed program places direct human dialogue at the centre of that change.',
+  heroBody: 'Artificial intelligence is changing how young people communicate, learn, receive information, understand other communities, and participate in public life. This proposed program places direct human dialogue at the center of that change.',
   ctaExpress: 'Express Interest',
   ctaExploreProgramme: 'Explore the Program ↓',
   coreQuote: 'Dialogue is the method. Artificial intelligence is the subject. Intercultural leadership is the outcome.',
@@ -96,7 +96,7 @@ const CONTENT = {
   projects: [
     'A local-language digital story collection',
     'An AI misinformation workshop for students',
-    'A youth guide to recognising cultural bias in AI',
+    'A youth guide to recognizing cultural bias in AI',
     'A podcast about identity, technology, and belonging',
     'An intercultural dialogue club',
     'A responsible AI discussion guide',
@@ -113,7 +113,7 @@ const CONTENT = {
     'Youth-led community projects',
     'A practical guide on culture, dialogue, and responsible AI',
     'A public youth dialogue or presentation forum',
-    'Youth recommendations concerning culturally inclusive and human-centred AI',
+    'Youth recommendations concerning culturally inclusive and human-centered AI',
     'A continuing community of participants and facilitators',
   ],
   identityEyebrow: 'Program Identity',
@@ -280,7 +280,7 @@ export default function InterculturalAILeadershipLab() {
         <p className="font-body" style={body}>{c.whyP3}</p>
       </PageSection>
 
-      {/* ── PROGRAMME PURPOSE ────────────────────────────────────── */}
+      {/* ── PROGRAM PURPOSE ────────────────────────────────────── */}
       <PageSection eyebrow={c.purposeEyebrow} heading={c.purposeHeading}>
         <p className="font-body" style={{ ...body, marginBottom: '1.5rem' }}>{c.purposeP1}</p>
         <p className="font-body" style={{ ...body, marginBottom: '1.5rem' }}>{c.purposeP2}</p>

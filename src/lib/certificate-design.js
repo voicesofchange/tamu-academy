@@ -17,7 +17,7 @@ export const CERT_NAVY = '#243B53';
 export const CERT_GOLD = '#B69A5C';
 export const CERT_SLATE = '#586475';
 
-// Same RGB triples for the PDF renderer, which takes colour channels.
+// Same RGB triples for the PDF renderer, which takes color channels.
 export const CERT_IVORY_RGB = [250, 248, 242];
 export const CERT_NAVY_RGB = [36, 59, 83];
 export const CERT_GOLD_RGB = [182, 154, 92];
@@ -45,7 +45,7 @@ export const CERT_DATE_LABEL = 'Date of Completion';
 export const CERT_ID_LABEL = 'Certificate ID';
 
 // The identifier shown while an administrator previews a certificate. It is
-// deliberately recognisable as not a real credential.
+// deliberately recognizable as not a real credential.
 export const CERT_PREVIEW_ID = 'PREVIEW-NOT-A-REAL-ID';
 
 /** The identifier the certificate presents: the real one, or the preview placeholder. */
@@ -64,7 +64,7 @@ export function certificateVerifyUrl(verificationCode) {
 
 // ── Design-sample data ─────────────────────────────────────────────────────
 // Demonstration values used only on the administrator design-sample page. The
-// certificate ID is deliberately recognisable as not a real credential, and
+// certificate ID is deliberately recognizable as not a real credential, and
 // no certificate record is ever created from these.
 export const CERT_SAMPLE_NOTICE =
   'Administrator design sample — demonstration data only. No certificate record is created, changed or replaced.';

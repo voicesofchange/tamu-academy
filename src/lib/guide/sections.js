@@ -37,7 +37,7 @@ export const CARE_SUPPORT_PLACEHOLDER = [
   {
     country: 'Kenya',
     services:
-      'A health facility or county hospital near you can refer you to mental health support, and many universities and counselling services offer low-cost sessions.',
+      'A health facility or county hospital near you can refer you to mental health support, and many universities and counseling services offer low-cost sessions.',
   },
 ];
 
@@ -635,7 +635,7 @@ export const GUIDE_SECTIONS = [
     proverb: { sw: 'Umoja ni nguvu.', en: 'Unity is strength.' },
     intro: [
       'Ujima means collective work and responsibility: the understanding that what happens to one person is also the business of the community.',
-      'In much of the world money is never only personal. It moves to family, neighbours and community funds, and communities run their own savings systems. This section is about planning honestly, so that generosity stays a choice you can keep rather than a pressure that empties you.',
+      'In much of the world money is never only personal. It moves to family, neighbors and community funds, and communities run their own savings systems. This section is about planning honestly, so that generosity stays a choice you can keep rather than a pressure that empties you.',
       'Use your own currency and round the numbers if you prefer. Nothing here is graded, and only you can see it.',
     ],
     framework: {
@@ -871,7 +871,7 @@ export const GUIDE_PHASES = [
     id: 'phase-njia',
     number: '02',
     eyebrow: 'Njia · the path',
-    title: 'Practise the skills',
+    title: 'Practice the skills',
     intro: 'The working sections of the guide: resilience, problem solving, communicating through relationship, well-being, money and community, and digital essentials.',
     sectionIds: ['uthabiti', 'kutatua', 'sauti', 'utu', 'ujima', 'kidijitali'],
   },

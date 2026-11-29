@@ -87,7 +87,7 @@ export default function CourseAccessDeck() {
     <PageLayout>
       <PageMeta
         title="How Learners Access a Course — Presenter’s Deck | Tamu Academy"
-        description="A presenter’s walkthrough of the Tamu Academy learner journey, from the course catalogue to a certificate."
+        description="A presenter’s walkthrough of the Tamu Academy learner journey, from the course catalog to a certificate."
         path="/admin/course-access-deck"
         noindex
         nofollow

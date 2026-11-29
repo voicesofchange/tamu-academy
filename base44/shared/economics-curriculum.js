@@ -35,13 +35,13 @@ export const ECONOMICS_MODULE_CONTENT = {
       competency:
         'By the end of this lesson, learners should be able to analyze an everyday economic decision by identifying the limited resources involved, the available alternatives, the opportunity cost, the relevant incentives, and the institutions or social relationships shaping the choice.',
       overview: [
-        'Economics is not limited to money, banks, businesses, or financial markets. It examines how people, households, communities, businesses, and governments make choices when time, income, land, labour, information, and other resources are limited.',
+        'Economics is not limited to money, banks, businesses, or financial markets. It examines how people, households, communities, businesses, and governments make choices when time, income, land, labor, information, and other resources are limited.',
         'This lesson introduces scarcity, trade-offs, opportunity cost, incentives, institutions, culture, and the relationship between personal decisions and the wider economy.',
       ],
       learningObjectives: [
         'Explain why economics extends beyond money, banks, businesses, and financial markets.',
         'Define scarcity, trade-off, and opportunity cost, and distinguish opportunity cost from the full list of rejected alternatives.',
-        'Identify the limited resources — time, income, land, labour, information, and public funding — that shape a household, community, or government decision.',
+        'Identify the limited resources — time, income, land, labor, information, and public funding — that shape a household, community, or government decision.',
         'Explain how formal and informal incentives encourage or discourage particular economic choices.',
         'Describe how formal and informal institutions, culture, and social relationships shape which choices are available and who carries the cost or risk.',
         'Apply the lesson framework to one everyday economic decision by setting out the resources, alternatives, opportunity cost, incentives, and institutions involved.',
@@ -50,7 +50,7 @@ export const ECONOMICS_MODULE_CONTENT = {
         {
           term: 'Scarcity',
           definition:
-            'Scarcity means that available resources are limited relative to the different ways people may want or need to use them. Scarcity does not always mean that nothing is available. It means choices must be made because time, income, land, labour, public funding, and other resources cannot satisfy every possible use at once.',
+            'Scarcity means that available resources are limited relative to the different ways people may want or need to use them. Scarcity does not always mean that nothing is available. It means choices must be made because time, income, land, labor, public funding, and other resources cannot satisfy every possible use at once.',
           example:
             'A household may have enough income to cover food, rent, transport, and school expenses, but not enough to fund every need at the preferred level.',
         },
@@ -165,7 +165,7 @@ export const ECONOMICS_MODULE_CONTENT = {
         ],
         fields: [
           { id: 'decision', label: 'Decision', helper: 'What decision was made or must be made?' },
-          { id: 'scarce_resources', label: 'Scarce resources', helper: 'Which limited resources affect the decision? Consider money, time, land, labour, information, transport, credit, public funding, social support, or another resource.' },
+          { id: 'scarce_resources', label: 'Scarce resources', helper: 'Which limited resources affect the decision? Consider money, time, land, labor, information, transport, credit, public funding, social support, or another resource.' },
           { id: 'alternatives', label: 'Alternatives', helper: 'What realistic options were available?' },
           { id: 'opportunity_cost', label: 'Opportunity cost', helper: 'What is the most valuable alternative given up? Why was it valuable?' },
           { id: 'incentives', label: 'Incentives', helper: 'What encouraged or discouraged the decision? Consider income, prices, taxes, rules, family expectations, cultural obligations, community recognition, risk, security, or future opportunity.' },
@@ -227,12 +227,12 @@ export const ECONOMICS_MODULE_CONTENT = {
         {
           term: 'Informal Economic Activity',
           definition:
-            'Informal activity operates partly or fully outside some systems of registration, taxation, labour protection, or regulation. Informal does not automatically mean illegal, disorganized, or unimportant. It often provides income where formal employment is limited, while also exposing workers to instability and weak protection.',
+            'Informal activity operates partly or fully outside some systems of registration, taxation, labor protection, or regulation. Informal does not automatically mean illegal, disorganized, or unimportant. It often provides income where formal employment is limited, while also exposing workers to instability and weak protection.',
         },
         {
           term: 'Household Production and Unpaid Care',
           definition:
-            'Households produce essential economic value through cooking, caregiving, childcare, water collection, subsistence farming, household management, and unpaid family labour. This work may not involve a wage, but it supports paid employment, education, health, and daily survival.',
+            'Households produce essential economic value through cooking, caregiving, childcare, water collection, subsistence farming, household management, and unpaid family labor. This work may not involve a wage, but it supports paid employment, education, health, and daily survival.',
         },
         {
           term: 'Economic Sectors and Interdependence',
@@ -268,13 +268,13 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'Which statement best describes informal economic activity?',
             options: [
               'Activity that is always illegal and should not be counted',
-              'Activity operating partly or fully outside some registration, taxation, labour-protection, or regulatory systems',
+              'Activity operating partly or fully outside some registration, taxation, labor-protection, or regulatory systems',
               'Activity performed only within households',
               'Activity that never interacts with formal institutions',
             ],
             correctIndex: 1,
             feedback:
-              'Informal activity operates partly or fully outside some formal registration, taxation, labour-protection, or regulatory systems. It is not automatically illegal or unimportant.',
+              'Informal activity operates partly or fully outside some formal registration, taxation, labor-protection, or regulatory systems. It is not automatically illegal or unimportant.',
           },
           {
             id: 2,
@@ -340,7 +340,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           { id: 'dimensions', label: 'Formal, informal, household, and community dimensions', helper: 'Which parts of the activity are formal, informal, household-based, or community-supported?' },
           { id: 'sectors_inputs', label: 'Sectors, resources, and inputs', helper: 'Which sectors connect to the activity (e.g. agriculture, services, trade, transport) and what resources or inputs does it rely on?' },
           { id: 'institutions_infrastructure', label: 'Institutions and infrastructure', helper: 'Which institutions (laws, banks, local government, schools) and infrastructure (roads, electricity, internet) make the activity possible or limit it?' },
-          { id: 'hidden_work', label: 'Hidden or undercounted work', helper: 'What unpaid, household, or undercounted labour supports the activity, and who performs it?' },
+          { id: 'hidden_work', label: 'Hidden or undercounted work', helper: 'What unpaid, household, or undercounted labor supports the activity, and who performs it?' },
           { id: 'market_connections', label: 'Market or value-chain connections', helper: 'How does the activity connect to wider markets, suppliers, processors, exporters, or global value chains?' },
           { id: 'who_captures_value', label: 'Who captures value', helper: 'Where in the chain is value captured, and by whom?' },
           { id: 'who_carries_risk', label: 'Who carries risk or instability', helper: 'Who carries the risk, instability, or exposure to loss?' },
@@ -362,7 +362,7 @@ export const ECONOMICS_MODULE_CONTENT = {
         'In the next module, learners will examine how inflation, employment, wages, and the cost of living turn national economic indicators into everyday household pressures.',
       ],
       sources: [
-        'International Labour Organization, ILOSTAT resources on informality and labour markets.',
+        'International Labour Organization, ILOSTAT resources on informality and labor markets.',
         'World Bank, World Development Indicators on employment by sector.',
         'Gibbon, P., and Ponte, S. Trading Down: Africa, Value Chains, and the Global Economy.',
         'Oloruntoba, S. O., and Falola, T. The Political Economy of Africa.',
@@ -385,14 +385,14 @@ export const ECONOMICS_MODULE_CONTENT = {
         'By the end of this module, learners should be able to analyze a household cost-of-living situation by identifying the main price pressures, assessing changes in nominal and real income, describing employment or underemployment conditions, and evaluating one policy response and its trade-offs.',
       overview: [
         'Inflation, employment, and the cost of living are often presented as national statistics, but households experience them through food prices, rent, transport, fuel, wages, work hours, and difficult budget choices. This module explains how broad economic indicators become everyday pressures and why households do not experience inflation or employment conditions in the same way.',
-        'Learners distinguish nominal income from real purchasing power, examine employment as a spectrum that includes underemployment and labour-force exit, and evaluate how government and central-bank responses involve trade-offs.',
+        'Learners distinguish nominal income from real purchasing power, examine employment as a spectrum that includes underemployment and labor-force exit, and evaluate how government and central-bank responses involve trade-offs.',
       ],
       learningObjectives: [
         'Define inflation in clear everyday language and distinguish it from a rise in the price of one item.',
         'Explain how a consumer price basket is used to measure changes in the general price level.',
         'Describe how inflation affects household budgets and purchasing power.',
         'Distinguish nominal income from real income or real wages.',
-        'Differentiate employment, unemployment, underemployment, and labour-force exit.',
+        'Differentiate employment, unemployment, underemployment, and labor-force exit.',
         'Evaluate how policy responses to inflation and employment involve trade-offs.',
       ],
       keyConcepts: [
@@ -439,9 +439,9 @@ export const ECONOMICS_MODULE_CONTENT = {
             'A trained graduate working irregular casual shifts while seeking full-time work is employed but underemployed.',
         },
         {
-          term: 'Labour-Force Exit',
+          term: 'Labor-Force Exit',
           definition:
-            'Labour-force exit includes people who are not working and are not currently seeking work. Some leave because of education, caregiving, disability, retirement, or discouragement after repeated unsuccessful job searches.',
+            'Labor-force exit includes people who are not working and are not currently seeking work. Some leave because of education, caregiving, disability, retirement, or discouragement after repeated unsuccessful job searches.',
           example:
             'A discouraged worker stops applying for jobs after months of rejection and is no longer counted as unemployed under common statistical definitions.',
         },
@@ -540,7 +540,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           { id: 'price_pressures', label: 'Identify Price Pressures', helper: 'Which prices have increased most, and how strongly do they affect this household?' },
           { id: 'budget_adjustments', label: 'Trace Budget Adjustments and Trade-offs', helper: 'What budget pressure is the household facing, and what trade-offs or adjustments are they making?' },
           { id: 'nominal_real_income', label: 'Compare Nominal and Real Income', helper: 'How has nominal income changed, and what has happened to real purchasing power?' },
-          { id: 'employment_conditions', label: 'Examine Employment and Labour Conditions', helper: 'What is the employment status, and is there underemployment, work insecurity, or labour-force exit?' },
+          { id: 'employment_conditions', label: 'Examine Employment and Labor Conditions', helper: 'What is the employment status, and is there underemployment, work insecurity, or labor-force exit?' },
           { id: 'institutions_support', label: 'Identify Institutions and Support Systems', helper: 'Which institutions, policies, or support systems \u2014 banks, employers, social protection, government programs \u2014 affect the situation?' },
           { id: 'policy_response', label: 'Evaluate One Policy Response', helper: 'Which one policy response could help, and how would it work?' },
           { id: 'policy_tradeoffs', label: 'Identify Policy Trade-offs and Distribution', helper: 'What are the trade-offs, limitations, or distributional effects of that policy, and who is most affected?' },
@@ -557,14 +557,14 @@ export const ECONOMICS_MODULE_CONTENT = {
       ],
       closingText: [
         'Inflation and employment are not only national statistics. They become real through food prices, rent, transport, wages, work hours, debt, and the choices households must make when income no longer stretches as far.',
-        'A complete analysis distinguishes nominal income from real purchasing power, recognizes underemployment and labour-force exit, and asks how policy responses distribute benefits and costs.',
+        'A complete analysis distinguishes nominal income from real purchasing power, recognizes underemployment and labor-force exit, and asks how policy responses distribute benefits and costs.',
         'In the next module, learners will examine trade, debt, foreign exchange, commodity dependence, and the global structures connecting African economies to international markets.',
       ],
       sources: [
-        'Kenya National Bureau of Statistics, Consumer Price Index and labour-market publications.',
+        'Kenya National Bureau of Statistics, Consumer Price Index and labor-market publications.',
         'Central Bank of Kenya, Monetary Policy Statements and inflation materials.',
-        'International Labour Organization, ILOSTAT labour-market indicators and definitions.',
-        'World Bank, World Development Indicators on inflation, employment, unemployment, and labour-force participation.',
+        'International Labour Organization, ILOSTAT labor-market indicators and definitions.',
+        'World Bank, World Development Indicators on inflation, employment, unemployment, and labor-force participation.',
         'African Development Bank, African Economic Outlook reports.',
         'Fourie, F. C. v. N., and Burger, P. How to Think and Reason in Macroeconomics.',
       ],
@@ -884,7 +884,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             ],
             correctIndex: 1,
             feedback:
-              'An inclusive-development response examines access, voice, capability, security, accountability, and dignity; recognises formal and informal institutions and historical or geographic conditions; and proposes institutional reform rather than relying on national output growth alone.',
+              'An inclusive-development response examines access, voice, capability, security, accountability, and dignity; recognizes formal and informal institutions and historical or geographic conditions; and proposes institutional reform rather than relying on national output growth alone.',
           },
         ],
       },
@@ -923,7 +923,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             speakerOrOrganization: 'Office of the Chief Economist, Africa Region, World Bank Group',
             publisher: 'World Bank Group',
             watchUrl: 'https://www.youtube.com/watch?v=F00oBKyqSPk',
-            whySelected: 'The World Bank Africa\u2019s Pulse is a flagship semi-annual regional economic update that synthesises growth, poverty, and inequality data and is widely cited in African economic analysis. The brief overview reinforces Tamu Academy\u2019s explanation of why GDP growth alone does not deliver shared prosperity.',
+            whySelected: 'The World Bank Africa\u2019s Pulse is a flagship semi-annual regional economic update that synthesizes growth, poverty, and inequality data and is widely cited in African economic analysis. The brief overview reinforces Tamu Academy\u2019s explanation of why GDP growth alone does not deliver shared prosperity.',
             disclaimer: 'This independently produced video is included as a learning resource. Its speaker, producer, and publisher are not Tamu Academy instructors, employees, or partners.',
           },
         },
@@ -953,7 +953,7 @@ export const ECONOMICS_MODULE_CONTENT = {
       ],
       explanation: [
         'Economic growth and development are not the same. Growth measures whether output, investment, and total income rise. Development asks whether people gain the real freedom, resources, and institutions to participate in economic life, pursue valued lives, and withstand shocks. A country can grow without broadening opportunity, and in some cases it grows precisely because gains concentrate among a few.',
-        'Colonial economic arrangements left durable patterns in land ownership, infrastructure, education, and administrative capacity. Many present-day disparities \u2014 between coast and interior, urban and rural, central and peripheral regions, particular ethnic and linguistic groups, men and women \u2014 trace back to decisions about who held land title, who was drafted into wage labour, who received schools and clinics, and who was confined to reserves. History does not determine the present. It helps explain why inequality persists across generations even after decades of independence and growth.',
+        'Colonial economic arrangements left durable patterns in land ownership, infrastructure, education, and administrative capacity. Many present-day disparities \u2014 between coast and interior, urban and rural, central and peripheral regions, particular ethnic and linguistic groups, men and women \u2014 trace back to decisions about who held land title, who was drafted into wage labor, who received schools and clinics, and who was confined to reserves. History does not determine the present. It helps explain why inequality persists across generations even after decades of independence and growth.',
         'Inequality is multidimensional. Income inequality compares flows of earnings. Wealth inequality compares ownership of assets such as land, housing, savings, businesses, livestock, and financial products, and it is often more stable across a generation. Spatial inequality compares access to roads, electricity, piped water, internet, schools, hospitals, courts, and financial services. Gender inequality shows in unpaid care work, inheritance, financial access, control over land, and exposure to violence. Generational inequality affects young people facing limited jobs, housing, land, or credit.',
         'National averages can conceal these differences. A country with rising average income can have improved living standards in three large cities while rural regions struggle to access electricity, maternal healthcare, and secondary education. Reading aggregate indicators alongside subnational and group-level evidence is the first habit of inclusive-development analysis.',
         'Institutions both widen inequality and can narrow it. Formal institutions \u2014 constitutions, courts, schools, banks, tax authorities, land registries \u2014 distribute opportunities and constraints. Informal institutions \u2014 customary norms, family networks, patronage, trust, community obligations \u2014 shape how formal rules apply in practice. Inclusive development depends on whether institutions give excluded groups real voice, capability, security, accountability, and dignity, not only whether they raise national output.',
@@ -965,27 +965,27 @@ export const ECONOMICS_MODULE_CONTENT = {
         intro: 'Kenya is one of East Africa\u2019s larger economies. National growth has averaged several percentage points a year outside drought periods, and Nairobi, Mombasa, the wider Central region, and a small number of counties together account for a large share of national output and formal employment. The Arid and Semi-Arid Lands (ASAL) counties \u2014 including Turkana, Marsabit, Mandera, Wajir, Garissa, West Pokot, Isiolo, and Tana River \u2014 cover a substantial share of land area and population, yet consistently post lower indicators for school completion, safe water, household electricity, maternal health, and paved roads than the national averages. The case allows learners to compare a national growth figure with the access realities of a large peripheral region.',
         sections: [
           {
-            heading: 'Growth at the centre',
+            heading: 'Growth at the center',
             paragraphs: [
-              'A national GDP figure summarises a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrollment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
+              'A national GDP figure summarizes a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrollment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
             ],
           },
           {
             heading: 'Employment and livelihoods',
             paragraphs: [
-              'In many ASAL counties, formal employment is concentrated in teachers, nurses, police, county administration, and a small number of NGOs and donor-funded programs. Pastoral livestock keeping, small-scale trade, and casual labour are common informal livelihoods. Drought cycles regularly reduce herds and household income, and emergency relief expenditure can substitute for productive investment.',
+              'In many ASAL counties, formal employment is concentrated in teachers, nurses, police, county administration, and a small number of NGOs and donor-funded programs. Pastoral livestock keeping, small-scale trade, and casual labor are common informal livelihoods. Drought cycles regularly reduce herds and household income, and emergency relief expenditure can substitute for productive investment.',
             ],
           },
           {
             heading: 'Education',
             paragraphs: [
-              'Primary completion rates are lower in several northern districts than in the rest of Kenya, and the share of girls completing secondary school has been a particular concern. Distance to school, language of instruction, household labour demands, and water-collection time shape who can attend regularly. The Kenya Demographic and Health Surveys and UNESCO Institute for Statistics document persistent subnational gaps.',
+              'Primary completion rates are lower in several northern districts than in the rest of Kenya, and the share of girls completing secondary school has been a particular concern. Distance to school, language of instruction, household labor demands, and water-collection time shape who can attend regularly. The Kenya Demographic and Health Surveys and UNESCO Institute for Statistics document persistent subnational gaps.',
             ],
           },
           {
             heading: 'Infrastructure, public services, and institutional response',
             paragraphs: [
-              'Paved road density, household electricity connection, and proximity to a trained health facility are lower in many ASAL counties than in central Kenya. Kenya\u2019s 2010 Constitution devolved budget and service delivery to 47 counties; the Equalisation Fund targets historically marginalised constituencies; cash transfer, school feeding, and drought response programs are delivered through county governments, the National Government, and partners such as UNICEF.',
+              'Paved road density, household electricity connection, and proximity to a trained health facility are lower in many ASAL counties than in central Kenya. Kenya\u2019s 2010 Constitution devolved budget and service delivery to 47 counties; the Equalization Fund targets historically marginalized constituencies; cash transfer, school feeding, and drought response programs are delivered through county governments, the National Government, and partners such as UNICEF.',
               'Devolution has expanded county-level financing. Persistent challenges include implementation capacity, recurrent budgeting dominance over development spending, weak procurement accountability, and the long horizon needed to build roads, power, and skilled workforce in low-density regions.',
             ],
           },
@@ -994,7 +994,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           { dimension: 'National GDP growth', narrative: 'Non-drought national growth has averaged around several percentage points a year, with a few counties producing most output (World Bank Kenya Economic Update; Kenya National Bureau of Statistics).' },
           { dimension: 'Electricity connection', narrative: 'Household electricity access in northern Kenya counties remains well below the national average, even after rural electrification expansion (Kenya National Bureau of Statistics; World Bank Energy Atlas).' },
           { dimension: 'Safe water', narrative: 'Access to improved water sources lags the national average, and drought deepens collection times and health risk (UNICEF Kenya WASH).' },
-          { dimension: 'Maternal and child health', narrative: 'Skilled-birth-attendant coverage and under-five immunisation rates in several ASAL counties remain below national averages (Kenya Demographic and Health Surveys; UNICEF Kenya).' },
+          { dimension: 'Maternal and child health', narrative: 'Skilled-birth-attendant coverage and under-five immunization rates in several ASAL counties remain below national averages (Kenya Demographic and Health Surveys; UNICEF Kenya).' },
           { dimension: 'Education completion', narrative: 'Primary and secondary completion rates, especially for girls, lag the national average across several northern counties (Kenya National Bureau of Statistics; UNESCO Institute for Statistics).' },
           { dimension: 'Paved road density', narrative: 'Paved road density in northern Kenya is markedly lower than in central Kenya; travel times to clinics, schools, and markets remain long (Kenya Roads Board; African Development Bank reports).' },
         ],
@@ -1002,7 +1002,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           'National indicators and subnational realities can diverge sharply. Reading only national figures can conceal concentrated exclusion.',
           'Colonial-era infrastructure and administrative patterns persist across generations, but they do not lock outcomes in: devolution and equity instruments can shift them.',
           'Inclusive-development analysis uses access, voice, capability, security, accountability, and dignity rather than output alone.',
-          'Devolution since 2010, the Equalisation Fund, social protection, infrastructure maintenance, and targeted investment in women and girls remain live policy levers.',
+          'Devolution since 2010, the Equalization Fund, social protection, infrastructure maintenance, and targeted investment in women and girls remain live policy levers.',
         ],
         sources: [
           'World Bank Kenya Economic Update',
@@ -1024,19 +1024,19 @@ export const ECONOMICS_MODULE_CONTENT = {
             categoryLabel: 'Spatial and regional inequality',
             prompt: 'Which approach should Awanda take to reduce geographic inequality in access to services?',
             options: [
-              { id: 'a', label: 'Decentralise the public-service budget to elected regional and county governments.', effects: 'Moves resources and decision-making closer to under-served regions; supports local accountability and more locally appropriate services.', limitations: 'Can entrench local elite capture or service fragmentation; requires sustained capacity-building, oversight, and predictable transfers to function.' },
+              { id: 'a', label: 'Decentralize the public-service budget to elected regional and county governments.', effects: 'Moves resources and decision-making closer to under-served regions; supports local accountability and more locally appropriate services.', limitations: 'Can entrench local elite capture or service fragmentation; requires sustained capacity-building, oversight, and predictable transfers to function.' },
               { id: 'b', label: 'Fund targeted national infrastructure investment in the most under-served regions.', effects: 'Builds roads, power, water, and connectivity in lagging regions; can unblock private investment and reduce travel and energy costs.', limitations: 'Heavy financial cost; risk of white-elephant projects and elite-driven siting; slower payoff if institutions and maintenance are weak.' },
-              { id: 'c', label: 'Maintain centralised delivery with new minimum national standards.', effects: 'Preserves a single national system, clearer accountability to a national citizen, and avoids duplication of administrative capacity.', limitations: 'Standards set centrally may underweight local needs; without explicit equity weighting they risk reinforcing the historical concentration of services.' },
+              { id: 'c', label: 'Maintain centralized delivery with new minimum national standards.', effects: 'Preserves a single national system, clearer accountability to a national citizen, and avoids duplication of administrative capacity.', limitations: 'Standards set centrally may underweight local needs; without explicit equity weighting they risk reinforcing the historical concentration of services.' },
             ],
           },
           {
             id: 'gender',
             categoryLabel: 'Gendered inequality',
-            prompt: 'Which package should Awanda prioritise to address gender-based inequality in land, finance, and paid work?',
+            prompt: 'Which package should Awanda prioritize to address gender-based inequality in land, finance, and paid work?',
             options: [
               { id: 'a', label: 'Land and inheritance law reform with enforcement and awareness.', effects: 'Gives women legal access to and control over productive assets across a generation, when enforced; can shift household bargaining power.', limitations: 'Enforcement is constrained by customary institutions and court access; protected rights may not be exercised without cultural, financial, and legal support.' },
-              { id: 'b', label: 'Subsidised finance for women entrepreneurs.', effects: 'Improves women\u2019s access to working capital; supports small and women-led enterprise; visible entry-points.', limitations: 'Reaches only those who can apply; credit without markets, value chains, or savings protection can deepen debt; supply-side reforms alone rarely shift unpaid care norms.' },
-              { id: 'c', label: 'Publicly funded care services (childcare, eldercare, health support).', effects: 'Frees women\u2019s time for paid work, study, and participation; supports children\u2019s early development.', limitations: 'High fiscal cost and labour-intensive delivery; requires trained, paid care workers, oversight, and sustained public commitment.' },
+              { id: 'b', label: 'Subsidized finance for women entrepreneurs.', effects: 'Improves women\u2019s access to working capital; supports small and women-led enterprise; visible entry-points.', limitations: 'Reaches only those who can apply; credit without markets, value chains, or savings protection can deepen debt; supply-side reforms alone rarely shift unpaid care norms.' },
+              { id: 'c', label: 'Publicly funded care services (childcare, eldercare, health support).', effects: 'Frees women\u2019s time for paid work, study, and participation; supports children\u2019s early development.', limitations: 'High fiscal cost and labor-intensive delivery; requires trained, paid care workers, oversight, and sustained public commitment.' },
             ],
           },
           {
@@ -1045,7 +1045,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'How should Awanda redesign taxation to fund inclusive services without detonating growth or compliance?',
             options: [
               { id: 'a', label: 'Strengthen progressive personal income tax and reduce exemptions.', effects: 'Targets capacity to pay; can raise revenue for services when enforcement and taxpayer trust are present.', limitations: 'Weak where formal employment is small; tax morality depends on visible service delivery and on protection from arbitrary assessment.' },
-              { id: 'b', label: 'Introduce or strengthen property and wealth taxation.', effects: 'Captures gains from asset appreciation; can fund local services if linked to visible neighbourhood improvements.', limitations: 'Politically hard; assessment quality, disputes, and taxpayer trust in collections all matter; risks of regressive incidence if improperly designed.' },
+              { id: 'b', label: 'Introduce or strengthen property and wealth taxation.', effects: 'Captures gains from asset appreciation; can fund local services if linked to visible neighborhood improvements.', limitations: 'Politically hard; assessment quality, disputes, and taxpayer trust in collections all matter; risks of regressive incidence if improperly designed.' },
               { id: 'c', label: 'Keep consumption taxes with exemptions on essentials.', effects: 'Stable revenue source; relatively easy to administer through VAT infrastructure.', limitations: 'VAT remains at least partly regressive; exemptions are complex and may benefit middle-men more than poor households; equity gains depend on how revenue is spent.' },
             ],
           },
@@ -1055,7 +1055,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'How should Awanda deepen excluded groups\u2019 voice in development decisions?',
             options: [
               { id: 'a', label: 'Strengthen local councils and citizen oversight committees for public budgets.', effects: 'Builds local democratic capacity; can surface excluded needs and supports learning by doing.', limitations: 'Sustained only with legal protection, paid staff time, transparent data, and credible sanctions when recommendations are ignored.' },
-              { id: 'b', label: 'Expand formal consultation before large public projects.', effects: 'Surfaces local knowledge, identifies risk, and can reduce displacement harm.', limitations: 'Without binding effect, consultations can become ritualised; affected groups may not have time or resources to participate equally.' },
+              { id: 'b', label: 'Expand formal consultation before large public projects.', effects: 'Surfaces local knowledge, identifies risk, and can reduce displacement harm.', limitations: 'Without binding effect, consultations can become ritualized; affected groups may not have time or resources to participate equally.' },
               { id: 'c', label: 'Independent anti-corruption and audit institutions with strong legal powers.', effects: 'Targets elite capture and diversion of public resources; supports public trust when independent and well-resourced.', limitations: 'Limits capture of funds but does not by itself redistribute voice or access; political will is needed to act on findings.' },
             ],
           },
@@ -1281,7 +1281,7 @@ export const ECONOMICS_MODULE_CONTENT = {
               speakerOrOrganization: 'African Union Commission',
               publisher: 'African Union',
               watchUrl: 'https://www.youtube.com/watch?v=zIhe6DN0hGE',
-              whySelected: 'Official AU overview of the AfCFTA, the largest regional free-trade area by participating countries, illustrates regional integration in practice \u2014 opportunities for African supply chains, productive capacity, and value capture, alongside implementation questions on harmonised standards, payments, and rules of origin.',
+              whySelected: 'Official AU overview of the AfCFTA, the largest regional free-trade area by participating countries, illustrates regional integration in practice \u2014 opportunities for African supply chains, productive capacity, and value capture, alongside implementation questions on harmonized standards, payments, and rules of origin.',
               disclaimer: 'This independently produced video is included as a learning resource. Its speaker, producer, and publisher are not Tamu Academy instructors, employees, or partners.',
             },
           },
@@ -1295,7 +1295,7 @@ export const ECONOMICS_MODULE_CONTENT = {
               speakerOrOrganization: 'United Nations Industrial Development Organization (UNIDO)',
               publisher: 'United Nations Industrial Development Organization (UNIDO)',
               watchUrl: 'https://www.youtube.com/watch?v=8n0do_tAHkE',
-              whySelected: 'UNIDO is the UN specialised agency on industrial development. The video frames industrialisation through processing, value addition, jobs, skills, regional value chains, and environmental sustainability \u2014 themes that connect directly to Tamu Academy\u2019s module on Africa\u2019s economic futures.',
+              whySelected: 'UNIDO is the UN specialized agency on industrial development. The video frames industrialization through processing, value addition, jobs, skills, regional value chains, and environmental sustainability \u2014 themes that connect directly to Tamu Academy\u2019s module on Africa\u2019s economic futures.',
               disclaimer: 'This independently produced video is included as a learning resource. Its speaker, producer, and publisher are not Tamu Academy instructors, employees, or partners.',
             },
           },
@@ -1306,18 +1306,18 @@ export const ECONOMICS_MODULE_CONTENT = {
         'What evidence does the African Union video give for the developmental value of the AfCFTA, and which implementation challenges are named?',
         'How does the UNIDO video relate industrial development to jobs, skills, processing, and regional value chains rather than to raw extraction?',
         'Who is assumed to own the technology, infrastructure, and value chains discussed in each video? Where is local ownership made explicit and where is it absent?',
-        'Which trade-offs, risks, or omissions did the videos name or seem to minimise?',
+        'Which trade-offs, risks, or omissions did the videos name or seem to minimize?',
       ],
       explanation: [
-        'Africa\u2019s economic future is not a forecast that arrives automatically. Demographic change, urbanisation, climate pressure, technology, regional integration, and global market shifts open risks and opportunities, but outcomes depend on policy, institutions, and ownership choices.',
+        'Africa\u2019s economic future is not a forecast that arrives automatically. Demographic change, urbanization, climate pressure, technology, regional integration, and global market shifts open risks and opportunities, but outcomes depend on policy, institutions, and ownership choices.',
         'Regional trade through the AfCFTA can expand markets and connect African producers. Its developmental value depends on whether it builds African supply chains, productive capacity, infrastructure, and fair opportunities for countries and firms of different capacities \u2014 not only on faster cross-border movement of finished goods.',
-        'Industrialisation and value addition mean moving up value chains through processing, manufacturing, branding, technology, and ownership. African economies that export raw goods often retain a small share of the global value of finished products; capturing more value locally requires infrastructure, finance, skills, standards, and deliberate policy over time.',
+        'Industrialization and value addition mean moving up value chains through processing, manufacturing, branding, technology, and ownership. African economies that export raw goods often retain a small share of the global value of finished products; capturing more value locally requires infrastructure, finance, skills, standards, and deliberate policy over time.',
         'Digital technology can expand access to finance, information, markets, health, and education. Technological sovereignty asks who owns the platforms, infrastructure, data, intellectual property, and decision-making systems. Inclusion requires electricity, affordable connectivity, skills, safeguards, and local capacity \u2014 not only imported platforms.',
-        'Green industrialisation links renewable energy, climate-smart agriculture, sustainable cities, and adaptation to new industries and livelihoods. Africa\u2019s low historical emissions footprint sits alongside acute vulnerability to climate shocks and a real opportunity to build energy access through renewables rather than fossil lock-in.',
+        'Green industrialization links renewable energy, climate-smart agriculture, sustainable cities, and adaptation to new industries and livelihoods. Africa\u2019s low historical emissions footprint sits alongside acute vulnerability to climate shocks and a real opportunity to build energy access through renewables rather than fossil lock-in.',
         'Food systems, infrastructure, and regional supply chains are connected. Cold chains, water management, processing capacity, and cross-border trade corridors together shape whether surplus becomes food security and rural employment when drought or supply shocks hit.',
-        'Africa has a young and growing workforce. Productive work for youth \u2014 including for young women \u2014 depends on education, skills, labour rights, entrepreneurship support, and macro policy that sustains demand. A demographic dividend becomes a demographic deficit without jobs.',
+        'Africa has a young and growing workforce. Productive work for youth \u2014 including for young women \u2014 depends on education, skills, labor rights, entrepreneurship support, and macro policy that sustains demand. A demographic dividend becomes a demographic deficit without jobs.',
         'Africa\u2019s weight in the global economy is rising. Strategic capacity to negotiate terms, govern key assets, retain value, and choose partners channels whether integration into global value chains expands African capability or reproduces commodity dependence.',
-        'Different strategies carry different trade-offs. Heavy industrial policy can build capability but risks debt and elite capture. Open-market integration can attract capital but risks thinning ownership. Green transitions may require more upfront cost. The point of strategy is to recognise competing priorities, resource limits, public accountability, and who benefits from each choice \u2014 not to search for a single perfect blueprint.',
+        'Different strategies carry different trade-offs. Heavy industrial policy can build capability but risks debt and elite capture. Open-market integration can attract capital but risks thinning ownership. Green transitions may require more upfront cost. The point of strategy is to recognize competing priorities, resource limits, public accountability, and who benefits from each choice \u2014 not to search for a single perfect blueprint.',
       ],
       caseStudy: {
         title: 'Case Study: Digital Leapfrog, Inclusion, and Ownership \u2014 Kenya\u2019s M-Pesa',
@@ -1386,14 +1386,14 @@ export const ECONOMICS_MODULE_CONTENT = {
             categoryLabel: 'Regional trade',
             prompt: 'How will Awanda trade regionally under the AfCFTA?',
             options: [
-              { id: 'a', label: 'Deepen AfCFTA participation with customs modernisation, payments integration, and harmonised standards.', effects: 'Expands market access, lowers final-goods frictions, supports continental supply chains, and signals serious regional commitment.', limitations: 'Requires customs and standards capacity; benefits unevenly distributed across firms and regions; smallholders may face competitive pressure without parallel support.' },
+              { id: 'a', label: 'Deepen AfCFTA participation with customs modernization, payments integration, and harmonized standards.', effects: 'Expands market access, lowers final-goods frictions, supports continental supply chains, and signals serious regional commitment.', limitations: 'Requires customs and standards capacity; benefits unevenly distributed across firms and regions; smallholders may face competitive pressure without parallel support.' },
               { id: 'b', label: 'Selective AfCFTA engagement: open only value chains where Awanda has potential advantage.', effects: 'Protects sensitive sectors; focuses scarce implementation capacity where Awanda already has capability.', limitations: 'Slower regional-integration gains; risks losing first-mover advantages in supply chains that move elsewhere; can entrench protected incumbents.' },
               { id: 'c', label: 'Keep current bilateral and traditional partners and wait for AfCFTA operational maturity.', effects: 'Lower implementation cost and political friction in the short run; protects established revenue.', limitations: 'Continues dependence on a few commodity markets; misses early supply-chain positioning and risks being late when continental rules mature.' },
             ],
           },
           {
             id: 'value-addition',
-            categoryLabel: 'Industrialisation and value addition',
+            categoryLabel: 'Industrialization and value addition',
             prompt: 'How will Awanda move from raw extraction to higher local value capture?',
             options: [
               { id: 'a', label: 'Agro-processing, packaging, and branding for Awanda\u2019s main agricultural exports.', effects: 'Channels incremental value addition; creates rural employment; raises export unit value; supports smallholders when fair-priced.', limitations: 'Requires cold chain, finance, energy, and standards; vulnerable to global price instability and supermarket requirements.' },
@@ -1417,7 +1417,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'How will Awanda tackle youth unemployment and the future of work?',
             options: [
               { id: 'a', label: 'Large public works plus technical and vocational training.', effects: 'Fast direct employment; visible infrastructure; skills on the job; countercyclical in downturns.', limitations: 'Fiscally expensive; risk of low-skill lock-in; quality and women\u2019s participation depend on design.' },
-              { id: 'b', label: 'Formal-sector growth strategy through enterprise credit, infrastructure, and labour-market reform.', effects: 'Builds durable formal jobs; broadens tax base; social protection follows formal employment.', limitations: 'Formalisation is slow; risk that reform without companion measures hurts informal workers before formal jobs appear.' },
+              { id: 'b', label: 'Formal-sector growth strategy through enterprise credit, infrastructure, and labor-market reform.', effects: 'Builds durable formal jobs; broadens tax base; social protection follows formal employment.', limitations: 'Formalization is slow; risk that reform without companion measures hurts informal workers before formal jobs appear.' },
               { id: 'c', label: 'Universal basic skills plus portable social protection across formal and informal work.', effects: 'Reaches all workers; covers risk right now; supports women and informal workers; addresses precarity regardless of sector.', limitations: 'High fiscal cost; needs administrative capacity; politically harder when no immediate employment payoff.' },
             ],
           },
@@ -1427,7 +1427,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'How will Awanda strengthen food security and rural livelihoods?',
             options: [
               { id: 'a', label: 'Climate-smart agriculture, irrigation, extension, and rural finance.', effects: 'Builds resilience; raises smallholder productivity; supports rural employment; aligns with environmental limits.', limitations: 'Long time horizon; extension and irrigation require institutional continuity; yields remain sensitive to climate shocks.' },
-              { id: 'b', label: 'Agro-industrial corridors with large estates and contract farming.', effects: 'High output and processing scale; predictable exports; faster logistics modernisation.', limitations: 'Land and water displacement; risk of rent extraction by large farms; benefits concentrated unless contract reform is robust.' },
+              { id: 'b', label: 'Agro-industrial corridors with large estates and contract farming.', effects: 'High output and processing scale; predictable exports; faster logistics modernization.', limitations: 'Land and water displacement; risk of rent extraction by large farms; benefits concentrated unless contract reform is robust.' },
               { id: 'c', label: 'Import substitution for stable staples plus targeted reserves.', effects: 'Reduces exposure to global price shocks; protects low-income household food cost; supports domestic producers.', limitations: 'Can mask inefficiency; storage, quality, and corruption are risks; trade partners may retaliate; opportunity cost in other sectors.' },
             ],
           },
@@ -1436,7 +1436,7 @@ export const ECONOMICS_MODULE_CONTENT = {
             categoryLabel: 'Green industry and energy',
             prompt: 'How will Awanda build energy access while reducing fossil lock-in?',
             options: [
-              { id: 'a', label: 'Renewable energy grid expansion, storage, and regional power trade.', effects: 'Builds long-term low-carbon power; aligns with climate commitments; lowers long-run energy costs.', limitations: 'High upfront capital; storage and grid-stabilisation skills scarce; regional cooperation required for full value capture.' },
+              { id: 'a', label: 'Renewable energy grid expansion, storage, and regional power trade.', effects: 'Builds long-term low-carbon power; aligns with climate commitments; lowers long-run energy costs.', limitations: 'High upfront capital; storage and grid-stabilization skills scarce; regional cooperation required for full value capture.' },
               { id: 'b', label: 'Mix gas transition fuels with renewables for industrial baseload.', effects: 'Maintains baseload for heavy industry in the medium term; accelerates manufacturing.', limitations: 'Carbon lock-in risk; gas price exposure; conflicts with long-term climate commitments and financiers.' },
               { id: 'c', label: 'Slow renewable build-out and keep existing fossil generation.', effects: 'Low immediate capital cost; protects existing rent.', limitations: 'Continues pollution and import dependence; misses green export opportunities (green hydrogen, green steel); stranded-asset risk.' },
             ],

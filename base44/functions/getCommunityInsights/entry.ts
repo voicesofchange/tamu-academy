@@ -6,7 +6,7 @@ const COURSE_SLUGS = [
   'mental-health-community-and-culture',
 ];
 
-/** "module-2" reads as "Module 2"; any other route is humanised. */
+/** "module-2" reads as "Module 2"; any other route is humanized. */
 function moduleLabel(route) {
   const numbered = /^module-(\d+)$/.exec(route || '');
   if (numbered) return `Module ${numbered[1]}`;

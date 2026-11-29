@@ -39,7 +39,7 @@ export const WAIYAKI_MODULES = {
     estimatedTime: '35\u201345 minutes',
     companionVideo: 'Video 1',
     learningObjectives: [
-      'Summarise the main events of Waiyaki wa Hinga\u2019s life and death.',
+      'Summarize the main events of Waiyaki wa Hinga\u2019s life and death.',
       'Apply source-criticism questions to colonial records and to oral tradition.',
       'Explain why historians separate documented fact from oral tradition.',
       'Identify the main places and people in the story.',
@@ -114,7 +114,7 @@ export const WAIYAKI_MODULES = {
     sourceAnalysis: {
       heading: 'Reading the Sources',
       intro:
-        'Every source was created by someone, for someone, for a reason. The skill this course practises is not choosing the \u201ctrue\u201d side, but asking what each source can and cannot tell us.',
+        'Every source was created by someone, for someone, for a reason. The skill this course practices is not choosing the \u201ctrue\u201d side, but asking what each source can and cannot tell us.',
       lenses: [
         {
           heading: 'Company records (IBEAC, 1890\u20131893)',
@@ -201,7 +201,7 @@ export const WAIYAKI_MODULES = {
       'Compare the different accounts of Waiyaki\u2019s parentage and family.',
       'Explain how adoption and intermarriage shaped identity on the Kikuyu\u2013Maasai frontier.',
       'Describe the role of a m\u0169thamaki and the power of the council of elders (kiama).',
-      'Analyse how European assumptions about chiefs shaped colonial conflict.',
+      'Analyze how European assumptions about chiefs shaped colonial conflict.',
       'Explain how land was acquired and why the frontier mattered to long-distance trade.',
     ],
     lead:
@@ -242,7 +242,7 @@ export const WAIYAKI_MODULES = {
           {
             type: 'paragraph',
             label: 'DOCUMENTED',
-            text: 'Why the misunderstanding mattered. The company treated Waiyaki as a ruler who could command his people, guarantee food supplies and punish wrongdoers. When young men attacked caravans or neighbours killed porters, officials held Waiyaki responsible, although he had no power to stop them.',
+            text: 'Why the misunderstanding mattered. The company treated Waiyaki as a ruler who could command his people, guarantee food supplies and punish wrongdoers. When young men attacked caravans or neighbors killed porters, officials held Waiyaki responsible, although he had no power to stop them.',
           },
         ],
       },
@@ -256,7 +256,7 @@ export const WAIYAKI_MODULES = {
           },
           {
             type: 'paragraph',
-            text: 'A food market for caravans. Long-distance caravans of 1,200 to 1,500 people travelled between the Swahili coast and the lake regions. Godfrey Muriuki compared Kabete\u2019s role to that of Cape Town for passing ships.',
+            text: 'A food market for caravans. Long-distance caravans of 1,200 to 1,500 people traveled between the Swahili coast and the lake regions. Godfrey Muriuki compared Kabete\u2019s role to that of Cape Town for passing ships.',
           },
           {
             type: 'paragraph',
@@ -550,7 +550,7 @@ export const WAIYAKI_MODULES = {
     learningObjectives: [
       'Compare the colonial record and oral tradition about Waiyaki\u2019s death.',
       'Explain why the question remains unresolved.',
-      'Recognise how official speeches can reshape popular memory.',
+      'Recognize how official speeches can reshape popular memory.',
     ],
     lead:
       'Waiyaki died at Kibwezi, in today\u2019s Makueni County, while a prisoner of the company. What happened to his body is the most contested question in his story \u2014 and the clearest lesson in how evidence is weighed.',
@@ -569,7 +569,7 @@ export const WAIYAKI_MODULES = {
             rows: [
               [
                 'DOCUMENTED \u2014 Administrator John Ainsworth wrote that the prisoner could go no further because of his head wound, was left at the Scottish mission hospital at Kibwezi, died some days later, and was buried in the mission cemetery. Macdonald attributed death to a skull fracture.',
-                'TRADITION \u2014 Waiyaki was buried alive, head down, facing the centre of the earth. A G\u0129k\u0169y\u0169 song remembers that he was buried alive and a banana tree planted over the spot. Ng\u0169g\u0129 wa Thiong\u2019o echoes the image in A Grain of Wheat.',
+                'TRADITION \u2014 Waiyaki was buried alive, head down, facing the center of the earth. A G\u0129k\u0169y\u0169 song remembers that he was buried alive and a banana tree planted over the spot. Ng\u0169g\u0129 wa Thiong\u2019o echoes the image in A Grain of Wheat.',
               ],
             ],
           },
@@ -745,7 +745,7 @@ export const WAIYAKI_MODULES = {
               },
               {
                 title: 'National hero',
-                text: 'Listed by the National Heroes Council among the 2023 Mashujaa Day heroes (Liberation Struggle, Kiambu County), honoured on 20 October 2023.',
+                text: 'Listed by the National Heroes Council among the 2023 Mashujaa Day heroes (Liberation Struggle, Kiambu County), honored on 20 October 2023.',
               },
               {
                 title: 'Monuments',
@@ -828,7 +828,7 @@ export const WAIYAKI_ASSESSMENT = {
       id: 'q1',
       prompt: 'What was a m\u0169thamaki, and why is \u201cparamount chief\u201d a misleading description?',
       options: [
-        'A colonial-appointed chief who could command labour and punish wrongdoers on behalf of the company.',
+        'A colonial-appointed chief who could command labor and punish wrongdoers on behalf of the company.',
         'A respected spokesman-leader whose influence came from wealth, wisdom, generosity and skill in speech, in a society with no kings or paramount chiefs.',
         'An inherited king who personally owned all the land held by his lineage.',
         'The council of elders that judged disputes and ratified decisions.',
@@ -852,7 +852,7 @@ export const WAIYAKI_ASSESSMENT = {
     },
     {
       id: 'q3',
-      prompt: 'Summarise the colonial and the oral accounts of Waiyaki\u2019s death.',
+      prompt: 'Summarize the colonial and the oral accounts of Waiyaki\u2019s death.',
       options: [
         'Both accounts agree that he was executed by firing squad at Kibwezi.',
         'The colonial record says he escaped toward the coast; oral tradition says he died at Fort Smith.',
@@ -861,7 +861,7 @@ export const WAIYAKI_ASSESSMENT = {
       ],
       correctIndex: 2,
       explanation:
-        'Ainsworth wrote that the prisoner could go no further because of his head wound, was left at the Scottish mission hospital at Kibwezi, died some days later and was buried in the mission cemetery; Macdonald attributed death to a skull fracture. The oral tradition holds that he was buried alive, head down, facing the centre of the earth \u2014 an image carried in G\u0129k\u0169y\u0169 song and echoed by Ng\u0169g\u0129 wa Thiong\u2019o.',
+        'Ainsworth wrote that the prisoner could go no further because of his head wound, was left at the Scottish mission hospital at Kibwezi, died some days later and was buried in the mission cemetery; Macdonald attributed death to a skull fracture. The oral tradition holds that he was buried alive, head down, facing the center of the earth \u2014 an image carried in G\u0129k\u0169y\u0169 song and echoed by Ng\u0169g\u0129 wa Thiong\u2019o.',
     },
     {
       id: 'q4',
@@ -883,11 +883,11 @@ export const WAIYAKI_ASSESSMENT = {
         '1998: a journalist reported finding the grave and remains were sent for DNA tests that were never published. 2014: the family appealed for the grave to be located and held its first commemoration of his death. 2023: Kenya listed him among the Mashujaa Day national heroes.',
         '1998: the fort was gazetted a national monument. 2014: a Nairobi governor promised a monument on Waiyaki Way. 2023: a stage play about him opened in Nairobi.',
         '1998: a Kenyan newspaper published the first oral-history interview with his descendants. 2014: remains were exhumed and reburied at Kihumo. 2023: Waiyaki Way was renamed.',
-        '1998: the family published its genealogy. 2014: the British Government apologised. 2023: his grave was confirmed by survey and excavation.',
+        '1998: the family published its genealogy. 2014: the British Government apologized. 2023: his grave was confirmed by survey and excavation.',
       ],
       correctIndex: 0,
       explanation:
-        'In 1998 the Sunday Times reported that a journalist had found the grave at Kibwezi, guided by local elder Mzee Athumani; Wambui Otieno was photographed there and remains were sent for DNA tests whose results were never published. In 2014 the family appealed publicly for the grave to be located and exhumed, and held the first commemoration of his death, 122 years after it. In 2023 the National Heroes Council listed him among the Mashujaa Day heroes, honoured on 20 October 2023. The fort was gazetted in 2005, the monument was promised in 2017, and no grave has been confirmed.',
+        'In 1998 the Sunday Times reported that a journalist had found the grave at Kibwezi, guided by local elder Mzee Athumani; Wambui Otieno was photographed there and remains were sent for DNA tests whose results were never published. In 2014 the family appealed publicly for the grave to be located and exhumed, and held the first commemoration of his death, 122 years after it. In 2023 the National Heroes Council listed him among the Mashujaa Day heroes, honored on 20 October 2023. The fort was gazetted in 2005, the monument was promised in 2017, and no grave has been confirmed.',
     },
   ],
 };

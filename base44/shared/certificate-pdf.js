@@ -11,7 +11,7 @@
  * re-sent. It mirrors the on-screen sheet (src/components/certificates/
  * TamuCertificateDocument.jsx) and the browser download
  * (src/lib/generate-tamu-certificate-pdf.js): same palette, same wording, same
- * centred layout that lets a long learner name or course title wrap and push
+ * centered layout that lets a long learner name or course title wrap and push
  * the blocks below it down without overlapping.
  *
  * The backend cannot import the client's design module, so the palette and
@@ -177,7 +177,7 @@ export async function generateCertificatePdfBase64(data, moduleCount = 6) {
   doc.line(cx - 23, accentY, cx + 23, accentY);
 
   // ── Recipient and course block ──────────────────────────────────────────
-  // Measured first, then centred in the band above the footer so the sheet
+  // Measured first, then centered in the band above the footer so the sheet
   // stays balanced for any name or title length.
   doc.setFont('times', 'bold');
   doc.setFontSize(23);

@@ -6,7 +6,7 @@ import { lazyPage } from '@/lib/lazy-page';
  * The homepage (Landing) and the sign-in / sign-up screens stay in the main
  * bundle, since they are the first thing a visitor opens. Everything else is
  * fetched only when its route is visited, which keeps the initial download
- * small without changing any page's markup or behaviour.
+ * small without changing any page's markup or behavior.
  */
 
 export const About = lazyPage(() => import('@/pages/About'));

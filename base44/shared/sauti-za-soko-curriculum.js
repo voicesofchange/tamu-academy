@@ -36,7 +36,7 @@ export const SOKO_CORE_MODULES = {
     overview: [
       'A market is often described as a place where people buy and sell. That description is true but incomplete. Soko is also an economy: a system of production, transport, pricing, credit, rules, trust and risk that runs on most days of the year, largely through the work of people who rarely appear in official economic statistics.',
       'Throughout this course, biashara is used in its everyday Kiswahili sense. Biashara means business or trade: the organized activity of buying, making, moving, storing or selling something in order to earn a living. To say that a young vendor understands biashara is to say that she holds working knowledge of how goods, money, customers, seasons and obligations move together. That knowledge is where this course begins. It is not something the course supplies.',
-      'This module asks you to read one market as an economy. Who brings the goods, who sells them, who buys them, who moves them, who sets the rules, who lends, who keeps the records, and who absorbs the loss when something goes wrong. Learners in Kenya will recognise much of this directly. Learners elsewhere will find that the questions travel even where the answers differ.',
+      'This module asks you to read one market as an economy. Who brings the goods, who sells them, who buys them, who moves them, who sets the rules, who lends, who keeps the records, and who absorbs the loss when something goes wrong. Learners in Kenya will recognize much of this directly. Learners elsewhere will find that the questions travel even where the answers differ.',
     ],
     contextNotes: [
       {
@@ -58,7 +58,7 @@ export const SOKO_CORE_MODULES = {
         plain:
           'A vegetable seller, usually a woman, who buys stock from growers or wholesalers and sells it in small quantities.',
         whyItMatters:
-          'Used here with respect. These traders are often the most reliable food supply in a neighbourhood and usually carry the most risk in the chain.',
+          'Used here with respect. These traders are often the most reliable food supply in a neighborhood and usually carry the most risk in the chain.',
       },
       {
         term: 'Mkokoteni',
@@ -72,7 +72,7 @@ export const SOKO_CORE_MODULES = {
         plain:
           'In Kenya, one of 47 devolved governments led by a governor and a county assembly, responsible for local services and much local regulation.',
         whyItMatters:
-          'County government sets many of the rules that shape a trading day: trading licences, market fees, stalls, sanitation and enforcement.',
+          'County government sets many of the rules that shape a trading day: trading licenses, market fees, stalls, sanitation and enforcement.',
       },
       {
         term: 'Ward',
@@ -107,9 +107,9 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Institutions of the market',
         definition:
-          'Formal rules such as licences, fees, health inspection and market by-laws, and informal rules such as trust, reputation, credit relationships, neighbourhood networks, and who watches whose stall. Both decide who may trade, where, and on what terms.',
+          'Formal rules such as licenses, fees, health inspection and market by-laws, and informal rules such as trust, reputation, credit relationships, neighborhood networks, and who watches whose stall. Both decide who may trade, where, and on what terms.',
         example:
-          'A trader may hold a valid county licence and still depend on an informal arrangement with a neighbour to watch the stall during a delivery.',
+          'A trader may hold a valid county license and still depend on an informal arrangement with a neighbor to watch the stall during a delivery.',
       },
       {
         term: 'Risk and who carries it',
@@ -121,7 +121,7 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Dignity-first analysis',
         definition:
-          'Analysing a market from the inside means starting with what traders already know and do, then asking what constrains them. It means not treating informal trade as disorder, and not treating the trader as someone who needs instruction.',
+          'Analyzing a market from the inside means starting with what traders already know and do, then asking what constrains them. It means not treating informal trade as disorder, and not treating the trader as someone who needs instruction.',
         example:
           '"She has run this stall for eleven years and adapted her stock to three different school calendars" is a statement about expertise, not about need.',
       },
@@ -136,7 +136,7 @@ export const SOKO_CORE_MODULES = {
           heading: 'Before the market opens',
           paragraphs: [
             'The day begins well before customers arrive. Growers bring produce from surrounding farms, some on foot, some by pickup, some by boda boda. Wholesalers who bought overnight at larger markets unpack and sort. Mkokoteni pullers move loads between the roadside and the stall row. Traders selling vegetables, fruit, second-hand clothes, phone accessories, cooked food or charcoal set up their displays, agree on who watches whose stall, and settle the day\u2019s arrangements about credit and change.',
-            'The county government is present from the start. Market fees are collected, licences are checked, sanitation rules apply, and the level of enforcement on a given day is itself market information that traders plan around.',
+            'The county government is present from the start. Market fees are collected, licenses are checked, sanitation rules apply, and the level of enforcement on a given day is itself market information that traders plan around.',
           ],
         },
         {
@@ -193,7 +193,7 @@ export const SOKO_CORE_MODULES = {
         },
         {
           region: 'Mexico City, Mexico',
-          text: 'Vendors rotate between neighbourhood street markets on a fixed weekly cycle. The same trader reads a different set of customers on each day of the week, and plans stock around that.',
+          text: 'Vendors rotate between neighborhood street markets on a fixed weekly cycle. The same trader reads a different set of customers on each day of the week, and plans stock around that.',
         },
       ],
     },
@@ -210,7 +210,7 @@ export const SOKO_CORE_MODULES = {
         { id: 'market_name', label: 'The market you are reading', helper: 'Which market is this, where is it, and on which days does it operate?' },
         { id: 'people_and_roles', label: 'Who makes it work', helper: 'List the producers, traders, transporters, buyers, lenders and officials you can identify.' },
         { id: 'prices', label: 'How prices move', helper: 'What makes the price of one product change within a day or across a week?' },
-        { id: 'rules_and_institutions', label: 'Rules that shape the day', helper: 'Which formal rules (licences, fees, health, by-laws) and informal rules (trust, reputation, credit, stall-watching) decide how trading happens?' },
+        { id: 'rules_and_institutions', label: 'Rules that shape the day', helper: 'Which formal rules (licenses, fees, health, by-laws) and informal rules (trust, reputation, credit, stall-watching) decide how trading happens?' },
         { id: 'value_created', label: 'Where value is created', helper: 'Which steps make the product more useful to the buyer: transport, sorting, storage, timing, packaging, cooking, or something else?' },
         { id: 'value_captured', label: 'Who captures the value', helper: 'Who keeps the difference between what was paid and what was received?' },
         { id: 'risk', label: 'Who carries the risk', helper: 'Name the main risks on a trading day and say who absorbs each one.' },
@@ -309,7 +309,7 @@ export const SOKO_CORE_MODULES = {
     ],
     sources: [
       'Kenya National Bureau of Statistics, wholesale and retail trade and county-level economic data.',
-      'County Government of Kiambu, market by-laws, trading licences and market fee schedules.',
+      'County Government of Kiambu, market by-laws, trading licenses and market fee schedules.',
       'International Labour Organization, Women and Men in the Informal Economy: A Statistical Update.',
       'World Bank, Kenya Economic Update and market infrastructure analysis.',
       'Institute of Economic Affairs Kenya, county public finance and devolution research.',
@@ -325,17 +325,17 @@ export const SOKO_CORE_MODULES = {
     status: 'Available',
     estimatedTime: '40\u201355 minutes, excluding the optional discussion',
     competency:
-      'By the end of this module, learners should be able to analyse their own enterprise as a system: describing what they sell and to whom, the resources and relationships they rely on, the records they keep, the costs that are easy and hard to see, and the two or three decisions that change profitability most.',
+      'By the end of this module, learners should be able to analyze their own enterprise as a system: describing what they sell and to whom, the resources and relationships they rely on, the records they keep, the costs that are easy and hard to see, and the two or three decisions that change profitability most.',
     learningObjectives: [
       'Describe an enterprise as a set of stocks, flows, customers and obligations rather than as a stall or a shop.',
-      'Separate visible costs from hidden costs such as unpaid family labour, transport, spoilage, credit and fees.',
+      'Separate visible costs from hidden costs such as unpaid family labor, transport, spoilage, credit and fees.',
       'Identify the different customer groups a single vendor serves and what each one needs.',
       'Explain how price is set from cost, expectation and the customer, rather than by habit alone.',
       'Choose two or three decisions that would change an enterprise most over the next three months.',
     ],
     overview: [
       'Every trader already reads their business. They know which day the stock moves, which customer pays on time, which supplier measures honestly, and which month stretches the household. This module gives that knowledge a written shape so it can be examined, questioned and acted on.',
-      'The module treats the enterprise as a system with stocks (goods, cash, equipment), flows (sales, purchases, repayments), customers, and obligations. It asks where money is actually made, and where it quietly leaves. Hidden costs matter here: unpaid family labour, the fare spent fetching stock, the portion that spoils, the fee paid at the gate, and the credit that is never repaid.',
+      'The module treats the enterprise as a system with stocks (goods, cash, equipment), flows (sales, purchases, repayments), customers, and obligations. It asks where money is actually made, and where it quietly leaves. Hidden costs matter here: unpaid family labor, the fare spent fetching stock, the portion that spoils, the fee paid at the gate, and the credit that is never repaid.',
       'Nothing in this module requires a computer, a loan or a new business. It asks you to look at what you already do, name it accurately, and choose what to change.',
     ],
     contextNotes: [
@@ -354,7 +354,7 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Chama',
         plain:
-          'A small savings or self-help group, usually of neighbours or traders, that meets regularly to save, lend and support members.',
+          'A small savings or self-help group, usually of neighbors or traders, that meets regularly to save, lend and support members.',
         whyItMatters:
           'Chamas are a primary source of working capital for small traders and are examined in detail in Module 6.',
       },
@@ -382,7 +382,7 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Visible and hidden costs',
         definition:
-          'Visible costs are the ones paid in cash and remembered: the price of stock, the licence, the fare. Hidden costs are real but rarely written down: unpaid family labour, spoilage, transport time, market fees, phone data, airtime, and credit that is never repaid.',
+          'Visible costs are the ones paid in cash and remembered: the price of stock, the license, the fare. Hidden costs are real but rarely written down: unpaid family labor, spoilage, transport time, market fees, phone data, airtime, and credit that is never repaid.',
         example:
           'A cooked-food vendor who counts only ingredients will conclude she is profitable, until the firewood, the water, the serving time and her sister\u2019s unpaid help are named.',
       },
@@ -425,14 +425,14 @@ export const SOKO_CORE_MODULES = {
           heading: 'What she actually sells',
           paragraphs: [
             'Grace describes her stall as selling covers, chargers, earphones, screen protectors and airtime. Asked what she really sells, she reframes it: she sells same-day repair of a problem. A commuter whose charger has failed will walk past three cheaper sellers to reach the one who has his model in stock and will test it before he pays.',
-            'That reframing changed her stocking. She now holds fewer fashion covers, more of the three chargers and two screen sizes that account for most of her requests, and a small repair kit that earns money on labour rather than goods.',
+            'That reframing changed her stocking. She now holds fewer fashion covers, more of the three chargers and two screen sizes that account for most of her requests, and a small repair kit that earns money on labor rather than goods.',
           ],
         },
         {
           heading: 'The costs she had not been counting',
           paragraphs: [
             'Grace had been counting the cost of goods and the county fee. She had not counted the two matatu fares to Nairobi to buy stock, the airtime she spends confirming availability with suppliers, the accessories that fail testing and cannot be returned, or the six customers who owe her a total she stopped trying to recover.',
-            'She also had not counted her own time. When her younger brother watches the stall while she buys stock, that is labour, not a free arrangement, even though no money changes hands.',
+            'She also had not counted her own time. When her younger brother watches the stall while she buys stock, that is labor, not a free arrangement, even though no money changes hands.',
           ],
         },
         {
@@ -451,7 +451,7 @@ export const SOKO_CORE_MODULES = {
       ],
       takeaways: [
         'Naming what a business really sells can change what it stocks more than any new investment could.',
-        'Hidden costs, especially unpaid labour and spoilage, decide whether a business is truly profitable.',
+        'Hidden costs, especially unpaid labor and spoilage, decide whether a business is truly profitable.',
         'A record only needs to be quick and to answer one real question to change decisions.',
         'A few clear decisions usually matter more than additional daily effort.',
       ],
@@ -479,7 +479,7 @@ export const SOKO_CORE_MODULES = {
         },
         {
           region: 'Dhaka, Bangladesh',
-          text: 'A tailor prices by the piece rather than by the hour. Within a week he knows which garment earns most per metre of cloth, and which one only keeps him busy.',
+          text: 'A tailor prices by the piece rather than by the hour. Within a week he knows which garment earns most per meter of cloth, and which one only keeps him busy.',
         },
       ],
     },
@@ -498,7 +498,7 @@ export const SOKO_CORE_MODULES = {
         { id: 'customer_groups', label: 'Customer groups', helper: 'Name the different kinds of buyer this business serves and what each one needs most.' },
         { id: 'stocks_and_flows', label: 'Stocks and flows', helper: 'What does the business hold (goods, cash, equipment), and what moves in and out each week?' },
         { id: 'visible_costs', label: 'Visible costs', helper: 'List the costs that are paid in cash and remembered.' },
-        { id: 'hidden_costs', label: 'Hidden costs', helper: 'List the real costs that are rarely written down: unpaid labour, spoilage, travel time, fees, credit never repaid.' },
+        { id: 'hidden_costs', label: 'Hidden costs', helper: 'List the real costs that are rarely written down: unpaid labor, spoilage, travel time, fees, credit never repaid.' },
         { id: 'records_kept', label: 'Records currently kept', helper: 'What is recorded, where, and which question does it answer?' },
         { id: 'best_margin', label: 'What earns most', helper: 'Which product or service earns most per shilling of stock or per hour of work?' },
         { id: 'weakest_link', label: 'The weakest link', helper: 'Where does this business lose most money or time without it being obvious?' },
@@ -539,12 +539,12 @@ export const SOKO_CORE_MODULES = {
           options: [
             'The price paid for stock at the wholesaler',
             'The county market fee',
-            'Unpaid family labour and spoilage',
+            'Unpaid family labor and spoilage',
             'The cost of a new stall',
           ],
           correctIndex: 2,
           feedback:
-            'Hidden costs are real but rarely written down, such as unpaid labour, spoilage, travel time and credit never repaid.',
+            'Hidden costs are real but rarely written down, such as unpaid labor, spoilage, travel time and credit never repaid.',
         },
         {
           id: 3,
@@ -579,7 +579,7 @@ export const SOKO_CORE_MODULES = {
           options: [
             'Her revenue only',
             'The decisions that matter most, by changing what her capital does',
-            'Her licence obligations',
+            'Her license obligations',
             'Her customer groups',
           ],
           correctIndex: 1,
@@ -669,12 +669,12 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Setting a price that leaves a margin',
         definition:
-          'Direct cost is what one unit costs to buy or make. Shared costs, such as the licence, the stall, the transport and the airtime, must be carried by the units sold. A price is workable when it covers both and still leaves something the customer will pay.',
+          'Direct cost is what one unit costs to buy or make. Shared costs, such as the license, the stall, the transport and the airtime, must be carried by the units sold. A price is workable when it covers both and still leaves something the customer will pay.',
         example:
           'If a trader sells thirty units a day and pays a fixed daily cost of stall and transport, each unit must carry its share of that cost before the margin begins.',
       },
       {
-        term: 'Credit as a decision, not a favour',
+        term: 'Credit as a decision, not a favor',
         definition:
           'Giving credit is a lending decision. It should be made deliberately, with a limit per customer, a clear repayment point, and an acceptance that some credit will not return. Refusing credit is a legitimate business decision, not a lack of generosity.',
         example:
@@ -779,7 +779,7 @@ export const SOKO_CORE_MODULES = {
         { id: 'household_rule', label: 'Household rule', helper: 'What amount or proportion leaves the business for the household, and when?' },
         { id: 'stock_money', label: 'Stock money', helper: 'What stays for restocking, and where is it kept so it is not spent?' },
         { id: 'unit_cost', label: 'Direct cost of one unit', helper: 'What does one unit of your main product cost you to buy or make?' },
-        { id: 'shared_costs', label: 'Shared costs per day', helper: 'What fixed costs must be carried: stall, licence, transport, airtime, fees?' },
+        { id: 'shared_costs', label: 'Shared costs per day', helper: 'What fixed costs must be carried: stall, license, transport, airtime, fees?' },
         { id: 'price_check', label: 'Does the price carry both', helper: 'After direct and shared costs, what margin is left per unit?' },
         { id: 'credit_rule', label: 'Who receives credit', helper: 'Who will you extend credit to, up to what limit, and repaid by when?' },
         { id: 'credit_refusal', label: 'How you will decline', helper: 'What will you say when someone you cannot lend to asks for credit?' },
@@ -831,7 +831,7 @@ export const SOKO_CORE_MODULES = {
           id: 3,
           prompt: 'Which statement best describes giving credit in a small enterprise?',
           options: [
-            'It is a favour and should be generous to everyone who asks',
+            'It is a favor and should be generous to everyone who asks',
             'It is a lending decision, with a limit, a repayment point, and acceptance that some will not return',
             'It should never be given under any circumstances',
             'It is a form of advertising',
@@ -972,7 +972,7 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Spreading risk with others',
         definition:
-          'Risk can be shared through a group that holds emergency funds, a supplier who allows delayed settlement in a bad week, or a neighbour arrangement to move and store stock together. Sharing risk is organization, not charity.',
+          'Risk can be shared through a group that holds emergency funds, a supplier who allows delayed settlement in a bad week, or a neighbor arrangement to move and store stock together. Sharing risk is organization, not charity.',
         example:
           'A chama that can release a small emergency payment in a flood week does the work an insurance policy would do elsewhere.',
       },
@@ -1161,7 +1161,7 @@ export const SOKO_CORE_MODULES = {
     closingText: [
       'Weather is one of the main variables in a market, not background to it. It decides what arrives, at what price, how long it keeps, and how many customers come out.',
       'Adaptation is usually modest and organizational rather than expensive: buying less and more often, adding a product that keeps, sharing storage, and writing down what happened so next season is not guesswork.',
-      'In the next module you will look at the rules and decisions that shape a trading day from outside the market: county government, licences, fees and public participation, and how a traders\u2019 case is prepared and heard.',
+      'In the next module you will look at the rules and decisions that shape a trading day from outside the market: county government, licenses, fees and public participation, and how a traders\u2019 case is prepared and heard.',
     ],
     sources: [
       'Kenya Meteorological Department, seasonal forecasts and climate advisories.',

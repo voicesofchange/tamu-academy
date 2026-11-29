@@ -4,7 +4,7 @@
  * One ordered journey from setting the learner group through to a printed
  * certificate, written for learners on slow or intermittent connections.
  *
- * Every step is labelled with what happens to the learner's work, because that
+ * Every step is labeled with what happens to the learner's work, because that
  * is the thing a low-bandwidth learner most needs to know before committing:
  *
  *   saved   — progress written to their account and readable from any device

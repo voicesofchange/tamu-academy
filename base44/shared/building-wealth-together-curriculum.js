@@ -98,7 +98,7 @@ export const WEALTH_MODULE_CONTENT = {
       },
       tryIt: {
         intro:
-          'List every group you belong to that pools money, labour or goods: a family fund, a church welfare kitty, a savings circle, friends who share costs.',
+          'List every group you belong to that pools money, labor or goods: a family fund, a church welfare kitty, a savings circle, friends who share costs.',
         steps: [
           'For each group, write down how it decides who gets what.',
           'Write down what happens when someone fails to pay.',
@@ -1314,7 +1314,7 @@ export const WEALTH_MODULE_CONTENT = {
             options: [
               'Nothing; work harder and hope',
               'At least one of scope, time or resources has to change',
-              'The project should be cancelled',
+              'The project should be canceled',
               'The coordinator should do the remaining work alone',
             ],
             correctIndex: 1,

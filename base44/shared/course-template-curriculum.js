@@ -42,7 +42,7 @@ export const TEMPLATE_CURRICULUM = {
       estimatedTime: '35 minutes',
       goals: [
         'Describe a local economy by what moves through it, not only by what it earns.',
-        'Identify the four flows every market town depends on: goods, money, labour and care.',
+        'Identify the four flows every market town depends on: goods, money, labor and care.',
         'Distinguish a livelihood from a job, and explain why the difference matters for policy.',
         'Ask three questions that reveal where value is produced and where it leaves.',
       ],
@@ -50,7 +50,7 @@ export const TEMPLATE_CURRICULUM = {
         {
           heading: 'An economy is a set of flows',
           paragraphs: [
-            'A local economy is easiest to read as a set of flows rather than a set of institutions. Goods move from farms and workshops to households, markets and processors. Money moves the other way, but rarely in equal measure or at equal speed. Labour moves daily, seasonally and across generations. Care — food prepared, children raised, elders supported, neighbours covered — moves constantly and is almost never counted.',
+            'A local economy is easiest to read as a set of flows rather than a set of institutions. Goods move from farms and workshops to households, markets and processors. Money moves the other way, but rarely in equal measure or at equal speed. Labor moves daily, seasonally and across generations. Care — food prepared, children raised, elders supported, neighbors covered — moves constantly and is almost never counted.',
             'When one of those flows narrows, the others adjust. A road that closes does not only stop goods; it lengthens the time money takes to return to the household that produced the goods in the first place. Reading the economy means watching all four flows together, because a policy that strengthens one can quietly thin another.',
           ],
           pauseAndThink:
@@ -59,7 +59,7 @@ export const TEMPLATE_CURRICULUM = {
         {
           heading: 'Livelihood is not the same as a job',
           paragraphs: [
-            'A job is one arrangement for earning. A livelihood is the whole portfolio a household assembles to keep itself standing: a plot of maize, a stall in the market, casual work on a building site, a daughter\u2019s remittances, a neighbour\u2019s loan, a shared plough.',
+            'A job is one arrangement for earning. A livelihood is the whole portfolio a household assembles to keep itself standing: a plot of maize, a stall in the market, casual work on a building site, a daughter\u2019s remittances, a neighbor\u2019s loan, a shared plow.',
             'This distinction matters because most development policy is written as if everyone held a job. A program that requires a formal wage, a fixed address or a bank statement will exclude precisely the households whose livelihoods are most diversified — and most resilient in a crisis. Reading livelihoods first usually produces better-designed support than reading employment first.',
           ],
         },
@@ -77,8 +77,8 @@ export const TEMPLATE_CURRICULUM = {
         intro:
           'Draw a one-page map of the economy you live in now. It does not need to be neat; it needs to be true.',
         steps: [
-          'Put your household in the centre of the page.',
-          'Draw an arrow for every flow you can name: goods in, money out, labour out, care given and received.',
+          'Put your household in the center of the page.',
+          'Draw an arrow for every flow you can name: goods in, money out, labor out, care given and received.',
           'Mark each arrow with where it goes and how long the round trip takes — a day, a season, a year.',
           'Circle the flow your household would miss first if it stopped for one month.',
           'Keep the map. Later modules will ask you to add to it rather than replace it.',
@@ -97,7 +97,7 @@ export const TEMPLATE_CURRICULUM = {
             question: 'Which statement best describes a local economy as this module presents it?',
             options: [
               'The total income earned by households in a district.',
-              'The set of flows of goods, money, labour and care through a place.',
+              'The set of flows of goods, money, labor and care through a place.',
               'The number of registered businesses operating in a town.',
               'The value of goods exported from a region each year.',
             ],
@@ -142,7 +142,7 @@ export const TEMPLATE_CURRICULUM = {
             ],
             correctIndex: 2,
             feedback:
-              'Care work underwrites goods, money and labour flows, and its invisibility in the data is exactly why analysis built on that data misses it.',
+              'Care work underwrites goods, money and labor flows, and its invisibility in the data is exactly why analysis built on that data misses it.',
           },
         ],
       },
@@ -166,7 +166,7 @@ export const TEMPLATE_CURRICULUM = {
         {
           heading: 'Where money rests',
           paragraphs: [
-            'Money moves quickly or slowly depending on where it can rest. A payment that reaches a local trader is likely to be spent again nearby within days. A payment that reaches a distributor three hundred kilometres away may never return. The difference is not the amount paid; it is the number of times the same money is used in the same place before it leaves.',
+            'Money moves quickly or slowly depending on where it can rest. A payment that reaches a local trader is likely to be spent again nearby within days. A payment that reaches a distributor three hundred kilometers away may never return. The difference is not the amount paid; it is the number of times the same money is used in the same place before it leaves.',
           ],
           pauseAndThink:
             'Follow the last significant payment your household made. How many times will that money be spent within a day\u2019s travel of you?',
@@ -250,7 +250,7 @@ export const TEMPLATE_CURRICULUM = {
         {
           heading: 'Two channels, one flow',
           paragraphs: [
-            'A transfer can travel formally, through a bank, a money transfer operator or a mobile money service, or informally, through a bus company, a traveller, a community collector or a trust-based network that settles in both directions. The informal route is often cheaper and faster where formal coverage is thin, particularly in rural areas with few agents.',
+            'A transfer can travel formally, through a bank, a money transfer operator or a mobile money service, or informally, through a bus company, a traveler, a community collector or a trust-based network that settles in both directions. The informal route is often cheaper and faster where formal coverage is thin, particularly in rural areas with few agents.',
             'The difference matters beyond cost. A formal transfer leaves a record that counts in national statistics and can be used to prove income for a loan. An informal transfer leaves none. A country can therefore receive a great deal of support and appear to receive very little, and a household can be economically active and financially invisible at the same time.',
           ],
         },

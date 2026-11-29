@@ -97,7 +97,7 @@ const DW_MOBILE_LENDERS = {
 const UG_SACCO = {
   title: 'What you should know about Savings and Credit Cooperative Organisations (SACCOs)',
   publisher: 'Uganda Ministry of Trade, Industry and Cooperatives',
-  url: 'https://profiraug.go.ug/wp-content/uploads/2017/09/WHAT-YOU-SHOULD-KNOW-ABOUT-SAVINGS-AND-CREDIT-COOPERATIVE-ORGANISATIONS.pdf',
+  url: 'https://profiraug.go.ug/wp-content/uploads/2017/09/WHAT-YOU-SHOULD-KNOW-ABOUT-SAVINGS-AND-CREDIT-COOPERATIVE-ORGANIZATIONS.pdf',
 };
 
 const YC_TALK_TO_USERS = {
@@ -416,8 +416,8 @@ export const WEALTH_MODULE_SOURCES = {
     unsourced: [
       {
         claim:
-          'Many small businesses close in their best month, after winning a big order they could not afford to fulfil.',
-        note: 'No published source was found for this characterisation.',
+          'Many small businesses close in their best month, after winning a big order they could not afford to fulfill.',
+        note: 'No published source was found for this characterization.',
       },
       {
         claim:
@@ -449,7 +449,7 @@ export const WEALTH_MODULE_SOURCES = {
       },
       {
         claim:
-          'Restorative justice emphasises repairing the harm done to people and relationships rather than only punishing.',
+          'Restorative justice emphasizes repairing the harm done to people and relationships rather than only punishing.',
         ...NCORJ_RESTORATIVE,
       },
     ],
@@ -465,7 +465,7 @@ export const WEALTH_MODULE_SOURCES = {
         note: 'This list is the course\u2019s own recommendation.',
       },
       {
-        claim: 'Founder\u2019s syndrome is a recognised pattern rather than a formal diagnosis.',
+        claim: 'Founder\u2019s syndrome is a recognized pattern rather than a formal diagnosis.',
         note: 'A definitional point about the term; the cited pages describe the pattern and do not classify it clinically.',
       },
     ],
@@ -516,7 +516,7 @@ export const WEALTH_MODULE_SOURCES = {
       },
       {
         claim:
-          'Letting the least senior speak first, and separating idea generation from judgement.',
+          'Letting the least senior speak first, and separating idea generation from judgment.',
         note: 'These facilitation techniques are the course\u2019s own; no single published source is cited for them here.',
       },
     ],
@@ -526,7 +526,7 @@ export const WEALTH_MODULE_SOURCES = {
     sources: [
       {
         claim:
-          'A project is defined as a temporary endeavour undertaken to create a unique product, service or result.',
+          'A project is defined as a temporary endeavor undertaken to create a unique product, service or result.',
         ...PMI_PROJECT_DEFINITION,
       },
       {
@@ -551,7 +551,7 @@ export const WEALTH_MODULE_SOURCES = {
       },
       {
         claim: 'Open progress tracking makes volunteers feel seen and surfaces problems early.',
-        note: 'This is the course\u2019s own claim about group behaviour, not a measured finding.',
+        note: 'This is the course\u2019s own claim about group behavior, not a measured finding.',
       },
     ],
   },

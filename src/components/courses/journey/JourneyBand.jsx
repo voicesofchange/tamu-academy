@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 /**
  * JourneyBand — the Courses page's content band, reused by the learner
- * surfaces. It carries the same alternating surfaces the catalogue uses:
+ * surfaces. It carries the same alternating surfaces the catalog uses:
  * parchment for reading and course tiles, a warmer tint for a second note in
  * the rhythm, and the page's own espresso ground for the dashboard panels.
  */

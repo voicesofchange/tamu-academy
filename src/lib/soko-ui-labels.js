@@ -174,17 +174,17 @@ export const SOKO_PAGE_LABELS = {
   completionReflectionHeading: 'Final reflection',
   completionReflectionPrompt:
     'Write your final reflection on the course. What has changed in how you read your market or your business, what will you do first, and what will you explain to somebody else? Two or three paragraphs is enough.',
-  completionFinaliseHeading: 'Finalise your course',
+  completionFinaliseHeading: 'Finalize your course',
   completionFinaliseBody:
-    'When every module and every requirement above is complete, finalise your course. Your certificate is then generated and emailed to you as a PDF, and it also appears on this site.',
+    'When every module and every requirement above is complete, finalize your course. Your certificate is then generated and emailed to you as a PDF, and it also appears on this site.',
   completionViewCertificate: 'View my certificate',
-  completionFinalise: 'Finalise my course',
-  completionFinalising: 'Finalising\u2026',
+  completionFinalise: 'Finalize my course',
+  completionFinalising: 'Finalizing\u2026',
   completionFinaliseSuccess:
     'Your course is complete. Your certificate is being prepared and will appear on this page shortly, and is also emailed to you.',
   completionOutstanding: 'Some requirements are still outstanding',
   completionFinaliseError:
-    'We could not finalise your course right now. Please try again.',
+    'We could not finalize your course right now. Please try again.',
   completionPeerLink: 'Optional: Peer Facilitator track',
   completionLoading: 'Loading your course record\u2026',
 
@@ -213,7 +213,7 @@ export const SOKO_PAGE_LABELS = {
   certBodyNotYetPeer:
     'Your Peer Facilitator certificate becomes available once you have completed Module 8, submitted your vendor-circle record, and a reviewer has approved it.',
   certBodyOutstanding:
-    'Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalise your course.',
+    'Finish your My Soko Action Plan sections, a peer discussion and the final reflection, then finalize your course.',
   certBodyProfile:
     'Your certificate uses your verified profile name. Please update your profile with your full name before generating your certificate.',
   certBodyUnavailable:

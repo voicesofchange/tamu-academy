@@ -7,7 +7,7 @@ const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHei
 /**
  * SokoInternationalComparison — the supplement that follows each Kiambu
  * case. It carries concrete examples from markets in other regions, so a
- * learner anywhere can recognise the same economic question in a setting
+ * learner anywhere can recognize the same economic question in a setting
  * they know, and then the comparison questions for their own context.
  *
  * It is always presented as an addition to the Kenyan case, never as a

@@ -38,7 +38,7 @@ export const SOKO_CERTIFICATE_STATEMENT =
   'This certifies that the learner named below has completed all seven core modules of the course Sauti za Soko: Markets, Climate and Community Power, including the required reading, reflection prompts, Kiswahili discussion, My Soko Action Plan sections, and knowledge checks. This certificate confirms completion of an educational course. It does not constitute professional licensing, accreditation, financial advice, or authorization to provide business, credit, agricultural, or legal advice.';
 
 export const SOKO_PEER_CERTIFICATE_STATEMENT =
-  'This certifies that the learner named below has completed the Sauti za Soko Peer Facilitator track, including Module 8, a vendor-circle session plan, a facilitated discussion held with participants\' informed consent, a privacy-protecting discussion summary, and a reviewed facilitator reflection. This certificate confirms completion of an educational course. It does not constitute professional licensing, accreditation, counselling qualification, or authorization to provide business, credit, agricultural, or legal advice.';
+  'This certifies that the learner named below has completed the Sauti za Soko Peer Facilitator track, including Module 8, a vendor-circle session plan, a facilitated discussion held with participants\' informed consent, a privacy-protecting discussion summary, and a reviewed facilitator reflection. This certificate confirms completion of an educational course. It does not constitute professional licensing, accreditation, counseling qualification, or authorization to provide business, credit, agricultural, or legal advice.';
 
 // ---------------------------------------------------------------------------
 // Module routes
@@ -62,7 +62,7 @@ export const SOKO_MODULE_META = {
   'module-2': { number: 'Module 2', title: 'Biashara Is Knowledge: Reading Your Own Business' },
   'module-3': { number: 'Module 3', title: 'Money, Margin and Trust: Cash in a Small Enterprise' },
   'module-4': { number: 'Module 4', title: 'Weather, Climate and Market Risk' },
-  'module-5': { number: 'Module 5', title: 'Sauti na Nguvu: County Government, Licences and Public Decisions' },
+  'module-5': { number: 'Module 5', title: 'Sauti na Nguvu: County Government, Licenses and Public Decisions' },
   'module-6': { number: 'Module 6', title: 'Kikundi ni Nguvu: Savings, Collective Action and Bargaining' },
   'module-7': { number: 'Module 7', title: 'Soko Endelevu: Planning a Market That Lasts' },
   'module-8': { number: 'Module 8', title: 'Facilitating a Vendor Circle' },

@@ -32,7 +32,7 @@ export const COURSE_ACCESS_DECK = {
       notes: [
         'Open with the public page, not the dashboard. The point of this slide is that a learner can look before committing anything.',
         'Name one learning area aloud and read one course description — a short one, so the room hears how plainly the courses are written.',
-        'If someone asks about languages: the platform supports English, French, Swahili and Spanish through its translation system, and coverage varies by course and screen. Say that plainly rather than promising a fully translated catalogue.',
+        'If someone asks about languages: the platform supports English, French, Swahili and Spanish through its translation system, and coverage varies by course and screen. Say that plainly rather than promising a fully translated catalog.',
       ],
       verify: 'Confirm the current navigation label and the learning areas shown on the day of presenting.',
     },
@@ -43,7 +43,7 @@ export const COURSE_ACCESS_DECK = {
       points: [
         'Every course card opens a course overview.',
         'The overview explains what the course covers, how many modules it has, and how it is studied.',
-        'Open courses are labelled available now; courses in development are labelled as such and cannot be started.',
+        'Open courses are labeled available now; courses in development are labeled as such and cannot be started.',
         'From the overview, the learner takes the course’s start action — or is offered sign-in first.',
       ],
       visual:
@@ -72,7 +72,7 @@ export const COURSE_ACCESS_DECK = {
         'Reassure the room that this is one short step, and that the platform returns the learner to the course rather than dropping them on a generic dashboard.',
         'Keep the screen free of anyone’s real account details when demonstrating.',
       ],
-      verify: 'Confirm which sign-in options are enabled for learners, and that the return-to-course behaviour still works as described.',
+      verify: 'Confirm which sign-in options are enabled for learners, and that the return-to-course behavior still works as described.',
     },
     {
       number: '04',

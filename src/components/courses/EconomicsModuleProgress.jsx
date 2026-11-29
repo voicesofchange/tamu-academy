@@ -106,7 +106,7 @@ const CONTENT = {
  * Inside the course player the footer's "Mark Complete & Continue" completes
  * the module, so the player passes showCompleteButton={false}; `onChange`
  * tells the player when a step was saved so its outline and footer refresh.
- * Both default to the standalone behaviour.
+ * Both default to the standalone behavior.
  */
 export default function EconomicsModuleProgress({
   courseSlug,

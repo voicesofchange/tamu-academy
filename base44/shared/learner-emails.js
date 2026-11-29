@@ -287,7 +287,7 @@ export const CELEBRATION_COPY = {
   shareCta: 'Tell us how it went',
   keepTitle: 'Keep learning',
   keepBody: 'Our other course is free and self-paced.',
-  keepCta: 'Explore the catalogue',
+  keepCta: 'Explore the catalog',
   thanks: 'Whatever you choose next, thank you for being part of this community.',
   stopLine: 'You can stop these emails at any time.',
   stopLabel: 'Stop these emails',

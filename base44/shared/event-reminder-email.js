@@ -43,7 +43,7 @@ export const EVENT_REMINDER_COPY = {
   cover4: 'Time for your questions, and how to keep studying after the session.',
   joinCta: 'Join on Google Meet',
   joinNote:
-    'The session is on Google Meet. You can join from a phone, a laptop or a community centre computer, and you do not need an account to join.',
+    'The session is on Google Meet. You can join from a phone, a laptop or a community center computer, and you do not need an account to join.',
   noteBody:
     'The event is free and open to all. Nothing needs to be prepared beforehand, and there is no cost to attend.',
   coursesNote:

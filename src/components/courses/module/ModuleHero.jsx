@@ -11,7 +11,7 @@ const UI_TEXT = {
 
 /**
  * ModuleHero — the Courses page's opening treatment, adapted to a single
- * module. It opens every lesson with the same identity the catalogue uses: a
+ * module. It opens every lesson with the same identity the catalog uses: a
  * deep espresso panel over a muted photograph, the gold eyebrow, the serif
  * title, the gold accent rule, the module's supporting line, a metadata strip,
  * and the numbered journey motif marking the module's place in the course.

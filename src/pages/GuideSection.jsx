@@ -21,7 +21,7 @@ const UI_TEXT = {
 
 /**
  * GuideSection — one Safari ya Utu section, using the same template for every
- * section. Kioo and Kurudi carry their own comparison behaviour.
+ * section. Kioo and Kurudi carry their own comparison behavior.
  */
 export default function GuideSection() {
   const { content: uiText } = useTranslatedContent('ui-pages-guidesection', UI_TEXT);

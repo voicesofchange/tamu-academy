@@ -2,7 +2,7 @@
  * Shared course-translation layer.
  *
  * One place that turns a server-side course module into the learner's
- * selected language, modelled on the approach already used by getSokoModule:
+ * selected language, modeled on the approach already used by getSokoModule:
  *
  *   - every learner-facing string under the named sections is collected by
  *     its dotted path and sent for translation in bounded batches, so one

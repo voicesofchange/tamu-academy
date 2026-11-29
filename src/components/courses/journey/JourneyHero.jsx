@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 /**
  * JourneyHero — the Courses page's opening band, reused by the learner
- * surfaces so My Courses opens with the same identity the course catalogue
+ * surfaces so My Courses opens with the same identity the course catalog
  * does: a deep espresso panel over a muted photograph, a gold eyebrow, the
  * serif headline, the supporting subheading, the two calls to action, and the
  * numbered "learning journey" motif underneath.

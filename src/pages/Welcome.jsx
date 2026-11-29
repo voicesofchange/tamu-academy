@@ -57,7 +57,7 @@ const CONTENT = {
   gettingStartedBody: 'Everything you need is built around four simple steps. Take a moment to read through them, then head to your dashboard to begin.',
   readyEyebrow: 'Ready When You Are',
   readyHeading: 'Start your learning journey',
-  readyBody: 'You can head straight to your dashboard to see your enrolled courses, or browse the full catalogue to find your first one.',
+  readyBody: 'You can head straight to your dashboard to see your enrolled courses, or browse the full catalog to find your first one.',
   goToMyCourses: 'Go to My Courses',
   browseCourses: 'Browse Courses',
   steps: [

@@ -153,7 +153,7 @@ const CONTENT = {
   nowAvailable: 'Available now',
   inDevelopment: 'In development',
   filterLabel: 'Dashboard view',
-  filterNote: 'Switching the view only changes what this page emphasises. Your saved learner group, course access and progress stay exactly the same.',
+  filterNote: 'Switching the view only changes what this page emphasizes. Your saved learner group, course access and progress stay exactly the same.',
   backToMyGroup: 'Back to my group',
   tailoredFor: 'Tailored for',
   previewing: 'Previewing',

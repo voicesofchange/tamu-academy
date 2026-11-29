@@ -13,9 +13,9 @@ export const SOKO_ADVANCED_MODULES = {
   'module-5': {
     number: 'Module 5',
     route: 'module-5',
-    title: 'Sauti na Nguvu: County Government, Licences and Public Decisions',
+    title: 'Sauti na Nguvu: County Government, Licenses and Public Decisions',
     description:
-      'Examines the county decisions that shape a trading day: licences, fees, stalls, sanitation, road works and enforcement, and how a traders\u2019 case is prepared, presented and heard through public participation.',
+      'Examines the county decisions that shape a trading day: licenses, fees, stalls, sanitation, road works and enforcement, and how a traders\u2019 case is prepared, presented and heard through public participation.',
     status: 'Available',
     estimatedTime: '45\u201360 minutes, excluding the optional discussion',
     competency:
@@ -23,12 +23,12 @@ export const SOKO_ADVANCED_MODULES = {
     learningObjectives: [
       'Explain what county government in Kenya is responsible for and where a market decision is likely to be made.',
       'Distinguish national, county, ward and market-level decisions and the documents that record them.',
-      'Identify the licences, fees and by-laws that apply to trading in a county market and how to check them.',
+      'Identify the licenses, fees and by-laws that apply to trading in a county market and how to check them.',
       'Prepare a traders\u2019 case with evidence, a specific proposal and a realistic alternative.',
       'Take part in public participation and follow up on a decision after it is made.',
     ],
     overview: [
-      'Most of the rules that shape a trading day are made close to the market. County government decides on market fees, trading licences, stall allocation, sanitation, transport, and the road works that can move a stall row overnight. In Kenya this is a direct result of devolution under the 2010 Constitution, which moved substantial responsibility and budget to 47 counties.',
+      'Most of the rules that shape a trading day are made close to the market. County government decides on market fees, trading licenses, stall allocation, sanitation, transport, and the road works that can move a stall row overnight. In Kenya this is a direct result of devolution under the 2010 Constitution, which moved substantial responsibility and budget to 47 counties.',
       'This means that traders are not only subjects of local decisions. They are constituents of the people who make them. Public participation is a legal requirement in Kenya\u2019s county law-making, and it is the formal route through which a traders\u2019 case can be heard before a decision rather than after it.',
       'This module teaches how that route works and how to use it well: gathering evidence from your own records, making one clear proposal, offering a workable alternative, and following up after. The aim is not confrontation. It is being heard clearly enough to be answered.',
     ],
@@ -38,7 +38,7 @@ export const SOKO_ADVANCED_MODULES = {
         plain:
           'The transfer of power and budget from national government to county governments, established in Kenya\u2019s 2010 Constitution and implemented from 2013.',
         whyItMatters:
-          'It is why market fees, licences, stalls and many local services are county decisions, and why a traders\u2019 case is addressed to a county rather than to Nairobi.',
+          'It is why market fees, licenses, stalls and many local services are county decisions, and why a traders\u2019 case is addressed to a county rather than to Nairobi.',
       },
       {
         term: 'County assembly',
@@ -61,11 +61,11 @@ export const SOKO_ADVANCED_MODULES = {
           'It is the legal route for a traders\u2019 association to be heard before a decision, and it needs a prepared case to be useful.',
       },
       {
-        term: 'Trading licence and market fee',
+        term: 'Trading license and market fee',
         plain:
-          'A licence is a permission to trade, usually granted for a period. A market fee is a daily or periodic charge for the use of a market or stall.',
+          'A license is a permission to trade, usually granted for a period. A market fee is a daily or periodic charge for the use of a market or stall.',
         whyItMatters:
-          'Knowing which is which, what the published rate is, and who is authorised to collect it protects a trader from being charged informally.',
+          'Knowing which is which, what the published rate is, and who is authorized to collect it protects a trader from being charged informally.',
       },
       {
         term: 'County Integrated Development Plan',
@@ -86,9 +86,9 @@ export const SOKO_ADVANCED_MODULES = {
       {
         term: 'Reading the rules that apply to you',
         definition:
-          'A trader should be able to name the licence they hold, its period and cost, the published market fee, the by-laws that apply to the market, and who is authorised to collect or enforce each. These are public documents and can be requested.',
+          'A trader should be able to name the license they hold, its period and cost, the published market fee, the by-laws that apply to the market, and who is authorized to collect or enforce each. These are public documents and can be requested.',
         example:
-          'A trader charged an amount above the published fee, with no receipt, can ask which by-law authorises the charge and request a receipt. That question is factual, not confrontational.',
+          'A trader charged an amount above the published fee, with no receipt, can ask which by-law authorizes the charge and request a receipt. That question is factual, not confrontational.',
       },
       {
         term: 'Evidence from your own records',
@@ -227,7 +227,7 @@ export const SOKO_ADVANCED_MODULES = {
       questions: [
         {
           id: 1,
-          prompt: 'Why are most decisions about market fees, stalls and licences made at county level in Kenya?',
+          prompt: 'Why are most decisions about market fees, stalls and licenses made at county level in Kenya?',
           options: [
             'Because national government does not collect revenue',
             'Because devolution under the 2010 Constitution moved local services, licensing and much local regulation to 47 counties',
@@ -293,7 +293,7 @@ export const SOKO_ADVANCED_MODULES = {
       ],
     },
     closingText: [
-      'The rules that shape a trading day are mostly made close to the market. County government decides on fees, licences, stalls, sanitation and road works, and public participation is the formal route through which traders can be heard before a decision rather than after it.',
+      'The rules that shape a trading day are mostly made close to the market. County government decides on fees, licenses, stalls, sanitation and road works, and public participation is the formal route through which traders can be heard before a decision rather than after it.',
       'What makes a case work is rarely anger and rarely expertise. It is evidence a group already holds, one specific proposal, a workable fallback, and follow-up against a written record.',
       'In the next module you will look at what traders can do without waiting for anyone: organizing together to save, buy, store and negotiate as a group.',
     ],
@@ -332,7 +332,7 @@ export const SOKO_ADVANCED_MODULES = {
       {
         term: 'Chama',
         plain:
-          'A small self-help and savings group, often of neighbours, traders or women, that meets regularly to contribute, lend and support members.',
+          'A small self-help and savings group, often of neighbors, traders or women, that meets regularly to contribute, lend and support members.',
         whyItMatters:
           'It is usually the first source of working capital for a small trader and it depends entirely on trust, clear rules and records.',
       },
@@ -403,7 +403,7 @@ export const SOKO_ADVANCED_MODULES = {
       {
         term: 'What breaks groups',
         definition:
-          'Groups break for recognisable reasons: rules never written, accounts never read, one person controlling money and records, contributions that members cannot sustain, loans to insiders that are never repaid, and elite capture where leaders use the group for their own advantage.',
+          'Groups break for recognizable reasons: rules never written, accounts never read, one person controlling money and records, contributions that members cannot sustain, loans to insiders that are never repaid, and elite capture where leaders use the group for their own advantage.',
         example:
           'A group that lends to its leadership first and to members later will lose its membership within a year.',
       },
@@ -431,7 +431,7 @@ export const SOKO_ADVANCED_MODULES = {
         {
           heading: 'What the group achieved',
           paragraphs: [
-            'Within four months the group was buying at a lower unit price than any member could reach alone, and the price was stable because they were buying in quantity. Two members who had previously travelled separately now shared the journey, halving transport costs.',
+            'Within four months the group was buying at a lower unit price than any member could reach alone, and the price was stable because they were buying in quantity. Two members who had previously traveled separately now shared the journey, halving transport costs.',
             'In a later difficult season, the group rented one covered storage space and bought a quantity of goods that would keep. Members who would otherwise have sold immediately at a low price were able to wait three weeks. That single decision paid for the storage several times over.',
           ],
         },
@@ -463,7 +463,7 @@ export const SOKO_ADVANCED_MODULES = {
       prompt:
         'This comparison is optional and complements the Kiambu case. It is not a substitute for it. The institutional forms available to small traders differ between countries.',
       questions: [
-        'What kind of group do small traders or neighbours near you use to save or buy together?',
+        'What kind of group do small traders or neighbors near you use to save or buy together?',
         'What credit or cooperative structure exists there, and who can join it?',
         'Which protections exist there that a Kenyan chama has to invent for itself?',
         'What is the equivalent of collective bargaining for small traders in your area?',
@@ -621,7 +621,7 @@ export const SOKO_ADVANCED_MODULES = {
     ],
     overview: [
       'The previous six modules produced analysis. This module produces a plan. A plan is short, specific and written down. It says what will change, who will do it, by when, and how you will know whether it worked.',
-      'A plan that depends on money you do not have and permission you have not been given is not a plan. It is a hope. This module deliberately keeps the first version inside what is already available: your own labour, the records you already keep, the group you already have, and the one decision you have been avoiding.',
+      'A plan that depends on money you do not have and permission you have not been given is not a plan. It is a hope. This module deliberately keeps the first version inside what is already available: your own labor, the records you already keep, the group you already have, and the one decision you have been avoiding.',
       'It closes with leadership. Market improvement spreads through people who are willing to explain, to share what works, and to hand over responsibility rather than hold it. That is what makes a market last beyond one trader or one season.',
     ],
     contextNotes: [
@@ -706,7 +706,7 @@ export const SOKO_ADVANCED_MODULES = {
           heading: 'The plans that started and continued',
           paragraphs: [
             'Four of the nine plans had three things in common: the first action was something the trader could do alone within a week, the plan fitted on one page, and it named a specific day each week for reading the record.',
-            'One trader recalculated her price per unit and found she had been selling two products below cost. Another began writing one line each evening and discovered which weeks of the month actually earned. A third reduced her perishable order and added a dried product. A fourth began buying one staple weekly with two neighbours. All four plans survived the year, and three of the four are still running.',
+            'One trader recalculated her price per unit and found she had been selling two products below cost. Another began writing one line each evening and discovered which weeks of the month actually earned. A third reduced her perishable order and added a dried product. A fourth began buying one staple weekly with two neighbors. All four plans survived the year, and three of the four are still running.',
           ],
         },
         {
@@ -771,7 +771,7 @@ export const SOKO_ADVANCED_MODULES = {
       fields: [
         { id: 'plan_focus', label: 'What this plan is for', helper: 'Is this plan for your enterprise, your group, or a market issue? Name it in one line.' },
         { id: 'goal', label: 'Your goal', helper: 'What should be different in three months? Make it specific enough to check.' },
-        { id: 'resources_available', label: 'What you already have', helper: 'Labour, records, stock, a group, a skill, a stall, a relationship. List only what is genuinely available now.' },
+        { id: 'resources_available', label: 'What you already have', helper: 'Labor, records, stock, a group, a skill, a stall, a relationship. List only what is genuinely available now.' },
         { id: 'first_action', label: 'First action, this week', helper: 'What will you do in the next seven days, and what day will you do it?' },
         { id: 'actions_with_dates', label: 'Next actions with dates', helper: 'List two or three further actions, each with a date and a person responsible.' },
         { id: 'risks_and_responses', label: 'Risks and responses', helper: 'Name two risks, and put your response beside each one on the same line.' },
@@ -907,7 +907,7 @@ export const SOKO_FACILITATOR_MODULE = {
     ],
     overview: [
       'This module is the optional Peer Facilitator track. It is for learners who have completed the seven core modules and want to hold a conversation with other traders in their own market, using the course as a shared starting point rather than as a set of instructions to deliver.',
-      'Peer facilitation is a specific and limited role. A facilitator is not a teacher, not a business adviser, not a counsellor, and not a representative of Tamu Academy. A facilitator holds a structure so that traders can think together, and keeps the conversation practical. When a topic moves beyond that, the facilitator names it and points people to someone qualified.',
+      'Peer facilitation is a specific and limited role. A facilitator is not a teacher, not a business adviser, not a counselor, and not a representative of Tamu Academy. A facilitator holds a structure so that traders can think together, and keeps the conversation practical. When a topic moves beyond that, the facilitator names it and points people to someone qualified.',
       'The module is deliberately careful about privacy and consent. A discussion between traders about money, debt, obligation and risk is personal. Nothing said in the circle is recorded by name, and nothing is shared beyond what participants agree to.',
     ],
     contextNotes: [
@@ -958,7 +958,7 @@ export const SOKO_FACILITATOR_MODULE = {
       {
         term: 'What peer facilitation is not',
         definition:
-          'A facilitator does not teach, does not give financial, agricultural, legal or medical advice, does not act as a counsellor, does not assess participants, and does not speak for Tamu Academy or for any authority.',
+          'A facilitator does not teach, does not give financial, agricultural, legal or medical advice, does not act as a counselor, does not assess participants, and does not speak for Tamu Academy or for any authority.',
         example:
           'If a participant describes debt distress or illness, the facilitator listens with respect and refers, rather than offering a solution.',
       },
@@ -986,7 +986,7 @@ export const SOKO_FACILITATOR_MODULE = {
       {
         term: 'Writing a privacy-protecting summary',
         definition:
-          'A summary describes what the group discussed and what people decided to try. It contains no names, no stall numbers, no amounts attributable to an identifiable person, and no identifying detail. If a detail would let a neighbour identify the speaker, it is left out.',
+          'A summary describes what the group discussed and what people decided to try. It contains no names, no stall numbers, no amounts attributable to an identifiable person, and no identifying detail. If a detail would let a neighbor identify the speaker, it is left out.',
         example:
           '"The group agreed to recalculate prices on one product each" is safe. "Mary said she has been selling below cost for two months" is not.',
       },
@@ -1007,7 +1007,7 @@ export const SOKO_FACILITATOR_MODULE = {
         {
           heading: 'What happened in the session',
           paragraphs: [
-            'The consent step took longer than expected, because two participants wanted to know exactly what would be written down. She read them the note she had prepared and one participant asked that nothing about her customers be included. That request was agreed and honoured.',
+            'The consent step took longer than expected, because two participants wanted to know exactly what would be written down. She read them the note she had prepared and one participant asked that nothing about her customers be included. That request was agreed and honored.',
             'The first question went well. The second produced a long story from one participant about a supplier, and the group followed it, leaving only ten minutes for the third question. She let it run rather than cutting the speaker off, and dropped the third question instead of rushing it.',
             'One participant said almost nothing. She asked him a direct question that could be answered in one sentence, and he became one of the most useful contributors on the question of storage.',
           ],
@@ -1039,7 +1039,7 @@ export const SOKO_FACILITATOR_MODULE = {
       points: [
         'Obtain informed consent at the start of every session, and accept a refusal without question.',
         'No participant is named, photographed or recorded without explicit agreement, and no identifying detail appears in any summary.',
-        'A facilitator does not give financial, agricultural, legal or medical advice, and does not act as a counsellor.',
+        'A facilitator does not give financial, agricultural, legal or medical advice, and does not act as a counselor.',
         'If a participant raises distress, illness, debt crisis, violence or a legal matter, listen, do not advise, and refer them to a qualified person or service.',
         'A facilitator does not speak for Tamu Academy, for a county government, or for any traders\u2019 association unless the association has formally mandated them.',
         'Sessions are voluntary and no participant may be pressured to speak, contribute money, or join any group.',
@@ -1059,7 +1059,7 @@ export const SOKO_FACILITATOR_MODULE = {
       examples: [
         {
           region: 'United Kingdom',
-          text: 'Giving regulated financial advice without authorisation is a criminal offence. A facilitator there works inside a legal boundary that a volunteer facilitator elsewhere may never have been told about.',
+          text: 'Giving regulated financial advice without authorization is a criminal offense. A facilitator there works inside a legal boundary that a volunteer facilitator elsewhere may never have been told about.',
         },
         {
           region: 'India',
@@ -1145,7 +1145,7 @@ export const SOKO_FACILITATOR_MODULE = {
           ],
           correctIndex: 2,
           feedback:
-            'A facilitator does not give financial or personal advice and is not a counsellor. Listening and referring is the correct boundary.',
+            'A facilitator does not give financial or personal advice and is not a counselor. Listening and referring is the correct boundary.',
         },
         {
           id: 4,

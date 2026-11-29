@@ -22,10 +22,10 @@ import { certificateLocale, loadCertificateCopy } from '@/lib/certificate-copy';
  * Helvetica, Courier), which every reader and printer resolves.
  *
  * The layout is computed, not fixed: a long learner name or course title wraps
- * and pushes the blocks below it down inside a centred band, so nothing
+ * and pushes the blocks below it down inside a centered band, so nothing
  * overlaps the gold divider or the footer.
  *
- * A certificate that carries a verification code also gets a QR code, centred
+ * A certificate that carries a verification code also gets a QR code, centered
  * in the footer, that opens its public page at tamuacademy.org/verify. It is
  * drawn as vector squares like the rest of the sheet, so it scans at any size.
  * Deliberately absent always: no handwritten signature image is fabricated.
@@ -61,7 +61,7 @@ function loadCertificateLogo() {
 }
 
 /**
- * Draw the verification QR code centred on `cx`, with its label and the
+ * Draw the verification QR code centered on `cx`, with its label and the
  * code itself underneath. The code is encoded with medium error correction
  * on a white quiet zone, and dark modules are merged into horizontal runs so
  * the PDF stays small.
@@ -202,7 +202,7 @@ export async function generateTamuCertificatePDF({
   doc.line(cx - 23, accentY, cx + 23, accentY);
 
   // ── Recipient and course block ──────────────────────────────────────────
-  // Measured first, then centred in the band between the heading and the
+  // Measured first, then centered in the band between the heading and the
   // footer divider so the sheet stays balanced for any name or title length.
   doc.setFont('times', 'bold');
   doc.setFontSize(23);
@@ -304,7 +304,7 @@ export async function generateTamuCertificatePDF({
   doc.setTextColor(...CERT_NAVY_RGB);
   doc.text(displayId, rightEdge, ruleY + 17.5, { align: 'right' });
 
-  // Verification QR code — centre, only for a real certificate with a code.
+  // Verification QR code — center, only for a real certificate with a code.
   if (verificationCode && !isPreview) {
     await drawVerificationQr(doc, {
       url: certificateVerifyUrl(verificationCode),
