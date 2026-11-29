@@ -6,6 +6,7 @@ import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
 import StatusBadge from '@/components/page/StatusBadge';
 import { useTranslation } from '@/lib/i18n';
 import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
 import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
@@ -19,7 +20,11 @@ const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHei
 export default function ModuleDevelopmentState({ course, module }) {
   const localizedCourse = useLocalizedCourse(course);
   const shownCourse = localizedCourse || course;
-  const shownModule = localizedModuleFrom(localizedCourse, module);
+  const { language: shownLanguage } = useTranslation();
+  const foundModule = localizedModuleFrom(localizedCourse, module);
+  // A module outside the course's list (the Peer Facilitator track) still
+  // shows its label in the selected language.
+  const shownModule = { ...foundModule, number: localizeModuleNumber(foundModule.number, shownLanguage) };
   const statusLabel = useTranslatedLabel(module.status);
   const { t } = useTranslation();
   const coursePath = `/courses/${course.slug}`;

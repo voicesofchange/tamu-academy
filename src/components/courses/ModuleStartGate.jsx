@@ -7,6 +7,8 @@ import PageMeta from '@/components/seo/PageMeta';
 import { enrollInCourse } from '@/lib/course-enrollment';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
+import { useTranslation } from '@/lib/i18n';
 import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
@@ -70,7 +72,11 @@ export default function ModuleStartGate({ course, module, autoStart = false, onS
   // The course and module in the selected language; slug and route are kept.
   const localizedCourse = useLocalizedCourse(course);
   const shownCourse = localizedCourse || course;
-  const shownModule = localizedModuleFrom(localizedCourse, module);
+  const { language: shownLanguage } = useTranslation();
+  const foundModule = localizedModuleFrom(localizedCourse, module);
+  // A module outside the course's list (the Peer Facilitator track) still
+  // shows its label in the selected language.
+  const shownModule = { ...foundModule, number: localizeModuleNumber(foundModule.number, shownLanguage) };
   const statusLabel = useTranslatedLabel(module.status);
   const { content: uiText } = useTranslatedContent('ui-components-courses-modulestartgate', UI_TEXT);
   const [state, setState] = useState('idle'); // idle | starting | error
