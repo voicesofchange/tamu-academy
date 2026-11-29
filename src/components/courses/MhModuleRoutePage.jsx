@@ -13,6 +13,7 @@ import useCourseEnrollment from '@/hooks/useCourseEnrollment';
 import { getMentalHealthModule, MENTAL_HEALTH_COURSE } from '@/lib/mental-health-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { restoreCourse } from '@/lib/i18n/restore-course';
+import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import CourseCompleteFooter from '@/components/courses/player/CourseCompleteFooter';
 import { CoursePlayerLabelsProvider, useCoursePlayerLabels } from '@/components/courses/player/CoursePlayerLabelsProvider';
@@ -147,7 +148,13 @@ function MhModuleRoute({ moduleRoute }) {
     }
   }
 
-  return <MhModuleShell course={found.course} module={found.module} />;
+  return <MhModuleShellLocalized course={found.course} module={found.module} />;
+}
+
+/** The module shell with its course and module headings translated. */
+function MhModuleShellLocalized({ course: rawCourse, module: rawModule }) {
+  const course = useLocalizedCourse(rawCourse);
+  return <MhModuleShell course={course} module={localizedModuleFrom(course, rawModule)} />;
 }
 
 /**
@@ -165,7 +172,10 @@ const LESSONS = {
 
 function MhLesson({ moduleRoute, found, lesson }) {
   const Lesson = LESSONS[moduleRoute] || MhModuleLesson;
-  return <Lesson course={found.course} module={found.module} lesson={lesson} />;
+  // The course and module headings in the learner's language.
+  const course = useLocalizedCourse(found.course);
+  const module = localizedModuleFrom(course, found.module);
+  return <Lesson course={course} module={module} lesson={lesson} />;
 }
 
 /** Same JSON shape twice in a row is the same report. */
@@ -232,7 +242,7 @@ function MhPlayerFrame({ moduleRoute, found, lesson }) {
     if (reportedComplete) refreshOutline();
   }, [reportedComplete, refreshOutline]);
 
-  const displayCourse = restoreCourse(translatedCourse || MENTAL_HEALTH_COURSE, MENTAL_HEALTH_COURSE);
+  const displayCourse = restoreCourse(translatedCourse || MENTAL_HEALTH_COURSE, MENTAL_HEALTH_COURSE, language);
   const shownByRoute = new Map(displayCourse.modules.map((m) => [m.route, m]));
   const serverModules = outline && Array.isArray(outline.modules) ? outline.modules : null;
   const playerModules = (serverModules || MENTAL_HEALTH_COURSE.modules).map((m) => {

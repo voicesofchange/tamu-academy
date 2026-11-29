@@ -1,3 +1,5 @@
+import { localizeModuleNumber } from './module-number';
+
 /**
  * Put a translated course's structure back exactly as it was.
  *
@@ -5,9 +7,11 @@
  * the course slug and each module's route and number — must stay identical or
  * a card would link to a page that does not exist. The flatten step already
  * leaves those values out; this restores them for certain, so a course page
- * never depends on how a translation came back.
+ * never depends on how a translation came back. With a language, each
+ * module's label ("Module 2") is shown in that language; the label stored
+ * in the data is unchanged.
  */
-export function restoreCourse(translated, original) {
+export function restoreCourse(translated, original, language) {
   if (!original) return translated;
 
   const course = { ...translated, slug: original.slug };
@@ -18,13 +22,13 @@ export function restoreCourse(translated, original) {
     ...module,
     ...translatedModules[index],
     route: module.route,
-    number: module.number,
+    number: localizeModuleNumber(module.number, language),
   }));
   return course;
 }
 
 /** The same restoration for a course's learning tracks. */
-export function restoreTracks(translated, original) {
+export function restoreTracks(translated, original, language) {
   if (!Array.isArray(original)) return translated;
 
   const translatedTracks = Array.isArray(translated) ? translated : [];
@@ -37,6 +41,7 @@ export function restoreTracks(translated, original) {
         ...translatedModules[moduleIndex],
         route: module.route,
         track: module.track,
+        ...(module.number !== undefined ? { number: localizeModuleNumber(module.number, language) } : {}),
       }));
     }
     return next;

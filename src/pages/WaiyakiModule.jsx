@@ -13,6 +13,7 @@ import {
 } from '@/lib/waiyaki-tracks';
 import { useTranslation } from '@/lib/i18n/LanguageContext';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { fillTemplate } from '@/lib/i18n/fill-template';
 import { restoreCourse } from '@/lib/i18n/restore-course';
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import CourseCompleteFooter from '@/components/courses/player/CourseCompleteFooter';
@@ -23,6 +24,7 @@ import { useModulePreview } from '@/components/courses/preview/ModulePreviewCont
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
+  nextModuleLabel: 'Next: {number} — {title}',
   loadingModule: 'Loading module',
   checkingYourEnrollment: 'Checking your enrollment',
   weCouldNotSaveYour: 'We could not save your progress right now. Please try again.',
@@ -217,18 +219,19 @@ function WaiyakiModuleRoute() {
     );
   }
 
-  const modules = WAIYAKI_COURSE.modules;
+  // Module titles and labels in the learner's language; routes are unchanged.
+  const modules = restoreCourse(translatedCourse || WAIYAKI_COURSE, WAIYAKI_COURSE, language).modules;
   const moduleIndex = modules.findIndex((m) => m.route === moduleRoute);
   const prevModule = moduleIndex > 0 ? modules[moduleIndex - 1] : null;
   const nextModule =
     moduleIndex >= 0 && moduleIndex < modules.length - 1 ? modules[moduleIndex + 1] : null;
   const nextLabel = nextModule
-    ? `Next: ${nextModule.number} \u2014 ${nextModule.title}`
+    ? fillTemplate(uiText.nextModuleLabel, { number: nextModule.number, title: nextModule.title })
     : uiText.courseComplete;
 
   // The course player around the lesson: the server's module states, with
   // titles in the learner's language from the translated course.
-  const displayCourse = restoreCourse(translatedCourse || WAIYAKI_COURSE, WAIYAKI_COURSE);
+  const displayCourse = restoreCourse(translatedCourse || WAIYAKI_COURSE, WAIYAKI_COURSE, language);
   const shownByRoute = new Map(displayCourse.modules.map((m) => [m.route, m]));
   const serverModules = progress && Array.isArray(progress.modules) ? progress.modules : null;
   const playerModules = (serverModules || modules).map((m) => {

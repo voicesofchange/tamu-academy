@@ -47,16 +47,37 @@ export const HUB_HANDBOOK = [
   },
 ];
 
-const COURSE_FACT_LABELS = { level: 'Level', format: 'Format', estimatedCompletion: 'Time' };
+const COURSE_FACT_FIELDS = ['level', 'format', 'estimatedCompletion'];
+
+/**
+ * Every label the hub's course lists and downloads add around the course
+ * data, in English. The hub components translate this object and pass it
+ * back in, so the page and the downloaded files read in the learner's
+ * language.
+ */
+export const HUB_TEXT_LABELS = {
+  factLabels: { level: 'Level', format: 'Format', estimatedCompletion: 'Time' },
+  objectivesTitle: 'Course objectives — the Learner Hub',
+  summariesTitle: 'Course and module summaries — for offline study',
+  fullCourses: 'For the full courses: {url}',
+  whoItIsFor: 'Who it is for',
+  whatYouWillBeAble: 'What you will be able to do',
+  learningPath: 'Learning path: {path}',
+  moduleTime: 'Time: {time}',
+  appliedMilestone: 'Applied milestone — {title}',
+  handbookTitle: "Learner's handbook — how to work through the courses",
+};
+
+const fill = (template, values) => String(template).replace(/\{(\w+)\}/g, (m, k) => (values[k] === undefined ? m : String(values[k])));
 
 /** One course's objectives, keyed for both the page and the download. */
-export function courseObjectives() {
-  return LEARNER_COURSES.map((course) => ({
+export function courseObjectives(courses = LEARNER_COURSES, labels = HUB_TEXT_LABELS) {
+  return courses.map((course) => ({
     slug: course.slug,
     title: course.title,
     subtitle: course.subtitle,
-    facts: Object.entries(COURSE_FACT_LABELS)
-      .map(([field, label]) => ({ label, value: course[field] }))
+    facts: COURSE_FACT_FIELDS
+      .map((field) => ({ label: labels.factLabels[field], value: course[field] }))
       .filter((fact) => Boolean(fact.value)),
     whoThisCourseIsFor: course.whoThisCourseIsFor,
     learningOutcomes: course.learningOutcomes || [],
@@ -65,8 +86,8 @@ export function courseObjectives() {
 }
 
 /** One course's module summaries. */
-export function courseSummaries() {
-  return LEARNER_COURSES.map((course) => ({
+export function courseSummaries(courses = LEARNER_COURSES) {
+  return courses.map((course) => ({
     slug: course.slug,
     title: course.title,
     subtitle: course.subtitle,
@@ -85,50 +106,50 @@ export function courseSummaries() {
 }
 
 /** Plain-text file contents, assembled from the same data the page renders. */
-export function objectivesText() {
+export function objectivesText(courses = LEARNER_COURSES, labels = HUB_TEXT_LABELS) {
   const lines = [
     'Tamu Academy',
-    'Course objectives — the Learner Hub',
-    `For the full courses: ${SITE_URL}/courses`,
+    labels.objectivesTitle,
+    fill(labels.fullCourses, { url: `${SITE_URL}/courses` }),
     '',
   ];
-  for (const course of courseObjectives()) {
+  for (const course of courseObjectives(courses, labels)) {
     lines.push(course.title, '-'.repeat(course.title.length), course.subtitle, '');
     for (const fact of course.facts) lines.push(`${fact.label}: ${fact.value}`);
     lines.push('');
     if (course.whoThisCourseIsFor) {
-      lines.push('Who it is for', course.whoThisCourseIsFor, '');
+      lines.push(labels.whoItIsFor, course.whoThisCourseIsFor, '');
     }
     if (course.learningOutcomes.length > 0) {
-      lines.push('What you will be able to do');
+      lines.push(labels.whatYouWillBeAble);
       for (const outcome of course.learningOutcomes) lines.push(`- ${outcome}`);
       lines.push('');
     }
     if (course.learningPath.length > 0) {
-      lines.push(`Learning path: ${course.learningPath.join(' → ')}`, '');
+      lines.push(fill(labels.learningPath, { path: course.learningPath.join(' → ') }), '');
     }
     lines.push('');
   }
   return lines.join('\n');
 }
 
-export function summariesText() {
+export function summariesText(courses = LEARNER_COURSES, labels = HUB_TEXT_LABELS) {
   const lines = [
     'Tamu Academy',
-    'Course and module summaries — for offline study',
-    `For the full courses: ${SITE_URL}/courses`,
+    labels.summariesTitle,
+    fill(labels.fullCourses, { url: `${SITE_URL}/courses` }),
     '',
   ];
-  for (const course of courseSummaries()) {
+  for (const course of courseSummaries(courses)) {
     lines.push(course.title, '-'.repeat(course.title.length), course.subtitle, '');
     for (const module of course.modules) {
       lines.push(`${module.number}: ${module.title}`);
       if (module.description) lines.push(`  ${module.description}`);
-      if (module.estimatedTime) lines.push(`  Time: ${module.estimatedTime}`);
+      if (module.estimatedTime) lines.push(`  ${fill(labels.moduleTime, { time: module.estimatedTime })}`);
       lines.push('');
     }
     if (course.milestone) {
-      lines.push(`Applied milestone — ${course.milestone.title}`);
+      lines.push(fill(labels.appliedMilestone, { title: course.milestone.title }));
       if (course.milestone.description) lines.push(`  ${course.milestone.description}`);
       lines.push('');
     }
@@ -137,14 +158,14 @@ export function summariesText() {
   return lines.join('\n');
 }
 
-export function handbookText() {
+export function handbookText(items = HUB_HANDBOOK, labels = HUB_TEXT_LABELS) {
   const lines = [
     'Tamu Academy',
-    "Learner's handbook — how to work through the courses",
+    labels.handbookTitle,
     `${SITE_URL}/learning-hub`,
     '',
   ];
-  for (const item of HUB_HANDBOOK) {
+  for (const item of items) {
     lines.push(item.title, `${item.body}`, '');
   }
   return lines.join('\n');

@@ -11,6 +11,7 @@ import {
   SAUTI_ZA_SOKO_PEER_TRACK,
 } from '@/lib/sauti-za-soko-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useTranslation } from '@/lib/i18n';
 import { restoreCourse } from '@/lib/i18n/restore-course';
 
 /**
@@ -24,20 +25,22 @@ import { restoreCourse } from '@/lib/i18n/restore-course';
  */
 export default function SautiZaSoko() {
   const labels = useSokoLabels();
+  const { language } = useTranslation();
   const { content } = useTranslatedContent('soko-course-overview', SAUTI_ZA_SOKO_COURSE);
+  const { content: peerTrack } = useTranslatedContent('soko-peer-track', SAUTI_ZA_SOKO_PEER_TRACK);
   return (
     <CoursePageTemplate
-      course={restoreCourse(content, SAUTI_ZA_SOKO_COURSE)}
+      course={restoreCourse(content, SAUTI_ZA_SOKO_COURSE, language)}
       progressSlot={<SokoCourseProgress />}
     >
       <CourseOverviewSection
         surface="light"
         eyebrow={labels.peerTrackEyebrow}
-        heading={SAUTI_ZA_SOKO_PEER_TRACK.title}
+        heading={peerTrack.title}
       >
         <div style={{ padding: '28px 32px', border: '1px solid #dcc8a8', borderRadius: '4px', background: '#fffaf1' }}>
           <div style={{ marginBottom: '0.85rem' }}>
-            <StatusBadge label={SAUTI_ZA_SOKO_PEER_TRACK.certificate} tone="light" />
+            <StatusBadge label={peerTrack.certificate} tone="light" />
           </div>
           <p className="font-body" style={{ color: '#725a46', fontSize: '15px', lineHeight: 1.75, fontWeight: 300, marginBottom: '1.25rem' }}>
             {labels.peerSummary}

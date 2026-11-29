@@ -7,6 +7,7 @@ import PageHero from '@/components/page/PageHero';
 import PageSection from '@/components/page/PageSection';
 import StatusBadge from '@/components/page/StatusBadge';
 import { MENTAL_HEALTH_COURSE } from '@/lib/mental-health-tracks';
+import { useLocalizedCourse } from '@/lib/i18n/useLocalizedCourse';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
@@ -151,7 +152,8 @@ function ModuleProgressCard({ mod, moduleStatus, sectionDetail, courseSlug, c })
 
 export default function MhInsights() {
   const { content: c } = useTranslatedContent('mh-insights', CONTENT);
-  const course = MENTAL_HEALTH_COURSE;
+  // Module titles and labels in the learner's language; routes are unchanged.
+  const course = useLocalizedCourse(MENTAL_HEALTH_COURSE);
   const [loading, setLoading] = useState(true);
   const [completion, setCompletion] = useState(null);
   const [sectionMap, setSectionMap] = useState({});

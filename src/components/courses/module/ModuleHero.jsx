@@ -3,6 +3,9 @@ import { Clock, Layers, BarChart, BookOpen, GraduationCap, Scroll, Store, Trendi
 import StatusBadge from '@/components/page/StatusBadge';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
+import { useTranslation } from '@/lib/i18n';
+import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
+import { localizeModuleNumbers } from '@/lib/i18n/module-number';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -31,6 +34,11 @@ const DEFAULT_IMAGE = 'https://media.base44.com/images/public/6a3c91b4c28c3d06e2
 
 export default function ModuleHero({ courseSlug, eyebrow, title, subheading, status, metaItems = [], progress }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-module-modulehero', UI_TEXT);
+  const { language } = useTranslation();
+  // The module's status comes from course data in English; its label is
+  // shown in the selected language, as is the module label in the eyebrow.
+  const statusLabel = useTranslatedLabel(status);
+  const shownEyebrow = localizeModuleNumbers(eyebrow, language);
   const image = COURSE_IMAGES[courseSlug] || DEFAULT_IMAGE;
   const pct = progress && progress.total ? Math.round((progress.current / progress.total) * 100) : 0;
 
@@ -57,7 +65,7 @@ export default function ModuleHero({ courseSlug, eyebrow, title, subheading, sta
       <div style={{ position: 'relative', padding: 'clamp(1.6rem, 4vw, 2.5rem)' }}>
         {status && (
           <div style={{ marginBottom: '1.1rem' }}>
-            <StatusBadge label={status} />
+            <StatusBadge label={statusLabel} />
           </div>
         )}
         {eyebrow && (
@@ -73,7 +81,7 @@ export default function ModuleHero({ courseSlug, eyebrow, title, subheading, sta
               marginBottom: '0.6rem',
             }}
           >
-            {eyebrow}
+            {shownEyebrow}
           </span>
         )}
         <h1

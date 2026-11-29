@@ -16,9 +16,11 @@ import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
 import PreviewSectionGate from '@/components/courses/preview/PreviewSectionGate';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
+  nextModuleLabel: 'Next: {number} — {title}',
   welcome: 'Welcome',
   welcomeToTamuAcademy: 'Welcome to Tamu Academy',
   whatYouWillLearn: 'What you will learn',
@@ -107,7 +109,7 @@ export default function BuildingWealthLessonTemplate({ course, module, player = 
   const nextModule =
     moduleIndex >= 0 && moduleIndex < course.modules.length - 1 ? course.modules[moduleIndex + 1] : null;
   const nextLabel = nextModule
-    ? `Next: ${nextModule.number} \u2014 ${nextModule.title}`
+    ? fillTemplate(uiText.nextModuleLabel, { number: nextModule.number, title: nextModule.title })
     : uiText.courseModulesComplete;
   const [quizPassedTrigger, setQuizPassedTrigger] = useState(0);
 

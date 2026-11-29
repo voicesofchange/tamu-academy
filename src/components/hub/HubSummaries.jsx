@@ -2,6 +2,7 @@ import React from 'react';
 import HubDownloadButton from '@/components/hub/HubDownloadButton';
 import { courseSummaries, downloadTextFile, summariesText } from '@/lib/learning-hub';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useHubText } from '@/components/hub/useHubText';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -23,13 +24,14 @@ const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.92rem', lineHei
  */
 export default function HubSummaries() {
   const { content: uiText } = useTranslatedContent('ui-components-hub-hubsummaries', UI_TEXT);
-  const courses = courseSummaries();
+  const { courses: hubCourses, labels } = useHubText();
+  const courses = courseSummaries(hubCourses);
 
   return (
     <div>
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2.5rem' }}>
         <HubDownloadButton
-          onClick={() => downloadTextFile('tamu-academy-course-summaries.txt', summariesText())}
+          onClick={() => downloadTextFile('tamu-academy-course-summaries.txt', summariesText(hubCourses, labels))}
           label={uiText.downloadAllSummaries}
         />
         <span className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.78rem', fontWeight: 300, alignSelf: 'center' }}>
@@ -46,7 +48,7 @@ export default function HubSummaries() {
 
           <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
             {course.modules.map((module) => (
-              <li key={module.number} style={{ padding: '0.9rem 0', borderTop: '1px solid rgba(232,184,91,0.12)' }}>
+              <li key={module.title} style={{ padding: '0.9rem 0', borderTop: '1px solid rgba(232,184,91,0.12)' }}>
                 <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
                   {module.number}
                 </span>

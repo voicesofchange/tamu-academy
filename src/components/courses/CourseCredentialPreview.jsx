@@ -4,6 +4,7 @@ import { BadgeCheck, QrCode, ClipboardList } from 'lucide-react';
 import TamuCertificateDocument from '@/components/certificates/TamuCertificateDocument';
 import StatusBadge from '@/components/page/StatusBadge';
 import { useTranslation } from '@/lib/i18n';
+import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 
 const SHEET_WIDTH = 880;
 
@@ -62,6 +63,7 @@ function ScaledCertificate({ courseTitle, learnerName }) {
 export default function CourseCredentialPreview({ course, children }) {
   const { t } = useTranslation();
   const milestone = course.milestone || null;
+  const milestoneStatus = useTranslatedLabel(milestone ? milestone.status : null);
 
   return (
     <div className="ccp">
@@ -82,7 +84,7 @@ export default function CourseCredentialPreview({ course, children }) {
         <div className="ccp-deliverable">
           <p className="font-body ccp-eyebrow"><ClipboardList size={15} aria-hidden="true" /> {t('course.practicalDeliverable')}</p>
           <h3 className="font-heading ccp-title">{milestone.title}</h3>
-          {milestone.status && <div style={{ marginBottom: '0.85rem' }}><StatusBadge label={milestone.status} tone="light" /></div>}
+          {milestone.status && <div style={{ marginBottom: '0.85rem' }}><StatusBadge label={milestoneStatus} tone="light" /></div>}
           {milestone.description && <p className="font-body ccp-body">{milestone.description}</p>}
           {Array.isArray(milestone.analysisPoints) && milestone.analysisPoints.length > 0 && (
             <>

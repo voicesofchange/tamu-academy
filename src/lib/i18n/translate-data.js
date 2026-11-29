@@ -79,12 +79,25 @@ export function isTranslatableText(value) {
  * Collect every translatable string in an object, keyed by dotted path.
  * Returns a flat object of the shape translatePageContent expects.
  */
+// A blank line between paragraphs. Text with several paragraphs is sent one
+// paragraph at a time (keyed `path~0`, `path~1`, …), so a translation can
+// never merge or drop the breaks the page splits on.
+const PARAGRAPH_BREAK = /(\n[ \t]*\n\s*)/;
+
 export function flattenStrings(source) {
   const out = {};
 
   const walk = (value, path) => {
     if (typeof value === 'string') {
-      if (path && isTranslatableText(value)) out[path] = value;
+      if (!path || !isTranslatableText(value)) return;
+      const parts = value.split(PARAGRAPH_BREAK);
+      if (parts.length === 1) {
+        out[path] = value;
+        return;
+      }
+      parts.forEach((part, index) => {
+        if (index % 2 === 0 && isTranslatableText(part)) out[`${path}~${index / 2}`] = part;
+      });
       return;
     }
     if (Array.isArray(value)) {
@@ -109,8 +122,19 @@ export function flattenStrings(source) {
  */
 export function applyStrings(source, translations, prefix = '') {
   if (typeof source === 'string') {
+    const usable = (text) => typeof text === 'string' && text.trim().length > 0;
+    const parts = source.split(PARAGRAPH_BREAK);
+    if (parts.length > 1) {
+      return parts
+        .map((part, index) => {
+          if (index % 2 === 1) return part;
+          const translated = translations[`${prefix}~${index / 2}`];
+          return usable(translated) ? translated : part;
+        })
+        .join('');
+    }
     const translated = translations[prefix];
-    return typeof translated === 'string' && translated.trim().length > 0 ? translated : source;
+    return usable(translated) ? translated : source;
   }
   if (Array.isArray(source)) {
     return source.map((item, index) =>

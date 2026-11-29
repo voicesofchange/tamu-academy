@@ -166,7 +166,7 @@ function EconomicsModuleRoute({ moduleRoute }) {
 
   // The outline: the server's module states, with titles in the learner's
   // language from the translated course.
-  const displayCourse = restoreCourse(translatedCourse || found.course, found.course);
+  const displayCourse = restoreCourse(translatedCourse || found.course, found.course, language);
   const shownByRoute = new Map(displayCourse.modules.map((m) => [m.route, m]));
   const serverModules = outline && Array.isArray(outline.modules) ? outline.modules : null;
   const playerModules = (serverModules || found.course.modules).map((m) => {
@@ -239,7 +239,7 @@ function EconomicsModuleRoute({ moduleRoute }) {
   // its recorded content takes, inside the course player.
   return (
     <EconomicsLessonTemplate
-      course={found.course}
+      course={displayCourse}
       module={module}
       player={player}
       onProgressChange={refreshProgress}

@@ -2,6 +2,7 @@ import React from 'react';
 import HubDownloadButton from '@/components/hub/HubDownloadButton';
 import { HUB_HANDBOOK, downloadTextFile, handbookText } from '@/lib/learning-hub';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useHubText } from '@/components/hub/useHubText';
 
 const HANDBOOK_STRINGS = {
   download: 'Download handbook',
@@ -18,12 +19,13 @@ const itemStyle = { padding: '1.4rem 1.5rem', border: '1px solid rgba(232,184,91
  */
 export default function HubHandbook() {
   const { content } = useTranslatedContent('hub-handbook', HANDBOOK_STRINGS);
+  const { labels } = useHubText();
 
   return (
     <div>
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
         <HubDownloadButton
-          onClick={() => downloadTextFile('tamu-academy-learners-handbook.txt', handbookText())}
+          onClick={() => downloadTextFile('tamu-academy-learners-handbook.txt', handbookText(content.items, labels))}
           label={content.download}
         />
         <span className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.78rem', fontWeight: 300, alignSelf: 'center' }}>

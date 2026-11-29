@@ -203,7 +203,7 @@ export default function TopNav() {
           <div className="tamu-mobile-utils" style={{ display: 'none', alignItems: 'center', gap: '0.5rem' }}>
             <LanguageSwitcher variant="icon" />
             <button
-              aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-label={menuOpen ? t('nav.closeMenu') : t('nav.openMenu')}
               aria-expanded={menuOpen}
               aria-controls="tamu-mobile-menu"
               onClick={() => setMenuOpen((v) => !v)}

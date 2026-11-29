@@ -4,6 +4,7 @@ import { base44 } from '@/api/base44Client';
 import StartCourseButton from '@/components/courses/StartCourseButton';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -79,6 +80,8 @@ const FOCUS_TEXT = Object.fromEntries(FOCUS_OPTIONS.map(({ id, label }) => [id, 
 export default function BuildingWealthCourseProgress() {
   const { content: uiText } = useTranslatedContent('ui-components-courses-wealth-buildingwealthcourseprogress', UI_TEXT);
   const { content: focusText } = useTranslatedContent('wealth-focus-options', FOCUS_TEXT);
+  // The server names modules in English; show them in the selected language.
+  const localizeModules = useLocalizedModuleList('building-wealth-together');
   const [state, setState] = useState({ status: 'loading', data: null });
   const [saving, setSaving] = useState(false);
 
@@ -142,7 +145,7 @@ export default function BuildingWealthCourseProgress() {
   }
 
   const percent = data.totalModules > 0 ? Math.round((data.completedCount / data.totalModules) * 100) : 0;
-  const nextModule = data.incompleteModules && data.incompleteModules.length > 0 ? data.incompleteModules[0] : null;
+  const nextModule = localizeModules(data.incompleteModules) && localizeModules(data.incompleteModules).length > 0 ? localizeModules(data.incompleteModules)[0] : null;
 
   return (
     <div>

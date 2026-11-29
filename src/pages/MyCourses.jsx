@@ -14,6 +14,9 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedCourses } from '@/lib/i18n/useLocalizedCourse';
+import { useTranslation } from '@/lib/i18n';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
 import TamuGuideWidget from '@/components/agent/TamuGuideWidget';
 import GuideContinueCard from '@/components/guide/GuideContinueCard';
 import DashboardLearnerTools from '@/components/dashboard/DashboardLearnerTools';
@@ -25,7 +28,7 @@ import ProfileReminderCard from '@/components/dashboard/ProfileReminderCard';
 import { useAuth } from '@/lib/AuthContext';
 import { useDisplayMode } from '@/lib/display-mode';
 import { getProfile } from '@/lib/learner-profile';
-import { DASHBOARD_GROUPS, DASHBOARD_FALLBACK, getDashboardGroup } from '@/lib/learner-dashboard';
+import { DASHBOARD_GROUPS, DASHBOARD_FALLBACK, DASHBOARD_VIEWS, getDashboardGroup } from '@/lib/learner-dashboard';
 
 // The same opening band the Courses page uses.
 const HERO_IMG = 'https://media.base44.com/images/public/6a3c91b4c28c3d06e2889307/c5d7236bd_generated_12fdce95.jpg';
@@ -179,13 +182,35 @@ export default function MyCourses() {
   const { content: c } = useTranslatedContent('my-courses', CONTENT);
   // The course cards' labels ("7 modules", "Self-paced"…), translated.
   const { content: courseVisuals } = useTranslatedContent('my-courses-visuals', COURSE_VISUALS);
+  // Course titles, descriptions and module titles in the selected language.
+  const localizedCourses = useLocalizedCourses();
+  const { language } = useTranslation();
+  // The learner groups' labels and links, translated; ids and saved profile
+  // values stay as stored.
+  const { content: translatedGroups } = useTranslatedContent('dashboard-groups', DASHBOARD_VIEWS);
+  const views = DASHBOARD_VIEWS.map((group, index) => ({
+    ...group,
+    ...(translatedGroups[index] || {}),
+    id: group.id,
+    profileValue: group.profileValue,
+  }));
+  const groups = views.slice(0, DASHBOARD_GROUPS.length);
+  const localizedGroup = (group) => (group ? views.find((g) => g.id === group.id) || group : group);
+  // A module the server named by its English title, shown from the course's
+  // own translated module list when it is there.
+  const localModule = (slug, module) => {
+    if (!module) return module;
+    const course = localizedCourses[slug];
+    const found = course && Array.isArray(course.modules) ? course.modules.find((m) => m.route === module.route) : null;
+    return { ...module, number: localizeModuleNumber(module.number, language), title: (found && found.title) || module.title };
+  };
   const { user } = useAuth();
   const { isDataSaver, toggleMode } = useDisplayMode();
   // The saved learner group decides the opening view. The filter below can
   // preview another group without ever writing this field back.
   const savedGroup = getDashboardGroup(getProfile(user).learner_category);
   const [viewGroupId, setViewGroupId] = useState(null);
-  const activeGroup = DASHBOARD_GROUPS.find((group) => group.id === viewGroupId) || savedGroup || DASHBOARD_FALLBACK;
+  const activeGroup = localizedGroup(DASHBOARD_GROUPS.find((group) => group.id === viewGroupId) || savedGroup || DASHBOARD_FALLBACK);
   const isPreviewing = Boolean(viewGroupId) && viewGroupId !== savedGroup?.id;
   const focusLabels = {
     previewing: c.previewing,
@@ -263,8 +288,8 @@ export default function MyCourses() {
   const resumeTarget = courses
     .map((c) => ({
       ...c,
-      meta: COURSE_META[c.slug],
-      firstIncomplete: c.completion?.incompleteModules?.[0] || null,
+      meta: localizedCourses[c.slug],
+      firstIncomplete: localModule(c.slug, c.completion?.incompleteModules?.[0] || null),
       completedCount: c.completion?.completedCount || 0,
     }))
     .filter((c) => c.firstIncomplete)
@@ -304,7 +329,7 @@ export default function MyCourses() {
 
       <JourneyBand tone="dark">
         <DashboardGroupFilter
-          groups={DASHBOARD_GROUPS}
+          groups={groups}
           activeId={activeGroup.id}
           isPreviewing={isPreviewing}
           onSelect={(id) => setViewGroupId(id === savedGroup?.id ? null : id)}
@@ -322,7 +347,7 @@ export default function MyCourses() {
       ) : courses.length === 0 ? (
         <JourneyBand tone="parchment" eyebrow={c.emptyEyebrow} heading={c.emptyHeading} intro={c.emptyBody}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px', marginBottom: '2rem' }}>
-            {ALL_COURSES.map((course, index) => (
+            {ALL_COURSES.map((original) => localizedCourses[original.slug] || original).map((course, index) => (
               <JourneyCourseTile
                 key={course.slug}
                 index={index}
@@ -368,10 +393,10 @@ export default function MyCourses() {
           <JourneyBand tone="parchment" eyebrow={c.enrolledEyebrow} heading={c.enrolledHeading}>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '20px' }}>
               {courses.map((enr, index) => {
-                const meta = COURSE_META[enr.slug];
+                const meta = localizedCourses[enr.slug] || COURSE_META[enr.slug];
                 const completedCount = enr.completion?.completedCount || 0;
                 const totalModules = enr.completion?.totalModules || 0;
-                const firstIncomplete = enr.completion?.incompleteModules?.[0] || null;
+                const firstIncomplete = localModule(enr.slug, enr.completion?.incompleteModules?.[0] || null);
                 const courseHasCompletionPage = hasCompletionPage(enr.slug);
                 // A finished course built with the course template has no
                 // completion page: it ends with its certificate page.
