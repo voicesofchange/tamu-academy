@@ -8,6 +8,7 @@ import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
 import WealthCapstoneForm from '@/components/courses/wealth/WealthCapstoneForm';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -58,6 +59,7 @@ const linkStyle = {
  */
 export default function WealthCapstone() {
   const { content: uiText } = useTranslatedContent('ui-pages-wealthcapstone', UI_TEXT);
+  const localizeModules = useLocalizedModuleList('building-wealth-together');
   const [state, setState] = useState({ status: 'loading', data: null });
 
   useEffect(() => {
@@ -135,7 +137,7 @@ export default function WealthCapstone() {
             <PageSection eyebrow={uiText.beforeTheCapstone} heading={uiText.finishTheNineModulesFirst}>
               <p className="font-body" style={{ ...bodyText, marginBottom: '1.75rem' }}>{fillTemplate(uiText.youHaveCompletedOfModules, { v0: state.data.completedCount, v1: state.data.totalModules })}</p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
-                {(state.data.incompleteModules || []).map((m) => (
+                {localizeModules(state.data.incompleteModules || []).map((m) => (
                   <Link key={m.route} to={`${COURSE_PATH}/${m.route}`} className="font-body tamu-nav-link" style={linkStyle}>
                     {m.number} &rarr;
                   </Link>

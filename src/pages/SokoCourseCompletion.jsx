@@ -10,6 +10,7 @@ import SokoFinalReflection from '@/components/courses/soko/SokoFinalReflection';
 import { useSokoLabels } from '@/components/courses/soko/SokoLabelsProvider';
 import { SAUTI_ZA_SOKO_COURSE_SLUG, SAUTI_ZA_SOKO_COURSE } from '@/lib/sauti-za-soko-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedCourse, useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -68,6 +69,9 @@ const COURSE_PATH = `/courses/${SAUTI_ZA_SOKO_COURSE_SLUG}`;
  */
 export default function SokoCourseCompletion() {
   const { content: uiText } = useTranslatedContent('ui-pages-sokocoursecompletion', UI_TEXT);
+  // Course and module titles in the selected language.
+  const localizedCourse = useLocalizedCourse(SAUTI_ZA_SOKO_COURSE);
+  const localizeModules = useLocalizedModuleList(SAUTI_ZA_SOKO_COURSE.slug);
   const labels = useSokoLabels();
   const { user } = useAuth();
   const isAdmin = user?.role === 'admin';
@@ -129,7 +133,7 @@ export default function SokoCourseCompletion() {
     );
   }
 
-  const modules = progress?.modules || [];
+  const modules = localizeModules(progress?.modules || []);
   const requirements = progress?.requirements || [];
   const canSave = !isAdmin && !!progress?.hasEnrollment;
 
@@ -143,7 +147,7 @@ export default function SokoCourseCompletion() {
       />
       <PageHero
         eyebrow={labels.completionEyebrow}
-        heading={SAUTI_ZA_SOKO_COURSE.title}
+        heading={localizedCourse.title}
         subheading={labels.completionSubheading}
       />
 
