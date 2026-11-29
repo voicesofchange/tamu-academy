@@ -24,7 +24,7 @@ const CONTENT = {
   errCategory: 'Please choose the learner group that describes you.',
   nameLabel: 'Your full name, written the way you want it',
   nameHint: 'This is the name that will appear on your Tamu Academy certificates.',
-  namePlaceholder: 'e.g. Caroline Tracy Wanjiki Kariuki',
+  namePlaceholder: 'e.g. Caroline Tracy Wanjiku Kariuki',
   country: 'Country',
   cityOrCommunity: 'City or Community',
   ageRange: 'Age Range',
