@@ -14,6 +14,7 @@ import { safeReturnTo } from "@/lib/authReturnTo";
 import { LEARNER_CATEGORIES, DEFAULT_LEARNER_CATEGORY } from "@/lib/learner-profile";
 import { useTranslatedContent } from "@/lib/i18n/useTranslatedContent";
 
+import { useProfileOptionLabels } from "@/lib/i18n/useProfileOptionLabels";
 const CONTENT = {
   title: "Create your account",
   subtitle: "Join Tamu Academy and get immediate access to our courses.",
@@ -46,6 +47,7 @@ const CONTENT = {
 };
 
 export default function Register() {
+  const optionLabel = useProfileOptionLabels();
   const { content: c } = useTranslatedContent("register", CONTENT);
   // Keep the course the visitor came from when they move to sign-in.
   const returnToPath = safeReturnTo();
@@ -246,7 +248,7 @@ export default function Register() {
           >
             <option value="">{c.selectOption}</option>
             {LEARNER_CATEGORIES.map((option) => (
-              <option key={option} value={option}>{option}</option>
+              <option key={option} value={option}>{optionLabel(option)}</option>
             ))}
           </select>
           <p className="text-xs text-muted-foreground leading-relaxed">{c.categoryHint}</p>

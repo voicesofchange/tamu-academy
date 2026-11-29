@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 
 const BASE_URL = 'https://tamuacademy.org';
 
@@ -20,10 +21,14 @@ export default function PageMeta({
   nofollow = false,   // defaults false — set true only for intentionally isolated pages
 }) {
   const canonical = `${BASE_URL}${path ?? '/'}`;
+  // The browser tab and the page description read in the learner's language.
+  // Open Graph and Twitter tags keep the English text that link previews use.
+  const shownTitle = useTranslatedLabel(title);
+  const shownDescription = useTranslatedLabel(description);
 
   useEffect(() => {
     // Title
-    document.title = title;
+    document.title = shownTitle || title;
 
     const setMeta = (selector, attr, value) => {
       let el = document.querySelector(selector);
@@ -47,7 +52,7 @@ export default function PageMeta({
     };
 
     // Standard meta
-    setMeta('meta[name="description"]', 'content', description);
+    setMeta('meta[name="description"]', 'content', shownDescription || description);
     const indexDirective = noindex ? 'noindex' : 'index';
     const followDirective = nofollow ? 'nofollow' : 'follow';
     setMeta('meta[name="robots"]', 'content', `${indexDirective}, ${followDirective}`);
@@ -71,7 +76,7 @@ export default function PageMeta({
     return () => {
       document.title = 'Tamu Academy';
     };
-  }, [title, description, canonical, type, noindex, nofollow]);
+  }, [title, description, shownTitle, shownDescription, canonical, type, noindex, nofollow]);
 
   return null;
 }

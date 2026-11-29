@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { applyStrings, flattenStrings } from '@/lib/i18n/translate-data';
-import { GUIDE_PHASES, GUIDE_SECTIONS } from './sections';
+import { CARE_NOTE, GUIDE_PHASES, GUIDE_PRIVACY_NOTE, GUIDE_PROVERB, GUIDE_SECTIONS, GUIDE_SUBTITLE, HOW_TO_USE } from './sections';
 
 /**
  * useTranslatedGuideSection — the section a learner is reading, in their own
@@ -53,4 +53,22 @@ export function useTranslatedSectionSummaries() {
     });
     return summaries;
   }, [content]);
+}
+/**
+ * The guide's front matter in the learner's language: subtitle, the opening
+ * proverb's meaning, the privacy and care notes, and how to use the guide.
+ * The Kiswahili proverb itself and the guide's name are never translated.
+ */
+const FRONT_MATTER = {
+  subtitle: GUIDE_SUBTITLE,
+  proverbMeaning: GUIDE_PROVERB.en,
+  proverbLanguage: GUIDE_PROVERB.language,
+  privacyNote: GUIDE_PRIVACY_NOTE,
+  careNote: CARE_NOTE,
+  howToUse: HOW_TO_USE,
+};
+
+export function useTranslatedGuideFrontMatter() {
+  const { content } = useTranslatedContent('guide-front-matter', FRONT_MATTER);
+  return content;
 }

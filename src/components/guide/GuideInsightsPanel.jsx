@@ -10,6 +10,10 @@ const UI_TEXT = {
   averageRatingPerStatement: 'Average rating per statement',
   averagesOnlyOnThe1: 'Averages only, on the 1–5 frequency scale. Individual answers are never shown, and no learner is identified.',
   statement: 'Statement',
+  firstTimeReflections: 'First-time reflections',
+  returnReflections: 'Return reflections',
+  learnersWithAFirstReflection: 'Learners with a first reflection',
+  learnersWhoReturned: 'Learners who returned',
   first: 'First',
   return: 'Return',
   movement: 'Movement',
@@ -27,7 +31,8 @@ function formatAverage(value) {
  */
 export default function GuideInsightsPanel({ data }) {
   const { content: uiText } = useTranslatedContent('ui-components-guide-guideinsightspanel', UI_TEXT);
-  const statementText = Object.fromEntries(KIOO_STATEMENTS.map((statement) => [statement.id, statement.text]));
+  const { content: statements } = useTranslatedContent('guide-kioo-statements', KIOO_STATEMENTS);
+  const statementText = Object.fromEntries(statements.map((statement) => [statement.id, statement.text]));
 
   return (
     <>
@@ -40,10 +45,10 @@ export default function GuideInsightsPanel({ data }) {
         </h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '1rem' }}>
           {[
-            { label: 'First-time reflections', value: data.first_attempts },
-            { label: 'Return reflections', value: data.return_attempts },
-            { label: 'Learners with a first reflection', value: data.learners_with_first },
-            { label: 'Learners who returned', value: data.learners_with_return },
+            { label: uiText.firstTimeReflections, value: data.first_attempts },
+            { label: uiText.returnReflections, value: data.return_attempts },
+            { label: uiText.learnersWithAFirstReflection, value: data.learners_with_first },
+            { label: uiText.learnersWhoReturned, value: data.learners_with_return },
           ].map((stat) => (
             <div key={stat.label} style={{ border: '1px solid #e7dbc4', borderRadius: '3px', padding: '0.9rem 1rem', backgroundColor: '#fffdf7' }}>
               <span className="font-guide-heading" style={{ ...creamText.heading, fontSize: '1.6rem', display: 'block', lineHeight: 1.1 }}>

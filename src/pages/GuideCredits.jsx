@@ -5,6 +5,7 @@ import PageMeta from '@/components/seo/PageMeta';
 import { GUIDE_PROVERB, GUIDE_SECTIONS } from '@/lib/guide/sections';
 import { creamText, darkText } from '@/lib/guide/styles';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useTranslatedGuideFrontMatter, useTranslatedSectionSummaries } from '@/lib/guide/useGuideTranslation';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -33,6 +34,10 @@ export default function GuideCredits() {
   const { content: uiText } = useTranslatedContent('ui-pages-guidecredits', UI_TEXT);
   const { content: sourceText } = useTranslatedContent('guide-credits-sources', SOURCE_TEXT);
   const proverbs = GUIDE_SECTIONS.filter((section) => section.proverb);
+  // Each section's English name and proverb meaning in the learner's language;
+  // the Kiswahili names and proverbs stay as written.
+  const summaries = useTranslatedSectionSummaries();
+  const front = useTranslatedGuideFrontMatter();
 
   return (
     <PageLayout>
@@ -81,19 +86,19 @@ export default function GuideCredits() {
             {uiText.proverbsAndTheirTranslations}
           </span>
           <p className="font-guide-body" style={{ ...creamText.body, fontSize: '0.85rem', color: '#6b5744', margin: '0 0 1.25rem' }}>
-            {GUIDE_PROVERB.sw} — {GUIDE_PROVERB.en} ({GUIDE_PROVERB.language})
+            {GUIDE_PROVERB.sw} — {front.proverbMeaning} ({front.proverbLanguage})
           </p>
           <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
             {proverbs.map((section) => (
               <li key={section.id} style={{ marginBottom: '0.85rem' }}>
                 <span className="font-guide-body" style={{ ...creamText.eyebrow, display: 'block' }}>
-                  {section.number ? `${section.number} · ` : ''}{section.english} ({section.swahili})
+                  {section.number ? `${section.number} · ` : ''}{summaries[section.id].english} ({section.swahili})
                 </span>
                 <span className="font-guide-heading" style={{ ...creamText.heading, fontStyle: 'italic', fontSize: '0.98rem', display: 'block' }}>
                   {section.proverb.sw}
                 </span>
                 <span className="font-guide-body" style={{ ...creamText.body, fontSize: '0.82rem', color: '#6b5744' }}>
-                  {section.proverb.en}
+                  {summaries[section.id].proverb}
                 </span>
               </li>
             ))}

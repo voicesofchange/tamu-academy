@@ -1,8 +1,9 @@
 import React from 'react';
-import { CARE_NOTE, CARE_SUPPORT_PLACEHOLDER } from '@/lib/guide/sections';
+import { CARE_SUPPORT_PLACEHOLDER } from '@/lib/guide/sections';
 import { creamText } from '@/lib/guide/styles';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
+import { useTranslatedGuideFrontMatter } from '@/lib/guide/useGuideTranslation';
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
   careNoteUtu: 'Care note · Utu',
@@ -14,6 +15,7 @@ const UI_TEXT = {
  * services by country is a placeholder the owner fills in.
  */
 export default function CareNote() {
+  const front = useTranslatedGuideFrontMatter();
   const { content: uiText } = useTranslatedContent('ui-components-guide-carenote', UI_TEXT);
   return (
     <section
@@ -24,7 +26,7 @@ export default function CareNote() {
         {uiText.careNoteUtu}
       </span>
       <p className="font-guide-body" style={{ ...creamText.body, fontWeight: 400, margin: '0 0 1.25rem' }}>
-        {CARE_NOTE}
+        {front.careNote}
       </p>
       <h3 className="font-guide-heading" style={{ ...creamText.heading, fontSize: '1rem', margin: '0 0 0.75rem' }}>
         {uiText.supportServices}
