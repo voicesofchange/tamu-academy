@@ -27,12 +27,11 @@ const CONTENT = {
 };
 
 // The library's own words, translated with the page: each area's title and
-// description, and each resource's description, type and access note. A
-// resource's title and publisher are the published names of external works,
-// so they stay as written; ids, areas and links are never sent.
+// description, and each resource's title, publisher, description, type and
+// access note. Ids, areas and links are never sent.
 const LIBRARY_TEXT = {
   areas: Object.fromEntries(RESOURCE_AREAS.map((area) => [area.id, { title: area.title, description: area.description }])),
-  resources: Object.fromEntries(RESOURCES.map((resource) => [resource.id, { description: resource.description, typeLabel: resource.type, access: resource.access }])),
+  resources: Object.fromEntries(RESOURCES.map((resource) => [resource.id, { title: resource.title, organization: resource.organization, description: resource.description, typeLabel: resource.type, access: resource.access }])),
 };
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.85, fontWeight: 300 };
@@ -46,7 +45,7 @@ export default function Resources() {
   const areaText = (area) => ({ ...area, ...(library.areas[area.id] || {}) });
   const resourceText = (resource) => {
     const text = library.resources[resource.id];
-    return text ? { ...resource, description: text.description, type: text.typeLabel, access: text.access } : resource;
+    return text ? { ...resource, title: text.title, organization: text.organization, description: text.description, type: text.typeLabel, access: text.access } : resource;
   };
 
   return (
