@@ -6,6 +6,17 @@ import GuideInsightsPanel from '@/components/guide/GuideInsightsPanel';
 import { useAuth } from '@/lib/AuthContext';
 import { base44 } from '@/api/base44Client';
 import { creamText, darkText } from '@/lib/guide/styles';
+import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+
+// Visible text on this screen, translated with the rest of the page.
+const UI_TEXT = {
+  eyebrow: 'Safari ya Utu · admin',
+  heading: 'Guide insights',
+  intro: 'Anonymous averages from the Kioo reflections, comparing first-time reflections with returns. Learner answers are private, so nothing here identifies anyone.',
+  adminsOnly: 'This page is for Tamu Academy administrators.',
+  loadFailed: 'The aggregate results could not be loaded right now.',
+  backToGuide: '← Back to the guide',
+};
 
 /**
  * GuideInsights — administrators only, and only ever anonymous aggregates of
@@ -14,6 +25,7 @@ import { creamText, darkText } from '@/lib/guide/styles';
 export default function GuideInsights() {
   const { user } = useAuth();
   const isAdmin = user?.role === 'admin';
+  const { content: uiText } = useTranslatedContent('ui-pages-guideinsights', UI_TEXT);
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -30,7 +42,7 @@ export default function GuideInsights() {
         if (!cancelled) setData(response?.data || null);
       })
       .catch(() => {
-        if (!cancelled) setError('The aggregate results could not be loaded right now.');
+        if (!cancelled) setError('load');
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -51,20 +63,20 @@ export default function GuideInsights() {
       <div style={{ padding: 'clamp(7rem, 12vw, 9rem) clamp(1.25rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem)', maxWidth: '980px', margin: '0 auto' }}>
         <header style={{ marginBottom: '2rem' }}>
           <span className="font-guide-body" style={{ ...darkText.eyebrow, display: 'block', marginBottom: '0.75rem' }}>
-            Safari ya Utu · admin
+            {uiText.eyebrow}
           </span>
           <h1 className="font-guide-heading" style={{ ...darkText.heading, fontSize: 'clamp(2rem, 5vw, 2.8rem)', lineHeight: 1.1, margin: '0 0 0.75rem' }}>
-            Guide insights
+            {uiText.heading}
           </h1>
           <p className="font-guide-body" style={{ ...darkText.body, maxWidth: '42rem', margin: 0 }}>
-            Anonymous averages from the Kioo reflections, comparing first-time reflections with returns. Learner answers are private, so nothing here identifies anyone.
+            {uiText.intro}
           </p>
         </header>
 
         {!isAdmin ? (
           <section className="guide-card" style={{ padding: '1.75rem' }}>
             <p className="font-guide-body" style={{ ...creamText.body, margin: 0 }}>
-              This page is for Tamu Academy administrators.
+              {uiText.adminsOnly}
             </p>
           </section>
         ) : loading ? (
@@ -74,7 +86,7 @@ export default function GuideInsights() {
           </div>
         ) : error ? (
           <section className="guide-card" style={{ padding: '1.75rem' }}>
-            <p className="font-guide-body" style={{ ...creamText.body, margin: 0, color: '#a4342a' }}>{error}</p>
+            <p className="font-guide-body" style={{ ...creamText.body, margin: 0, color: '#a4342a' }}>{uiText.loadFailed}</p>
           </section>
         ) : data ? (
           <GuideInsightsPanel data={data} />
@@ -82,7 +94,7 @@ export default function GuideInsights() {
 
         <div style={{ marginTop: '2rem' }}>
           <Link to="/learners-guide" className="font-guide-body" style={{ ...darkText.eyebrow, textDecoration: 'none' }}>
-            &larr; Back to the guide
+            {uiText.backToGuide}
           </Link>
         </div>
       </div>

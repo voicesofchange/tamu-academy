@@ -5,6 +5,7 @@ import { useAuth } from '@/lib/AuthContext';
 import { LEARNER_CATEGORIES, DEFAULT_LEARNER_CATEGORY, needsLearnerCategory } from '@/lib/learner-profile';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
+import { useProfileOptionLabels } from '@/lib/i18n/useProfileOptionLabels';
 const CONTENT = {
   eyebrow: 'One Last Step',
   heading: 'How do you learn with Tamu Academy?',
@@ -28,6 +29,7 @@ const CONTENT = {
  * and the profile page is skipped because the field is already there.
  */
 export default function LearnerCategoryPrompt() {
+  const optionLabel = useProfileOptionLabels();
   const { user, checkUserAuth } = useAuth();
   const { content: c } = useTranslatedContent('learner-category-prompt', CONTENT);
   const location = useLocation();
@@ -140,7 +142,7 @@ export default function LearnerCategoryPrompt() {
           >
             <option value="">{c.selectOption}</option>
             {LEARNER_CATEGORIES.map((option) => (
-              <option key={option} value={option}>{option}</option>
+              <option key={option} value={option}>{optionLabel(option)}</option>
             ))}
           </select>
 

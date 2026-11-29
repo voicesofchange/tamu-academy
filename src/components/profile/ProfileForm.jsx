@@ -11,6 +11,7 @@ import {
 } from '@/lib/learner-profile';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
+import { useProfileOptionLabels } from '@/lib/i18n/useProfileOptionLabels';
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
   learnerProfileForm: 'Learner profile form',
@@ -76,6 +77,7 @@ const fieldWrap = { marginBottom: '1.4rem' };
 const twoCol = { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1.4rem' };
 
 export default function ProfileForm({ onSaved }) {
+  const optionLabel = useProfileOptionLabels();
   const { content: uiText } = useTranslatedContent('ui-components-profile-profileform', UI_TEXT);
   const { user, checkUserAuth } = useAuth();
   const { content: c } = useTranslatedContent('profile-form', CONTENT);
@@ -175,7 +177,7 @@ export default function ProfileForm({ onSaved }) {
           style={{ ...inputStyle, cursor: 'pointer' }}
         >
           <option value="">{c.selectOption}</option>
-          {LEARNER_CATEGORIES.map((option) => <option key={option} value={option}>{option}</option>)}
+          {LEARNER_CATEGORIES.map((option) => <option key={option} value={option}>{optionLabel(option)}</option>)}
         </select>
         <p className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.76rem', lineHeight: 1.6, margin: '0.4rem 0 0', fontWeight: 300 }}>
           {c.learnerCategoryHint}
@@ -241,7 +243,7 @@ export default function ProfileForm({ onSaved }) {
           </label>
           <select id="field-age_range" value={form.age_range} onChange={set('age_range')} style={{ ...inputStyle, cursor: 'pointer' }}>
             <option value="">{c.selectOption}</option>
-            {AGE_RANGES.map((a) => <option key={a} value={a}>{a}</option>)}
+            {AGE_RANGES.map((a) => <option key={a} value={a}>{optionLabel(a)}</option>)}
           </select>
         </div>
         <div>
@@ -261,7 +263,7 @@ export default function ProfileForm({ onSaved }) {
         </label>
         <select id="field-education_level" value={form.education_level} onChange={set('education_level')} style={{ ...inputStyle, cursor: 'pointer' }}>
           <option value="">{c.selectOption}</option>
-          {EDUCATION_LEVELS.map((l) => <option key={l} value={l}>{l}</option>)}
+          {EDUCATION_LEVELS.map((l) => <option key={l} value={l}>{optionLabel(l)}</option>)}
         </select>
       </div>
 

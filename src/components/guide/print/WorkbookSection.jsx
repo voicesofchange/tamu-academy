@@ -1,6 +1,7 @@
 import React from 'react';
 import WorkbookField, { BlankLines } from './WorkbookField';
-import { CARE_NOTE, KIOO_STATEMENTS } from '@/lib/guide/sections';
+import { KIOO_STATEMENTS } from '@/lib/guide/sections';
+import { useTranslatedGuideFrontMatter, useTranslatedGuideSection } from '@/lib/guide/useGuideTranslation';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
@@ -27,8 +28,15 @@ const headingStyle = { color: '#33241A', fontWeight: 500 };
 const bodyStyle = { color: '#2A2119', fontSize: '0.9rem', lineHeight: 1.75 };
 const labelStyle = { display: 'block', color: '#33241A', fontSize: '0.85rem', fontWeight: 500, margin: '0.95rem 0 0.5rem' };
 
-export default function WorkbookSection({ section }) {
+// The closing mirror's statements, translated with the workbook.
+const KIOO_AGAIN = { label: 'The ten statements', statements: KIOO_STATEMENTS };
+
+export default function WorkbookSection({ section: sourceSection }) {
   const { content: uiText } = useTranslatedContent('ui-components-guide-print-workbooksection', UI_TEXT);
+  // The workbook prints in the learner's language, like the guide on screen.
+  const section = useTranslatedGuideSection(sourceSection) || sourceSection;
+  const front = useTranslatedGuideFrontMatter();
+  const { content: kiooAgain } = useTranslatedContent('guide-kioo-again', KIOO_AGAIN);
   const framework = section.framework;
 
   return (
@@ -55,7 +63,7 @@ export default function WorkbookSection({ section }) {
 
       {section.careNote && (
         <p className="font-guide-body" style={{ ...bodyStyle, borderLeft: '3px solid #D9822B', paddingLeft: '0.8rem', margin: '0.9rem 0' }}>
-          {CARE_NOTE}
+          {front.careNote}
         </p>
       )}
 
@@ -103,7 +111,7 @@ export default function WorkbookSection({ section }) {
           </p>
           <span className="font-guide-body" style={labelStyle}>{uiText.dateOfThisReflection}</span>
           <BlankLines count={1} />
-          <WorkbookField field={{ id: 'kioo-again', type: 'frequency', label: 'The ten statements', statements: KIOO_STATEMENTS }} />
+          <WorkbookField field={{ id: 'kioo-again', type: 'frequency', label: kiooAgain.label, statements: kiooAgain.statements }} />
           <span className="font-guide-body" style={labelStyle}>{uiText.whatINoticeAboutThe}</span>
           <BlankLines count={6} />
         </div>

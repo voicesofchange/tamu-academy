@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Download } from 'lucide-react';
-import { GUIDE_PRIVACY_NOTE, HOW_TO_USE } from '@/lib/guide/sections';
 import { Link } from 'react-router-dom';
 import { GUIDE_PRINT_PATH } from '@/lib/guide/guide-pdf';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
+import { useTranslatedGuideFrontMatter } from '@/lib/guide/useGuideTranslation';
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
   yourJourney: 'Your journey',
@@ -32,6 +32,7 @@ const eyebrow = { color: '#e8b85b', fontSize: '11px', fontWeight: 700, letterSpa
  * Courses page: a list alongside one card that carries the numbers.
  */
 export default function GuideJourneyBand({ started = 0, done = 0, total = 0 }) {
+  const front = useTranslatedGuideFrontMatter();
   const { content: uiText } = useTranslatedContent('ui-components-guide-guidejourneyband', UI_TEXT);
   const stats = [
     { value: String(started).padStart(2, '0'), label: uiText.sectionsStarted },
@@ -58,7 +59,7 @@ export default function GuideJourneyBand({ started = 0, done = 0, total = 0 }) {
           <h3 className="font-guide-heading" style={{ fontWeight: 600, fontSize: '23px', margin: '0 0 21px', color: '#f3ead8' }}>
             {uiText.waysToUseIt}
           </h3>
-          {HOW_TO_USE.map((item, index) => (
+          {front.howToUse.map((item, index) => (
             <div
               key={item}
               className="font-guide-body"
@@ -120,7 +121,7 @@ export default function GuideJourneyBand({ started = 0, done = 0, total = 0 }) {
                 {uiText.downloadThePrintablePdf}
               </Link>
               <p className="font-guide-body" style={{ color: '#c6b59e', fontSize: '12.5px', lineHeight: 1.7, margin: 0, maxWidth: '420px' }}>
-                {GUIDE_PRIVACY_NOTE}
+                {front.privacyNote}
               </p>
             </div>
           </div>

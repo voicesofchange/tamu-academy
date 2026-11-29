@@ -13,6 +13,7 @@ import {
 } from '@/lib/learner-profile';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
+import { useProfileOptionLabels } from '@/lib/i18n/useProfileOptionLabels';
 const CONTENT = {
   title: 'Tell us a little about yourself',
   description:
@@ -38,6 +39,7 @@ const selectClass =
  * never gates a course: the lesson behind it has already opened.
  */
 export default function ProfileCompletionPrompt() {
+  const optionLabel = useProfileOptionLabels();
   const { user, checkUserAuth } = useAuth();
   const { content: c } = useTranslatedContent('profile-completion-prompt', CONTENT);
   const [open, setOpen] = useState(false);
@@ -127,7 +129,7 @@ export default function ProfileCompletionPrompt() {
             <label htmlFor="prompt-age" className={labelClass}>{c.ageRange}</label>
             <select id="prompt-age" value={form.age_range} onChange={set('age_range')} className={selectClass}>
               <option value="">{c.choose}</option>
-              {AGE_RANGES.map((range) => <option key={range} value={range}>{range}</option>)}
+              {AGE_RANGES.map((range) => <option key={range} value={range}>{optionLabel(range)}</option>)}
             </select>
           </div>
 

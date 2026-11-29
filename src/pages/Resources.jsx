@@ -7,7 +7,7 @@ import PageSection from '@/components/page/PageSection';
 import PageBreadcrumbs from '@/components/page/PageBreadcrumbs';
 import { useTranslation } from '@/lib/i18n';
 import ResourceCard from '@/components/resources/ResourceCard';
-import { RESOURCE_AREAS, getResourcesByArea, getActiveResourceCount } from '@/lib/resources-data';
+import { RESOURCES, RESOURCE_AREAS, getResourcesByArea, getActiveResourceCount } from '@/lib/resources-data';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import TamuGuideWidget from '@/components/agent/TamuGuideWidget';
 
@@ -26,6 +26,15 @@ const CONTENT = {
   externalNotice: "External resources are selected for their educational value and connection to Tamu Academy's learning areas. They are created and maintained by their respective organizations. Availability, content, and access requirements may change.",
 };
 
+// The library's own words, translated with the page: each area's title and
+// description, and each resource's description, type and access note. A
+// resource's title and publisher are the published names of external works,
+// so they stay as written; ids, areas and links are never sent.
+const LIBRARY_TEXT = {
+  areas: Object.fromEntries(RESOURCE_AREAS.map((area) => [area.id, { title: area.title, description: area.description }])),
+  resources: Object.fromEntries(RESOURCES.map((resource) => [resource.id, { description: resource.description, typeLabel: resource.type, access: resource.access }])),
+};
+
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.85, fontWeight: 300 };
 
 export default function Resources() {
@@ -33,6 +42,12 @@ export default function Resources() {
   const { t } = useTranslation();
   const activeCount = getActiveResourceCount();
   const { content: c } = useTranslatedContent('resources', CONTENT);
+  const { content: library } = useTranslatedContent('resources-library', LIBRARY_TEXT);
+  const areaText = (area) => ({ ...area, ...(library.areas[area.id] || {}) });
+  const resourceText = (resource) => {
+    const text = library.resources[resource.id];
+    return text ? { ...resource, description: text.description, type: text.typeLabel, access: text.access } : resource;
+  };
 
   return (
     <PageLayout>
@@ -68,7 +83,7 @@ export default function Resources() {
               listStyle: 'none',
             }}
           >
-            {RESOURCE_AREAS.map((area) => (
+            {RESOURCE_AREAS.map(areaText).map((area) => (
               <li key={area.id}>
                 <a
                   href={`#${area.id}`}
@@ -97,7 +112,7 @@ export default function Resources() {
 
         {/* Resource areas with cards */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '3.5rem' }}>
-          {RESOURCE_AREAS.map((area) => {
+          {RESOURCE_AREAS.map(areaText).map((area) => {
             const resources = getResourcesByArea(area.id);
             return (
               <section
@@ -152,7 +167,7 @@ export default function Resources() {
                 {/* Resource cards grid */}
                 <div className="tamu-resource-grid">
                   {resources.map((resource, i) => (
-                    <ResourceCard key={resource.id} resource={resource} index={i} />
+                    <ResourceCard key={resource.id} resource={resourceText(resource)} index={i} />
                   ))}
                 </div>
               </section>

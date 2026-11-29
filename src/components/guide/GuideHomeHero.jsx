@@ -2,12 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Download } from 'lucide-react';
-import { GUIDE_PRIVACY_NOTE, GUIDE_PROVERB, GUIDE_SUBTITLE, GUIDE_TITLE } from '@/lib/guide/sections';
+import { GUIDE_PROVERB, GUIDE_TITLE } from '@/lib/guide/sections';
 import { GUIDE_PRINT_PATH } from '@/lib/guide/guide-pdf';
 import { creamText, darkText } from '@/lib/guide/styles';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
+import { useTranslatedGuideFrontMatter } from '@/lib/guide/useGuideTranslation';
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
   wellBeingPathwayLearnerS: "Well-being pathway · Learner's Guide",
@@ -41,6 +42,7 @@ const ctaStyle = {
  * and a clear way in.
  */
 export default function GuideHomeHero({ started = 0, total = 0 }) {
+  const front = useTranslatedGuideFrontMatter();
   const { content: uiText } = useTranslatedContent('ui-components-guide-guidehomehero', UI_TEXT);
   const progress = total > 0 ? Math.max(Math.round((started / total) * 100), 2) : 2;
 
@@ -64,7 +66,7 @@ export default function GuideHomeHero({ started = 0, total = 0 }) {
           {GUIDE_TITLE}
         </h1>
         <p className="font-guide-body" style={{ ...darkText.body, fontSize: 'clamp(1rem,1.5vw,18px)', lineHeight: 1.7, maxWidth: '640px', margin: 0 }}>
-          {GUIDE_SUBTITLE}
+          {front.subtitle}
         </p>
 
         <blockquote style={{ margin: '26px 0 0', paddingLeft: '18px', borderLeft: '2px solid rgba(201,150,26,0.55)' }}>
@@ -72,7 +74,7 @@ export default function GuideHomeHero({ started = 0, total = 0 }) {
             {GUIDE_PROVERB.sw}
           </p>
           <p className="font-guide-body" style={{ color: '#c6b59e', fontSize: '0.82rem', margin: '0.35rem 0 0' }}>
-            {GUIDE_PROVERB.en} · {GUIDE_PROVERB.language}
+            {front.proverbMeaning} · {front.proverbLanguage}
           </p>
         </blockquote>
 
@@ -87,7 +89,7 @@ export default function GuideHomeHero({ started = 0, total = 0 }) {
         </div>
 
         <p className="font-guide-body" style={{ ...darkText.body, fontSize: '0.86rem', marginTop: '24px', maxWidth: '40rem' }}>
-          {GUIDE_PRIVACY_NOTE}
+          {front.privacyNote}
         </p>
       </motion.div>
 

@@ -68,11 +68,12 @@ function buildMeta(section, ui) {
 /** One section card on the guide pathway, shaped like the course cards. */
 export default function GuideSectionCard({ section, status = 'not_started', index = 0 }) {
   const { content: uiText } = useTranslatedContent('ui-components-guide-guidesectioncard', UI_TEXT);
+  const { content: shownProgressLabels } = useTranslatedContent('guide-progress-labels', progressLabels);
   const visual = SECTION_VISUALS[section.id] || FALLBACK_VISUAL;
   const HeroIcon = visual.icon;
   const tone = section.available ? BADGE_TONES[status] || BADGE_TONES.not_started : BADGE_TONES.preparing;
   const { ui } = useGuideStrings();
-  const badgeLabel = section.available ? progressLabels[status] || progressLabels.not_started : ui.inPreparation;
+  const badgeLabel = section.available ? shownProgressLabels[status] || shownProgressLabels.not_started : ui.inPreparation;
   const meta = buildMeta(section, ui);
 
   return (

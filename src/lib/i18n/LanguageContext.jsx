@@ -149,6 +149,16 @@ export function LanguageProvider({ children }) {
     }
   }, []);
 
+  // The page's language follows the selection, so screen readers and the
+  // browser read the text in the right language.
+  useEffect(() => {
+    try {
+      document.documentElement.lang = language;
+    } catch {
+      // document is unavailable outside the browser
+    }
+  }, [language]);
+
   const value = { language, setLanguage };
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
