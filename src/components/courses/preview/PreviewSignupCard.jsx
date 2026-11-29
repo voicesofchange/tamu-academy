@@ -39,5 +39,5 @@ const CARD_CSS = `
 .preview-card-cta { display: inline-block; padding: 0.7rem 1.1rem; border-radius: 6px; background: #e8b85b; color: #24150f; text-decoration: none; font-size: 0.76rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; line-height: 1.35; }
 .preview-card-cta:focus-visible, .preview-card-signin a:focus-visible { outline: 2px solid #f8f0df; outline-offset: 2px; }
 .preview-card-signin { color: rgba(243,234,216,0.65); font-size: 0.8rem; }
-.preview-card-signin a { color: #e8b85b; }
+.preview-card-signin a { color: #e8b85b; text-decoration: underline; text-underline-offset: 3px; }
 `;

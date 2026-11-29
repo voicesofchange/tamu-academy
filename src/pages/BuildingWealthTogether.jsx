@@ -63,13 +63,13 @@ export default function BuildingWealthTogether() {
 
   const capstone = (
     <div style={{ marginTop: '0.5rem' }}>
-      <p className="font-body" style={{ color: '#b97827', fontSize: '0.64rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, margin: '0 0 0.6rem' }}>{c.capstoneOptions}</p>
+      <p className="font-body" style={{ color: '#85561a', fontSize: '0.64rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, margin: '0 0 0.6rem' }}>{c.capstoneOptions}</p>
       <div style={{ display: 'grid', gap: '0.6rem' }}>
         {WEALTH_CAPSTONE_OPTIONS.map((option, i) => {
           const text = (c.capstoneOptionText && c.capstoneOptionText[i]) || option;
           return (
             <div key={option.id} style={{ padding: '12px 14px', border: '1px solid #dcc8a8', borderRadius: '6px', background: '#fdf7ea' }}>
-              <span className="font-body" style={{ color: '#b97827', fontSize: '10px', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.25rem' }}>
+              <span className="font-body" style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.25rem' }}>
                 {text.buildsOn}
               </span>
               <span className="font-body" style={{ color: '#5f4531', fontSize: '14px', lineHeight: 1.55, fontWeight: 500 }}>{text.label}</span>

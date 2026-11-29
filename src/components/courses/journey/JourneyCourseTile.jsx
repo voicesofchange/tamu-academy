@@ -174,7 +174,7 @@ export default function JourneyCourseTile({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.5rem' }}>
               <span
                 className="font-body"
-                style={{ color: '#b97827', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}
+                style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}
               >
                 {progress.label}
               </span>
@@ -211,8 +211,8 @@ export default function JourneyCourseTile({
               const MetaIcon = ICONS[item.icon] || Layers;
               return (
                 <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <MetaIcon size={14} strokeWidth={1.6} style={{ color: '#b97827' }} aria-hidden="true" />
-                  <span style={{ fontSize: '12px', color: '#806b58' }}>{item.label}</span>
+                  <MetaIcon size={14} strokeWidth={1.6} style={{ color: '#85561a' }} aria-hidden="true" />
+                  <span style={{ fontSize: '12px', color: '#6f5b4a' }}>{item.label}</span>
                 </div>
               );
             })}

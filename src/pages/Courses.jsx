@@ -308,11 +308,11 @@ export default function Courses() {
           {c.courseAreas.map((area, ai) => (
             <div key={area.id} id={area.id} style={{ marginBottom: ai < c.courseAreas.length - 1 ? '3.5rem' : 0, scrollMarginTop: '110px' }}>
               <div style={{ marginBottom: '2rem' }}>
-                <span className="font-body" style={eyebrowStyle('#b97827')}>{area.heritage ? c.heritageLabel : `${c.learningAreaLabel} ${area.number}`}</span>
+                <span className="font-body" style={eyebrowStyle('#85561a')}>{area.heritage ? c.heritageLabel : `${c.learningAreaLabel} ${area.number}`}</span>
                 <h2 className="font-heading" style={{ fontSize: 'clamp(1.8rem,3.5vw,43px)', lineHeight: 1.08, fontWeight: 400, margin: '10px 0 0', color: '#39251b' }}>{facts.area(area.id) || area.area}</h2>
               </div>
               {area.heritage && (
-                <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.7, color: '#806b58', marginBottom: '1.5rem', fontStyle: 'italic', maxWidth: '640px' }}>{c.heritageNote}</p>
+                <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.7, color: '#6f5b4a', marginBottom: '1.5rem', fontStyle: 'italic', maxWidth: '640px' }}>{c.heritageNote}</p>
               )}
               <ul className="cat-grid">
                 {area.courses.map((course) => (
@@ -334,7 +334,7 @@ export default function Courses() {
               </ul>
               {area.id === 'economics-and-development' && (
                 <div style={{ marginTop: '2rem' }}>
-                  <span className="font-body" style={{ color: '#b97827', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1rem' }}>{c.competencyTracks}</span>
+                  <span className="font-body" style={{ color: '#85561a', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1rem' }}>{c.competencyTracks}</span>
                   {ECONOMICS_DEVELOPMENT_TRACKS.map((track) => {
                     const trackPs = pubStatus[track.courses?.[0]?.slug];
                     const trackStatus = trackPs && trackPs.isLive ? c.nowAvailable : track.status;
@@ -344,7 +344,7 @@ export default function Courses() {
               )}
               {area.extra && (
                 <motion.div {...rise()} className="tamu-course-card" style={{ marginTop: '2rem', padding: '28px', background: 'rgba(255,255,255,0.5)', border: '1px solid #dac7ab', borderRadius: '4px' }}>
-                  <span className="font-body" style={{ color: '#b97827', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{area.extra.eyebrow}</span>
+                  <span className="font-body" style={{ color: '#85561a', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{area.extra.eyebrow}</span>
                   <div style={{ marginBottom: '0.85rem' }}>
                     <span className="font-body" style={{ color: '#9b5d1d', border: '1px solid #d7b57c', borderRadius: '20px', padding: '6px 10px', fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase' }}>{area.extra.badge}</span>
                   </div>
@@ -353,7 +353,7 @@ export default function Courses() {
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px,1fr))', gap: '0.65rem', marginBottom: '1.5rem' }}>
                     {area.extra.details.map(([label, value], di) => (
                       <div key={di} style={{ padding: '14px 18px', border: '1px solid #dcc8a8', borderRadius: '4px', background: '#fffaf1' }}>
-                        <span className="font-body" style={{ color: '#b97827', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>{label}</span>
+                        <span className="font-body" style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>{label}</span>
                         <span className="font-body" style={{ color: '#725a46', fontSize: '13px', lineHeight: 1.6 }}>{value}</span>
                       </div>
                     ))}
@@ -392,17 +392,17 @@ export default function Courses() {
           <div aria-hidden style={{ position: 'absolute', right: 0, top: 0, width: '47%', height: '100%', background: `linear-gradient(90deg, #e9dcc5 0%, rgba(233,220,197,0.7) 28%, rgba(233,220,197,0.15)), url(${PROGRESS_IMG}) center/cover`, opacity: 0.75 }} />
           <div className="cat-inner" style={{ position: 'relative' }}>
           <div style={{ maxWidth: '520px' }}>
-            <span className="font-body" style={eyebrowStyle('#b97827')}>{c.openLearningEyebrow}</span>
+            <span className="font-body" style={eyebrowStyle('#85561a')}>{c.openLearningEyebrow}</span>
             <h2 className="font-heading" style={{ fontWeight: 400, fontSize: 'clamp(1.8rem,3.5vw,43px)', lineHeight: 1.08, margin: '12px 0 19px', color: '#39251b' }}>{c.openLearningHeading}</h2>
-            <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.75, color: '#806b58', margin: '0 0 1.75rem' }}>{c.openLearningBody}</p>
+            <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.75, color: '#6f5b4a', margin: '0 0 1.75rem' }}>{c.openLearningBody}</p>
             <div style={{ display: 'flex', gap: '48px', margin: '33px 0', flexWrap: 'wrap' }}>
               <div>
                 <strong className="font-heading" style={{ display: 'block', fontSize: '38px', fontWeight: 400, color: '#a8671e' }}>{String(c.courseAreas.length).padStart(2, '0')}</strong>
-                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#806b58', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statAreas}</span>
+                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statAreas}</span>
               </div>
               <div>
                 <strong className="font-heading" style={{ display: 'block', fontSize: '38px', fontWeight: 400, color: '#a8671e' }}>{String(c.courseComponents.length).padStart(2, '0')}</strong>
-                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#806b58', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statComponents}</span>
+                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statComponents}</span>
               </div>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>

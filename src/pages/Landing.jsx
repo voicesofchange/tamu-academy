@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { Suspense, lazy, useState } from 'react';
 import PageMeta from '@/components/seo/PageMeta';
 import TopNav from '@/components/landing/TopNav';
 import HomeDiscovery from '@/components/landing/HomeDiscovery';
@@ -14,7 +14,9 @@ import SiteFooter from '@/components/landing/SiteFooter';
 // pathway remain in development, the root homepage renders a focused,
 // editorial coming-soon surface (LaunchLanding). The original full homepage
 // is preserved below and is restored by setting LAUNCH_MODE to false.
-import LaunchLanding from '@/components/landing/LaunchLanding';
+// Loaded on demand so its Tamu Guide chat and markdown renderer stay out of
+// the main bundle while LAUNCH_MODE is off.
+const LaunchLanding = lazy(() => import('@/components/landing/LaunchLanding'));
 import { LAUNCH_MODE } from '@/lib/site-mode';
 
 export default function Landing() {
@@ -31,7 +33,7 @@ export default function Landing() {
   };
 
   if (LAUNCH_MODE) {
-    return <LaunchLanding />;
+    return <Suspense fallback={null}><LaunchLanding /></Suspense>;
   }
 
   return (

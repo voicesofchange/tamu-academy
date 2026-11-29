@@ -113,7 +113,7 @@ export default function Resources() {
                       color: '#e8b85b',
                       fontSize: '1.3rem',
                       fontWeight: 400,
-                      opacity: 0.5,
+                      opacity: 0.75,
                       display: 'block',
                       lineHeight: 1,
                       marginBottom: '0.4rem',

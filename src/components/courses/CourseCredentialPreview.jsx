@@ -108,14 +108,14 @@ const CCP_CSS = `
 .ccp-caption { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.85rem; color: #725a46; font-size: 0.85rem; line-height: 1.55; }
 .ccp-id { display: inline-flex; align-items: center; gap: 0.4rem; align-self: flex-start; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; color: #39251b; background: #f3e6cc; border: 1px solid #dcc8a8; border-radius: 4px; padding: 0.2rem 0.5rem; }
 .ccp-link { color: #9b5d1d; font-weight: 600; text-decoration: none; border-bottom: 1px solid #c18a36; align-self: flex-start; }
-.ccp-link:focus-visible { outline: 2px solid #b97827; outline-offset: 2px; }
+.ccp-link:focus-visible { outline: 2px solid #85561a; outline-offset: 2px; }
 .ccp-deliverable { border: 1px solid #dcc8a8; border-radius: 8px; background: #fffaf1; padding: 1.5rem 1.6rem; }
-.ccp-eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; color: #b97827; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
+.ccp-eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; color: #85561a; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
 .ccp-title { color: #39251b; font-size: 1.35rem; font-weight: 400; line-height: 1.25; margin: 0 0 0.75rem; }
 .ccp-body { color: #725a46; font-size: 0.92rem; line-height: 1.7; margin: 0 0 1rem; }
-.ccp-sub { color: #b97827; font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.5rem; }
+.ccp-sub { color: #85561a; font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.5rem; }
 .ccp-points { color: #725a46; font-size: 0.88rem; line-height: 1.65; margin: 0 0 1rem; padding-left: 1.15rem; }
 .ccp-earn { display: flex; align-items: center; gap: 0.45rem; color: #5f4531; font-size: 0.85rem; margin: 1rem 0 0; padding-top: 0.9rem; border-top: 1px solid #e8d9bf; }
-.ccp-earn svg { color: #b97827; flex-shrink: 0; }
+.ccp-earn svg { color: #85561a; flex-shrink: 0; }
 @media (max-width: 899px) { .ccp { grid-template-columns: minmax(0, 1fr); } }
 `;

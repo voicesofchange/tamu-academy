@@ -44,7 +44,7 @@ export default function SautiZaSoko() {
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '1.5rem' }}>
             <div style={{ padding: '16px 18px', border: '1px solid #dcc8a8', borderRadius: '4px', background: '#fffdf8' }}>
-              <span className="font-body" style={{ color: '#b97827', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
+              <span className="font-body" style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
                 {labels.peerEntryRequirementLabel}
               </span>
               <span className="font-body" style={{ color: '#725a46', fontSize: '13px', lineHeight: 1.6 }}>
@@ -52,7 +52,7 @@ export default function SautiZaSoko() {
               </span>
             </div>
             <div style={{ padding: '16px 18px', border: '1px solid #dcc8a8', borderRadius: '4px', background: '#fffdf8' }}>
-              <span className="font-body" style={{ color: '#b97827', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
+              <span className="font-body" style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
                 {labels.peerEstimatedTimeLabel}
               </span>
               <span className="font-body" style={{ color: '#725a46', fontSize: '13px', lineHeight: 1.6 }}>

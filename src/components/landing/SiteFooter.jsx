@@ -60,5 +60,5 @@ const FOOTER_CSS = `
 .site-footer-links a { color: rgba(243,234,216,0.75); font-size: 0.8rem; text-decoration: none; }
 .site-footer-links a:hover { color: #e8b85b; }
 .site-footer-links a:focus-visible { outline: 2px solid rgba(232,184,91,0.75); outline-offset: 3px; border-radius: 2px; }
-.site-footer-copy { color: rgba(243,234,216,0.45); font-size: 0.72rem; margin: 0; }
+.site-footer-copy { color: rgba(243,234,216,0.62); font-size: 0.72rem; margin: 0; }
 `;
