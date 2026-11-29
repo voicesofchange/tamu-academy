@@ -737,3 +737,11 @@ select option {
   .tamu-page-hero { padding-top: 96px; }
   .tamu-page-crumbs { padding-top: 84px; }
 }
+
+/* ── Certificate pages ────────────────────────────────────────────────────
+   They have no page hero, so their content starts below the fixed header
+   (two rows, ~104px, above 860px; one 59px bar below). Printing drops the
+   space so the certificate sheet keeps its page. */
+.tamu-cert-page { padding: 124px clamp(1rem, 5vw, 3rem) 3rem; max-width: 1180px; margin: 0 auto; }
+@media (max-width: 860px) { .tamu-cert-page { padding-top: 84px; } }
+@media print { .tamu-cert-page { padding: 0; max-width: none; } }

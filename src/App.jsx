@@ -80,6 +80,7 @@ import {
   VerifyCertificate,
   TranslationReview,
   TemplateCourseModule,
+  TemplateCourseCertificate,
   DiasporaRemittanceEconomy,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
@@ -202,6 +203,10 @@ const AuthenticatedApp = () => {
             The static routes are declared before the module route so they always win. */}
         <Route path="/courses/waiyaki-wa-hinga/completion" element={<WaiyakiCourseCompletion />} />
         <Route path="/courses/waiyaki-wa-hinga/certificate" element={<WaiyakiCertificate />} />
+        {/* The certificate for every course built with the course template
+            (the Diaspora Remittance Economy first). The courses above keep
+            their own certificate routes, which are more specific. */}
+        <Route path="/courses/:courseSlug/certificate" element={<TemplateCourseCertificate />} />
         {/* Safari ya Utu Learner's Guide — private to the signed-in learner */}
         <Route path="/learners-guide" element={<LearnersGuide />} />
         <Route path="/learners-guide/insights" element={<GuideInsights />} />

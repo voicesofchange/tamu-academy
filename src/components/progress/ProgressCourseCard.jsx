@@ -18,6 +18,7 @@ const CARD_STRINGS = {
   continueAt: 'Continue at {number}',
   reviewCompletion: 'Review course completion',
   openCourse: 'Open course',
+  viewCertificate: 'View your certificate',
   showModules: 'Show all modules',
   hideModules: 'Hide modules',
   standings: STANDING_LABELS,
@@ -159,11 +160,11 @@ export default function ProgressCourseCard({ course }) {
         )}
         {course.enrolled && !nextStep && (
           <Link
-            to={`/courses/${course.slug}${course.hasCompletionPage ? '/completion' : ''}`}
+            to={`/courses/${course.slug}/${course.hasCompletionPage ? 'completion' : 'certificate'}`}
             className="font-body"
             style={primaryButtonStyle}
           >
-            {course.hasCompletionPage ? content.reviewCompletion : content.openCourse} &rarr;
+            {course.hasCompletionPage ? content.reviewCompletion : content.viewCertificate} &rarr;
           </Link>
         )}
         {!course.enrolled && (

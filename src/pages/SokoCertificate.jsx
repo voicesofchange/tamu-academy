@@ -137,7 +137,7 @@ function SokoLearnerCertificate({ courseSlug }) {
           : labels.certBodyUnavailable;
 
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={certificatePath} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           {state.status === 'loading' && (
@@ -153,7 +153,7 @@ function SokoLearnerCertificate({ courseSlug }) {
             &larr; {labels.certBackToProgress}
           </Link>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
@@ -161,7 +161,7 @@ function SokoLearnerCertificate({ courseSlug }) {
   const isPreview = data.preview === true;
 
   return (
-    <PageLayout>
+    <PageLayout><div className="tamu-cert-page">
       <PageMeta title="Certificate of Completion | Tamu Academy" path={certificatePath} noindex />
 
       <div className="no-print" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
@@ -197,6 +197,6 @@ function SokoLearnerCertificate({ courseSlug }) {
           &larr; {labels.certReturnToCourse}
         </Link>
       </div>
-    </PageLayout>
+    </div></PageLayout>
   );
 }

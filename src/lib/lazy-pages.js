@@ -24,6 +24,7 @@ export const BuildingWealthTogether = lazyPage(() => import('@/pages/BuildingWea
 export const BuildingWealthModule = lazyPage(() => import('@/pages/BuildingWealthModule'));
 // One module page serves every course built with the course template.
 export const TemplateCourseModule = lazyPage(() => import('@/pages/TemplateCourseModule'));
+export const TemplateCourseCertificate = lazyPage(() => import('@/pages/TemplateCourseCertificate'));
 export const DiasporaRemittanceEconomy = lazyPage(() => import('@/pages/DiasporaRemittanceEconomy'));
 export const WealthCourseCompletion = lazyPage(() => import('@/pages/WealthCourseCompletion'));
 export const WealthCertificate = lazyPage(() => import('@/pages/WealthCertificate'));

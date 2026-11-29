@@ -76,6 +76,7 @@ export default {
     earnCertificate: "Maliza kila moduli ili upate Cheti chako cha Kukamilisha.",
     continueLearning: "Endelea Kujifunza",
     reviewCourse: "Pitia Kozi",
+    viewCertificate: "Tazama Cheti Chako",
     nextModule: "Inayofuata: {number} · {title}",
     progressCount: "Moduli {done} kati ya {total} zimekamilika",
     learnersGuideLink: "Fungua Mwongozo wako wa Mwanafunzi",

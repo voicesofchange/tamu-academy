@@ -76,6 +76,7 @@ export default {
     earnCertificate: "Complete every module to earn your Certificate of Completion.",
     continueLearning: "Continue Learning",
     reviewCourse: "Review Course",
+    viewCertificate: "View Your Certificate",
     nextModule: "Next: {number} · {title}",
     progressCount: "{done} of {total} modules complete",
     learnersGuideLink: "Open your Learner's Guide",

@@ -115,7 +115,7 @@ export default function WaiyakiCertificate() {
 
   if (state.needsProfile) {
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${COURSE_PATH}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3vw, 2rem)', fontWeight: 400, marginBottom: '1.5rem' }}>
@@ -133,7 +133,7 @@ export default function WaiyakiCertificate() {
             </Link>
           </div>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
@@ -148,7 +148,7 @@ export default function WaiyakiCertificate() {
           : uiText.certificateNotYetAvailable;
 
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${COURSE_PATH}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           {state.status === 'loading' && (
@@ -200,7 +200,7 @@ export default function WaiyakiCertificate() {
             {uiText.backToCourseProgress}
           </Link>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
@@ -208,7 +208,7 @@ export default function WaiyakiCertificate() {
   const isPreview = data.preview === true;
 
   return (
-    <PageLayout>
+    <PageLayout><div className="tamu-cert-page">
       <PageMeta title="Certificate of Completion | Tamu Academy" path={`${COURSE_PATH}/certificate`} noindex />
 
       <div
@@ -271,6 +271,6 @@ export default function WaiyakiCertificate() {
           {uiText.returnToTheCourse}
         </Link>
       </div>
-    </PageLayout>
+    </div></PageLayout>
   );
 }

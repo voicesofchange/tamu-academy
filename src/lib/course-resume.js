@@ -11,7 +11,10 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
  * enrollment and module progress records.
  *
  * Returns { enrolled, nextModule: { route, number, title } | null,
- *           completedCount, totalModules, completionPath | null }.
+ *           completedCount, totalModules, completionPath | null,
+ *           certificatePath | null }.
+ * certificatePath is set for courses built with the course template, which end
+ * with their certificate page rather than a completion page.
  * Any failure resolves to { enrolled: false }, so the page falls back to
  * Start Learning.
  */
@@ -24,7 +27,7 @@ const COMPLETION_FUNCTIONS = {
   'waiyaki-wa-hinga': 'getWaiyakiCourseCompletion',
 };
 
-const NOT_ENROLLED = { enrolled: false, nextModule: null, completedCount: 0, totalModules: 0, completionPath: null };
+const NOT_ENROLLED = { enrolled: false, nextModule: null, completedCount: 0, totalModules: 0, completionPath: null, certificatePath: null };
 
 export async function fetchCourseResume(courseSlug, userId) {
   if (!userId) return NOT_ENROLLED;
@@ -40,6 +43,7 @@ export async function fetchCourseResume(courseSlug, userId) {
         completedCount: data.completedCount || 0,
         totalModules: data.totalModules || 0,
         completionPath: `/courses/${courseSlug}/completion`,
+        certificatePath: null,
       };
     }
     if (courseSlug === DIASPORA_REMITTANCE_COURSE.slug) {
@@ -55,6 +59,7 @@ export async function fetchCourseResume(courseSlug, userId) {
         completedCount: p.completedCount,
         totalModules: p.totalModules,
         completionPath: null,
+        certificatePath: `/courses/${courseSlug}/certificate`,
       };
     }
     return NOT_ENROLLED;
