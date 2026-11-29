@@ -18,8 +18,8 @@ const primary = {
  *    Module 1 preview when signed out; enroll and open Module 1 when signed in);
  *  - enrolled with modules left: Continue Learning → to the next module, with
  *    "Next: Module 3 · title" and the module count done;
- *  - enrolled and finished: Review Course → (the completion page, or Module 1
- *    for a course without one).
+ *  - enrolled and finished: Review Course → (the completion page), or, for a
+ *    course built with the course template, View Your Certificate →.
  */
 export default function CourseActionButton({ courseSlug }) {
   const { isAuthenticated, user } = useAuth();
@@ -50,6 +50,17 @@ export default function CourseActionButton({ courseSlug }) {
           <br />
           {progress}
         </p>
+      </div>
+    );
+  }
+
+  if (resume.certificatePath) {
+    return (
+      <div>
+        <Link to={resume.certificatePath} className="font-body" style={primary}>
+          {t('course.viewCertificate')} &rarr;
+        </Link>
+        <p className="font-body" style={note}>{progress}</p>
       </div>
     );
   }

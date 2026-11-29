@@ -113,7 +113,7 @@ export default function EconomicsCertificate() {
 
   if (state.notEligible) {
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${coursePath}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3vw, 2rem)', fontWeight: 400, marginBottom: '1.5rem' }}>
@@ -126,13 +126,13 @@ export default function EconomicsCertificate() {
             {c.viewCourseProgress} &rarr;
           </Link>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
   if (state.needsProfile) {
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${coursePath}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3vw, 2rem)', fontWeight: 400, marginBottom: '1.5rem' }}>
@@ -145,25 +145,25 @@ export default function EconomicsCertificate() {
             &larr; {c.backToProgress}
           </Link>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
   if (state.status === 'loading') {
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${coursePath}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           <div style={{ display: 'inline-block', width: '2rem', height: '2rem', border: '2px solid rgba(232,184,91,0.2)', borderTopColor: '#e8b85b', borderRadius: '50%', animation: 'spin 1s linear infinite' }} />
           <p className="font-body" style={{ ...bodyText, marginTop: '1rem' }}>{c.loading}</p>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
   if (state.status === 'error') {
     return (
-      <PageLayout>
+      <PageLayout><div className="tamu-cert-page">
         <PageMeta title="Certificate | Tamu Academy" path={`${coursePath}/certificate`} noindex />
         <div style={{ padding: '3rem 0', textAlign: 'center' }}>
           <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3vw, 2rem)', fontWeight: 400, marginBottom: '1.5rem' }}>
@@ -176,7 +176,7 @@ export default function EconomicsCertificate() {
             &larr; {c.backToProgress}
           </Link>
         </div>
-      </PageLayout>
+      </div></PageLayout>
     );
   }
 
@@ -184,7 +184,7 @@ export default function EconomicsCertificate() {
   const isPreview = data.preview === true;
 
   return (
-    <PageLayout>
+    <PageLayout><div className="tamu-cert-page">
       <PageMeta title="Certificate of Completion | Tamu Academy" path={`${coursePath}/certificate`} noindex />
 
       <div className="no-print" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
@@ -224,6 +224,6 @@ export default function EconomicsCertificate() {
           &larr; {c.returnToCourse}
         </Link>
       </div>
-    </PageLayout>
+    </div></PageLayout>
   );
 }

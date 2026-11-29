@@ -373,19 +373,19 @@ export default function MyCourses() {
                 const totalModules = enr.completion?.totalModules || 0;
                 const firstIncomplete = enr.completion?.incompleteModules?.[0] || null;
                 const courseHasCompletionPage = hasCompletionPage(enr.slug);
+                // A finished course built with the course template has no
+                // completion page: it ends with its certificate page.
                 const resumePath = firstIncomplete
                   ? `/courses/${enr.slug}/${firstIncomplete.route}`
-                  : `/courses/${enr.slug}${courseHasCompletionPage ? '/completion' : ''}`;
+                  : `/courses/${enr.slug}/${courseHasCompletionPage ? 'completion' : 'certificate'}`;
                 const actions = [{
                   label: firstIncomplete
                     ? `${c.resumeAt} ${firstIncomplete.number}`
-                    : (courseHasCompletionPage ? c.reviewCompletion : c.courseOverview),
+                    : (courseHasCompletionPage ? c.reviewCompletion : c.viewCertificate),
                   to: resumePath,
                   primary: true,
                 }];
-                if (firstIncomplete || courseHasCompletionPage) {
-                  actions.push({ label: c.courseOverview, to: `/courses/${enr.slug}` });
-                }
+                actions.push({ label: c.courseOverview, to: `/courses/${enr.slug}` });
                 if (courseHasCompletionPage && enr.completion?.certificateEligible) {
                   actions.push({ label: c.viewCertificate, to: `/courses/${enr.slug}/certificate` });
                 }

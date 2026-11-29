@@ -45,6 +45,8 @@ const CONTENT = {
   modulesComplete: 'Course modules complete',
   allComplete: 'All modules complete',
   certificateReady: 'Your course certificate is ready when you are.',
+  yourCertificate: 'Your certificate of completion',
+  viewCertificate: 'View your certificate →',
   sourcesEyebrow: 'Sources',
   sourcesHeading: 'Sources',
   unsourcedHeading: 'Unsourced claims',
@@ -79,6 +81,9 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
     ? fillTemplate(c.nextModule, { number: nextModule.number, title: nextModule.title })
     : c.modulesComplete;
   const isLastModule = !nextModule;
+  // Every template course ends with its certificate: the last module's
+  // Continue leads there, and the page checks eligibility on the server.
+  const certificatePath = `/courses/${course.slug}/certificate`;
   const L = useCoursePlayerLabels();
 
   // The footer's completion: the server decides, and names any requirement
@@ -118,7 +123,9 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
           canSave={!!(module.progress && module.progress.canRecordProgress)}
           onComplete={completeModule}
           onCompleted={onRefresh}
-          next={nextModule ? { path: `/courses/${course.slug}/${nextModule.route}`, title: `${nextModule.number} — ${nextModule.title}` } : null}
+          next={nextModule
+            ? { path: `/courses/${course.slug}/${nextModule.route}`, title: `${nextModule.number} — ${nextModule.title}` }
+            : { path: certificatePath, title: c.yourCertificate }}
         />
       }
     >
@@ -266,7 +273,7 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
         nextLabel={nextLabel}
         endOfCourse={
           isLastModule && module.progress && module.progress.completed
-            ? { label: c.allComplete, milestone: c.certificateReady }
+            ? { label: c.allComplete, milestone: c.certificateReady, to: certificatePath, linkLabel: c.viewCertificate }
             : null
         }
       />

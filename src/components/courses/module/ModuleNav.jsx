@@ -75,6 +75,11 @@ export default function ModuleNav({ coursePath, courseSlug, prevModule, nextModu
             <p className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: '0.06em', fontStyle: 'italic', margin: '0.55rem 0 0 0' }}>
               {endOfCourse.milestone}
             </p>
+            {endOfCourse.to && (
+              <Link to={endOfCourse.to} className="font-body" style={{ ...navLinkStyle, justifyContent: 'flex-end', marginTop: '0.6rem' }}>
+                {endOfCourse.linkLabel}
+              </Link>
+            )}
           </div>
         ) : (
           <span aria-disabled="true" style={disabledStyle} title={nextTitle}>
