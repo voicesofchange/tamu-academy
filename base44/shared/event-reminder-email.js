@@ -39,7 +39,7 @@ export const EVENT_REMINDER_COPY = {
   coverLabel: "What we'll cover",
   cover1: 'A welcome from Voices of Change and Tamu Academy, and how the two work together.',
   cover2: 'The courses that are open now, what each one teaches and how to enroll.',
-  cover3: 'What is being built next, including the programmes still in development.',
+  cover3: 'What is being built next, including the programs still in development.',
   cover4: 'Time for your questions, and how to keep studying after the session.',
   joinCta: 'Join on Google Meet',
   joinNote:

@@ -13,18 +13,18 @@ const CONTENT = {
   heroEyebrow: 'Contact and Community',
   heroHeading: 'Connect With Tamu Academy',
   heroSubheading: 'Whether you are a prospective learner, educator, facilitator, community organization, potential partner, or supporter, we welcome thoughtful inquiries about the developing work of Tamu Academy.',
-  introP: 'Tamu Academy is an emerging organisation and we read every message carefully. We may not always be able to respond immediately, but we are committed to engaging seriously with everyone who reaches out in good faith.',
+  introP: 'Tamu Academy is an emerging organization and we read every message carefully. We may not always be able to respond immediately, but we are committed to engaging seriously with everyone who reaches out in good faith.',
   whoHeading: 'Who We Hear From',
-  whoP1: 'We welcome inquiries from prospective learners, educators and facilitators, schools and universities, youth and community organisations, institutional partners, funders and supporters, and anyone curious about Tamu Academy\'s work.',
+  whoP1: 'We welcome inquiries from prospective learners, educators and facilitators, schools and universities, youth and community organizations, institutional partners, funders and supporters, and anyone curious about Tamu Academy\'s work.',
   whoP2Prefix: 'For institutional partnership inquiries, please use the inquiry form below and select',
   whoP2Em: 'University or Institutional Partnership',
   whoP2Suffix: 'as your inquiry type.',
   sendHeading: 'Send an Inquiry',
-  formNotice1: 'This form is for general inquiries and expressions of interest. It is not a formal programme application.',
-  formNotice2: 'Tamu Academy will review inquiries as capacity allows. Submission does not guarantee programme admission, partnership, funding, or participation.',
+  formNotice1: 'This form is for general inquiries and expressions of interest. It is not a formal program application.',
+  formNotice2: 'Tamu Academy will review inquiries as capacity allows. Submission does not guarantee program admission, partnership, funding, or participation.',
   communityHeading: 'Join the Community',
   communityP1: "Tamu Academy's learning community is forming. We are bringing together young people, educators, facilitators, and supporters who are serious about learning, dialogue, and leadership across cultures.",
-  communityP2: 'If you want to be among the first to hear about upcoming programmes, pilot opportunities, and learning resources — please use the form above to let us know your interest.',
+  communityP2: 'If you want to be among the first to hear about upcoming programs, pilot opportunities, and learning resources — please use the form above to let us know your interest.',
   linkProgrammes: 'Explore Courses →',
   linkLearningAreas: 'Learning Areas →',
   linkResources: 'Resources →',
@@ -41,7 +41,7 @@ export default function Contact() {
     <PageLayout>
       <PageMeta
         title="Contact | Tamu Academy"
-        description="Contact Tamu Academy, express interest in proposed programmes, contribute as a facilitator, or discuss a community or institutional partnership."
+        description="Contact Tamu Academy, express interest in proposed programs, contribute as a facilitator, or discuss a community or institutional partnership."
         path="/contact"
       />
       <PageBreadcrumbs items={[{ label: t('nav.home'), to: '/' }, { label: t('nav.contact') }]} />

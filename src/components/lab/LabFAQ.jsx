@@ -4,23 +4,23 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
 const FAQS = [
   {
-    q: 'Is the programme currently accepting applications?',
-    a: 'Not yet. The programme is currently a proposed pilot. Interested individuals may contact Tamu Academy to receive future updates.',
+    q: 'Is the program currently accepting applications?',
+    a: 'Not yet. The program is currently a proposed pilot. Interested individuals may contact Tamu Academy to receive future updates.',
   },
   {
-    q: 'Is the programme affiliated with UNESCO?',
-    a: 'No. Tamu Academy is independently developing this proposed programme. Any future institutional support or partnership would be announced only after it is formally confirmed.',
+    q: 'Is the program affiliated with UNESCO?',
+    a: 'No. Tamu Academy is independently developing this proposed program. Any future institutional support or partnership would be announced only after it is formally confirmed.',
   },
   {
-    q: 'Is this a coding programme?',
-    a: 'No. The programme focuses on AI literacy, intercultural dialogue, ethical leadership, cultural representation, digital trust, and community action.',
+    q: 'Is this a coding program?',
+    a: 'No. The program focuses on AI literacy, intercultural dialogue, ethical leadership, cultural representation, digital trust, and community action.',
   },
   {
     q: 'Do participants need prior AI experience?',
-    a: 'No prior technical expertise is expected. The proposed programme is intended to include participants with different levels of digital experience.',
+    a: 'No prior technical expertise is expected. The proposed program is intended to include participants with different levels of digital experience.',
   },
   {
-    q: 'Where would the programme take place?',
+    q: 'Where would the program take place?',
     a: 'The final location and delivery model have not yet been confirmed. The pilot may combine in-person and digital learning depending on resources, participant needs, and partnerships.',
   },
   {
@@ -32,7 +32,7 @@ const FAQS = [
     a: 'No fee structure has been announced. Any future costs, scholarships, or participation support would be clearly communicated before applications open.',
   },
   {
-    q: 'How can an organisation support the programme?',
+    q: 'How can an organization support the program?',
     a: 'Schools, youth organizations, educators, researchers, community groups, and institutional supporters may contact Tamu Academy through the Partner or Contact pages.',
   },
 ];

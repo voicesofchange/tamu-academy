@@ -67,7 +67,7 @@ export const COURSE_PLAYER_LABELS = {
   stepLessonAndWorkedExample: 'Lesson and worked example',
   // Lesson steps — Mental Health, Community and Culture
   stepQuestionsToConsider: 'Questions to consider',
-  stepProgrammeSummaries: 'Programme summaries',
+  stepProgrammeSummaries: 'Program summaries',
   stepCaseStudyGeneral: 'Case study',
   stepLessonAndCaseStudyGeneral: 'Lesson and case study',
   stepScenario: 'Interactive scenario',

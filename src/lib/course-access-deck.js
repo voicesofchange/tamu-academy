@@ -15,7 +15,7 @@ export const COURSE_ACCESS_DECK = {
   title: 'How Learners Access a Tamu Academy Course',
   subtitle:
     'A presenter’s walkthrough of the learner journey: finding a course, starting it, studying, saving progress, and finishing.',
-  audience: 'For facilitators, educators and partner organisations introducing the platform to new learners.',
+  audience: 'For facilitators, educators and partner organizations introducing the platform to new learners.',
   slides: [
     {
       number: '01',

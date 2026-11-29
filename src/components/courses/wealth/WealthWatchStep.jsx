@@ -42,7 +42,7 @@ function youTubeEmbedUrl(url) {
 /**
  * The Watch step of a Building Wealth Together module.
  *
- * The recorded material for this course is hosted by other organisations
+ * The recorded material for this course is hosted by other organizations
  * (PBS, TED, Y Combinator, Google, the Nobel Prize, Films For Action, an open
  * university textbook). The learner always gets a direct link out to the
  * source. Where the source is a YouTube video, an in-page player is offered

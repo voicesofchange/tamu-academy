@@ -53,7 +53,7 @@ export const LEARNER_CORE_LINKS = [
   { key: 'nav.myProfile', to: '/profile', icon: User },
 ];
 
-// Reading and programme destinations.
+// Reading and program destinations.
 export const READING_LINKS = [
   { key: 'nav.resources', to: '/resources', icon: FolderOpen },
   { key: 'nav.remotePathway', to: '/remote-pathway', icon: Wifi },

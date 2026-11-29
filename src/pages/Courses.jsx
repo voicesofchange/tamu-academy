@@ -185,7 +185,7 @@ const CONTENT = {
       extra: {
         eyebrow: 'Proposed First Pilot',
         title: 'Ubuntu and the Public Good',
-        badge: 'Proposed Pilot Programme',
+        badge: 'Proposed Pilot Program',
         content:
           'A four-week applied learning experience examining how values, institutions, economics, and community knowledge shape public decisions. Participants develop a one-page community-centered policy memo as their final project.',
         details: [

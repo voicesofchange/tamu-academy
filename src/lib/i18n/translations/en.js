@@ -21,7 +21,7 @@ export default {
     stories: 'Stories',
     insights: 'Insights',
     explore: 'Explore',
-    readingGroup: 'Reading & Programmes',
+    readingGroup: 'Reading & Programs',
     signIn: 'Sign In',
     signOut: 'Sign Out',
     createAccount: 'Create Account',

@@ -9,7 +9,7 @@
  * getWaiyakiAssessment and checkWaiyakiAssessment backend functions.
  *
  * SOURCE: the Tamu Academy learner guide of the same name. The five-module
- * organisation, the module parts, the key terms, the source-analysis grid,
+ * organization, the module parts, the key terms, the source-analysis grid,
  * the reflection prompts, the four project choices and the bibliography are
  * the guide's own. Every claim carries the guide's evidence label:
  *   DOCUMENTED — supported by written records or reliable published research

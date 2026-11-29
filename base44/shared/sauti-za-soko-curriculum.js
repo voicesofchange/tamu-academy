@@ -35,7 +35,7 @@ export const SOKO_CORE_MODULES = {
     ],
     overview: [
       'A market is often described as a place where people buy and sell. That description is true but incomplete. Soko is also an economy: a system of production, transport, pricing, credit, rules, trust and risk that runs on most days of the year, largely through the work of people who rarely appear in official economic statistics.',
-      'Throughout this course, biashara is used in its everyday Kiswahili sense. Biashara means business or trade: the organised activity of buying, making, moving, storing or selling something in order to earn a living. To say that a young vendor understands biashara is to say that she holds working knowledge of how goods, money, customers, seasons and obligations move together. That knowledge is where this course begins. It is not something the course supplies.',
+      'Throughout this course, biashara is used in its everyday Kiswahili sense. Biashara means business or trade: the organized activity of buying, making, moving, storing or selling something in order to earn a living. To say that a young vendor understands biashara is to say that she holds working knowledge of how goods, money, customers, seasons and obligations move together. That knowledge is where this course begins. It is not something the course supplies.',
       'This module asks you to read one market as an economy. Who brings the goods, who sells them, who buys them, who moves them, who sets the rules, who lends, who keeps the records, and who absorbs the loss when something goes wrong. Learners in Kenya will recognise much of this directly. Learners elsewhere will find that the questions travel even where the answers differ.',
     ],
     contextNotes: [
@@ -44,7 +44,7 @@ export const SOKO_CORE_MODULES = {
         plain:
           'Business or trade: the activity of buying, making, moving, storing or selling something in order to earn a living.',
         whyItMatters:
-          'Used throughout this course in its everyday Kiswahili sense. It describes organised economic activity whether or not it is registered, licensed or officially recorded.',
+          'Used throughout this course in its everyday Kiswahili sense. It describes organized economic activity whether or not it is registered, licensed or officially recorded.',
       },
       {
         term: 'Soko',
@@ -937,7 +937,7 @@ export const SOKO_CORE_MODULES = {
         term: 'Diversification',
         plain: 'Selling more than one product, or buying from more than one supplier, so one failure does not end the business.',
         whyItMatters:
-          'It is the most accessible way a small trader spreads risk, because it costs organisation rather than money.',
+          'It is the most accessible way a small trader spreads risk, because it costs organization rather than money.',
       },
       {
         term: 'Official weather services',
@@ -972,7 +972,7 @@ export const SOKO_CORE_MODULES = {
       {
         term: 'Spreading risk with others',
         definition:
-          'Risk can be shared through a group that holds emergency funds, a supplier who allows delayed settlement in a bad week, or a neighbour arrangement to move and store stock together. Sharing risk is organisation, not charity.',
+          'Risk can be shared through a group that holds emergency funds, a supplier who allows delayed settlement in a bad week, or a neighbour arrangement to move and store stock together. Sharing risk is organization, not charity.',
         example:
           'A chama that can release a small emergency payment in a flood week does the work an insurance policy would do elsewhere.',
       },
@@ -1023,7 +1023,7 @@ export const SOKO_CORE_MODULES = {
         'A seasonal pattern held only in memory cannot be checked against a season that behaves differently.',
         'Adaptation can mean buying less and more often, not buying more.',
         'A second product that survives a slow week spreads risk at almost no cost.',
-        'Sharing storage and transport with other traders spreads risk through organisation.',
+        'Sharing storage and transport with other traders spreads risk through organization.',
         'A single line written each evening made a pattern visible that memory had hidden.',
       ],
     },
@@ -1141,7 +1141,7 @@ export const SOKO_CORE_MODULES = {
           ],
           correctIndex: 1,
           feedback:
-            'Sharing storage, transport, buying or an emergency fund is organisation rather than charity, and it distributes the shock.',
+            'Sharing storage, transport, buying or an emergency fund is organization rather than charity, and it distributes the shock.',
         },
         {
           id: 5,
@@ -1160,7 +1160,7 @@ export const SOKO_CORE_MODULES = {
     },
     closingText: [
       'Weather is one of the main variables in a market, not background to it. It decides what arrives, at what price, how long it keeps, and how many customers come out.',
-      'Adaptation is usually modest and organisational rather than expensive: buying less and more often, adding a product that keeps, sharing storage, and writing down what happened so next season is not guesswork.',
+      'Adaptation is usually modest and organizational rather than expensive: buying less and more often, adding a product that keeps, sharing storage, and writing down what happened so next season is not guesswork.',
       'In the next module you will look at the rules and decisions that shape a trading day from outside the market: county government, licences, fees and public participation, and how a traders\u2019 case is prepared and heard.',
     ],
     sources: [

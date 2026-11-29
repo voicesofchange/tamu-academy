@@ -20,7 +20,7 @@ const CONTENT = {
   heroEyebrow: 'Resources',
   heroHeading: 'Learning Resources',
   heroSubheading: "A developing collection of educational materials connected to Tamu Academy's six learning areas, freely accessible and thoughtfully curated.",
-  introP1: "As Tamu Academy's programmes develop, this space will grow into a public learning resource that is curated, connected to real conversations, and accessible to learners from different backgrounds and contexts.",
+  introP1: "As Tamu Academy's programs develop, this space will grow into a public learning resource that is curated, connected to real conversations, and accessible to learners from different backgrounds and contexts.",
   introP2: 'Resources include open courses, articles, discussion materials, policy explainers, data tools, practical guides, and curated reading recommendations. Original Tamu Academy materials will be added as they become available.',
   areasHeading: 'Resource Areas',
   externalNotice: "External resources are selected for their educational value and connection to Tamu Academy's learning areas. They are created and maintained by their respective organizations. Availability, content, and access requirements may change.",
