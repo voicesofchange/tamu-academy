@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import HubDownloadButton from '@/components/hub/HubDownloadButton';
 import { courseObjectives, downloadTextFile, objectivesText } from '@/lib/learning-hub';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useHubText } from '@/components/hub/useHubText';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -38,13 +39,14 @@ const listItem = { ...bodyText, display: 'flex', gap: '0.6rem', marginBottom: '0
  */
 export default function HubObjectives({ courseSlugs }) {
   const { content: uiText } = useTranslatedContent('ui-components-hub-hubobjectives', UI_TEXT);
-  const courses = courseObjectives().filter((course) => courseSlugs.includes(course.slug));
+  const { courses: hubCourses, labels } = useHubText();
+  const courses = courseObjectives(hubCourses, labels).filter((course) => courseSlugs.includes(course.slug));
 
   return (
     <div>
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2.5rem' }}>
         <HubDownloadButton
-          onClick={() => downloadTextFile('tamu-academy-course-objectives.txt', objectivesText())}
+          onClick={() => downloadTextFile('tamu-academy-course-objectives.txt', objectivesText(hubCourses, labels))}
           label={uiText.downloadObjectives}
         />
         <span className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.78rem', fontWeight: 300, alignSelf: 'center' }}>

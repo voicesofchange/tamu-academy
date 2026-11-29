@@ -7,6 +7,7 @@ import {
   WEALTH_CAPSTONE_OPTIONS,
 } from '@/lib/building-wealth-together-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useTranslation } from '@/lib/i18n';
 import { restoreCourse, restoreTracks } from '@/lib/i18n/restore-course';
 
 const BASE_COURSE = BUILDING_WEALTH_TOGETHER_COURSE;
@@ -36,10 +37,11 @@ export default function BuildingWealthTogether() {
   // The course's own text is translated — its title, description, who it is
   // for, outcomes, and each module's title and summary in its track. The slug
   // and module routes are restored afterwards so every link keeps its route.
+  const { language } = useTranslation();
   const { content } = useTranslatedContent('wealth-course-overview', BASE_COURSE);
-  const course = restoreCourse(content, BASE_COURSE);
+  const course = restoreCourse(content, BASE_COURSE, language);
   const { content: trackContent } = useTranslatedContent('wealth-course-tracks', WEALTH_TRACKS_WITH_MODULES);
-  const tracks = restoreTracks(trackContent, WEALTH_TRACKS_WITH_MODULES);
+  const tracks = restoreTracks(trackContent, WEALTH_TRACKS_WITH_MODULES, language);
   const { content: c } = useTranslatedContent('wealth-course-page', CONTENT);
 
   const groups = tracks.map((track, i) => ({

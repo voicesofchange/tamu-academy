@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -76,6 +77,8 @@ const CONTENT = {
 export default function MhCourseProgress({ courseSlug }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-mhcourseprogress', UI_TEXT);
   const { content: c } = useTranslatedContent('mh-course-progress', CONTENT);
+  // The server names modules in English; show them in the selected language.
+  const localizeModules = useLocalizedModuleList(courseSlug);
   const [progress, setProgress] = useState(null);
   const [loading, setLoading] = useState(true);
   const [enrolling, setEnrolling] = useState(false);
@@ -169,8 +172,8 @@ export default function MhCourseProgress({ courseSlug }) {
   const totalModules = progress.totalModules || 7;
   const progressPct = totalModules > 0 ? Math.round((completedCount / totalModules) * 100) : 0;
   const firstIncomplete =
-    progress.incompleteModules && progress.incompleteModules.length > 0
-      ? progress.incompleteModules[0]
+    localizeModules(progress.incompleteModules) && localizeModules(progress.incompleteModules).length > 0
+      ? localizeModules(progress.incompleteModules)[0]
       : null;
   const resumeTarget = firstIncomplete
     ? `/courses/${courseSlug}/${firstIncomplete.route}`
@@ -217,13 +220,13 @@ export default function MhCourseProgress({ courseSlug }) {
             {c.completedAll}
           </p>
         </div>
-      ) : progress.incompleteModules && progress.incompleteModules.length > 0 ? (
+      ) : localizeModules(progress.incompleteModules) && localizeModules(progress.incompleteModules).length > 0 ? (
         <div style={dashedBox}>
           <p className="font-body" style={{ ...bodyText, margin: '0 0 0.75rem', fontSize: '0.88rem' }}>
             {c.completeAll}
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-            {progress.incompleteModules.map((m) => (
+            {localizeModules(progress.incompleteModules).map((m) => (
               <Link
                 key={m.route}
                 to={`/courses/${courseSlug}/${m.route}`}

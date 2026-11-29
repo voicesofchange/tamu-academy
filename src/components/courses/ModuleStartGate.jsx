@@ -6,6 +6,10 @@ import StatusBadge from '@/components/page/StatusBadge';
 import PageMeta from '@/components/seo/PageMeta';
 import { enrollInCourse } from '@/lib/course-enrollment';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
+import { useTranslation } from '@/lib/i18n';
+import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -65,6 +69,15 @@ const backLinkStyle = {
  * enrollment; unpublished modules and prerequisites stay the server's call.
  */
 export default function ModuleStartGate({ course, module, autoStart = false, onStarted }) {
+  // The course and module in the selected language; slug and route are kept.
+  const localizedCourse = useLocalizedCourse(course);
+  const shownCourse = localizedCourse || course;
+  const { language: shownLanguage } = useTranslation();
+  const foundModule = localizedModuleFrom(localizedCourse, module);
+  // A module outside the course's list (the Peer Facilitator track) still
+  // shows its label in the selected language.
+  const shownModule = { ...foundModule, number: localizeModuleNumber(foundModule.number, shownLanguage) };
+  const statusLabel = useTranslatedLabel(module.status);
   const { content: uiText } = useTranslatedContent('ui-components-courses-modulestartgate', UI_TEXT);
   const [state, setState] = useState('idle'); // idle | starting | error
   const autoStarted = useRef(false);
@@ -101,27 +114,27 @@ export default function ModuleStartGate({ course, module, autoStart = false, onS
   return (
     <ModuleLessonLayout>
       <PageMeta
-        title={`${module.number}: ${module.title} | Tamu Academy`}
-        description={`${module.title} at Tamu Academy.`}
+        title={`${shownModule.number}: ${shownModule.title} | Tamu Academy`}
+        description={`${shownModule.title} — Tamu Academy`}
         path={modulePath}
         noindex
       />
 
       <ModuleBreadcrumbs
-        pillar={course.pillar}
-        track={course.track}
-        course={course.title}
+        pillar={shownCourse.pillar}
+        track={shownCourse.track}
+        course={shownCourse.title}
         coursePath={coursePath}
-        moduleLabel={module.number}
+        moduleLabel={shownModule.number}
       />
 
       <header style={{ marginBottom: '2.5rem' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', alignItems: 'center', marginBottom: '1rem' }}>
-          <StatusBadge label={module.number} />
-          {module.status && <StatusBadge label={module.status} />}
+          <StatusBadge label={shownModule.number} />
+          {module.status && <StatusBadge label={statusLabel} />}
         </div>
         <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.75rem, 4vw, 2.6rem)', fontWeight: 400, lineHeight: 1.2, margin: 0 }}>
-          {module.title}
+          {shownModule.title}
         </h1>
       </header>
 
@@ -129,7 +142,7 @@ export default function ModuleStartGate({ course, module, autoStart = false, onS
         <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
           {uiText.notEnrolledYet}
         </span>
-        <p className="font-body" style={{ ...bodyText, margin: '0 0 1.5rem' }}>{fillTemplate(uiText.youAreSignedInStart, { v0: course.title })}</p>
+        <p className="font-body" style={{ ...bodyText, margin: '0 0 1.5rem' }}>{fillTemplate(uiText.youAreSignedInStart, { v0: shownCourse.title })}</p>
         <button
           type="button"
           onClick={start}

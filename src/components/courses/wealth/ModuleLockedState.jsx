@@ -4,6 +4,7 @@ import PageMeta from '@/components/seo/PageMeta';
 import PageLayout from '@/components/page/PageLayout';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -35,8 +36,12 @@ const linkStyle = {
  * not enrolled yet, or the module before it is not complete. It names the
  * module to finish rather than showing a bare error.
  */
-export default function ModuleLockedState({ coursePath, module, previousModule, signedOut }) {
+export default function ModuleLockedState({ coursePath, module: rawModule, previousModule: rawPrevious, signedOut }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-wealth-modulelockedstate', UI_TEXT);
+  // Module titles and labels in the selected language; routes are unchanged.
+  const course = useLocalizedCourse(BUILDING_WEALTH_TOGETHER_COURSE);
+  const module = localizedModuleFrom(course, rawModule);
+  const previousModule = localizedModuleFrom(course, rawPrevious);
   return (
     <PageLayout>
       <PageMeta
@@ -72,7 +77,7 @@ export default function ModuleLockedState({ coursePath, module, previousModule, 
             </Link>
           )}
           <Link to={coursePath} style={linkStyle}>
-            &larr; {BUILDING_WEALTH_TOGETHER_COURSE.title.split(':')[0]}
+            &larr; {course.title.split(':')[0]}
           </Link>
           {signedOut}
         </div>

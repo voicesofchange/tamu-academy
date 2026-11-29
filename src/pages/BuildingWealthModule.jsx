@@ -168,7 +168,7 @@ function WealthModuleRoute() {
 
   // The outline: the server's module states, with titles in the learner's
   // language from the translated course.
-  const displayCourse = restoreCourse(translatedCourse || COURSE, COURSE);
+  const displayCourse = restoreCourse(translatedCourse || COURSE, COURSE, language);
   const shownByRoute = new Map(displayCourse.modules.map((m) => [m.route, m]));
   const serverModules = outline && Array.isArray(outline.modules) ? outline.modules : null;
   const playerModules = (serverModules || COURSE.modules).map((m) => {
@@ -240,7 +240,7 @@ function WealthModuleRoute() {
 
   return (
     <BuildingWealthLessonTemplate
-      course={COURSE}
+      course={displayCourse}
       module={module}
       player={player}
       onProgressChange={refreshProgress}

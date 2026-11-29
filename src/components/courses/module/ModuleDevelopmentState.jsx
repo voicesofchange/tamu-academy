@@ -5,6 +5,9 @@ import PageMeta from '@/components/seo/PageMeta';
 import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
 import StatusBadge from '@/components/page/StatusBadge';
 import { useTranslation } from '@/lib/i18n';
+import { useLocalizedCourse, localizedModuleFrom } from '@/lib/i18n/useLocalizedCourse';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
+import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
 
@@ -15,6 +18,14 @@ const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHei
  * — never the full learning content.
  */
 export default function ModuleDevelopmentState({ course, module }) {
+  const localizedCourse = useLocalizedCourse(course);
+  const shownCourse = localizedCourse || course;
+  const { language: shownLanguage } = useTranslation();
+  const foundModule = localizedModuleFrom(localizedCourse, module);
+  // A module outside the course's list (the Peer Facilitator track) still
+  // shows its label in the selected language.
+  const shownModule = { ...foundModule, number: localizeModuleNumber(foundModule.number, shownLanguage) };
+  const statusLabel = useTranslatedLabel(module.status);
   const { t } = useTranslation();
   const coursePath = `/courses/${course.slug}`;
   const modulePath = `${coursePath}/${module.route}`;
@@ -22,27 +33,27 @@ export default function ModuleDevelopmentState({ course, module }) {
   return (
     <ModuleLessonLayout>
       <PageMeta
-        title={`${module.number}: ${module.title} | Tamu Academy`}
+        title={`${shownModule.number}: ${shownModule.title} | Tamu Academy`}
         description={`${module.title} — enroll in the course to access this module.`}
         path={modulePath}
         noindex
       />
 
       <ModuleBreadcrumbs
-        pillar={course.pillar}
-        track={course.track}
-        course={course.title}
+        pillar={shownCourse.pillar}
+        track={shownCourse.track}
+        course={shownCourse.title}
         coursePath={coursePath}
-        moduleLabel={module.number}
+        moduleLabel={shownModule.number}
       />
 
       <header style={{ marginBottom: '2.5rem' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', alignItems: 'center', marginBottom: '1rem' }}>
-          <StatusBadge label={module.number} />
-          <StatusBadge label={module.status} />
+          <StatusBadge label={shownModule.number} />
+          <StatusBadge label={statusLabel} />
         </div>
         <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.75rem, 4vw, 2.6rem)', fontWeight: 400, lineHeight: 1.2, margin: 0 }}>
-          {module.title}
+          {shownModule.title}
         </h1>
       </header>
 

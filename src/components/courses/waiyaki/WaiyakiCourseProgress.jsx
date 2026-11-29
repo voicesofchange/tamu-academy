@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import { WAIYAKI_COURSE_SLUG } from '@/lib/waiyaki-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
 // Visible text on this screen, translated with the rest of the page.
@@ -78,6 +79,8 @@ const dashedBox = {
  */
 export default function WaiyakiCourseProgress() {
   const { content: uiText } = useTranslatedContent('ui-components-courses-waiyaki-waiyakicourseprogress', UI_TEXT);
+  // The server names modules in English; show them in the selected language.
+  const localizeModules = useLocalizedModuleList('waiyaki-wa-hinga');
   const [progress, setProgress] = useState(null);
   const [loading, setLoading] = useState(true);
   const [enrolling, setEnrolling] = useState(false);
@@ -174,8 +177,8 @@ export default function WaiyakiCourseProgress() {
   const totalModules = progress.totalModules || 5;
   const progressPct = totalModules > 0 ? Math.round((completedCount / totalModules) * 100) : 0;
   const firstIncomplete =
-    progress.incompleteModules && progress.incompleteModules.length > 0
-      ? progress.incompleteModules[0]
+    localizeModules(progress.incompleteModules) && localizeModules(progress.incompleteModules).length > 0
+      ? localizeModules(progress.incompleteModules)[0]
       : null;
   const resumeTarget = firstIncomplete
     ? `/courses/${WAIYAKI_COURSE_SLUG}/${firstIncomplete.route}`
@@ -244,7 +247,7 @@ export default function WaiyakiCourseProgress() {
             {uiText.completeAllFiveModulesTo}
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-            {progress.incompleteModules.map((m) => (
+            {localizeModules(progress.incompleteModules).map((m) => (
               <Link
                 key={m.route}
                 to={`/courses/${WAIYAKI_COURSE_SLUG}/${m.route}`}

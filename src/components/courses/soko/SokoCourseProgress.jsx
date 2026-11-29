@@ -4,6 +4,7 @@ import { base44 } from '@/api/base44Client';
 import { SAUTI_ZA_SOKO_COURSE_SLUG } from '@/lib/sauti-za-soko-tracks';
 import { useSokoLabels } from '@/components/courses/soko/SokoLabelsProvider';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -61,6 +62,8 @@ const dashedBox = {
 export default function SokoCourseProgress({ courseSlug = SAUTI_ZA_SOKO_COURSE_SLUG }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-soko-sokocourseprogress', UI_TEXT);
   const labels = useSokoLabels();
+  // The server names modules in English; show them in the selected language.
+  const localizeModules = useLocalizedModuleList(courseSlug);
   const [progress, setProgress] = useState(null);
   const [loading, setLoading] = useState(true);
   const [enrolling, setEnrolling] = useState(false);
@@ -145,7 +148,7 @@ export default function SokoCourseProgress({ courseSlug = SAUTI_ZA_SOKO_COURSE_S
   const completedCount = progress.completedCount || 0;
   const totalModules = progress.totalModules || 7;
   const pct = totalModules > 0 ? Math.round((completedCount / totalModules) * 100) : 0;
-  const firstIncomplete = progress.incompleteModules?.[0] || null;
+  const firstIncomplete = localizeModules(progress.incompleteModules)?.[0] || null;
   const resumeTarget = firstIncomplete
     ? `/courses/${courseSlug}/${firstIncomplete.route}`
     : `/courses/${courseSlug}/completion`;
@@ -203,7 +206,7 @@ export default function SokoCourseProgress({ courseSlug = SAUTI_ZA_SOKO_COURSE_S
             {labels.courseOutstandingIntro}
           </p>
           <ul className="font-body" style={{ ...bodyText, margin: '0 0 1rem', paddingLeft: '1.35rem', fontSize: '0.9rem' }}>
-            {progress.incompleteModules.map((m) => (
+            {localizeModules(progress.incompleteModules).map((m) => (
               <li key={m.route} style={{ marginBottom: '0.35rem' }}>{m.number}: {m.title}</li>
             ))}
             {unmetRequirements.map((r, i) => (

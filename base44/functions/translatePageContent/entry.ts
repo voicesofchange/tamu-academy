@@ -58,10 +58,16 @@ export default async function(req) {
     // original English text, so the visitor is never blocked. Translations
     // are cached and the model is only asked for genuinely new strings, so
     // repeat traffic costs nothing and the AI budget stays bounded.
+    // The app batches every string a screen needs into a few requests and
+    // keeps what it has translated for the session, so a learner reading in
+    // another language sends a handful of requests per new screen. The
+    // per-client limit allows a full study session; the aggregate limit
+    // stops a flood. The model's cost is bounded separately, by the hourly
+    // budget for genuinely new strings in translateTextBatch.
     const clientKey = await clientKeyFromRequest(req);
     const withinLimits = await allowRequestWithinLimits(base44, 'page_translation', [
-      { key: `client:${clientKey}`, limit: 25, windowMs: 10 * 60 * 1000 },
-      { key: 'global', limit: 400, windowMs: 60 * 60 * 1000 },
+      { key: `client:${clientKey}`, limit: 60, windowMs: 10 * 60 * 1000 },
+      { key: 'global', limit: 2000, windowMs: 60 * 60 * 1000 },
     ]);
     if (!withinLimits) {
       return Response.json({ error: 'Too many requests' }, { status: 429 });

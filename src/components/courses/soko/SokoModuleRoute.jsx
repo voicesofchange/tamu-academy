@@ -166,7 +166,8 @@ function SokoModuleRouteInner({ moduleRoute }) {
     return <ModuleDevelopmentState course={preview.course} module={preview.module} />;
   }
 
-  const modules = SAUTI_ZA_SOKO_COURSE.modules;
+  // Module titles and labels in the learner's language; routes are unchanged.
+  const modules = restoreCourse(translatedCourse, SAUTI_ZA_SOKO_COURSE, language).modules;
   const index = modules.findIndex((m) => m.route === moduleRoute);
   const prevModule = index > 0 ? modules[index - 1] : null;
   const nextModule = index >= 0 && index < modules.length - 1 ? modules[index + 1] : null;
@@ -184,7 +185,7 @@ function SokoModuleRouteInner({ moduleRoute }) {
 
   // The outline: the server's module states, with titles in the learner's
   // language from the translated course.
-  const displayCourse = restoreCourse(translatedCourse, SAUTI_ZA_SOKO_COURSE);
+  const displayCourse = restoreCourse(translatedCourse, SAUTI_ZA_SOKO_COURSE, language);
   const titleByRoute = new Map(displayCourse.modules.map((m) => [m.route, m]));
   const serverModules = outline && Array.isArray(outline.modules) ? outline.modules : null;
   const playerModules = (serverModules || modules).map((m) => {
@@ -255,7 +256,7 @@ function SokoModuleRouteInner({ moduleRoute }) {
     <SokoExpandedTemplate
       player={player}
       onProgressChange={refreshProgress}
-      course={SAUTI_ZA_SOKO_COURSE}
+      course={displayCourse}
       module={module}
       courseSlug={SAUTI_ZA_SOKO_COURSE_SLUG}
       moduleRoute={moduleRoute}

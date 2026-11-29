@@ -84,11 +84,14 @@ export async function allowRequest(base44, { scope, key, limit, windowMs }) {
   const now = Date.now();
   const windowStart = new Date(now - windowMs).toISOString();
   try {
+    // Ask for up to `limit` rows explicitly: without a limit the server
+    // returns its default page size, and a limit above that page size could
+    // never be reached.
     const recent = await base44.asServiceRole.entities.RateLimitEvent.filter({
       scope,
       limit_key: key,
       created_date: { $gte: windowStart },
-    });
+    }, '-created_date', limit, 0, ['id']);
     const count = Array.isArray(recent) ? recent.length : 0;
     if (count >= limit) return false;
 

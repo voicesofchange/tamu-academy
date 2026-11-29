@@ -5,6 +5,9 @@ import { useAuth } from '@/lib/AuthContext';
 import { useTranslation } from '@/lib/i18n';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { fetchCourseResume } from '@/lib/course-resume';
+import { getCourseData } from '@/lib/course-directory';
+import { useLocalizedCourse } from '@/lib/i18n/useLocalizedCourse';
+import { localizeModuleNumber } from '@/lib/i18n/module-number';
 
 const primary = {
   display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: '#24150f', backgroundColor: '#e8b85b',
@@ -23,8 +26,11 @@ const primary = {
  */
 export default function CourseActionButton({ courseSlug }) {
   const { isAuthenticated, user } = useAuth();
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const [resume, setResume] = useState(null);
+  // The course's own module titles in the selected language, for the
+  // "Next: Module 3 · title" line (the server names the module in English).
+  const course = useLocalizedCourse(getCourseData(courseSlug));
 
   useEffect(() => {
     let cancelled = false;
@@ -40,13 +46,16 @@ export default function CourseActionButton({ courseSlug }) {
   const note = { color: 'rgba(243,234,216,0.7)', fontSize: '0.85rem', lineHeight: 1.6, margin: '0.75rem 0 0' };
 
   if (resume.nextModule) {
+    const shown = course && Array.isArray(course.modules) ? course.modules.find((m) => m.route === resume.nextModule.route) : null;
+    const nextNumber = localizeModuleNumber(resume.nextModule.number, language);
+    const nextTitle = (shown && shown.title) || resume.nextModule.title;
     return (
       <div>
         <Link to={`${coursePath}/${resume.nextModule.route}`} className="font-body" style={primary}>
           {t('course.continueLearning')} &rarr;
         </Link>
         <p className="font-body" style={note}>
-          {fillTemplate(t('course.nextModule'), { number: resume.nextModule.number, title: resume.nextModule.title })}
+          {fillTemplate(t('course.nextModule'), { number: nextNumber, title: nextTitle })}
           <br />
           {progress}
         </p>

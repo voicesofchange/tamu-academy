@@ -251,3 +251,5 @@ export function getDashboardGroup(learnerCategory) {
   if (!value) return null;
   return DASHBOARD_GROUPS.find((group) => group.profileValue === value) || null;
 }
+/** Every dashboard view, the fallback last, in one list for translation. */
+export const DASHBOARD_VIEWS = [...DASHBOARD_GROUPS, DASHBOARD_FALLBACK];

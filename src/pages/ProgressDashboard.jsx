@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 import PageMeta from '@/components/seo/PageMeta';
@@ -9,6 +9,7 @@ import ProgressSummaryStrip from '@/components/progress/ProgressSummaryStrip';
 import TamuGuideWidget from '@/components/agent/TamuGuideWidget';
 import ProgressCourseCard from '@/components/progress/ProgressCourseCard';
 import { useAuth } from '@/lib/AuthContext';
+import { useLocalizedCourses } from '@/lib/i18n/useLocalizedCourse';
 import { LEARNER_COURSES, buildLearnerProgress, summariseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
@@ -62,8 +63,15 @@ export default function ProgressDashboard() {
   const { user } = useAuth();
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
-  const [progress, setProgress] = useState([]);
+  const [records, setRecords] = useState(null);
   const { content } = useTranslatedContent('progress-dashboard', PROGRESS_STRINGS);
+  // Course and module titles in the selected language. Progress is joined to
+  // them at render time, so switching language re-labels the page in place.
+  const localizedCourses = useLocalizedCourses();
+  const progress = useMemo(
+    () => (records ? buildLearnerProgress(LEARNER_COURSES.map((course) => localizedCourses[course.slug] || course), records.enrollments, records.moduleProgress) : []),
+    [records, localizedCourses],
+  );
 
   useEffect(() => {
     if (!user?.id) return undefined;
@@ -75,7 +83,7 @@ export default function ProgressDashboard() {
           base44.entities.ModuleProgress.filter({ learner_id: user.id }, '-updated_date', 500),
         ]);
         if (cancelled) return;
-        setProgress(buildLearnerProgress(LEARNER_COURSES, enrollments, moduleProgress));
+        setRecords({ enrollments, moduleProgress });
       } catch {
         if (!cancelled) setFailed(true);
       } finally {

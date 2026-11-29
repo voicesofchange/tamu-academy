@@ -12,6 +12,7 @@ import {
   SAUTI_ZA_SOKO_PEER_COURSE_SLUG,
 } from '@/lib/sauti-za-soko-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useLocalizedCourse } from '@/lib/i18n/useLocalizedCourse';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -38,6 +39,7 @@ export default function SokoPeerFacilitator() {
   // The track's title and learning area, translated; the slug is never translated.
   const { content: courseStub } = useTranslatedContent('soko-peer-course-stub', COURSE_STUB);
   const { language } = useTranslation();
+  const localizedSoko = useLocalizedCourse(SAUTI_ZA_SOKO_COURSE);
   const { user } = useAuth();
   const [module, setModule] = useState(null);
   const [status, setStatus] = useState('loading');
@@ -107,7 +109,7 @@ export default function SokoPeerFacilitator() {
 
   return (
     <SokoExpandedTemplate
-      course={SAUTI_ZA_SOKO_COURSE}
+      course={localizedSoko}
       module={module}
       courseSlug={SAUTI_ZA_SOKO_PEER_COURSE_SLUG}
       moduleRoute="module-8"
