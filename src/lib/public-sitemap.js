@@ -39,6 +39,7 @@ const STATIC_PAGES = [
   { path: '/stories', changefreq: 'monthly', priority: 0.6 },
   { path: '/programmes/intercultural-ai-leadership-lab', changefreq: 'monthly', priority: 0.6 },
   { path: '/contact', changefreq: 'monthly', priority: 0.6 },
+  { path: '/verify', changefreq: 'yearly', priority: 0.4 },
   { path: '/privacy', changefreq: 'yearly', priority: 0.3 },
 ];
 

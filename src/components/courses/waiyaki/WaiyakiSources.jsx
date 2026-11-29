@@ -23,7 +23,7 @@ const GROUPS = [
 ];
 
 const groupLabel = {
-  color: '#b97827',
+  color: '#85561a',
   fontSize: '10px',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',

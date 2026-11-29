@@ -41,7 +41,7 @@ const errorTextStyle = {
 /* Parchment-surface variants for cards on a light background. */
 const infoTextStyleLight = {
   ...infoTextStyle,
-  color: '#806b58',
+  color: '#6f5b4a',
 };
 
 const errorTextStyleLight = {

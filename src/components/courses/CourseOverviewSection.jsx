@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const SURFACES = {
   dark: { bg: '#24150f', heading: '#f3ead8', eyebrow: '#e8b85b', accent: '#d99b37' },
   darker: { bg: '#302018', heading: '#f3ead8', eyebrow: '#e8b85b', accent: '#d99b37' },
-  light: { bg: '#faf6ec', heading: '#39251b', eyebrow: '#b97827', accent: '#9b5d1d' },
+  light: { bg: '#faf6ec', heading: '#39251b', eyebrow: '#85561a', accent: '#9b5d1d' },
 };
 
 /**

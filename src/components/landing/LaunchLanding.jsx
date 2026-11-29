@@ -169,7 +169,7 @@ export default function LaunchLanding() {
           <span
             className="font-body launch-topnav-attr"
             style={{
-              color: 'rgba(92,117,111,0.95)',
+              color: '#7f9c95',
               fontSize: '0.6rem',
               letterSpacing: '0.18em',
               textTransform: 'uppercase',
@@ -725,7 +725,7 @@ export default function LaunchLanding() {
         <p
           className="font-body"
           style={{
-            color: 'rgba(92,117,111,0.95)',
+            color: '#7f9c95',
             fontSize: '0.64rem',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
@@ -751,7 +751,7 @@ export default function LaunchLanding() {
         <p
           className="font-body"
           style={{
-            color: 'rgba(243,234,216,0.42)',
+            color: 'rgba(243,234,216,0.62)',
             fontSize: '0.72rem',
             lineHeight: 1.7,
             fontWeight: 300,
@@ -764,7 +764,7 @@ export default function LaunchLanding() {
         <p
           className="font-body"
           style={{
-            color: 'rgba(243,234,216,0.4)',
+            color: 'rgba(243,234,216,0.62)',
             fontSize: '0.7rem',
             fontWeight: 300,
             margin: '0.3rem 0 0',

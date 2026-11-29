@@ -152,8 +152,8 @@ export default function GuideSectionCard({ section, status = 'not_started', inde
             const MetaIcon = META_ICONS[item.icon] || Compass;
             return (
               <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <MetaIcon size={14} strokeWidth={1.6} style={{ color: '#b97827' }} />
-                <span style={{ fontSize: '12px', color: '#806b58' }}>{item.label}</span>
+                <MetaIcon size={14} strokeWidth={1.6} style={{ color: '#85561a' }} />
+                <span style={{ fontSize: '12px', color: '#6f5b4a' }}>{item.label}</span>
               </div>
             );
           })}
