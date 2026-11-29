@@ -448,7 +448,7 @@ export const ECONOMICS_MODULE_CONTENT = {
         {
           term: 'Policy Responses and Trade-offs',
           definition:
-            'Central banks may raise interest rates to reduce inflation, while governments may use taxes, subsidies, social protection, public investment, or employment programmes. Every response has costs and benefits, so policy should match the source of the problem.',
+            'Central banks may raise interest rates to reduce inflation, while governments may use taxes, subsidies, social protection, public investment, or employment programs. Every response has costs and benefits, so policy should match the source of the problem.',
           example:
             'Higher interest rates may slow price pressure but also make loans more expensive for households and businesses.',
         },
@@ -541,7 +541,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           { id: 'budget_adjustments', label: 'Trace Budget Adjustments and Trade-offs', helper: 'What budget pressure is the household facing, and what trade-offs or adjustments are they making?' },
           { id: 'nominal_real_income', label: 'Compare Nominal and Real Income', helper: 'How has nominal income changed, and what has happened to real purchasing power?' },
           { id: 'employment_conditions', label: 'Examine Employment and Labour Conditions', helper: 'What is the employment status, and is there underemployment, work insecurity, or labour-force exit?' },
-          { id: 'institutions_support', label: 'Identify Institutions and Support Systems', helper: 'Which institutions, policies, or support systems \u2014 banks, employers, social protection, government programmes \u2014 affect the situation?' },
+          { id: 'institutions_support', label: 'Identify Institutions and Support Systems', helper: 'Which institutions, policies, or support systems \u2014 banks, employers, social protection, government programs \u2014 affect the situation?' },
           { id: 'policy_response', label: 'Evaluate One Policy Response', helper: 'Which one policy response could help, and how would it work?' },
           { id: 'policy_tradeoffs', label: 'Identify Policy Trade-offs and Distribution', helper: 'What are the trade-offs, limitations, or distributional effects of that policy, and who is most affected?' },
           { id: 'final_analysis', label: 'Final Household Economic Analysis', helper: 'Explain how prices, income, employment, institutions, and policy interact for this household, using at least four concepts from the module.' },
@@ -967,13 +967,13 @@ export const ECONOMICS_MODULE_CONTENT = {
           {
             heading: 'Growth at the centre',
             paragraphs: [
-              'A national GDP figure summarises a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrolment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
+              'A national GDP figure summarises a country\u2019s total output. In Kenya, much of that activity originates in Nairobi, the wider Central corridor, and Mombasa. Government revenue, formal private employment, and university enrollment concentrate in those areas. The Kenya National Bureau of Statistics and World Bank Kenya Economic Updates repeatedly show that a few counties dominate national output, while a larger set of counties, including the ASAL counties, contribute smaller shares.',
             ],
           },
           {
             heading: 'Employment and livelihoods',
             paragraphs: [
-              'In many ASAL counties, formal employment is concentrated in teachers, nurses, police, county administration, and a small number of NGOs and donor-funded programmes. Pastoral livestock keeping, small-scale trade, and casual labour are common informal livelihoods. Drought cycles regularly reduce herds and household income, and emergency relief expenditure can substitute for productive investment.',
+              'In many ASAL counties, formal employment is concentrated in teachers, nurses, police, county administration, and a small number of NGOs and donor-funded programs. Pastoral livestock keeping, small-scale trade, and casual labour are common informal livelihoods. Drought cycles regularly reduce herds and household income, and emergency relief expenditure can substitute for productive investment.',
             ],
           },
           {
@@ -985,7 +985,7 @@ export const ECONOMICS_MODULE_CONTENT = {
           {
             heading: 'Infrastructure, public services, and institutional response',
             paragraphs: [
-              'Paved road density, household electricity connection, and proximity to a trained health facility are lower in many ASAL counties than in central Kenya. Kenya\u2019s 2010 Constitution devolved budget and service delivery to 47 counties; the Equalisation Fund targets historically marginalised constituencies; cash transfer, school feeding, and drought response programmes are delivered through county governments, the National Government, and partners such as UNICEF.',
+              'Paved road density, household electricity connection, and proximity to a trained health facility are lower in many ASAL counties than in central Kenya. Kenya\u2019s 2010 Constitution devolved budget and service delivery to 47 counties; the Equalisation Fund targets historically marginalised constituencies; cash transfer, school feeding, and drought response programs are delivered through county governments, the National Government, and partners such as UNICEF.',
               'Devolution has expanded county-level financing. Persistent challenges include implementation capacity, recurrent budgeting dominance over development spending, weak procurement accountability, and the long horizon needed to build roads, power, and skilled workforce in low-density regions.',
             ],
           },

@@ -60,7 +60,7 @@ export const TEMPLATE_CURRICULUM = {
           heading: 'Livelihood is not the same as a job',
           paragraphs: [
             'A job is one arrangement for earning. A livelihood is the whole portfolio a household assembles to keep itself standing: a plot of maize, a stall in the market, casual work on a building site, a daughter\u2019s remittances, a neighbour\u2019s loan, a shared plough.',
-            'This distinction matters because most development policy is written as if everyone held a job. A programme that requires a formal wage, a fixed address or a bank statement will exclude precisely the households whose livelihoods are most diversified — and most resilient in a crisis. Reading livelihoods first usually produces better-designed support than reading employment first.',
+            'This distinction matters because most development policy is written as if everyone held a job. A program that requires a formal wage, a fixed address or a bank statement will exclude precisely the households whose livelihoods are most diversified — and most resilient in a crisis. Reading livelihoods first usually produces better-designed support than reading employment first.',
           ],
         },
         {
@@ -116,7 +116,7 @@ export const TEMPLATE_CURRICULUM = {
             ],
             correctIndex: 1,
             feedback:
-              'A livelihood is the whole portfolio a household assembles. Programmes that assume a formal wage can exclude the households they most intend to reach.',
+              'A livelihood is the whole portfolio a household assembles. Programs that assume a formal wage can exclude the households they most intend to reach.',
           },
           {
             id: 'q3',
@@ -462,7 +462,7 @@ export const TEMPLATE_CURRICULUM = {
           heading: 'What households actually do with it',
           paragraphs: [
             'The largest share of remittance money goes to everyday necessities: food, rent, school fees, medicine, and the repayment of debts taken on during a crisis. Research across many countries finds a smaller but real share going into housing, land, livestock and small enterprise. Because the spending looks ordinary, it is sometimes described as unproductive. That reading mistakes consumption for waste. School fees and clinic visits are investments in people, and a household that eats steadily can work and study.',
-            'It also helps to notice who decides. Money that arrives in a household is allocated by that household, often by women, and usually with a clear order of priority. Programmes that route support through households rather than projects are building on a decision-making structure that already exists.',
+            'It also helps to notice who decides. Money that arrives in a household is allocated by that household, often by women, and usually with a clear order of priority. Programs that route support through households rather than projects are building on a decision-making structure that already exists.',
           ],
         },
         {

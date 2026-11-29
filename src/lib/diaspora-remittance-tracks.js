@@ -38,7 +38,7 @@ export const DIASPORA_REMITTANCE_COURSE = {
     'The course is written for members of the diaspora, for the families who receive transfers, and for anyone who wants to understand a flow that carries more value than most development finance and far less attention.',
   ],
   whoThisCourseIsFor:
-    'Diaspora households who send money home, and the families who receive it.\n\nLearners in economics, development studies or migration studies who want a household-level account of a global flow.\n\nPractitioners in community organisations, cooperatives and credit unions working on financial inclusion.\n\nAnyone who wants to understand where the money goes after the transfer confirmation.',
+    'Diaspora households who send money home, and the families who receive it.\n\nLearners in economics, development studies or migration studies who want a household-level account of a global flow.\n\nPractitioners in community organizations, cooperatives and credit unions working on financial inclusion.\n\nAnyone who wants to understand where the money goes after the transfer confirmation.',
   learningOutcomes: [
     'Distinguish a remittance from other cross-border flows, and explain why it behaves differently from all of them.',
     'Describe the formal and informal channels a transfer can travel through, and what each one leaves out of the record.',

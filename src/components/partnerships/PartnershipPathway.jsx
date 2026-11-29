@@ -11,12 +11,12 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
  * and Courses pages so both describe the same pathway in the same words.
  *
  * Each offer links to the contact form carrying the inquiry type (and, for the
- * pilot, the programme) that the form already knows how to pre-select.
+ * pilot, the program) that the form already knows how to pre-select.
  */
 const CONTENT = {
   eyebrow: 'Partnerships',
   heading: 'Learning for Educators and Institutions',
-  intro: 'Tamu Academy works with schools, universities, youth organisations, nonprofits, public institutions and community programmes. There are three ways to bring Tamu Academy learning to the people you serve.',
+  intro: 'Tamu Academy works with schools, universities, youth organizations, nonprofits, public institutions and community programs. There are three ways to bring Tamu Academy learning to the people you serve.',
   offers: [
     {
       audience: 'Educators and facilitators',
@@ -27,15 +27,15 @@ const CONTENT = {
     },
     {
       audience: 'Institutions',
-      title: 'Institutional cohort enrolment',
-      desc: 'We enrol your students, staff or members in an open Tamu Academy course. Your learners study through the platform at their own pace and receive certificates, and we provide progress and completion reporting for your cohort.',
+      title: 'Institutional cohort enrollment',
+      desc: 'Your students, staff or members join an open Tamu Academy course with free accounts, study at their own pace, and earn QR-verified certificates. We help you get your group started and can share progress and completion updates for your cohort on request.',
       cta: 'Discuss Institutional Access',
       to: '/contact?type=partnership',
     },
     {
-      audience: 'Institutions and community programmes',
-      title: 'Co-designed pilot programme',
-      desc: 'Where a course is still in development, we can plan a pilot together, adapting its focus, examples and activities to your curriculum, learners or community. The proposed Ubuntu and the Public Good programme is prepared for this kind of collaboration.',
+      audience: 'Institutions and community programs',
+      title: 'Co-designed pilot program',
+      desc: 'Where a course is still in development, we can plan a pilot together, adapting its focus, examples and activities to your curriculum, learners or community. The proposed Ubuntu and the Public Good program is prepared for this kind of collaboration.',
       cta: 'Discuss a Pilot Partnership',
       to: '/contact?type=partnership&programme=ubuntu-and-the-public-good',
     },
@@ -44,9 +44,9 @@ const CONTENT = {
   steps: [
     'Tell us about your learners and what you want them to gain, using the partnership inquiry form.',
     'We review your inquiry and reply using the contact details you provide. If it looks like a good fit, we agree the format together.',
-    'We prepare the materials, enrolment or pilot and confirm what will be delivered before anything begins.',
+    'We prepare the materials, enrollment or pilot and confirm what will be delivered before anything begins.',
   ],
-  note: 'Tamu Academy is an emerging organisation, and partnership inquiries are reviewed as capacity allows. Submitting an inquiry does not guarantee a partnership, admission or funding.',
+  note: 'Tamu Academy is an emerging organization, and partnership inquiries are reviewed as capacity allows. Submitting an inquiry does not guarantee a partnership, admission or funding.',
 };
 
 const cardStyle = {

@@ -33,7 +33,7 @@ const CONTENT = {
     'ai-technology-and-digital-futures': 'Generative AI, responsible use, digital citizenship and technological change.',
     'public-policy-and-governance': 'Public policy, institutions, accountability and writing for public decisions.',
   },
-  partnerLine: 'Teaching a class or running a programme?',
+  partnerLine: 'Teaching a class or running a program?',
   partnerLink: 'Partner with us',
   resourcesLine: 'Want to start without a course?',
   resourcesLink: 'Open learning resources',

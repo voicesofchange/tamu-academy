@@ -123,7 +123,7 @@ export const SOKO_ADVANCED_MODULES = {
       title: 'Case Study: Traders and a Road Repair in Kiambu County',
       location: 'Kiambu County, Kenya',
       intro:
-        'A county road improvement programme reached a market in Kiambu County. Traders in one row were told to move for what was described as a short period. This case follows how a traders\u2019 group turned that into a specific, evidenced request, and what made the difference to the outcome.',
+        'A county road improvement program reached a market in Kiambu County. Traders in one row were told to move for what was described as a short period. This case follows how a traders\u2019 group turned that into a specific, evidenced request, and what made the difference to the outcome.',
       sections: [
         {
           heading: 'The decision and how traders heard about it',
@@ -295,7 +295,7 @@ export const SOKO_ADVANCED_MODULES = {
     closingText: [
       'The rules that shape a trading day are mostly made close to the market. County government decides on fees, licences, stalls, sanitation and road works, and public participation is the formal route through which traders can be heard before a decision rather than after it.',
       'What makes a case work is rarely anger and rarely expertise. It is evidence a group already holds, one specific proposal, a workable fallback, and follow-up against a written record.',
-      'In the next module you will look at what traders can do without waiting for anyone: organising together to save, buy, store and negotiate as a group.',
+      'In the next module you will look at what traders can do without waiting for anyone: organizing together to save, buy, store and negotiate as a group.',
     ],
     sources: [
       'Constitution of Kenya, 2010, Fourth Schedule and Article 196 on public participation.',
@@ -311,11 +311,11 @@ export const SOKO_ADVANCED_MODULES = {
     route: 'module-6',
     title: 'Kikundi ni Nguvu: Savings, Collective Action and Bargaining',
     description:
-      'Examines how traders organise together: savings groups, cooperatives, joint buying and storage, shared records, governance and trust, and negotiating as a group rather than alone.',
+      'Examines how traders organize together: savings groups, cooperatives, joint buying and storage, shared records, governance and trust, and negotiating as a group rather than alone.',
     status: 'Available',
     estimatedTime: '45\u201360 minutes, excluding the optional discussion',
     competency:
-      'By the end of this module, learners should be able to organise collective action among traders: forming or strengthening a group with clear rules and records, using joint buying, storage or transport to improve terms, preventing the governance failures that break groups, and negotiating collectively.',
+      'By the end of this module, learners should be able to organize collective action among traders: forming or strengthening a group with clear rules and records, using joint buying, storage or transport to improve terms, preventing the governance failures that break groups, and negotiating collectively.',
     learningObjectives: [
       'Explain what a savings group and a cooperative do, how they differ, and what each requires.',
       'Describe the governance that keeps a group alive: rules, records, rotation, transparency and dispute handling.',
@@ -324,8 +324,8 @@ export const SOKO_ADVANCED_MODULES = {
       'Plan and carry out a collective negotiation, including the mandate, the ask and the fallback.',
     ],
     overview: [
-      'A single trader has almost no bargaining power. A group of thirty traders buying the same product on the same morning has a great deal. This is the plainest source of power available to traders who have little capital, and it costs organisation rather than money.',
-      'Kenya has a long and deep tradition of this organising: chamas that save and lend in rotation, table banking groups, savings and credit cooperatives, and traders\u2019 associations. These are not informal substitutes for real finance. They are real finance, built on rules and records that their members maintain.',
+      'A single trader has almost no bargaining power. A group of thirty traders buying the same product on the same morning has a great deal. This is the plainest source of power available to traders who have little capital, and it costs organization rather than money.',
+      'Kenya has a long and deep tradition of this organizing: chamas that save and lend in rotation, table banking groups, savings and credit cooperatives, and traders\u2019 associations. These are not informal substitutes for real finance. They are real finance, built on rules and records that their members maintain.',
       'This module examines both sides. It looks at what groups make possible, and at what breaks them. Most groups do not fail because members are dishonest. They fail because the rules were never written, the accounts were never opened, and nobody was made responsible for anything uncomfortable.',
     ],
     contextNotes: [
@@ -362,7 +362,7 @@ export const SOKO_ADVANCED_MODULES = {
         plain:
           'A member-owned enterprise formed to serve its members, for example by buying inputs in bulk, storing produce or selling on members\u2019 behalf.',
         whyItMatters:
-          'It is the structure through which joint buying, joint storage and joint selling are usually organised.',
+          'It is the structure through which joint buying, joint storage and joint selling are usually organized.',
       },
       {
         term: 'Collective bargaining',
@@ -459,7 +459,7 @@ export const SOKO_ADVANCED_MODULES = {
       ],
     },
     internationalComparison: {
-      title: 'Optional Comparison: How People Organise Where You Live',
+      title: 'Optional Comparison: How People Organize Where You Live',
       prompt:
         'This comparison is optional and complements the Kiambu case. It is not a substitute for it. The institutional forms available to small traders differ between countries.',
       questions: [
@@ -589,7 +589,7 @@ export const SOKO_ADVANCED_MODULES = {
       ],
     },
     closingText: [
-      'Collective action is the clearest source of power available to traders with little capital, and it costs organisation rather than money.',
+      'Collective action is the clearest source of power available to traders with little capital, and it costs organization rather than money.',
       'What makes it work is unglamorous: written rules, accounts read aloud, rotating responsibilities, a mandate, and one clear ask.',
       'In the next module you will bring the whole course together into a plan for your own market and your own enterprise, and choose what you will do first.',
     ],
@@ -598,7 +598,7 @@ export const SOKO_ADVANCED_MODULES = {
       'Financial Sector Deepening Kenya, savings groups, table banking and chama research.',
       'World Bank, cooperative and self-help group finance literature.',
       'Consultative Group to Assist the Poor, group savings and collective action research.',
-      'International Labour Organization, cooperatives and informal economy organising.',
+      'International Labour Organization, cooperatives and informal economy organizing.',
     ],
   },
 
@@ -747,11 +747,11 @@ export const SOKO_ADVANCED_MODULES = {
       examples: [
         {
           region: 'Bangladesh',
-          text: 'Village organisations combine savings, training and a written plan with dates, names and responsibilities. The plan is the instrument that makes the rest checkable.',
+          text: 'Village organizations combine savings, training and a written plan with dates, names and responsibilities. The plan is the instrument that makes the rest checkable.',
         },
         {
           region: 'United States',
-          text: 'Free mentoring is available through programmes such as SCORE and Small Business Development Centers. Access assumes available time and often an existing bank relationship, which is a filter in itself.',
+          text: 'Free mentoring is available through programs such as SCORE and Small Business Development Centers. Access assumes available time and often an existing bank relationship, which is a filter in itself.',
         },
         {
           region: 'Medellín, Colombia',
@@ -1185,11 +1185,11 @@ export const SOKO_FACILITATOR_MODULE = {
       milestone: 'Next: submit your session plan, summary and reflection for review',
     },
     sources: [
-      'International Labour Organization, peer learning and informal economy organising.',
+      'International Labour Organization, peer learning and informal economy organizing.',
       'Kenya Data Protection Act, 2019, on consent and personal data.',
       'World Health Organization and Kenya Ministry of Health, mental health referral guidance for non-specialists.',
       'Financial Sector Deepening Kenya, financial capability and community facilitation resources.',
-      'Consultative Group to Assist the Poor, safeguarding in community-based financial programmes.',
+      'Consultative Group to Assist the Poor, safeguarding in community-based financial programs.',
     ],
   },
 };

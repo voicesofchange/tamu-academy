@@ -62,6 +62,11 @@ const PROGRAMME_PARAM_MAP = {
 
 const tpl = (str, vars) => str.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 
+// The option values above are stored exactly as the backend validates them
+// (base44/functions/submitContactInquiry); some use British spelling. What
+// the visitor sees uses American spelling, like the rest of the site.
+const displayLabel = (value) => value.replace(/\bProgramme\b/g, 'Program').replace(/\bprogramme\b/g, 'program');
+
 const CONTENT = {
   fullName: 'Full Name',
   emailAddress: 'Email Address',
@@ -71,17 +76,17 @@ const CONTENT = {
   organization: 'Organization or Institution',
   role: 'Role or Connection',
   inquiryType: 'Inquiry Type',
-  programmeInterest: 'Programme of Interest',
+  programmeInterest: 'Program of Interest',
   message: 'Message',
   messageHint: '50–2,000 characters',
   referralSource: 'How Did You Hear About Tamu Academy?',
   selectInquiryType: 'Select an inquiry type…',
-  selectProgramme: 'Select a programme…',
+  selectProgramme: 'Select a program…',
   selectOption: 'Select an option…',
-  inquiryTypes: [...INQUIRY_TYPES],
+  inquiryTypes: INQUIRY_TYPES.map(displayLabel),
   programmeOptions: [...PROGRAMME_OPTIONS],
-  referralOptions: [...REFERRAL_OPTIONS],
-  updatesConsent: 'I would like to receive occasional updates about Tamu Academy programmes and resources.',
+  referralOptions: REFERRAL_OPTIONS.map(displayLabel),
+  updatesConsent: 'I would like to receive occasional updates about Tamu Academy programs and resources.',
   privacyAck: 'I understand that the information I provide will be used to review and respond to my inquiry.',
   privacyNotice: 'Tamu Academy will use the information submitted through this form to understand and respond to your inquiry. Please do not include sensitive personal, financial, medical, immigration, or identification information.',
   privacyPolicyLink: 'Read our Privacy Policy.',
@@ -105,7 +110,7 @@ const CONTENT = {
   successHeadingPartnership: 'Thank you for reaching out.',
   successMessagePartnership: 'Your partnership inquiry has been received. The Tamu Academy team will review the information and follow up using the contact details you provided.',
   returnToHomepage: 'Return to the Homepage',
-  exploreProgrammes: 'Explore Programmes',
+  exploreProgrammes: 'Explore Programs',
 };
 
 const inputStyle = {
@@ -429,7 +434,7 @@ export default function ContactInquiryForm({ presetType, presetProgramme, source
         <FieldError id="err-inquiry_type" message={errors.inquiry_type} />
       </div>
 
-      {/* Programme of interest */}
+      {/* Program of interest */}
       <div style={fieldWrap}>
         <label htmlFor="field-programme" style={labelStyle}>{c.programmeInterest} <span style={{ color: 'rgba(243,234,216,0.55)', fontWeight: 300 }}>{c.optional}</span></label>
         <select

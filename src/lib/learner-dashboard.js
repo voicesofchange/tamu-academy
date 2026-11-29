@@ -58,7 +58,7 @@ export const DASHBOARD_GROUPS = [
     ],
     impact: [
       {
-        title: 'Bring Tamu to your organisation',
+        title: 'Bring Tamu to your organization',
         body: 'Universities, diaspora associations and community groups can run a Tamu pathway with us.',
         to: '/partnership-inquiry',
         cta: 'Start an inquiry',
@@ -128,7 +128,7 @@ export const DASHBOARD_GROUPS = [
       },
       {
         title: 'Bring Tamu to your community',
-        body: 'Community organisations and youth groups can run a Tamu pathway with us.',
+        body: 'Community organizations and youth groups can run a Tamu pathway with us.',
         to: '/partnership-inquiry',
         cta: 'Start an inquiry',
       },
@@ -165,7 +165,7 @@ export const DASHBOARD_GROUPS = [
       },
       {
         title: 'Learner stories',
-        body: 'How the pathway has been used by learners and organisers in the network.',
+        body: 'How the pathway has been used by learners and organizers in the network.',
         to: '/stories',
         cta: 'Read stories',
       },
@@ -179,7 +179,7 @@ export const DASHBOARD_GROUPS = [
       },
       {
         title: 'Partner with Tamu',
-        body: 'Run a vendor circle with your association, youth group or county programme.',
+        body: 'Run a vendor circle with your association, youth group or county program.',
         to: '/partnership-inquiry',
         cta: 'Start an inquiry',
       },
@@ -236,7 +236,7 @@ export const DASHBOARD_FALLBACK = {
       cta: 'Open profile',
     },
     {
-      title: 'Bring Tamu to your organisation',
+      title: 'Bring Tamu to your organization',
       body: 'Universities, diaspora associations and community groups can run a Tamu pathway with us.',
       to: '/partnership-inquiry',
       cta: 'Start an inquiry',

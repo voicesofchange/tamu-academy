@@ -165,7 +165,7 @@ export const RESOURCES = [
     title: 'Youth for Peace',
     organization: 'UNESCO',
     description:
-      'Materials and programme information focused on intercultural leadership, youth participation, social cohesion, and using dialogue to respond to shared challenges.',
+      'Materials and program information focused on intercultural leadership, youth participation, social cohesion, and using dialogue to respond to shared challenges.',
     type: 'Youth leadership resource',
     access: 'Free public resource',
     url: 'https://www.unesco.org/en/interculturaldialogue/youthforpeace',

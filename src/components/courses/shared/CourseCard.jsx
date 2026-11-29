@@ -20,7 +20,7 @@ const CONTENT = {
  *
  * A live course (`slug`) shows its learning area, title, a two-line summary,
  * the module count, study hours and "Certificate included", then two actions:
- * Start Learning → (signed out, the free Module 1 preview; signed in, enrol
+ * Start Learning → (signed out, the free Module 1 preview; signed in, enroll
  * and open Module 1) and View Syllabus (the overview's syllabus section).
  *
  * A course in development is passed as `upcoming` ({ title, description,

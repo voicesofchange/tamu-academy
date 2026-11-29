@@ -52,7 +52,7 @@ export const TAMU_GUIDE_COURSES = [
     slug: 'sauti-za-soko',
     title: 'Sauti za Soko: Markets, Climate and Community Power',
     shortDescription:
-      'A seven-module course built with young market vendors in Kiambu, and written so that learners anywhere can follow it: reading markets, managing cash, anticipating weather risk, engaging county government, organising collectively and planning for the long term.',
+      'A seven-module course built with young market vendors in Kiambu, and written so that learners anywhere can follow it: reading markets, managing cash, anticipating weather risk, engaging county government, organizing collectively and planning for the long term.',
     moduleCount: 7,
     estimatedTime: 'Approximately 6\u20138 hours',
     overviewRoute: '/courses/sauti-za-soko',

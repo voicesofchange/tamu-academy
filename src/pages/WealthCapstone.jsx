@@ -19,7 +19,7 @@ const UI_TEXT = {
   capstoneUnavailable: 'Capstone Unavailable',
   weCouldNotOpenYour: 'We could not open your capstone at this time. Please try again later.',
   returnToCourse: '← Return to the course',
-  enrolment: 'Enrolment',
+  enrollment: 'Enrollment',
   startTheCourseFirst: 'Start the Course First',
   theCapstoneIsSavedAgainst: 'The capstone is saved against your enrollment. Start the course from the course page and it will be waiting for you here.',
   goToTheCoursePage: 'Go to the course page →',
@@ -121,7 +121,7 @@ export default function WealthCapstone() {
       {state.status === 'ready' && state.data && (
         <>
           {!state.data.hasEnrollment && (
-            <PageSection eyebrow={uiText.enrolment} heading={uiText.startTheCourseFirst}>
+            <PageSection eyebrow={uiText.enrollment} heading={uiText.startTheCourseFirst}>
               <p className="font-body" style={{ ...bodyText, marginBottom: '1.5rem' }}>
                 {uiText.theCapstoneIsSavedAgainst}
               </p>

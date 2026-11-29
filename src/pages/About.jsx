@@ -19,7 +19,7 @@ const CONTENT = {
   whyP2: 'Serious conversations about public policy, economics, governance, culture, wellbeing, and global affairs are often concentrated in universities, professional institutions, and exclusive networks. Tamu Academy works to change that — making these conversations more accessible to learners from different educational, cultural, and socioeconomic backgrounds.',
   whyP3: 'Courses may serve individuals, facilitated cohorts, universities, institutions, and community organizations. Free open learning resources provide an entry point for anyone ready to begin.',
   pillarsHeading: 'Three Pillars of Learning',
-  pillarsIntro: "Tamu Academy organises its learning around three interconnected areas that reflect what young people most need to understand in order to navigate and shape the world around them.",
+  pillarsIntro: "Tamu Academy organizes its learning around three interconnected areas that reflect what young people most need to understand in order to navigate and shape the world around them.",
   pillars: [
     { name: 'Mind and Wellbeing', desc: 'Understanding ourselves — mental health, identity, achievement, and what it means to live and learn well.' },
     { name: 'Power and Policy', desc: 'Understanding how public decisions are made, whose interests they serve, and how communities can influence change.' },

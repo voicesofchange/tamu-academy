@@ -440,7 +440,7 @@ export const WEALTH_MODULE_SOURCES = {
       },
       {
         claim:
-          'Founder\u2019s syndrome describes a leader who built an organisation and then cannot delegate or let go as it grows.',
+          'Founder\u2019s syndrome describes a leader who built an organization and then cannot delegate or let go as it grows.',
         ...TEXAS_FOUNDERS_SYNDROME,
       },
       {

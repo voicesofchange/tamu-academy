@@ -33,30 +33,30 @@ const CTAButton = ({ to, primary, children }) => (
 
 const CONTENT = {
   statusBadge: 'Proposed Initiative',
-  disclosure: 'The Tamu Intercultural AI Leadership Lab is a proposed programme concept currently under development. It is not yet an active Tamu Academy programme.',
+  disclosure: 'The Tamu Intercultural AI Leadership Lab is a proposed program concept currently under development. It is not yet an active Tamu Academy program.',
   heroHeading: 'Tamu Intercultural AI Leadership Lab',
   heroSubtitle: 'Human connection, cultural dignity, and responsible leadership in the age of artificial intelligence.',
-  heroBody: 'Artificial intelligence is changing how young people communicate, learn, receive information, understand other communities, and participate in public life. This proposed programme places direct human dialogue at the centre of that change.',
+  heroBody: 'Artificial intelligence is changing how young people communicate, learn, receive information, understand other communities, and participate in public life. This proposed program places direct human dialogue at the centre of that change.',
   ctaExpress: 'Express Interest',
-  ctaExploreProgramme: 'Explore the Programme ↓',
+  ctaExploreProgramme: 'Explore the Program ↓',
   coreQuote: 'Dialogue is the method. Artificial intelligence is the subject. Intercultural leadership is the outcome.',
   whyEyebrow: 'Context',
   whyHeading: 'Technology Connects Us, but Connection Is Not the Same as Understanding.',
   whyP1: 'AI systems and digital platforms increasingly shape the information young people encounter, how communities are described, which languages and knowledge systems are visible, and how people interpret cultural and political differences. They influence how misinformation spreads, who has access to new opportunities, and whether digital communication increases trust or deepens division.',
   whyP2: 'Artificial intelligence may support education, communication, translation, research, accessibility, and civic participation. Used thoughtfully, it can help young people learn, connect, and act across boundaries that might otherwise feel insurmountable.',
   whyP3: 'It may also reproduce stereotypes, exclude African languages and local knowledge systems, deepen digital inequality, and create the appearance of understanding without meaningful human engagement. The same technologies that seem to connect us can, without care, make it harder to genuinely see one another.',
-  purposeEyebrow: 'Programme Purpose',
+  purposeEyebrow: 'Program Purpose',
   purposeHeading: 'Learning to Lead Where Culture and Technology Meet.',
   purposeP1: 'The proposed Lab would equip young people with the knowledge, dialogue skills, and practical experience needed to examine artificial intelligence critically, communicate across cultural differences, and develop responsible community responses.',
-  purposeP2: 'This programme is not intended to train software engineers. Its focus is on developing leaders who understand the human dimensions of technology — who can ask the right questions, facilitate honest conversations, and help their communities navigate a changing digital world with clarity and integrity.',
+  purposeP2: 'This program is not intended to train software engineers. Its focus is on developing leaders who understand the human dimensions of technology — who can ask the right questions, facilitate honest conversations, and help their communities navigate a changing digital world with clarity and integrity.',
   purposeTags: ['AI literacy', 'Digital citizenship', 'Intercultural dialogue', 'Cultural representation', 'Ethical leadership', 'Misinformation and trust', 'Language inclusion', 'Community action'],
   participantsEyebrow: 'Participants',
   participantsHeading: 'Who the Lab Is Designed For',
-  participantsP1: 'The proposed programme is intended for young people and emerging leaders from different cultural and ethnic communities, linguistic backgrounds, counties and geographic settings — including rural, peri-urban, and urban communities — and from varied educational pathways, socioeconomic circumstances, and levels of digital access and AI familiarity.',
+  participantsP1: 'The proposed program is intended for young people and emerging leaders from different cultural and ethnic communities, linguistic backgrounds, counties and geographic settings — including rural, peri-urban, and urban communities — and from varied educational pathways, socioeconomic circumstances, and levels of digital access and AI familiarity.',
   participantsTargetLabel: 'Proposed Target',
   participantsTargetValue: 'Approximately 25 to 30 participants',
-  participantsNote: 'Final eligibility requirements, geographic scope, age range, programme dates, and participation process will be announced only after the pilot is confirmed.',
-  principlesEyebrow: 'Programme Principles',
+  participantsNote: 'Final eligibility requirements, geographic scope, age range, program dates, and participation process will be announced only after the pilot is confirmed.',
+  principlesEyebrow: 'Program Principles',
   principlesHeading: 'What the Lab Stands For',
   modelEyebrow: 'Learning Model',
   modelHeading: 'From Learning to Dialogue to Community Action',
@@ -88,7 +88,7 @@ const CONTENT = {
     { month: 'Month 3', label: 'AI and Culture', desc: 'AI literacy, bias, cultural representation, language, and misinformation.' },
     { month: 'Month 4', label: 'Dialogue', desc: 'Human Before Machine exchanges, facilitated dialogue sessions, and digital storytelling.' },
     { month: 'Month 5', label: 'Action', desc: 'Youth team projects and community engagement design.' },
-    { month: 'Month 6', label: 'Sharing and Reflection', desc: 'Public dialogue, youth recommendations, programme evaluation, and continued engagement planning.' },
+    { month: 'Month 6', label: 'Sharing and Reflection', desc: 'Public dialogue, youth recommendations, program evaluation, and continued engagement planning.' },
   ],
   projectsEyebrow: 'Possible Youth-Led Projects',
   projectsHeading: 'What Participants Might Create',
@@ -116,7 +116,7 @@ const CONTENT = {
     'Youth recommendations concerning culturally inclusive and human-centred AI',
     'A continuing community of participants and facilitators',
   ],
-  identityEyebrow: 'Programme Identity',
+  identityEyebrow: 'Program Identity',
 };
 
 // The second half of the page's copy, translated as its own object so each
@@ -129,14 +129,14 @@ const CONTENT_MORE = {
     'A conventional lecture course',
     'A technology promotion campaign',
     'A debate in which one side must win',
-    'A programme that treats cultures as fixed or uniform',
+    'A program that treats cultures as fixed or uniform',
   ],
   identityIsHeading: 'The Lab is',
   identityIsItems: [
     'A facilitated learning experience',
     'A space for serious dialogue',
     'An examination of technology through lived experience',
-    'A leadership development programme',
+    'A leadership development program',
     'A platform for youth-created community responses',
     'A model that values African languages, knowledge, and cultural diversity',
   ],
@@ -159,10 +159,10 @@ const CONTENT_MORE = {
   interestPaths: [
     { role: 'Prospective Participant', desc: 'For young people interested in receiving updates if the proposed pilot is confirmed.', cta: 'Register Your Interest', to: '/contact?type=programme-interest&programme=intercultural-ai-leadership-lab' },
     { role: 'Educator or Facilitator', desc: 'For educators, researchers, practitioners, cultural leaders, and dialogue facilitators interested in contributing knowledge or facilitation.', cta: 'Connect as a Facilitator', to: '/contact?type=facilitator&programme=intercultural-ai-leadership-lab' },
-    { role: 'Community or Institutional Partner', desc: 'For schools, universities, youth organisations, nonprofits, community groups, and supporters interested in programme collaboration or access.', cta: 'Discuss a Partnership', to: '/contact?type=partnership&programme=intercultural-ai-leadership-lab' },
+    { role: 'Community or Institutional Partner', desc: 'For schools, universities, youth organizations, nonprofits, community groups, and supporters interested in program collaboration or access.', cta: 'Discuss a Partnership', to: '/contact?type=partnership&programme=intercultural-ai-leadership-lab' },
   ],
   faqEyebrow: 'Frequently Asked Questions',
-  faqHeading: 'Questions About the Programme',
+  faqHeading: 'Questions About the Program',
   finalCtaHeading: 'Help Shape a More Human Future With Technology.',
   finalCtaBody: 'The future of artificial intelligence should not be determined only by engineers, companies, or institutions. Young people and communities should also have opportunities to examine how technology affects their identities, relationships, languages, and futures.',
   finalCtaPartner: 'Partner With Tamu Academy',
@@ -177,7 +177,7 @@ export default function InterculturalAILeadershipLab() {
     <PageLayout>
       <PageMeta
         title="Tamu Intercultural AI Leadership Lab | Tamu Academy"
-        description="Explore a proposed youth learning and dialogue programme focused on human connection, cultural representation, digital trust, and responsible leadership in the age of artificial intelligence."
+        description="Explore a proposed youth learning and dialogue program focused on human connection, cultural representation, digital trust, and responsible leadership in the age of artificial intelligence."
         path="/programmes/intercultural-ai-leadership-lab"
         noindex={true}
       />

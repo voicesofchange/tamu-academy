@@ -178,7 +178,7 @@ export const PATHWAY_STAGES = [
       },
       {
         title: 'Bring Tamu to your community',
-        body: 'Community organisations, youth groups and associations can run a Tamu pathway with us, including printed material for members without a connection.',
+        body: 'Community organizations, youth groups and associations can run a Tamu pathway with us, including printed material for members without a connection.',
         to: '/partnership-inquiry',
         cta: 'Start an inquiry',
         state: 'reading',
