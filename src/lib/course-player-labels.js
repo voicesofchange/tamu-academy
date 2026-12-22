@@ -37,6 +37,7 @@ export const COURSE_PLAYER_LABELS = {
   stepKeyTerms: 'Key terms',
   stepResources: 'Downloads',
   stepCapstone: 'Your project',
+  stepHistory: 'Your attempts',
   stepKnowledgeCheck: 'Knowledge check',
   stepReflection: 'Reflection',
   stepRequirements: 'Completion requirements',

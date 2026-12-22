@@ -16,7 +16,7 @@ const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..',
 const OUT = process.argv[2] || '.';
 const cfg = await import(`${R}/shared/course-template-config.js`);
 const cur = (await import(`${R}/shared/course-template-curriculum.js`)).TEMPLATE_CURRICULUM['government-analytics'];
-const names = ['enrollTemplateCourse', 'getTemplateCourseModule', 'updateTemplateCourseProgress', 'checkTemplateCourseQuiz', 'completeTemplateCourseModule', 'getTemplateCapstone', 'saveTemplateCapstone', 'reviewTemplateCapstone', 'issueTemplateCourseCertificate'];
+const names = ['enrollTemplateCourse', 'checkTemplateLessonQuestions', 'getTemplateCourseModule', 'updateTemplateCourseProgress', 'checkTemplateCourseQuiz', 'completeTemplateCourseModule', 'getTemplateCapstone', 'saveTemplateCapstone', 'reviewTemplateCapstone', 'issueTemplateCourseCertificate'];
 const H = {};
 for (const n of names) H[n] = (await import(`${R}/functions/${n}/entry.ts`)).default;
 const SLUG = 'government-analytics';
@@ -101,6 +101,16 @@ for (const [index, mod] of entry.modules.entries()) {
   t = await text(lp);
   const okLoad = t.includes(data.lessons[0].title);
   if (index === 0) check('module 1 shows the independence disclaimer', /not affiliated with, sponsored by, or endorsed by the World Bank Group/.test(t));
+  // Graded lessons: answer each lesson's questions (Module 1).
+  if (data.lessons.every((l) => Array.isArray(l.questions) && l.questions.length)) {
+    for (const [li, lesson] of data.lessons.entries()) {
+      await go(lp, `/courses/government-analytics/${route}?lesson=${li + 1}`);
+      const groupsL = await lp.$$(`#tpl-step-lesson-${li + 1} [role="radiogroup"]`);
+      for (const [qi, g] of groupsL.entries()) { const opts = await g.$$('[role="radio"]'); await opts[lesson.questions[qi].correctIndex].click(); }
+      await lp.click(`#tpl-step-lesson-${li + 1} button:has-text("Check my answers")`); await lp.waitForTimeout(600);
+    }
+    await go(lp, `/courses/government-analytics/${route}`);
+  }
   // Mark the self-recorded steps.
   for (let i = 0; i < 6; i++) {
     const b = await lp.$('button:has-text("Mark done")'); if (!b) break;
@@ -109,18 +119,18 @@ for (const [index, mod] of entry.modules.entries()) {
   let quiz = 'none';
   if (data.quiz) {
     const qs = data.quiz.questions;
-    const groups = await lp.$$('[role="radiogroup"]');
+    const groups = await lp.$$('#tpl-step-knowledge-check [role="radiogroup"]');
     if (index === 0) {
       // First attempt deliberately wrong, then retake.
       for (const [qi, g] of groups.entries()) { const opts = await g.$$('[role="radio"]'); await opts[(qs[qi].correctIndex + 1) % opts.length].click(); }
-      await lp.click('button:has-text("Check my answers")'); await lp.waitForTimeout(700);
+      await lp.click('#tpl-step-knowledge-check button:has-text("Check my answers")'); await lp.waitForTimeout(700);
       const failT = await text(lp);
       check('module 1 quiz: failing attempt shows explanations and retake', /Try again/i.test(failT) && !/You have passed/i.test(failT) && /Not this one/i.test(failT));
       await lp.click('button:has-text("Try again")'); await lp.waitForTimeout(400);
     }
-    const groups2 = await lp.$$('[role="radiogroup"]');
+    const groups2 = await lp.$$('#tpl-step-knowledge-check [role="radiogroup"]');
     for (const [qi, g] of groups2.entries()) { const opts = await g.$$('[role="radio"]'); await opts[qs[qi].correctIndex].click(); }
-    const submitBtn = await lp.$('button:has-text("Check my answers")');
+    const submitBtn = await lp.$('#tpl-step-knowledge-check button:has-text("Check my answers")');
     if (submitBtn) { await submitBtn.click(); await lp.waitForTimeout(900); }
     const qt = await text(lp);
     const progressRow = db.ModuleProgress.find((p) => p.learner_id === 'L1' && p.module_slug === route);

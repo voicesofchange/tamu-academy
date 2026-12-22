@@ -127,12 +127,10 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
                   <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
                     {steps.map((step) => (
                       <li key={step.id}>
-                        <a
-                          href={`#${step.anchor || stepAnchorId(step.id)}`}
-                          onClick={onNavigate}
-                          className="font-body tpl-outline-link"
-                          style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.3rem 0.4rem', borderRadius: '3px', color: 'rgba(243,234,216,0.78)', fontSize: '0.8rem', textDecoration: 'none' }}
-                        >
+                        {(() => {
+                          const linkStyle = { display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.3rem 0.4rem', borderRadius: '3px', color: 'rgba(243,234,216,0.78)', fontSize: '0.8rem', textDecoration: 'none' };
+                          const inner = (
+                            <>
                           {step.tracked ? (
                             step.completed
                               ? <Check size={13} color={GOLD} strokeWidth={2.6} aria-hidden="true" style={{ flexShrink: 0 }} />
@@ -144,7 +142,14 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
                           {step.tracked && (
                             <span className="sr-only"> — {step.completed ? L.stepDone : L.stepToDo}</span>
                           )}
-                        </a>
+                            </>
+                          );
+                          return step.to ? (
+                            <Link to={step.to} onClick={onNavigate} className="font-body tpl-outline-link" style={linkStyle}>{inner}</Link>
+                          ) : (
+                            <a href={`#${step.anchor || stepAnchorId(step.id)}`} onClick={onNavigate} className="font-body tpl-outline-link" style={linkStyle}>{inner}</a>
+                          );
+                        })()}
                       </li>
                     ))}
                   </ul>

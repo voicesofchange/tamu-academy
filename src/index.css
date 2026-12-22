@@ -748,3 +748,13 @@ select option {
 /* Course and admin tool pages: clear the fixed header, keep a side gutter. */
 .tamu-app-page { padding: 124px clamp(1rem, 5vw, 3rem) 3rem; max-width: 1180px; margin: 0 auto; }
 @media (max-width: 860px) { .tamu-app-page { padding-top: 84px; } }
+
+/* Course-template process diagrams: stacked with arrows on phones, a row on wide screens. */
+.tpl-flow { display: flex; flex-direction: column; gap: 1.6rem; }
+.tpl-flow-step { position: relative; padding: 0.75rem 0.9rem; border: 1px solid rgba(232,184,91,0.35); border-radius: 4px; background: rgba(232,184,91,0.05); }
+.tpl-flow-step:not(:last-child)::after { content: '\2193'; position: absolute; left: 50%; bottom: -1.45rem; transform: translateX(-50%); color: #e8b85b; font-size: 1rem; line-height: 1; }
+@media (min-width: 900px) {
+  .tpl-flow { flex-direction: row; gap: 1.6rem; }
+  .tpl-flow-step { flex: 1 1 0; min-width: 0; }
+  .tpl-flow-step:not(:last-child)::after { content: '\2192'; left: auto; right: -1.25rem; top: 50%; bottom: auto; transform: translateY(-50%); }
+}

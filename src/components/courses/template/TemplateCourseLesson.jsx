@@ -11,9 +11,12 @@ import TemplateCourseProgress from '@/components/courses/template/TemplateCourse
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import CourseCompleteFooter from '@/components/courses/player/CourseCompleteFooter';
 import { useCoursePlayerLabels } from '@/components/courses/player/CoursePlayerLabelsProvider';
-import { moduleSteps, stepAnchorId, REQUIREMENT_LABEL_KEYS } from '@/components/courses/template/template-player-steps';
+import { moduleSteps, stepAnchorId, REQUIREMENT_LABEL_KEYS, gradedLessons } from '@/components/courses/template/template-player-steps';
+import TemplateLessonPager from '@/components/courses/template/TemplateLessonPager';
+import TemplateLab from '@/components/courses/template/TemplateLab';
+import TemplateAttemptHistory from '@/components/courses/template/TemplateAttemptHistory';
 import ModuleSources from '@/components/courses/module/ModuleSources';
-import TemplateLessonBlocks, { AnswerGuidance, ModuleDownloads } from '@/components/courses/template/TemplateLessonBlocks';
+import { AnswerGuidance, ModuleDownloads } from '@/components/courses/template/TemplateLessonBlocks';
 import { base44 } from '@/api/base44Client';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
@@ -60,6 +63,8 @@ const CONTENT = {
   openProject: 'Open the project page →',
   downloadsEyebrow: 'Resources',
   downloadsHeading: 'Downloads',
+  historyEyebrow: 'Your progress',
+  historyHeading: 'Your Attempts',
   sourcesEyebrow: 'Sources',
   sourcesHeading: 'Sources',
   unsourcedHeading: 'Unsourced claims',
@@ -211,7 +216,9 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
             )}
           </div>
         ))}
-        <TemplateLessonBlocks lessons={module.lessons} />
+        {Array.isArray(module.lessons) && module.lessons.length > 0 && (
+          <TemplateLessonPager course={course} module={module} onRefresh={onRefresh} />
+        )}
       </ModuleLessonSection>
 
       {Array.isArray(module.resources) && module.resources.length > 0 && (
@@ -220,7 +227,13 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
         </ModuleLessonSection>
       )}
 
-      {module.activity && (
+      {module.activity && module.activity.lab && (
+        <ModuleLessonSection id={stepAnchorId('activity')} eyebrow={c.tryIt} heading={c.tryItHeading}>
+          <TemplateLab activity={module.activity} />
+        </ModuleLessonSection>
+      )}
+
+      {module.activity && !module.activity.lab && (
         <ModuleLessonSection id={stepAnchorId('activity')} eyebrow={c.tryIt} heading={c.tryItHeading}>
           <p className="font-body" style={{ ...bodyText, marginBottom: '1rem' }}>{module.activity.intro}</p>
           <ol className="font-body" style={{ ...bodyText, margin: 0, paddingLeft: '1.25rem' }}>
@@ -258,6 +271,12 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
         </ModuleLessonSection>
       )}
 
+      {gradedLessons(module) && (
+        <ModuleLessonSection id={stepAnchorId('history')} eyebrow={c.historyEyebrow} heading={c.historyHeading}>
+          <TemplateAttemptHistory module={module} />
+        </ModuleLessonSection>
+      )}
+
       {module.reflection && (
         <ModuleLessonSection id={stepAnchorId('reflection')} eyebrow={c.reflection} heading={c.reflection}>
           <p className="font-body" style={{ ...bodyText, margin: 0 }}>{module.reflection}</p>
@@ -292,6 +311,7 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
           progress={module.progress}
           onRefresh={onRefresh}
           showCompleteButton={false}
+          gradedLessons={gradedLessons(module)}
         />
       </ModuleLessonSection>
 

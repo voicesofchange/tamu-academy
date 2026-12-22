@@ -31,6 +31,16 @@
       "type": "string",
       "format": "date-time",
       "title": "Submitted At"
+    },
+    "attempt_kind": {
+      "type": "string",
+      "title": "Attempt Kind",
+      "description": "Empty or 'module_quiz' for a module knowledge check; 'lesson_check' for a course-template lesson's graded questions."
+    },
+    "lesson_id": {
+      "type": "string",
+      "title": "Lesson ID",
+      "description": "For a lesson_check attempt, the lesson it answered."
     }
   },
   "required": [

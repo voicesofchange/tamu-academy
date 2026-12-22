@@ -90,6 +90,64 @@ activity: { intro: '…', steps: ['…'], solution: { blocks: [/* same block sha
 - Self-check answers and activity solutions reach the browser; graded quiz
   answer keys never do.
 
+### Graded lessons, charts, diagrams, media and labs (optional)
+
+A module's structured `lessons` can use these additions. Each is opt-in by
+content, so modules without them render exactly as before.
+
+**Graded lesson questions.** Give each lesson a stable `id` and replace its
+`check` with `questions`:
+
+```js
+{
+  id: 'm1-l1',
+  title: '…', estimatedTime: '25 minutes', objectives: ['…'], blocks: [ … ],
+  questions: [
+    { id: 'm1-l1-q1', questionType: 'multiple_choice', prompt: '…',
+      options: ['…', '…', '…', '…'], correctIndex: 2, explanation: '…' },
+    { id: 'm1-l1-q2', questionType: 'true_false', prompt: '…',
+      options: ['True', 'False'], correctIndex: 1, explanation: '…' },
+  ],
+  takeaway: '…',
+}
+```
+
+- `correctIndex` and `explanation` never leave the server
+  (`template-lessons.js`, `withoutLessonAnswerKeys`). `checkTemplateLessonQuestions`
+  grades a submission and returns each explanation afterwards.
+- A lesson is complete only when every answer is correct. The learner's
+  completed lessons are stored in `ModuleProgress.lessons_completed`, and each
+  submission is stored as a `QuizAttempt` (`attempt_kind: 'lesson_check'`).
+- When **every** lesson of a module has `questions`, the module is "graded":
+  - lessons show one at a time (`?lesson=N`), with previous and next buttons;
+  - learners resume at their first unfinished lesson;
+  - the outline ticks each lesson, and an attempt history appears;
+  - the `lesson` step is recorded by the server when the last lesson is
+    complete, and can no longer be ticked by hand.
+- Check new questions with `lessonQuestionProblems(content)`. It reports missing
+  or duplicate ids, unknown types, missing explanations and invalid answers.
+
+**Blocks.**
+- Chart: `{ chart: { caption, unit, bars: [{ label, value }], note } }`, drawn
+  in HTML with every value printed as text.
+- Diagram: `{ diagram: { caption, steps: [{ title, text }], note } }`, a
+  numbered flow.
+
+**Optional media.**
+`media: { mediaType: 'video', title, embedUrl, watchUrl, duration, transcript }`
+on a lesson.
+- It renders only when it has an https address, so no empty players appear.
+- The video loads only when the learner asks for it.
+- The written lesson must stand on its own without it.
+
+**Spreadsheet lab.** Add `lab` to the module's `activity`; the answer guide
+stays in `activity.solution`:
+
+```js
+lab: { scenario, objectives: [], dataset: { title, href, format, rows, unit, description },
+       steps: [], calculations: [{ label, formula }], questions: [] }
+```
+
 ### A reviewed capstone project (optional)
 
 A course can end with a capstone that a reviewer scores. Add `capstone` to the
