@@ -12,7 +12,7 @@ const CONTENT = {
   brandAttr: 'A Waiyaki House LLC learning venture',
   h1: 'Privacy Policy',
   effectiveDate: 'Effective date: July 23, 2026',
-  lastUpdated: 'Last updated: July 23, 2026',
+  lastUpdated: 'Last updated: December 22, 2026',
   s1Heading: '1. About Tamu Academy',
   s1Body: 'Tamu Academy is a learning venture of Waiyaki House LLC. We develop practical, culturally grounded learning in economics, governance, public policy, global affairs, and social change. This Privacy Policy explains what information we collect through our website, how we use it, and the choices you have. It applies to visitors to tamuacademy.org, including those who join our Early Access list.',
   s2Heading: '2. Information We Collect',
@@ -47,7 +47,8 @@ const CONTENT = {
   ],
   s4Outro: 'We do not sell your information. We do not share your information for cross-context behavioral advertising.',
   s5Heading: '5. Cookies, Local Storage, and Tracking',
-  s5P1: 'Tamu Academy does not currently use advertising cookies, analytics pixels, or third-party tracking pixels.',
+  s5P1: 'Tamu Academy does not use advertising cookies or third-party advertising pixels, and we do not use personal information for advertising.',
+  s5Recordings: 'Session recordings. Our hosting provider, Base44, can record how visitors use the site, such as the pages they open, their clicks and their scrolling, so that we can find and fix problems. Everything typed into a form and every email address is hidden in these recordings. Lessons, assessments, reflections, certificates, your learner dashboard, profile, account and contact pages are not recorded: they appear in a recording only as a blank area. Recordings are kept for a limited period and are available only to the Tamu Academy team. You can ask us to delete the recordings of your visits by contacting info@sustainthevoices.org.',
   s5P2: 'Some course activities use local storage to save optional activity responses in your browser. This information remains on your device unless you choose to clear it or share it separately.',
   s5P3: 'Our pages may include embedded YouTube videos. When you load or interact with an embedded video, Google or YouTube may collect technical and usage information and may use cookies or similar technologies under their own privacy practices.',
   s5P4: 'Some browsers send "Do Not Track" signals. Tamu Academy does not currently respond differently to these signals because we do not use personal information for cross-site behavioral advertising.',
@@ -280,6 +281,7 @@ export default function Privacy() {
           <section style={{ marginBottom: '2rem' }}>
             <h2 className="font-heading" style={h2Style}>{c.s5Heading}</h2>
             <p className="font-body" style={bodyText}>{c.s5P1}</p>
+            <p className="font-body" style={bodyText}>{c.s5Recordings}</p>
             <p className="font-body" style={bodyText}>{c.s5P2}</p>
             <p className="font-body" style={bodyText}>{c.s5P3}</p>
             <p className="font-body" style={bodyText}>{c.s5P4}</p>

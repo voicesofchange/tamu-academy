@@ -240,7 +240,8 @@ export default function TamuGuideWidget() {
 
       {open && (
         <div
-          className="tamu-guide-overlay"
+          // session-record-block: the conversation stays out of session recordings.
+          className="tamu-guide-overlay session-record-block"
           style={OVERLAY}
           onClick={(e) => { if (e.target === e.currentTarget) handleClose(); }}
         >
