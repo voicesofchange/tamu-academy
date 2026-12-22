@@ -2607,4 +2607,738 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
       'Evaluation reflection: think of a programme in your own country, county or community that was declared a success. In about 150 words, describe what evidence was used, what the counterfactual would have been, and one alternative explanation for the improvement that the evidence did not rule out.',
     requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
   },
+
+  // ── Module 7 ────────────────────────────────────────────────────────────
+  'module-7': {
+    title: 'From Evidence to Reform',
+    estimatedTime: '2 hours 30 minutes',
+    goals: [
+      'Define a government problem precisely enough to act on.',
+      'Turn analytical findings into recommendations that decision-makers can use.',
+      'Map stakeholders and secure the authority, acceptance and ability a reform needs.',
+      'Plan a reform with milestones, indicators, risks and monitoring.',
+      'Distinguish adopting a new structure from genuinely improving performance.',
+    ],
+    lessons: [
+      {
+        title: 'Defining an actionable government problem',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Write a problem statement that is specific, evidenced and actionable.',
+          'Separate symptoms from causes.',
+          'Introduce the procurement approval reform in Mwangaza County.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Reforms often fail at the first step: the problem is defined too broadly ("procurement is slow"), as a missing solution ("we lack an e-procurement system"), or as someone else\u2019s fault. An actionable problem statement says what is wrong, for whom, how much, and what evidence shows it, in terms the institution can do something about.',
+            ],
+          },
+          {
+            table: {
+              caption: 'From a weak to an actionable problem statement',
+              columns: ['Version', 'Problem statement'],
+              cells: [
+                ['Too broad', 'Procurement in Mwangaza is inefficient.'],
+                ['A solution in disguise', 'Mwangaza needs an e-procurement system.'],
+                ['Actionable', 'Roads and Public Works tenders took 85.5 days on average from requisition to award in 2024/25, against 63.2 days county-wide; staff in both the supply chain unit and departments report that approvals arrive late and specifications often need revision.'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Symptoms and causes',
+            paragraphs: [
+              'Long processing times are a symptom. Causes might include late approvals, unclear specifications, missing documents or too few evaluation committee members. Asking "why?" several times, and checking each answer against evidence, moves from symptom to a cause that a reform can address. Module 5\u2019s survey pointed to approvals and specifications; the register can show where in the sequence the days are lost, if approval dates are recorded.',
+            ],
+          },
+          {
+            heading: 'The case: a revised procurement approval procedure',
+            paragraphs: [
+              'Mwangaza County is considering a revised procurement approval procedure: specifications checked against a standard template before submission, approval deadlines for each senior officer, and a shared tracker showing where every requisition sits. In this module you will plan how such a reform could be introduced and monitored.',
+            ],
+          },
+          { callout: { label: 'About the case', text: FICTION_NOTE } },
+        ],
+        check: {
+          question: 'Rewrite "Health clinics have poor stock management" as an actionable problem statement, inventing plausible figures if needed.',
+          answer: 'For example: "In the last six months, 9 of 24 county clinics ran out of at least one essential medicine for more than a week; stock-out reports show orders were placed late, after stocks had already fallen below the reorder level." It names the problem, its scale, the evidence and a likely cause.',
+        },
+        takeaway: 'An actionable problem is specific, measured, evidenced and framed around a cause the institution can address.',
+      },
+      {
+        title: 'Moving from findings to policy recommendations',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Link each recommendation to a finding and a cause.',
+          'Write recommendations that are specific, feasible and testable.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'A finding describes what is; a recommendation says what should change. The link between them should be explicit: this finding, which we think has this cause, suggests this change, which we would expect to move this indicator. A recommendation without that chain is an opinion.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Linking findings to recommendations (Mwangaza)',
+              columns: ['Finding', 'Likely cause', 'Recommendation', 'Indicator to watch'],
+              cells: [
+                ['No staff agree that approvals arrive on time (Module 5)', 'No deadlines or visibility for approvals', 'Set approval deadlines and track them on a shared register', 'Days from requisition to approval'],
+                ['Supply chain officers find specifications unclear; departments do not (Module 5)', 'No shared standard for specifications', 'Introduce a specification template and a joint review before submission', 'Share of tenders re-specified after submission'],
+                ['Roads has the highest single-bidder rate (Module 4)', 'Possibly short advertising periods or narrow specifications', 'Review a sample of Roads tenders before changing rules', 'Single-bidder rate for Roads'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            list: [
+              'Specific: say what changes, for whom and by when.',
+              'Feasible: within the institution\u2019s legal powers, budget and capacity.',
+              'Proportionate: start with the change most likely to work for the least disruption.',
+              'Testable: name the indicator that should move and how much, so the recommendation can be judged later.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why does the third recommendation in the table begin with a review rather than a rule change?',
+          answer: 'Because the evidence (a higher single-bidder rate) does not establish the cause. A review of actual tenders would show whether advertising periods, specifications or the nature of the works explain it, so the eventual rule change targets the real cause.',
+        },
+        takeaway: 'Each recommendation should follow a visible chain from finding to cause to change to indicator.',
+      },
+      {
+        title: 'Stakeholder engagement and institutional support',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Map stakeholders by their influence and interest.',
+          'Plan engagement that builds support and surfaces problems early.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'A reform changes people\u2019s work, and sometimes their power. In Mwangaza, approval deadlines affect senior officers who currently approve at their own pace; a specification template affects department officers; a shared tracker makes delays visible to everyone. Each group may support, resist or be indifferent, for understandable reasons.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Stakeholder map for the approval reform (illustrative)',
+              columns: ['Stakeholder', 'Interest in the reform', 'Influence', 'Engagement'],
+              cells: [
+                ['County Executive Committee Member for Finance', 'High: wants faster, cleaner procurement', 'High', 'Sponsor; approves the procedure'],
+                ['Chief Officers who approve requisitions', 'Mixed: deadlines constrain them', 'High', 'Consult early; agree realistic deadlines'],
+                ['Supply chain officers', 'High: they raised the problem', 'Medium', 'Co-design the tracker and template'],
+                ['Department requisitioning officers', 'Mixed: new template adds work', 'Medium', 'Test the template with them; train'],
+                ['Suppliers', 'High: faster awards and payment', 'Low', 'Inform; publish timelines'],
+                ['Auditors and County Assembly', 'Oversight of compliance', 'High', 'Brief on the changes and indicators'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'Engagement is not only persuasion. The people who do the work know where a new procedure will break. Involving them in design, as Module 5\u2019s survey began to do, tends to produce procedures that work and that people are willing to follow.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Chief Officers have high influence and mixed interest. What is the risk of ignoring them, and what would you do instead?',
+          answer: 'They could block or quietly ignore the deadlines. Consult them early on what deadlines are realistic and what support they need, so the procedure is one they help shape rather than one imposed on them.',
+        },
+        takeaway: 'Map who is affected, who decides and who does the work; engage them early, both to build support and to improve the design.',
+      },
+      {
+        title: 'Authority, acceptance and implementation ability',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Apply the authority, acceptance and ability test to a reform.',
+          'Explain the difference between adopting a form and improving function.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Researchers on state capability, including Matt Andrews, Lant Pritchett and Michael Woolcock, suggest a simple test for whether a reform can move: does it have the authority (the formal or informal backing of people who can make it happen), acceptance (enough support from those affected) and ability (the skills, time, money and systems to carry it out)? A reform strong on one and missing another is likely to stall.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Testing the Mwangaza approval reform',
+              columns: ['Condition', 'Questions to ask', 'Current assessment (illustrative)'],
+              cells: [
+                ['Authority', 'Who must approve the new procedure? Is it within the county\u2019s powers under procurement law?', 'Strong if the Finance CECM sponsors it and it stays within the procurement law\u2019s requirements'],
+                ['Acceptance', 'Do Chief Officers and department staff accept deadlines and templates?', 'Uncertain: needs consultation'],
+                ['Ability', 'Is there a tracker, someone to maintain it, and training for staff?', 'Weak: no tracker yet; needs a simple shared spreadsheet and a named owner'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Form versus function',
+            paragraphs: [
+              'Governments sometimes adopt the visible form of a reform, such as a new committee, a new system or a new policy document, without changing how work is actually done. The same writers call this isomorphic mimicry: looking like a capable organisation without becoming one. A new approval form that nobody uses on time is a form; approvals arriving faster is function.',
+              'The protection is to define success as a change in performance, not as the completion of an activity. "Tracker launched" is a milestone; "median days from requisition to approval falls from X to Y" is the result.',
+            ],
+          },
+        ],
+        check: {
+          question: 'The county launches the shared tracker, but six months later approval times have not changed. What might be missing?',
+          answer: 'Possibly acceptance (officers do not update or consult the tracker) or ability (nobody maintains it), or authority (deadlines are not enforced). The form exists, but the function, faster approvals, has not followed.',
+        },
+        takeaway: 'Check authority, acceptance and ability before launching, and judge success by changed performance, not by new structures.',
+      },
+      {
+        title: 'Planning government reforms',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Build an implementation plan with milestones, owners and risks.',
+          'Start small and learn before scaling.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'A good plan is short enough to be used. It names the problem and evidence, the change, who does what by when, what could go wrong and how progress will be checked. Starting with one department or a few tenders, as Mwangaza did with its permit pilot, lets the county learn and adjust before committing everywhere.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Milestones for the approval reform (illustrative)',
+              columns: ['By', 'Milestone', 'Owner'],
+              cells: [
+                ['Month 1', 'Approval deadlines agreed with Chief Officers; specification template drafted with both groups', 'Head of supply chain'],
+                ['Month 2', 'Shared tracker set up; staff trained; baseline approval times measured', 'Supply chain officer (tracker owner)'],
+                ['Months 3 to 5', 'Pilot in Roads and Public Works and one comparison department', 'Head of supply chain with Roads Chief Officer'],
+                ['Month 6', 'Review results; adjust; decide on county-wide roll-out', 'Finance CECM'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Common implementation constraints',
+            list: [
+              'Legal: changes must stay within procurement law and regulations.',
+              'Budget: even a simple tracker needs staff time.',
+              'Turnover: a champion who moves on can take the reform with them.',
+              'Competing priorities: year-end rushes and emergencies crowd out new procedures.',
+              'Data: if approval dates are not recorded, the reform cannot be measured.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why does the plan measure baseline approval times in Month 2, before the pilot starts?',
+          answer: 'Because without a baseline there is nothing to compare later results with. Measuring before the change makes it possible to see whether approval times actually fall, and with a comparison department, to estimate the reform\u2019s effect as in Module 6.',
+        },
+        takeaway: 'Plan in short, owned milestones; pilot before scaling; and measure the baseline before anything changes.',
+      },
+      {
+        title: 'Monitoring implementation progress',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Distinguish implementation monitoring from results monitoring.',
+          'Set up a simple monitoring routine with triggers for action.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Implementation monitoring', meaning: 'Checking that planned activities happen: staff trained, tracker updated, deadlines communicated.' },
+              { term: 'Results monitoring', meaning: 'Checking that performance changes: approval times, processing times, re-specified tenders.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Both are needed. Activities can all be completed while results do not move (form without function), and results can move for reasons unrelated to the reform (which is why Module 6\u2019s comparison groups matter).',
+            ],
+          },
+          {
+            heading: 'A monthly monitoring routine',
+            list: [
+              'A one-page dashboard: three or four indicators with their definitions, bases and targets.',
+              'A fixed monthly meeting with the people who can act.',
+              'Agreed triggers: for example, if median approval time has not fallen after three months, review with Chief Officers.',
+              'A written record of decisions and who will act on each.',
+              'A data-quality check: are dates being recorded completely?',
+            ],
+          },
+        ],
+        check: {
+          question: 'All 40 staff have been trained and the tracker is live, but median approval time is unchanged. Which kind of monitoring caught this, and what should happen next?',
+          answer: 'Results monitoring. Implementation is on track but performance has not moved, so the team should investigate why (acceptance, enforcement, data) and adjust the reform rather than declare success.',
+        },
+        takeaway: 'Monitor both activities and results, review them on a fixed routine, and agree in advance what will trigger a change of course.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Implementation plan worksheet (TXT)',
+        description: 'The ten headings for the Module 7 action planning worksheet, with space for your answers.',
+        format: 'Text, 1 KB',
+        href: `${DOWNLOADS}/mwangaza_implementation_plan_worksheet.txt`,
+      },
+    ],
+    activity: {
+      intro:
+        'Action planning worksheet: develop an implementation plan for Mwangaza County\u2019s revised procurement approval procedure (or for a reform in an organisation you know). Download the worksheet and write a few sentences under each heading.',
+      steps: [
+        'Problem definition and supporting evidence (use figures from Modules 4 and 5).',
+        'Proposed intervention.',
+        'Stakeholders and required approvals.',
+        'Institutional capacity: skills, staff, systems and money needed.',
+        'At least four implementation milestones with owners.',
+        'Performance indicators, each with a definition, base and target.',
+        'Risks and how you would manage them.',
+        'Monitoring arrangements and the triggers for changing course.',
+      ],
+      solution: {
+        blocks: [
+          {
+            heading: 'What a strong plan includes',
+            list: [
+              'A problem statement with figures: for example, Roads tenders averaged 85.5 days from requisition to award against 63.2 county-wide, and no surveyed staff agreed that approvals arrive on time.',
+              'An intervention linked to a cause: approval deadlines, a shared tracker and a specification template.',
+              'Named stakeholders with their interests, including Chief Officers who may resist deadlines.',
+              'An honest capacity assessment, such as no tracker yet, and how that gap will be closed.',
+              'Milestones that start with a baseline and a pilot, and end with a review.',
+              'Indicators defined as in Module 4: median days from requisition to approval; share of tenders re-specified; processing days for Roads.',
+              'Risks with responses: non-use of the tracker (named owner, monthly review); legal compliance (check with the procurement law); data gaps (record approval dates from day one).',
+              'A monitoring routine covering both implementation and results, with triggers.',
+            ],
+          },
+        ],
+      },
+    },
+    keyTerms: [
+      { term: 'Actionable problem', meaning: 'A specific, measured, evidenced problem framed around a cause the institution can address.' },
+      { term: 'Stakeholder', meaning: 'A person or group affected by, or able to affect, a reform.' },
+      { term: 'Authority, acceptance, ability', meaning: 'Three conditions a reform needs to move: backing, support and capacity.' },
+      { term: 'Isomorphic mimicry', meaning: 'Adopting the form of a reform without the change in function it was meant to bring.' },
+      { term: 'Results monitoring', meaning: 'Tracking whether performance actually changes, not only whether activities happen.' },
+    ],
+    quiz: {
+      passingScore: 4,
+      questions: [
+        {
+          id: 'q1',
+          question: 'Which is the most actionable problem statement?',
+          options: [
+            'The county needs better procurement.',
+            'The county should buy an e-procurement system.',
+            'Roads tenders took 85.5 days on average from requisition to award, against 63.2 county-wide, and staff report late approvals.',
+            'Suppliers are unhappy.',
+          ],
+          correctIndex: 2,
+          feedback: 'It is specific, measured, evidenced and points towards a cause the county can address.',
+        },
+        {
+          id: 'q2',
+          question: 'In the authority, acceptance and ability test, what does "acceptance" mean?',
+          options: [
+            'Formal approval of the reform by law.',
+            'Enough support from the people affected by the reform.',
+            'The budget to pay for the reform.',
+            'Acceptance of the final report by auditors.',
+          ],
+          correctIndex: 1,
+          feedback: 'Acceptance is about whether those affected support, or at least do not resist, the change.',
+        },
+        {
+          id: 'q3',
+          question: 'Which describes adopting a form without improving function?',
+          options: [
+            'Approval times fall after deadlines are introduced.',
+            'A tracker is launched but nobody updates it, and approval times do not change.',
+            'Staff are trained and use the new template.',
+            'The pilot is evaluated against a comparison department.',
+          ],
+          correctIndex: 1,
+          feedback: 'The new structure exists, but the performance it was meant to improve has not changed.',
+        },
+        {
+          id: 'q4',
+          question: 'Why should a reform plan measure a baseline before the change begins?',
+          options: [
+            'Because auditors require it in every case.',
+            'So that later results can be compared with performance before the reform.',
+            'Because baselines are cheaper than later measurements.',
+            'To show that the reform is already working.',
+          ],
+          correctIndex: 1,
+          feedback: 'Without a baseline there is nothing to compare results with, and no way to estimate the reform\u2019s effect.',
+        },
+        {
+          id: 'q5',
+          question: 'Training is complete and the tracker is live, but results have not moved. What is the best next step?',
+          options: [
+            'Declare the reform a success because all activities were completed.',
+            'Abandon the reform immediately.',
+            'Investigate why results have not changed, for example acceptance or enforcement, and adjust.',
+            'Stop measuring results.',
+          ],
+          correctIndex: 2,
+          feedback: 'Results monitoring has flagged a gap between activity and performance. The right response is to find out why and adapt.',
+        },
+      ],
+    },
+    reflection:
+      'Written justification: in about 200 words, explain why your implementation plan is likely to work in this institution. Address authority, acceptance and ability, name the risk you consider most serious, and say what evidence would make you change the plan.',
+    requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
+  },
+
+  // ── Module 8 ────────────────────────────────────────────────────────────
+  'module-8': {
+    title: 'Applied Government Analytics Project',
+    estimatedTime: '4 hours, plus time to write your proposal',
+    goals: [
+      'Select a practical governance problem and frame one analytical question.',
+      'Choose and assess data sources, and construct useful indicators.',
+      'Interpret findings honestly, including their limitations.',
+      'Design an actionable intervention with an implementation and evaluation plan.',
+      'Write and submit a Government Analytics Project Proposal for review.',
+    ],
+    lessons: [
+      {
+        title: 'Selecting a practical analytical problem',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Choose a project pathway.',
+          'Apply four tests to a candidate problem.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'The final project brings the course together. You will write a Government Analytics Project Proposal: an evidence-based case for improving one public service. You can follow one of three pathways built on Mwangaza County data, or propose an independent project.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Project pathways',
+              columns: ['Pathway', 'Data provided', 'Example focus'],
+              cells: [
+                ['A: County procurement efficiency', 'Cleaned procurement register 2024/25 (120 tenders)', 'Why Roads and Public Works tenders take longest and attract fewer bids'],
+                ['B: Administrative case management and service delivery', 'Service request log, January to June 2025 (150 cases)', 'Why requests from one ward wait longest to be resolved'],
+                ['C: Public expenditure monitoring', 'Budget execution by department, 2024/25 (24 rows)', 'Why some departments spend a small share of their budgets'],
+                ['Independent project', 'Public or fictional data you choose', 'A service you know well, using no personal data you are not authorised to share'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Four tests for a good project problem',
+            list: [
+              'It matters to people who use or pay for the service.',
+              'It can be measured with data you have or could realistically get.',
+              'The institution could do something about it.',
+              'It is narrow enough to analyse in one proposal.',
+            ],
+            ordered: true,
+          },
+          { callout: { label: 'About the data', text: FICTION_NOTE } },
+        ],
+        check: {
+          question: '"Improve governance in Kenya" fails which of the four tests?',
+          answer: 'It is far too broad to analyse in one proposal and too broad to measure; it also does not identify an institution that could act. A narrower version might focus on resolution times for water complaints in one county ward.',
+        },
+        takeaway: 'Pick a problem that matters, can be measured, can be acted on, and is narrow enough to analyse well.',
+      },
+      {
+        title: 'Defining a research question',
+        estimatedTime: '20 minutes',
+        objectives: [
+          'Write one precise analytical question.',
+          'Distinguish descriptive, comparative and causal questions.',
+        ],
+        blocks: [
+          {
+            table: {
+              caption: 'Three kinds of question',
+              columns: ['Kind', 'Example', 'What it needs'],
+              cells: [
+                ['Descriptive', 'How long do service requests take to resolve, and how many remain open?', 'Accurate counts and averages'],
+                ['Comparative', 'Do requests from Mto Safi ward take longer to resolve than those from other wards, for the same type of problem?', 'Comparable groups and rates'],
+                ['Causal', 'Would assigning a dedicated roads officer to Mto Safi reduce resolution times?', 'A counterfactual: a pilot with a comparison group'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'Most proposals combine a descriptive or comparative question about the data you have with a plan to answer a causal question later, through a pilot. Be honest about which is which: your data can establish that Mto Safi waits longer; it cannot by itself establish what would fix it.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Classify: "Did the revised permit procedure reduce processing time at Ziwani?"',
+          answer: 'Causal. It asks what the procedure changed compared with what would have happened without it, which is why Module 6 used a comparison office.',
+        },
+        takeaway: 'Ask one precise question, and be clear whether your data answers it directly or whether it needs an evaluation.',
+      },
+      {
+        title: 'Identifying and evaluating data sources',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'List the sources a project could use.',
+          'Assess each source\u2019s coverage, quality and ethics.',
+        ],
+        blocks: [
+          {
+            list: [
+              'Coverage: does it include every case, or only some? What period?',
+              'Definitions: is each variable defined the same way throughout?',
+              'Quality: duplicates, missing values, impossible values, inconsistent labels (Module 3).',
+              'Access and ethics: are you authorised to use it, and does it contain personal information that must be protected?',
+              'Complementary sources: could a survey or interviews explain what the records cannot (Module 5)?',
+            ],
+          },
+          {
+            example: {
+              title: 'Assessing the Pathway B service request log',
+              paragraphs: [
+                'The log covers 150 requests logged from 6 January to 24 June 2025. 14 cases were still open at 30 June, so they have no resolution time; reporting an average for resolved cases only would understate waiting, as in Module 1. The log has no field recording why a case took long, so causes would need interviews or a review of case notes. It contains no names, which protects residents\u2019 privacy.',
+              ],
+            },
+          },
+        ],
+        check: {
+          question: 'Your project uses budget data that repeats each department\u2019s annual approved budget on every quarterly row. What mistake must you avoid?',
+          answer: 'Adding the approved budget across the four quarters, which would count it four times. Use it once per department, and add only the quarterly released and spent amounts.',
+        },
+        takeaway: 'For each source, state its coverage, definitions, quality problems and ethical constraints before using it.',
+      },
+      {
+        title: 'Constructing useful indicators',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Define indicators for your project with numerator, denominator and valid observations.',
+          'Choose a balanced set.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Use Module 4\u2019s discipline for every indicator. Choose a small, balanced set covering speed, quality and coverage or cost, so that improving one cannot hide a decline in another.',
+            ],
+          },
+          {
+            example: {
+              title: 'Pathway C: two absorption rates tell different stories',
+              table: {
+                columns: ['Department', 'Spent \u00f7 approved budget', 'Spent \u00f7 funds released'],
+                cells: [
+                  ['Roads and Public Works', '53.7%', '61.3%'],
+                  ['Education and Youth', '67.4%', '82.0%'],
+                  ['Health Services', '84.4%', '89.4%'],
+                  ['Trade and Enterprise', '78.4%', '89.7%'],
+                ],
+                rowHeaders: true,
+              },
+              result: 'Education spent 82.0% of what it received but only 67.4% of its approved budget: much of its gap is funds released late or not at all. Roads spent only 61.3% even of the funds it received, which points to a spending problem, consistent with its slow procurement in Module 4. Two denominators, two different diagnoses.',
+            },
+          },
+        ],
+        check: {
+          question: 'Why might a department with a low "spent \u00f7 approved" rate not be responsible for its under-spending?',
+          answer: 'Because funds may not have been released to it. Comparing spending with funds released separates a release problem (outside the department\u2019s control) from a spending problem.',
+        },
+        takeaway: 'Define each indicator precisely, choose a balanced set, and use denominators that separate different causes.',
+      },
+      {
+        title: 'Interpreting findings and limitations',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Interpret findings without overstating them.',
+          'State limitations clearly.',
+        ],
+        blocks: [
+          {
+            example: {
+              title: 'Pathway B: a ward that waits longer',
+              paragraphs: [
+                'Resolved requests took 16.8 days on average (median 14). By ward, Mto Safi averaged 27.5 days against 13.0 to 16.5 elsewhere. By category, roads and drainage requests averaged 29.0 days against 6.4 for solid waste.',
+                'A careful interpretation checks composition first: does Mto Safi simply have more roads cases? Compare Mto Safi with other wards within each category before concluding that the ward itself is the problem. Then list limitations: six months of data, 14 open cases excluded from averages, and no information on why cases took long.',
+              ],
+            },
+          },
+          {
+            list: [
+              'State the base of every figure.',
+              'Compare like with like.',
+              'Separate what the data shows from what you infer.',
+              'Say what would change your conclusion.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why check Mto Safi\u2019s resolution times within each category before blaming the ward?',
+          answer: 'Because if Mto Safi has a higher share of roads and drainage cases, which take longest everywhere, its average would be higher even with the same performance on each type. That would be a composition effect, as in Module 4.',
+        },
+        takeaway: 'Interpret within comparable groups, report bases and limitations, and separate evidence from inference.',
+      },
+      {
+        title: 'Developing an actionable intervention',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Design an intervention that addresses the identified cause.',
+          'Plan how its effect would be estimated.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Your intervention should follow from your findings (Module 7): this finding, this likely cause, this change, this indicator. Then plan how you would know whether it worked: a baseline, a pilot, a comparison group and a review date (Module 6). Check authority, acceptance and ability, and avoid recommending a new structure as if it were a result.',
+            ],
+          },
+          {
+            table: {
+              caption: 'From finding to intervention (Pathway B example)',
+              columns: ['Element', 'Example'],
+              cells: [
+                ['Finding', 'Roads and drainage requests in Mto Safi take longest to resolve.'],
+                ['Likely cause (to verify)', 'Roads cases are escalated more often and wait for engineering inspections.'],
+                ['Intervention', 'A weekly inspection slot for Mto Safi roads cases, with a target of inspection within 7 days.'],
+                ['Indicator', 'Median days to resolve roads and drainage requests in Mto Safi; share reopened.'],
+                ['Evaluation', 'Compare Mto Safi\u2019s change with similar wards over six months (difference-in-differences).'],
+              ],
+              rowHeaders: true,
+            },
+          },
+        ],
+        check: {
+          question: 'Why include "share reopened" alongside resolution time as an indicator?',
+          answer: 'To make sure faster resolution is not achieved by closing cases before the problem is fixed. Tracking quality alongside speed guards against gaming.',
+        },
+        takeaway: 'Link the intervention to the cause, measure it with balanced indicators, and plan an evaluation from the start.',
+      },
+      {
+        title: 'Communicating results',
+        estimatedTime: '20 minutes',
+        objectives: [
+          'Write for a busy decision-maker.',
+          'Present numbers clearly and honestly.',
+        ],
+        blocks: [
+          {
+            list: [
+              'Lead with the answer: the finding and the recommendation in the first paragraph.',
+              'Use few numbers, each with its base: "16.8 days on average across 136 resolved requests".',
+              'Prefer a small, clearly labelled table to a crowded chart.',
+              'Say what you are confident about and what is uncertain.',
+              'Use plain words; define any technical term the first time.',
+              'End with the decision you are asking for.',
+            ],
+          },
+          {
+            example: {
+              title: 'A strong opening paragraph',
+              paragraphs: [
+                'Residents of Mto Safi wait almost twice as long as other wards for service requests to be resolved (27.5 days against 13.0 to 16.5), mostly because roads and drainage cases wait for inspections. We recommend a six-month pilot of a weekly inspection slot for Mto Safi, measured against similar wards. The pilot needs one engineer for one day a week and no new budget.',
+              ],
+            },
+          },
+        ],
+        check: {
+          question: 'Why should a proposal end with the decision being asked for?',
+          answer: 'Because decision-makers read for what they are being asked to approve. Ending with a clear request (for example, approval of a six-month pilot) makes it easy to act.',
+        },
+        takeaway: 'Lead with the answer, keep numbers few and based, be honest about uncertainty, and end with the decision you need.',
+      },
+      {
+        title: 'Completing and reviewing the final proposal',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Understand how the proposal is assessed.',
+          'Review your draft against each rubric criterion before submitting.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Your proposal has twelve components: a project title and eleven sections, from administrative context to limitations and conclusion. Write them on the project page, where you can save drafts and submit when every section is complete. A Tamu Academy reviewer scores the proposal out of 100. You need at least 70 points for your certificate; if your proposal scores lower, or needs changes, it is returned to you with feedback so you can revise and resubmit.',
+            ],
+          },
+          {
+            table: {
+              caption: 'How your proposal is assessed',
+              columns: ['Criterion', 'Points', 'What reviewers look for'],
+              cells: [
+                ['Problem definition', '15', 'A specific, important problem, grounded in evidence and within the institution\u2019s control.'],
+                ['Data selection and quality', '15', 'Appropriate sources, coverage stated, quality problems identified and handled.'],
+                ['Performance indicators', '15', 'Relevant indicators, each with a clear numerator, denominator and valid observations.'],
+                ['Analytical reasoning', '15', 'Correct calculations or a sound plan; claims that match the evidence; causation not overstated.'],
+                ['Proposed intervention', '15', 'Addresses the identified cause, realistic for the institution, clearly justified.'],
+                ['Implementation and evaluation', '10', 'Stakeholders, approvals, capacity, milestones, risks, and a credible way to measure impact.'],
+                ['Ethics and limitations', '10', 'Privacy and fairness considered; limitations stated honestly.'],
+                ['Communication and organisation', '5', 'Clear, well organised and readable by a busy decision-maker.'],
+              ],
+              rowHeaders: true,
+              note: 'Total: 100 points. Pass mark: 70.',
+            },
+          },
+          {
+            heading: 'Before you submit',
+            list: [
+              'Every figure has its base and comes from your data or a cited source.',
+              'Each indicator states its numerator, denominator and valid observations.',
+              'You have not claimed that a difference proves a cause.',
+              'The intervention follows from your findings and has an evaluation plan.',
+              'No personal information appears in the proposal.',
+              'Someone unfamiliar with the course could follow it.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Which two criteria together are worth the most points, and why might that be?',
+          answer: 'Any two of the five 15-point criteria (problem definition, data selection and quality, indicators, analytical reasoning, intervention) are worth 30 together. The weighting reflects the course\u2019s core skills: defining problems, handling data, measuring well and reasoning honestly.',
+        },
+        takeaway: 'Review your draft against each criterion before submitting; a returned proposal comes with feedback so you can revise and resubmit.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Project proposal template (TXT)',
+        description: 'The twelve components of the proposal, with guidance, for drafting offline.',
+        format: 'Text, 1 KB',
+        href: `${DOWNLOADS}/government_analytics_project_proposal_template.txt`,
+      },
+      {
+        title: 'Evaluation rubric (TXT)',
+        description: 'The eight criteria and points a reviewer uses to score your proposal.',
+        format: 'Text, 1 KB',
+        href: `${DOWNLOADS}/government_analytics_capstone_rubric.txt`,
+      },
+      {
+        title: 'Pathway A: procurement register 2024/25, cleaned (CSV)',
+        description: '120 fictional tenders with processing days and data-quality flags.',
+        format: 'CSV, 16 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_clean.csv`,
+      },
+      {
+        title: 'Pathway B: service requests, January to June 2025 (CSV)',
+        description: '150 fictional service requests with resolution times.',
+        format: 'CSV, 12 KB',
+        href: `${DOWNLOADS}/mwangaza_service_requests_jan_jun_2025.csv`,
+      },
+      {
+        title: 'Pathway B data guide (TXT)',
+        description: 'Data dictionary and instructions for the service request log.',
+        format: 'Text, 2 KB',
+        href: `${DOWNLOADS}/mwangaza_service_requests_jan_jun_2025_data_guide.txt`,
+      },
+      {
+        title: 'Pathway C: budget execution 2024/25 (CSV)',
+        description: 'Quarterly approved, released and spent amounts for six fictional departments.',
+        format: 'CSV, 2 KB',
+        href: `${DOWNLOADS}/mwangaza_budget_execution_fy2024_25.csv`,
+      },
+      {
+        title: 'Pathway C data guide (TXT)',
+        description: 'Data dictionary and instructions for the budget execution file.',
+        format: 'Text, 2 KB',
+        href: `${DOWNLOADS}/mwangaza_budget_execution_fy2024_25_data_guide.txt`,
+      },
+    ],
+    capstone: {
+      intro: 'Write and submit your Government Analytics Project Proposal on the project page. You can save drafts, see the rubric beside each section, and follow your review there.',
+    },
+    keyTerms: [
+      { term: 'Analytical question', meaning: 'The one precise question a project\u2019s analysis answers.' },
+      { term: 'Absorption rate', meaning: 'The share of a budget, or of funds released, that was actually spent.' },
+      { term: 'Pilot', meaning: 'A small, time-limited trial of a change, measured so that its effect can be estimated.' },
+      { term: 'Rubric', meaning: 'The criteria and points used to assess the proposal.' },
+    ],
+    requirements: ['lesson', 'capstone'],
+  },
 };

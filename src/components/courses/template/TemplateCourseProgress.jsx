@@ -5,6 +5,10 @@ import { fillTemplate } from '@/lib/i18n/fill-template';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.92rem', lineHeight: 1.7, fontWeight: 300 };
 
+// Steps the server records itself (the graded quiz, the submitted project);
+// they never get a "Mark done" button.
+const SERVER_RECORDED = new Set(['knowledge_check', 'capstone']);
+
 const CONTENT = {
   stepLabels: {
     media: 'Watch or listen to the module\u2019s recorded material.',
@@ -13,6 +17,7 @@ const CONTENT = {
     scenario: 'Work through the scenario and write your position.',
     knowledge_check: 'Pass the knowledge check.',
     reflection: 'Write your reflection.',
+    capstone: 'Submit your project for review on the project page.',
   },
   previewNote: 'This module is a preview, so your progress is not being saved.',
   notOpen: 'This module is not open for saved progress yet.',
@@ -148,7 +153,7 @@ export default function TemplateCourseProgress({ courseSlug, moduleRoute, requir
                   {(c.stepLabels && c.stepLabels[step]) || step.replace(/_/g, ' ')}
                 </span>
               </div>
-              {!done && step !== 'knowledge_check' && canSave && (
+              {!done && !SERVER_RECORDED.has(step) && canSave && (
                 <button
                   type="button"
                   onClick={() => markStep(step)}

@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import PageMeta from '@/components/seo/PageMeta';
 import ModuleLessonSection from '@/components/courses/module/ModuleLessonSection';
 import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
@@ -25,6 +26,12 @@ const linkStyle = {
   textUnderlineOffset: '3px',
 };
 
+const projectLinkStyle = {
+  display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: '0.78rem',
+  letterSpacing: '0.06em', textTransform: 'uppercase', fontWeight: 600, textDecoration: 'none', borderRadius: '2px',
+  padding: '0.7rem 1.4rem', fontFamily: "'DM Sans', sans-serif",
+};
+
 const CONTENT = {
   recordedMaterial: 'Recorded material',
   watch: 'Watch',
@@ -48,6 +55,9 @@ const CONTENT = {
   certificateReady: 'Your course certificate is ready when you are.',
   yourCertificate: 'Your certificate of completion',
   viewCertificate: 'View your certificate →',
+  projectEyebrow: 'Final project',
+  projectHeading: 'Your Project',
+  openProject: 'Open the project page →',
   downloadsEyebrow: 'Resources',
   downloadsHeading: 'Downloads',
   sourcesEyebrow: 'Sources',
@@ -251,6 +261,15 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
       {module.reflection && (
         <ModuleLessonSection id={stepAnchorId('reflection')} eyebrow={c.reflection} heading={c.reflection}>
           <p className="font-body" style={{ ...bodyText, margin: 0 }}>{module.reflection}</p>
+        </ModuleLessonSection>
+      )}
+
+      {module.capstone && (
+        <ModuleLessonSection id={stepAnchorId('capstone')} eyebrow={c.projectEyebrow} heading={c.projectHeading}>
+          <p className="font-body" style={{ ...bodyText, marginBottom: '1.25rem' }}>{module.capstone.intro}</p>
+          <Link to={`/courses/${course.slug}/capstone`} className="font-body tamu-nav-link" style={projectLinkStyle}>
+            {c.openProject}
+          </Link>
         </ModuleLessonSection>
       )}
 

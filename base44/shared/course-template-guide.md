@@ -90,6 +90,34 @@ activity: { intro: '…', steps: ['…'], solution: { blocks: [/* same block sha
 - Self-check answers and activity solutions reach the browser; graded quiz
   answer keys never do.
 
+### A reviewed capstone project (optional)
+
+A course can end with a capstone that a reviewer scores. Add `capstone` to the
+registry entry and set `certificate.extraRequirements: 'template-capstone'`:
+
+```js
+capstone: {
+  title: '…', intro: '…',
+  opensAfterModule: 'module-7',   // the module that must be complete first
+  passingScore: 70, minWordsPerSection: 10, maxCharsPerSection: 6000,
+  pathways: [{ id, title, description, href?, dataTitle? }],
+  sections: [{ id, title, prompt }],
+  rubric: [{ id, title, points, description }],   // points total 100
+  resources: [{ title, href }],
+},
+```
+
+- The final module lists `capstone` in its `requirements` and carries
+  `capstone: { intro }`, which links to `/courses/:courseSlug/capstone`.
+- `saveTemplateCapstone` saves drafts and submits; submitting records the
+  `capstone` step on the final module (`ModuleProgress.capstone_submitted_at`).
+  Learners cannot tick that step themselves.
+- Administrators score projects at `/admin/capstone-review`
+  (`reviewTemplateCapstone`). The total is computed on the server, and approval
+  below `passingScore` is refused.
+- The certificate is issued only once the capstone is approved
+  (`template-capstone.js`, `capstoneCertificateStatus`).
+
 ## 2. Add the registry entry
 
 In `base44/shared/course-template-config.js`, add one entry to

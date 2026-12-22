@@ -14,6 +14,7 @@
 import {
   COMPLETION_STEP_FIELDS,
   KNOWLEDGE_CHECK_STEP,
+  SERVER_RECORDED_STEPS,
   deriveCompletedSteps,
   getTemplateCourse,
   getTemplateModuleMeta,
@@ -40,6 +41,7 @@ export const TEMPLATE_TRANSLATED_SECTIONS = [
   'lessonSections',
   'lessons',
   'resources',
+  'capstone',
   'activity',
   'keyTerms',
   'quiz',
@@ -158,7 +160,7 @@ export async function recordCompletionStep(
   base44,
   { learnerId, courseSlug, moduleRoute, requirements, step },
 ) {
-  if (step === KNOWLEDGE_CHECK_STEP) return { ok: false, reason: 'not_self_attested' };
+  if (step === KNOWLEDGE_CHECK_STEP || SERVER_RECORDED_STEPS.has(step)) return { ok: false, reason: 'not_self_attested' };
   if (!COMPLETION_STEP_FIELDS[step]) return { ok: false, reason: 'unknown_step' };
   if (!requirements.includes(step)) return { ok: false, reason: 'not_required' };
 

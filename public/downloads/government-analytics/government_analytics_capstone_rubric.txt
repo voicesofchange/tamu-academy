@@ -1,0 +1,13 @@
+Government Analytics Project Proposal: evaluation rubric (100 points)
+=====================================================================
+
+Pass mark: 70 points. Reviewed by a Tamu Academy reviewer.
+
+Problem definition (15): specific, important, grounded in evidence, and within the institution’s control.
+Data selection and quality (15): appropriate sources, coverage stated, quality problems identified and handled.
+Performance indicators (15): relevant indicators, each with a clear numerator, denominator and valid observations.
+Analytical reasoning (15): correct calculations or a sound analysis plan; claims match the evidence; causation not overstated.
+Proposed intervention (15): addresses the identified cause, realistic for the institution, with a clear rationale.
+Implementation and evaluation (10): stakeholders, approvals, capacity, milestones, risks, and a credible way to measure impact.
+Ethics and limitations (10): privacy and fairness considered; limitations stated honestly.
+Communication and organisation (5): clear, well organised, readable by a busy decision-maker.

@@ -713,6 +713,218 @@ let serviceOfficeRows = [];
   });
 }
 
+// ── Module 8, Pathway B: service requests (case management) ─────────────
+// Requests from residents to the county\u2019s service desk (water, roads,
+// waste and street lighting) and how each case was handled.
+{
+  const rand = mulberry32(20250901);
+  const wards = ['Kati', 'Ziwani', 'Milimani', 'Mto Safi', 'Barabara'];
+  const categories = [
+    { name: 'Water supply', days: [2, 20] },
+    { name: 'Roads and drainage', days: [5, 45] },
+    { name: 'Solid waste', days: [1, 12] },
+    { name: 'Street lighting', days: [3, 30] },
+  ];
+  const rows = [];
+  for (let i = 1; i <= 150; i += 1) {
+    const category = pick(rand, categories);
+    const ward = pick(rand, wards);
+    const channel = pick(rand, ['Walk-in', 'Phone', 'SMS', 'Online']);
+    const logged = addDays(new Date('2025-01-06T00:00:00Z'), intBetween(rand, 0, 170));
+    const open = rand() < 0.12;
+    const days = open ? null : Math.round(intBetween(rand, ...category.days) * (ward === 'Mto Safi' ? 1.4 : 1));
+    rows.push({
+      case_id: `SR-2025-${String(i).padStart(4, '0')}`,
+      date_logged: isoDate(logged),
+      ward,
+      category: category.name,
+      channel,
+      status: open ? 'Open' : 'Resolved',
+      date_resolved: days === null ? '' : isoDate(addDays(logged, days)),
+      days_to_resolve: days === null ? '' : days,
+      escalated: rand() < (category.name === 'Roads and drainage' ? 0.3 : 0.1) ? 'Yes' : 'No',
+      reopened: !open && rand() < 0.1 ? 'Yes' : 'No',
+    });
+  }
+  rows.sort((a, b) => a.date_logged.localeCompare(b.date_logged) || a.case_id.localeCompare(b.case_id));
+  const columns = ['case_id', 'date_logged', 'ward', 'category', 'channel', 'status', 'date_resolved', 'days_to_resolve', 'escalated', 'reopened'];
+  const file = 'mwangaza_service_requests_jan_jun_2025.csv';
+  files[file] = toCsv(columns, rows);
+  const resolved = rows.filter((r) => r.status === 'Resolved');
+  keys.module8_pathway_b = {
+    file,
+    cases: rows.length,
+    open: rows.length - resolved.length,
+    resolved: resolved.length,
+    mean_days_resolved: round(mean(resolved.map((r) => Number(r.days_to_resolve)))),
+    median_days_resolved: median(resolved.map((r) => Number(r.days_to_resolve))),
+    reopened_pct_of_resolved: round((resolved.filter((r) => r.reopened === 'Yes').length / resolved.length) * 100),
+    by_ward_mean_days: Object.fromEntries(wards.map((w) => [w, round(mean(resolved.filter((r) => r.ward === w).map((r) => Number(r.days_to_resolve))))])),
+    by_category_mean_days: Object.fromEntries(categories.map((c) => [c.name, round(mean(resolved.filter((r) => r.category === c.name).map((r) => Number(r.days_to_resolve))))])),
+  };
+  files['mwangaza_service_requests_jan_jun_2025_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County service requests, January to June 2025',
+    file,
+    description: 'Requests from residents to the county service desk about water supply, roads and drainage, solid waste and street lighting, with how each case was handled. For Capstone Pathway B.',
+    unit: 'One service request (case).',
+    period: 'Requests logged 6 January to 24 June 2025; status at 30 June 2025.',
+    fields: [
+      ['case_id', 'Unique case reference, SR-2025-NNNN.'],
+      ['date_logged', 'Date the request was logged (YYYY-MM-DD).'],
+      ['ward', 'Ward the request concerns.'],
+      ['category', 'Water supply, Roads and drainage, Solid waste or Street lighting.'],
+      ['channel', 'How the request arrived: Walk-in, Phone, SMS or Online.'],
+      ['status', 'Resolved or Open at 30 June 2025.'],
+      ['date_resolved', 'Date the case was closed as resolved. Blank when open.'],
+      ['days_to_resolve', 'Calendar days from date_logged to date_resolved. Blank when open.'],
+      ['escalated', 'Yes if the case was escalated to a senior officer.'],
+      ['reopened', 'Yes if a resolved case was reopened because the problem returned.'],
+    ],
+    instructions: [
+      'Choose a question about how service requests are handled (for example, why some wards wait longer).',
+      'Calculate resolution time, open cases and reopened cases overall and by ward, category or channel.',
+      'Remember that open cases have no resolution time: report them separately.',
+      'Use the findings in your Government Analytics Project Proposal.',
+    ],
+  });
+}
+
+// ── Module 8, Pathway C: budget execution ───────────────────────────────
+// Quarterly budget execution by department for 2024/25: approved budget,
+// funds released to the county and money actually spent.
+{
+  const rand = mulberry32(20250630);
+  const departments = [
+    { name: 'Health Services', budget: 1450, absorb: 0.88 },
+    { name: 'Roads and Public Works', budget: 980, absorb: 0.61 },
+    { name: 'Water and Environment', budget: 520, absorb: 0.72 },
+    { name: 'Agriculture and Livestock', budget: 410, absorb: 0.79 },
+    { name: 'Education and Youth', budget: 640, absorb: 0.84 },
+    { name: 'Trade and Enterprise', budget: 230, absorb: 0.9 },
+  ];
+  const quarters = ['Q1 (Jul-Sep 2024)', 'Q2 (Oct-Dec 2024)', 'Q3 (Jan-Mar 2025)', 'Q4 (Apr-Jun 2025)'];
+  const weights = [0.15, 0.25, 0.25, 0.35];
+  const rows = [];
+  for (const dept of departments) {
+    const approved = dept.budget * 1000000;
+    quarters.forEach((quarter, qi) => {
+      const planned = Math.round(approved * weights[qi]);
+      const released = Math.round(planned * (0.8 + rand() * 0.2) / 1000) * 1000;
+      const spent = Math.round(released * Math.min(1, dept.absorb + (rand() - 0.5) * 0.12) / 1000) * 1000;
+      rows.push({
+        department: dept.name,
+        quarter,
+        approved_annual_budget_ksh: approved,
+        planned_quarter_ksh: planned,
+        funds_released_ksh: released,
+        expenditure_ksh: spent,
+      });
+    });
+  }
+  const columns = ['department', 'quarter', 'approved_annual_budget_ksh', 'planned_quarter_ksh', 'funds_released_ksh', 'expenditure_ksh'];
+  const file = 'mwangaza_budget_execution_fy2024_25.csv';
+  files[file] = toCsv(columns, rows);
+  const summary = Object.fromEntries(departments.map((dept) => {
+    const own = rows.filter((r) => r.department === dept.name);
+    const sum = (field) => own.reduce((total, r) => total + Number(r[field]), 0);
+    return [dept.name, {
+      approved: dept.budget * 1000000,
+      released: sum('funds_released_ksh'),
+      spent: sum('expenditure_ksh'),
+      absorption_of_approved_pct: round((sum('expenditure_ksh') / (dept.budget * 1000000)) * 100),
+      absorption_of_released_pct: round((sum('expenditure_ksh') / sum('funds_released_ksh')) * 100),
+    }];
+  }));
+  keys.module8_pathway_c = { file, rows: rows.length, by_department: summary };
+  files['mwangaza_budget_execution_fy2024_25_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County budget execution by department, 2024/25',
+    file,
+    description: 'Quarterly approved, planned, released and spent amounts for six county departments. For Capstone Pathway C.',
+    unit: 'One department in one quarter.',
+    period: 'Financial year 2024/25 (July 2024 to June 2025): 24 rows.',
+    fields: [
+      ['department', 'County department.'],
+      ['quarter', 'Quarter of the financial year.'],
+      ['approved_annual_budget_ksh', 'The department\u2019s approved budget for the whole year, in Kenya shillings (repeated on each row).'],
+      ['planned_quarter_ksh', 'The share of the annual budget planned for that quarter.'],
+      ['funds_released_ksh', 'Funds actually released to the department in that quarter.'],
+      ['expenditure_ksh', 'Money the department actually spent in that quarter.'],
+    ],
+    instructions: [
+      'Calculate each department\u2019s absorption rate: total expenditure divided by approved annual budget, and by funds released.',
+      'Compare departments and quarters. Where is spending slow, and is it slow because funds arrived late or because departments could not spend them?',
+      'Use the findings in your Government Analytics Project Proposal.',
+    ],
+    notes: ['Do not add approved_annual_budget_ksh across quarters: it is the annual figure repeated on every row.'],
+  });
+}
+
+// ── Worksheets and templates (plain text, no data) ──────────────────────
+files['mwangaza_implementation_plan_worksheet.txt'] = [
+  'Implementation plan worksheet (Module 7)',
+  '=========================================',
+  '',
+  'Use this worksheet to plan a reform for Mwangaza County (fictional), or for an organisation you know.',
+  'Write a few sentences under each heading.',
+  '',
+  ...[
+    'Problem definition: what exactly is wrong, for whom, and how do you know?',
+    'Supporting evidence: which figures from earlier modules support the problem definition?',
+    'Proposed intervention: what will change, and why should it address the cause?',
+    'Stakeholders: who is affected, who decides, who must carry it out, and what does each want?',
+    'Required approvals: whose authority is needed, and in what order?',
+    'Institutional capacity: what skills, staff, systems and money are needed, and are they available?',
+    'Implementation milestones: what will be done by when (at least four milestones)?',
+    'Performance indicators: how will you know it is working (definition, base, target)?',
+    'Risks: what could go wrong, how likely is it, and what will you do about it?',
+    'Monitoring arrangements: who reviews progress, how often, and what triggers a change of course?',
+  ].flatMap((heading, index) => [`${index + 1}. ${heading}`, '', '', '']),
+  'Written justification (about 200 words): why this plan is likely to work in this institution, and what would make you change it.',
+  '',
+].join('\n');
+
+files['government_analytics_project_proposal_template.txt'] = [
+  'Government Analytics Project Proposal: template',
+  '===============================================',
+  '',
+  'Tamu Academy, Government Analytics: Using Data to Improve Public Services (Module 8).',
+  'Draft your proposal here if you like, then copy each section into the project page on Tamu Academy to submit it.',
+  'Pathways: A, county procurement efficiency; B, administrative case management and service delivery;',
+  'C, public expenditure monitoring; or an independent project.',
+  '',
+  ...[
+    'Project title',
+    'Administrative context: the institution, the service and who it serves.',
+    'Problem definition: what is wrong, for whom, and the evidence that it matters.',
+    'Analytical question: one precise question your analysis will answer.',
+    'Data sources: the records you use or would use, what they cover, and their quality.',
+    'Performance indicators: each indicator with its numerator, denominator and valid observations.',
+    'Analytical methods: how you calculate and compare, and why.',
+    'Findings or proposed analysis: what the data shows, or exactly what you would calculate.',
+    'Recommended intervention: what should change and why it addresses the cause.',
+    'Implementation plan: stakeholders, approvals, capacity, milestones and risks.',
+    'Monitoring and evaluation approach: indicators to track and how impact would be estimated.',
+    'Limitations and conclusion: data limits, ethical considerations and your main conclusion.',
+  ].flatMap((heading, index) => [`${index + 1}. ${heading}`, '', '', '']),
+].join('\n');
+
+files['government_analytics_capstone_rubric.txt'] = [
+  'Government Analytics Project Proposal: evaluation rubric (100 points)',
+  '=====================================================================',
+  '',
+  'Pass mark: 70 points. Reviewed by a Tamu Academy reviewer.',
+  '',
+  'Problem definition (15): specific, important, grounded in evidence, and within the institution\u2019s control.',
+  'Data selection and quality (15): appropriate sources, coverage stated, quality problems identified and handled.',
+  'Performance indicators (15): relevant indicators, each with a clear numerator, denominator and valid observations.',
+  'Analytical reasoning (15): correct calculations or a sound analysis plan; claims match the evidence; causation not overstated.',
+  'Proposed intervention (15): addresses the identified cause, realistic for the institution, with a clear rationale.',
+  'Implementation and evaluation (10): stakeholders, approvals, capacity, milestones, risks, and a credible way to measure impact.',
+  'Ethics and limitations (10): privacy and fairness considered; limitations stated honestly.',
+  'Communication and organisation (5): clear, well organised, readable by a busy decision-maker.',
+  '',
+].join('\n');
+
 // ── Write or check ───────────────────────────────────────────────────────
 const keyJson = JSON.stringify(keys, null, 2) + '\n';
 if (CHECK) {

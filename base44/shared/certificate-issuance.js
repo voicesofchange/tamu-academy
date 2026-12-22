@@ -295,6 +295,23 @@ export async function issueLearnerCertificate(
         body: { error: 'Course requirements outstanding', missing: extra.missing },
       };
     }
+  } else if (rules.extraRequirements === 'template-capstone') {
+    // Modules first; then the capstone must be reviewed and approved.
+    if (incompleteModules.length > 0) {
+      if (isAdmin) return adminPreview;
+      return {
+        status: 403,
+        body: { error: 'Course not completed', incompleteModules },
+      };
+    }
+    const extra = await checkExtraCompletionRequirements(base44, user.id, courseSlug);
+    if (!extra.ok) {
+      if (isAdmin) return adminPreview;
+      return {
+        status: 403,
+        body: { error: 'Course requirements outstanding', missing: extra.missing },
+      };
+    }
   } else if (rules.extraRequirements === 'wealth-capstone') {
     // The capstone is reported alongside any unfinished module, as before.
     const outstanding = [...incompleteModules];

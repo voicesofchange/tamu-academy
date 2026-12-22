@@ -51,7 +51,8 @@ import {
   WEALTH_MODULE_ROUTES,
   isWealthModulePublished,
 } from './building-wealth-together-config.js';
-import { TEMPLATE_COURSE_CONFIGS } from './course-template-config.js';
+import { TEMPLATE_COURSE_CONFIGS, getTemplateCapstoneConfig } from './course-template-config.js';
+import { capstoneCertificateStatus } from './template-capstone.js';
 
 export const COURSE_REGISTRY = {
   // Courses built with the course template register themselves through their
@@ -222,6 +223,11 @@ export async function checkExtraCompletionRequirements(base44, learnerId, course
       return { ok: false, missing: ['capstone'] };
     }
     return { ok: true, missing: [] };
+  }
+  // A template course with a capstone requires it to be reviewed and
+  // approved at or above its pass mark.
+  if (getTemplateCapstoneConfig(courseSlug)) {
+    return capstoneCertificateStatus(base44, learnerId, courseSlug);
   }
   return { ok: true, missing: [] };
 }
