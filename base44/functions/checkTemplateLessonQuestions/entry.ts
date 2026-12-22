@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
+import { allowQuizSubmission } from '../../shared/rate-limit.js';
 import {
   checkTemplateModuleAccess,
   findProgressRow,
@@ -38,6 +39,11 @@ export default async function (req: Request): Promise<Response> {
     const base44 = createClientFromRequest(req);
     const user = await base44.auth.me().catch(() => null);
     if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 });
+    // Submissions per learner are limited (shared/rate-limit.js): generous for
+    // real retakes, and stops a script flooding attempts or trying every answer.
+    if (!(await allowQuizSubmission(base44, user))) {
+      return Response.json({ error: 'Too many attempts. Please wait a few minutes and try again.' }, { status: 429 });
+    }
 
     let body: Record<string, unknown> = {};
     try {

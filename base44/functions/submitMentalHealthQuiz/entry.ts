@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.40';
+import { allowQuizSubmission } from '../../shared/rate-limit.js';
 import {
   isQuizSupported,
   getQuizAnswerKey,
@@ -81,6 +82,11 @@ export default async function(req: Request): Promise<Response> {
     }
     if (!user) {
       return Response.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+    // Submissions per learner are limited (shared/rate-limit.js): generous for
+    // real retakes, and stops a script flooding attempts or trying every answer.
+    if (!(await allowQuizSubmission(base44, user))) {
+      return Response.json({ error: 'Too many attempts. Please wait a few minutes and try again.' }, { status: 429 });
     }
     const isAdmin = user.role === 'admin';
 
