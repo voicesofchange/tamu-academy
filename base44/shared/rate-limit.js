@@ -139,3 +139,15 @@ export async function allowRequestWithinLimits(base44, scope, rules) {
   }
   return true;
 }
+/**
+ * Quiz and assessment submissions, per signed-in learner, across every grader
+ * on the platform: 60 in 10 minutes. That is far more than a learner retaking
+ * quizzes needs, and stops a script from flooding attempt records or trying
+ * every answer. Admins (previewing content) are not limited. Like every limit
+ * here, a failed check lets the request through rather than blocking learning.
+ */
+export const QUIZ_SUBMISSION_LIMIT = { limit: 60, windowMs: 10 * 60 * 1000 };
+export async function allowQuizSubmission(base44, user) {
+  if (!user || user.role === 'admin') return true;
+  return allowRequest(base44, { scope: 'quiz_submission', key: `user:${user.id}`, ...QUIZ_SUBMISSION_LIMIT });
+}

@@ -6,6 +6,7 @@ import {
   isWealthModulePublished,
 } from '../../shared/building-wealth-together-config.js';
 import { getWealthModuleContent } from '../../shared/building-wealth-together-curriculum.js';
+import { allowQuizSubmission } from '../../shared/rate-limit.js';
 
 /**
  * Access-checked, server-side grader for the Building Wealth Together module
@@ -46,6 +47,11 @@ export default async function(req: Request): Promise<Response> {
     }
     if (!user) {
       return Response.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+    // Submissions per learner are limited (shared/rate-limit.js): generous for
+    // real retakes, and stops a script flooding attempts or trying every answer.
+    if (!(await allowQuizSubmission(base44, user))) {
+      return Response.json({ error: 'Too many attempts. Please wait a few minutes and try again.' }, { status: 429 });
     }
 
     const isAdmin = user.role === 'admin';

@@ -19,11 +19,14 @@ const call = async (handler, body, user) => {
   const res = await handler(new Request('http://x', { method: 'POST', body: JSON.stringify(body) }));
   return { status: res.status, body: await res.json() };
 };
-const learner = { id: 'L1', role: 'user' };
+// One learner per course, so each stays within the per-learner submission
+// limit (60 in 10 minutes) that real learners never approach.
+const learnerFor = (courseSlug) => ({ id: `L-${courseSlug}`, role: 'user' });
 
 check('practice bank has no authoring problems', P.practiceProblems().length === 0, P.practiceProblems().join('; '));
 for (const [courseSlug, modules] of Object.entries(P.PRACTICE_SETS)) {
-  db.CourseEnrollment.push({ id: `E-${courseSlug}`, learner_id: 'L1', course_slug: courseSlug, status: 'active' });
+  const learner = learnerFor(courseSlug);
+  db.CourseEnrollment.push({ id: `E-${courseSlug}`, learner_id: learner.id, course_slug: courseSlug, status: 'active' });
   const progressBefore = JSON.stringify(db.ModuleProgress);
   let ok = true; const notes = []; let sets = 0;
   for (const [moduleRoute, authored] of Object.entries(modules)) {
