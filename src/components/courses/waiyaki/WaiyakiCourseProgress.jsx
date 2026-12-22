@@ -155,7 +155,7 @@ export default function WaiyakiCourseProgress() {
               {enrollError}
             </p>
           )}
-          <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', fontStyle: 'italic', color: 'rgba(243,234,216,0.5)', margin: '1rem 0 0' }}>
+          <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', fontStyle: 'italic', color: 'rgba(243,234,216,0.62)', margin: '1rem 0 0' }}>
             {uiText.yourReflectionsStayPrivateNo}
           </p>
         </div>
@@ -269,7 +269,7 @@ export default function WaiyakiCourseProgress() {
         </div>
       )}
 
-      <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', fontStyle: 'italic', color: 'rgba(243,234,216,0.5)', margin: '0.75rem 0 0' }}>
+      <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', fontStyle: 'italic', color: 'rgba(243,234,216,0.62)', margin: '0.75rem 0 0' }}>
         {uiText.yourReflectionsStayPrivateNo}
       </p>
     </div>

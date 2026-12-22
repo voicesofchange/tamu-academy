@@ -47,7 +47,7 @@ const recordLink = {
 };
 
 const hint = {
-  color: '#8a6f58',
+  color: '#6f5b4a',
   fontSize: '12px',
   letterSpacing: '0.04em',
   margin: '0 0 1.9rem',

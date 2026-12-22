@@ -16,7 +16,8 @@ const UI_TEXT = {
 const sourceLink = {
   display: 'inline-flex',
   alignItems: 'center',
-  color: 'rgba(232,184,91,0.85)',
+  // Dark gold: this link sits on the light syllabus panel (5.8:1 contrast).
+  color: '#85561a',
   fontSize: '11px',
   letterSpacing: '0.14em',
   textTransform: 'uppercase',

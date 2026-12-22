@@ -32,7 +32,7 @@ export default function PageNotFound() {
 
         <p
           className="font-heading"
-          style={{ color: 'rgba(243,234,216,0.3)', fontSize: '5rem', fontWeight: 300, lineHeight: 1, margin: '0 0 1rem' }}
+          style={{ color: 'rgba(243,234,216,0.4)', fontSize: '5rem', fontWeight: 300, lineHeight: 1, margin: '0 0 1rem' }}
           aria-hidden="true"
         >
           404

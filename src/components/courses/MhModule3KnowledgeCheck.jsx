@@ -261,7 +261,7 @@ export default function MhModule3KnowledgeCheck({ courseSlug, moduleSlug, quiz, 
                       style = optionSelectedStyle;
                     }
                     return (
-                      <li key={i} style={{ marginBottom: '0.65rem' }}>
+                      <li role="none" key={i} style={{ marginBottom: '0.65rem' }}>
                         <label style={style}>
                           <input
                             type="radio"

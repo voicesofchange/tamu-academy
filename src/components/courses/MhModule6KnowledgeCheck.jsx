@@ -121,7 +121,7 @@ export default function MhModule6KnowledgeCheck({ courseSlug, moduleSlug, quiz, 
                       else style = optionDimStyle;
                     } else if (isSelected) { style = optionSelectedStyle; }
                     return (
-                      <li key={i} style={{ marginBottom: '0.65rem' }}>
+                      <li role="none" key={i} style={{ marginBottom: '0.65rem' }}>
                         <label style={style}>
                           <input type="radio" name={q.id} value={i} checked={isSelected || false} disabled={locked}
                             onChange={() => handleSelect(q.id, i)} style={{ marginTop: '0.2rem' }} aria-label={fillTemplate(uiText.option, { v0: optionLabel(i), v1: opt })} />
