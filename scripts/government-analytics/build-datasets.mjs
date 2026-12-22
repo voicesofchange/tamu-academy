@@ -86,6 +86,8 @@ function dataGuide({ title, file, description, unit, period, fields, instruction
 
 const files = {};
 const keys = {};
+// Module 2's monthly office records, reused as Module 6's baseline period.
+let serviceOfficeRows = [];
 
 // ── Module 1: business permit applications ──────────────────────────────
 // 40 applications received by the county Department of Trade and Enterprise in the first
@@ -230,6 +232,7 @@ const keys = {};
     };
   }
   keys.module2 = { file, months: months.length, offices: summary };
+  serviceOfficeRows = rows;
   files['mwangaza_service_offices_jan_jun_2025_data_guide.txt'] = dataGuide({
     title: 'Mwangaza County service offices, monthly performance, January to June 2025',
     file,
@@ -549,6 +552,163 @@ const keys = {};
     ],
     notes: [
       'Cleaning rules applied: (1) exact duplicate rows removed; (2) department names standardised; (3) impossible dates kept but flagged; (4) a suspect contract value kept but flagged; (5) missing bid counts left blank.',
+    ],
+  });
+}
+
+// ── Module 5: staff survey on procurement approvals ─────────────────────
+// An anonymous survey of county staff involved in procurement. Responses use
+// a five-point agreement scale. Tenure is banded and no names or posts are
+// recorded, so no respondent can be identified.
+{
+  const rand = mulberry32(20250815);
+  const invited = { 'Supply chain officer': 22, 'Department requisitioning officer': 42 };
+  const respondedTarget = { 'Supply chain officer': 19, 'Department requisitioning officer': 29 };
+  const departmentsList = ['Health Services', 'Roads and Public Works', 'Water and Environment', 'Agriculture and Livestock', 'Education and Youth', 'Trade and Enterprise'];
+  const items = [
+    { id: 'q1_status_visible', text: 'I can find out the status of a requisition without having to chase people.', means: { 'Supply chain officer': 3.0, 'Department requisitioning officer': 2.2 } },
+    { id: 'q2_approvals_timely', text: 'Approvals I need from senior officers arrive within the expected time.', means: { 'Supply chain officer': 2.1, 'Department requisitioning officer': 2.4 } },
+    { id: 'q3_specs_clear', text: 'Specifications I receive (or prepare) are clear enough to advertise without revision.', means: { 'Supply chain officer': 2.0, 'Department requisitioning officer': 3.6 } },
+    { id: 'q4_safe_to_raise', text: 'I can raise a problem in the procurement process with my supervisor without negative consequences.', means: { 'Supply chain officer': 3.3, 'Department requisitioning officer': 3.1 } },
+    { id: 'q5_communication', text: 'Communication between the supply chain unit and user departments works well.', means: { 'Supply chain officer': 2.3, 'Department requisitioning officer': 2.1 } },
+  ];
+  const scale = (centre) => Math.max(1, Math.min(5, Math.round(centre + (rand() - 0.5) * 2.6)));
+  const rows = [];
+  let n = 0;
+  for (const [role, count] of Object.entries(respondedTarget)) {
+    for (let i = 0; i < count; i += 1) {
+      n += 1;
+      const row = {
+        response_id: `R${String(n).padStart(3, '0')}`,
+        role,
+        department: role === 'Supply chain officer' ? 'Supply chain management unit' : departmentsList[i % departmentsList.length],
+        tenure_band: pick(rand, ['Under 3 years', '3 to 9 years', '10 years or more']),
+      };
+      for (const item of items) row[item.id] = rand() < 0.04 ? '' : scale(item.means[role]);
+      rows.push(row);
+    }
+  }
+  const columns = ['response_id', 'role', 'department', 'tenure_band', ...items.map((item) => item.id)];
+  const file = 'mwangaza_procurement_staff_survey_2025.csv';
+  files[file] = toCsv(columns, rows);
+
+  const summary = (subset) => Object.fromEntries(items.map((item) => {
+    const answered = subset.filter((r) => r[item.id] !== '').map((r) => Number(r[item.id]));
+    return [item.id, {
+      answered: answered.length,
+      mean: round(mean(answered)),
+      agree_n: answered.filter((v) => v >= 4).length,
+      agree_pct: round((answered.filter((v) => v >= 4).length / answered.length) * 100),
+      disagree_pct: round((answered.filter((v) => v <= 2).length / answered.length) * 100),
+    }];
+  }));
+  const invitedTotal = Object.values(invited).reduce((a, b) => a + b, 0);
+  keys.module5 = {
+    file,
+    invited,
+    invited_total: invitedTotal,
+    responded: Object.fromEntries(Object.keys(invited).map((role) => [role, rows.filter((r) => r.role === role).length])),
+    responded_total: rows.length,
+    response_rate_pct: round((rows.length / invitedTotal) * 100),
+    response_rate_by_role_pct: Object.fromEntries(Object.keys(invited).map((role) => [role, round((rows.filter((r) => r.role === role).length / invited[role]) * 100)])),
+    item_text: Object.fromEntries(items.map((item) => [item.id, item.text])),
+    all: summary(rows),
+    by_role: Object.fromEntries(Object.keys(invited).map((role) => [role, summary(rows.filter((r) => r.role === role))])),
+    missing_answers: items.reduce((sum, item) => sum + rows.filter((r) => r[item.id] === '').length, 0),
+  };
+  files['mwangaza_procurement_staff_survey_2025_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County procurement staff survey, 2025',
+    file,
+    description: 'An anonymous survey of county staff who handle procurement: supply chain officers and the department officers who raise requisitions.',
+    unit: 'One survey response.',
+    period: 'Fielded in August 2025. 64 staff were invited; 48 responded.',
+    fields: [
+      ['response_id', 'Random response code. It cannot be linked to a person.'],
+      ['role', 'Supply chain officer, or Department requisitioning officer.'],
+      ['department', 'Respondent\u2019s department (supply chain officers all sit in the supply chain management unit).'],
+      ['tenure_band', 'Years in county service, in bands, to protect anonymity.'],
+      ...items.map((item) => [item.id, `"${item.text}" 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.`]),
+    ],
+    instructions: [
+      'Calculate the response rate overall and for each role (invited: 22 supply chain officers, 42 department officers).',
+      'For each question, calculate the share who agree (4 or 5) among those who answered, overall and by role.',
+      'Find the question where the two roles disagree most, and suggest why.',
+      'List two reasons the results might not represent all procurement staff.',
+    ],
+    notes: [
+      'Do not try to identify individual respondents. Report results by role only when a group has at least 10 responses.',
+    ],
+  });
+}
+
+// ── Module 6: the revised permit procedure pilot ────────────────────────
+// From July 2025 Ziwani Service Office piloted a revised permit procedure
+// (a document check at intake, a written checklist and SMS status updates).
+// Kati Service Office continued as before. January to June 2025 is Module 2's
+// data, unchanged; July to December 2025 is the follow-up period.
+{
+  const rand = mulberry32(20251231);
+  const followMonths = ['2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12'];
+  const rows = serviceOfficeRows.map((r) => ({
+    office: r.office,
+    month: r.month,
+    period: 'Before (Jan-Jun 2025)',
+    revised_procedure: 'No',
+    applications_completed: r.applications_completed,
+    average_processing_days: r.average_processing_days,
+  }));
+  for (const office of ['Kati Service Office', 'Ziwani Service Office']) {
+    for (const month of followMonths) {
+      const pilot = office === 'Ziwani Service Office';
+      const centre = pilot ? 10.1 : 7.0;
+      rows.push({
+        office,
+        month,
+        period: 'After (Jul-Dec 2025)',
+        revised_procedure: pilot ? 'Yes' : 'No',
+        applications_completed: intBetween(rand, pilot ? 138 : 145, pilot ? 158 : 165),
+        average_processing_days: round(centre + (rand() - 0.5) * 1.6),
+      });
+    }
+  }
+  const columns = ['office', 'month', 'period', 'revised_procedure', 'applications_completed', 'average_processing_days'];
+  const file = 'mwangaza_permit_pilot_2025.csv';
+  files[file] = toCsv(columns, rows);
+  // Differences are taken from the unrounded means, as a spreadsheet would,
+  // and only the reported figures are rounded.
+  const avg = (office, period) => mean(rows.filter((r) => r.office === office && r.period.startsWith(period)).map((r) => Number(r.average_processing_days)));
+  const zb = avg('Ziwani Service Office', 'Before');
+  const za = avg('Ziwani Service Office', 'After');
+  const kb = avg('Kati Service Office', 'Before');
+  const ka = avg('Kati Service Office', 'After');
+  keys.module6 = {
+    file,
+    means_2dp: { ziwani_before: round(zb, 2), ziwani_after: round(za, 2), kati_before: round(kb, 2), kati_after: round(ka, 2) },
+    ziwani_change: round(za - zb, 2),
+    kati_change: round(ka - kb, 2),
+    difference_in_differences: round((za - zb) - (ka - kb), 2),
+    after_gap_ziwani_minus_kati: round(za - ka, 2),
+    before_gap_ziwani_minus_kati: round(zb - kb, 2),
+  };
+  files['mwangaza_permit_pilot_2025_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County revised permit procedure pilot, 2025',
+    file,
+    description: 'Monthly average processing days at the two service offices before and after Ziwani Service Office piloted a revised permit procedure in July 2025.',
+    unit: 'One office in one month.',
+    period: 'January to December 2025 (24 rows). January to June repeats the Module 2 office records.',
+    fields: [
+      ['office', 'Kati Service Office (comparison) or Ziwani Service Office (pilot).'],
+      ['month', 'Calendar month (YYYY-MM).'],
+      ['period', 'Before (Jan-Jun 2025) or After (Jul-Dec 2025).'],
+      ['revised_procedure', 'Yes when the office used the revised procedure that month.'],
+      ['applications_completed', 'Applications completed that month.'],
+      ['average_processing_days', 'Average days from receipt to completion for applications completed that month.'],
+    ],
+    instructions: [
+      'Calculate the average of average_processing_days for each office in each period (four numbers).',
+      'Calculate the change at Ziwani (after minus before) and at Kati.',
+      'Calculate the difference-in-differences: Ziwani\u2019s change minus Kati\u2019s change.',
+      'Explain what the comparison group adds, and list the assumptions the estimate relies on.',
     ],
   });
 }

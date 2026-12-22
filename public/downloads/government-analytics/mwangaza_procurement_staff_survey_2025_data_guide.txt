@@ -1,0 +1,43 @@
+Mwangaza County procurement staff survey, 2025
+==============================================
+
+FICTIONAL DATA. Mwangaza County is a fictional county created for the Tamu Academy course Government Analytics: Using Data to Improve Public Services. Every record in this file is simulated for teaching. It does not describe any real county, office, business or person.
+
+File: mwangaza_procurement_staff_survey_2025.csv
+Description: An anonymous survey of county staff who handle procurement: supply chain officers and the department officers who raise requisitions.
+Unit of observation: One survey response.
+Period covered: Fielded in August 2025. 64 staff were invited; 48 responded.
+
+DATA DICTIONARY
+---------------
+response_id
+    Random response code. It cannot be linked to a person.
+role
+    Supply chain officer, or Department requisitioning officer.
+department
+    Respondent’s department (supply chain officers all sit in the supply chain management unit).
+tenure_band
+    Years in county service, in bands, to protect anonymity.
+q1_status_visible
+    "I can find out the status of a requisition without having to chase people." 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.
+q2_approvals_timely
+    "Approvals I need from senior officers arrive within the expected time." 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.
+q3_specs_clear
+    "Specifications I receive (or prepare) are clear enough to advertise without revision." 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.
+q4_safe_to_raise
+    "I can raise a problem in the procurement process with my supervisor without negative consequences." 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.
+q5_communication
+    "Communication between the supply chain unit and user departments works well." 1 = strongly disagree, 2 = disagree, 3 = neither, 4 = agree, 5 = strongly agree. Blank = no answer.
+
+EXERCISE INSTRUCTIONS
+---------------------
+1. Calculate the response rate overall and for each role (invited: 22 supply chain officers, 42 department officers).
+2. For each question, calculate the share who agree (4 or 5) among those who answered, overall and by role.
+3. Find the question where the two roles disagree most, and suggest why.
+4. List two reasons the results might not represent all procurement staff.
+
+NOTES
+-----
+Do not try to identify individual respondents. Report results by role only when a group has at least 10 responses.
+
+The worked answers are in the module’s answer guidance on Tamu Academy.

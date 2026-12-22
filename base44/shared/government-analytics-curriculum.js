@@ -1773,4 +1773,838 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
       'Management note: in about 150 words, write to the Finance CECM summarising Mwangaza County\u2019s procurement performance in 2024/25. Include the four county indicators with their bases, the department you would review first and why, one caution about interpretation, and one data issue to fix.',
     requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
   },
+
+  // ── Module 5 ────────────────────────────────────────────────────────────
+  'module-5': {
+    title: 'Understanding Public Servants',
+    estimatedTime: '2 hours 45 minutes',
+    goals: [
+      'Explain why public servants\u2019 experiences matter for performance.',
+      'Compare what administrative data and survey evidence can each show.',
+      'Write clear, neutral survey questions and avoid common design errors.',
+      'Describe sampling, response rates and confidentiality safeguards for staff surveys.',
+      'Identify response biases and interpret survey results with appropriate caution.',
+    ],
+    lessons: [
+      {
+        title: 'Why public servant experiences matter',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Explain how staff experiences connect to service delivery.',
+          'Describe the Mwangaza procurement staff case.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Every public service is delivered by people. The procurement register in Modules 3 and 4 showed that some tenders take months. It could not show what the officers handling them experience: waiting for an approval, receiving a specification that has to be rewritten, not knowing where a file is. Those experiences shape how long the work takes and how well it is done, and the officers themselves are often the best source of evidence about where a process breaks down.',
+              'Asking public servants about their work also matters for its own sake. Staff who feel unable to raise problems are less likely to report errors or misconduct. Staff who see that their views are acted on are more likely to support reform. Module 7 returns to this when it discusses acceptance as a condition for implementation.',
+            ],
+          },
+          {
+            heading: 'The case: approvals and communication',
+            paragraphs: [
+              'After the Module 4 review, Mwangaza County\u2019s supply chain officers raised two recurring difficulties: approvals from senior officers take too long, and communication with the departments that request purchases is poor. The departments\u2019 own officers, who write the requisitions and specifications, tell a different story. To get evidence rather than competing anecdotes, the county surveyed both groups in August 2025.',
+            ],
+          },
+          { callout: { label: 'About the case', text: FICTION_NOTE } },
+        ],
+        check: {
+          question: 'The procurement register shows Roads tenders take 85.5 days on average. Name one thing a staff survey could add that the register cannot.',
+          answer: 'For example: where officers experience the delay (approvals, specification revisions, evaluation), whether they can track files, or whether they feel able to raise problems. The register records dates, not experiences or reasons.',
+        },
+        takeaway: 'Public servants see where processes break down; asking them systematically turns anecdote into evidence and builds support for change.',
+      },
+      {
+        title: 'Administrative data versus survey evidence',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Contrast administrative and survey evidence.',
+          'Explain why combining them is stronger than either alone.',
+        ],
+        blocks: [
+          {
+            table: {
+              caption: 'Two kinds of evidence about the same process',
+              columns: ['', 'Administrative data', 'Staff survey'],
+              cells: [
+                ['What it records', 'What happened: dates, amounts, decisions', 'What people experience and believe: perceptions, reasons, attitudes'],
+                ['Coverage', 'Usually every case', 'Usually a sample of staff, and only those who respond'],
+                ['Main weakness', 'Records only what the process required', 'Answers can be biased by how questions are asked and who answers'],
+                ['Cost', 'Low: already collected', 'Higher: must be designed, fielded and analysed'],
+                ['Best for', 'Measuring performance', 'Explaining performance and testing possible causes'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'The two are strongest together. If the register shows long gaps between requisition and advertisement, and supply chain officers report that specifications usually need revising, the two sources point to the same place. If they conflict, that is useful too: perhaps the delay is not where people believe it is.',
+              'Surveys of public servants are widely used. The United States federal government runs an annual employee survey; the United Kingdom runs the Civil Service People Survey. Their value comes less from any single figure than from tracking the same questions over time and comparing units.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Supply chain officers say approvals cause most delays. Which administrative data could test that claim?',
+          answer: 'Records of when each approval was requested and granted, if the system keeps them. Comparing the time spent waiting for approvals with the time spent on other steps would show whether approvals are the main source of delay.',
+        },
+        takeaway: 'Administrative data measures what happened; surveys help explain why. Use them together and look for agreement or conflict.',
+      },
+      {
+        title: 'Designing clear and neutral survey questions',
+        estimatedTime: '35 minutes',
+        objectives: [
+          'Recognise leading, double-barrelled, vague and loaded questions.',
+          'Write statements and response scales that measure one thing clearly.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Small wording choices change answers. A good survey question asks about one thing, in plain words, without suggesting the answer, about something the respondent can actually know.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Common design errors and better versions',
+              columns: ['Problem', 'Poor question', 'Better question'],
+              cells: [
+                ['Leading', 'Don\u2019t you agree that approvals are far too slow?', 'Approvals I need from senior officers arrive within the expected time. (Agree to disagree scale)'],
+                ['Double-barrelled', 'Specifications are clear and submitted on time.', 'Ask two questions: one on clarity, one on timeliness.'],
+                ['Vague', 'Is procurement OK?', 'I can find out the status of a requisition without having to chase people.'],
+                ['Loaded', 'How much time do you waste on pointless paperwork?', 'About how many hours a week do you spend completing procurement forms?'],
+                ['Beyond knowledge', 'Are other departments\u2019 tenders evaluated fairly?', 'Ask only about processes the respondent works on directly.'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Response scales',
+            list: [
+              'Use a balanced scale with equal positive and negative options, for example 1 strongly disagree, 2 disagree, 3 neither agree nor disagree, 4 agree, 5 strongly agree.',
+              'Keep the same scale direction throughout the survey.',
+              'Let respondents skip a question rather than forcing an answer.',
+              'Test the questions with a few people from each group before fielding them, and revise anything they misread.',
+            ],
+          },
+          {
+            heading: 'The questions Mwangaza asked',
+            list: [
+              'I can find out the status of a requisition without having to chase people.',
+              'Approvals I need from senior officers arrive within the expected time.',
+              'Specifications I receive (or prepare) are clear enough to advertise without revision.',
+              'I can raise a problem in the procurement process with my supervisor without negative consequences.',
+              'Communication between the supply chain unit and user departments works well.',
+            ],
+            ordered: true,
+          },
+        ],
+        check: {
+          question: 'What is wrong with "The supply chain unit is slow and unhelpful", and how would you fix it?',
+          answer: 'It is double-barrelled (slow and unhelpful) and loaded (it assumes a negative). Split it into two neutral statements, for example "Requisitions I submit are advertised within the expected time" and "Supply chain officers answer my questions about requisitions promptly", each with an agree to disagree scale.',
+        },
+        takeaway: 'Ask about one thing, in plain and neutral words, about what the respondent knows, on a balanced scale; then test the questions.',
+      },
+      {
+        title: 'Survey sampling and confidentiality',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Define population, sample and response rate.',
+          'Explain why confidentiality affects honesty.',
+          'Apply simple rules to protect respondents when reporting.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Population', meaning: 'Everyone the survey is meant to describe: here, all 64 county staff who handle procurement.' },
+              { term: 'Sample', meaning: 'The people actually invited or selected. Mwangaza invited all 64 (a census of the population).' },
+              { term: 'Response rate', meaning: 'Responses received divided by people invited. Mwangaza received 48 of 64: 75.0%.' },
+            ],
+          },
+          {
+            table: {
+              caption: 'Response rates in the Mwangaza survey (fictional)',
+              columns: ['Group', 'Invited', 'Responded', 'Response rate'],
+              cells: [
+                ['Supply chain officers', '22', '19', '86.4%'],
+                ['Department requisitioning officers', '42', '29', '69.0%'],
+                ['All', '64', '48', '75.0%'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'A high overall rate can hide uneven rates between groups. Supply chain officers, who raised the complaint, responded at a higher rate than department officers. If the people who responded differ from those who did not, results can be biased even when the total looks healthy.',
+            ],
+          },
+          {
+            heading: 'Confidentiality',
+            paragraphs: [
+              'Public servants are unlikely to report problems honestly if they fear their answers could be traced to them. The Mwangaza survey recorded no names or posts, used random response codes and grouped years of service into bands. Rules for reporting matter as much as rules for collection: report results only for groups large enough that no one can be identified (the course uses at least 10 responses), never publish comments that reveal who wrote them, and keep the raw file with a small number of named analysts.',
+            ],
+          },
+        ],
+        check: {
+          question: 'A manager asks for survey results for the three supply chain officers who work on Roads tenders. What should you reply?',
+          answer: 'That the group is too small to report without identifying people. Results can be given for supply chain officers as a whole (19 responses), which protects confidentiality and keeps future responses honest.',
+        },
+        takeaway: 'Report response rates by group, protect anonymity in both collection and reporting, and never report groups too small to hide individuals.',
+      },
+      {
+        title: 'Understanding response bias',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Name common forms of response bias.',
+          'Recognise them in a survey design or result.',
+          'Describe ways to reduce them.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Non-response bias', meaning: 'Results are distorted because people who did not respond differ from those who did.' },
+              { term: 'Social desirability bias', meaning: 'Respondents give the answer they think is expected or acceptable rather than the true one.' },
+              { term: 'Acquiescence bias', meaning: 'A tendency to agree with statements regardless of their content.' },
+              { term: 'Fear of consequences', meaning: 'Respondents soften criticism because they worry answers could be traced back to them.' },
+              { term: 'Recall bias', meaning: 'Respondents remember past events inaccurately, often overweighting recent or dramatic ones.' },
+            ],
+          },
+          {
+            heading: 'Reducing bias',
+            list: [
+              'Guarantee and demonstrate anonymity; explain how results will be used.',
+              'Word some statements positively and some negatively, so acquiescence does not push every result in one direction.',
+              'Ask about recent, specific experiences ("in the last three months") rather than general impressions.',
+              'Compare respondents with the population, for example by role and tenure, to check for non-response bias.',
+              'Combine survey results with administrative data that is not affected by how people answer.',
+            ],
+          },
+          {
+            example: {
+              title: 'Reading the Mwangaza response rates for bias',
+              paragraphs: [
+                'Supply chain officers responded at 86.4% and department officers at 69.0%. If dissatisfied department officers were more likely to respond, department results would look worse than reality; if satisfied ones were, better. The survey cannot settle which, but it can be reported honestly: "Department results reflect 29 of 42 officers."',
+              ],
+            },
+          },
+        ],
+        check: {
+          question: 'Almost everyone agrees with every positively worded statement in a survey. Which bias might be at work, and what design change would reveal it?',
+          answer: 'Acquiescence bias, possibly with social desirability. Including some negatively worded statements would show whether people agree with everything or answer according to content.',
+        },
+        takeaway: 'Non-response, social desirability, acquiescence, fear and recall can all distort answers; design against them and report results with their limits.',
+      },
+      {
+        title: 'Interpreting survey findings',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Summarise agreement scales with percentages.',
+          'Compare groups and find the largest gaps.',
+          'Write findings that respect the survey\u2019s limits.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'A common way to summarise an agreement scale is the share who agree (4 or 5) among those who answered the question. Report the number who answered, because some people skip questions. Averages of 1 to 5 scores are also used, but they treat the distance between "disagree" and "neither" as equal to the distance between "agree" and "strongly agree", which may not be true.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Share who agree (4 or 5), by role (fictional)',
+              columns: ['Statement', 'Supply chain officers', 'Department officers', 'All'],
+              cells: [
+                ['Status of a requisition is visible', '18.8% (n=16)', '0.0% (n=26)', '7.1% (n=42)'],
+                ['Approvals arrive in expected time', '0.0% (n=18)', '0.0% (n=28)', '0.0% (n=46)'],
+                ['Specifications are clear enough to advertise', '0.0% (n=19)', '50.0% (n=28)', '29.8% (n=47)'],
+                ['Safe to raise a problem with supervisor', '42.1% (n=19)', '27.6% (n=29)', '33.3% (n=48)'],
+                ['Communication between unit and departments works well', '5.3% (n=19)', '0.0% (n=28)', '2.1% (n=47)'],
+              ],
+              rowHeaders: true,
+              note: 'n is the number who answered that statement. File: mwangaza_procurement_staff_survey_2025.csv.',
+            },
+          },
+          {
+            heading: 'What the results suggest',
+            list: [
+              'Approvals: no respondent in either group agreed that approvals arrive on time. Both sides of the process see the same problem.',
+              'Specifications: the largest gap. Half of department officers think their specifications are clear; no supply chain officer does. This is a perception gap worth exploring with both groups together.',
+              'Visibility and communication: almost nobody agrees, in either group. A shared tracking tool or regular check-ins might address both.',
+              'Raising problems: only a third feel safe to raise problems with a supervisor, which could make reform harder.',
+            ],
+          },
+          {
+            callout: { label: 'Interpret with care', text: 'These are perceptions from 48 of 64 staff in one month. They point to where the process is felt to break down, and they are strongest where they agree with administrative evidence. Before acting, check approval times in the records and discuss the specification gap with both groups.' },
+          },
+        ],
+        check: {
+          question: 'Why is the specification result more useful for designing a reform than the overall 29.8% agreement figure?',
+          answer: 'Because the overall figure hides a large disagreement between roles. Supply chain officers find specifications unclear while half of department officers believe they are clear, which suggests different expectations, a problem that needs joint standards or guidance rather than blame on one side.',
+        },
+        takeaway: 'Summarise with shares and their bases, look for gaps between groups, and treat survey results as perceptions to be checked against records.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Mwangaza procurement staff survey, 2025 (CSV)',
+        description: '48 fictional anonymous survey responses, five statements on a five-point agreement scale.',
+        format: 'CSV, 4 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_staff_survey_2025.csv`,
+      },
+      {
+        title: 'Data guide for the staff survey (TXT)',
+        description: 'Questions, response scale, data dictionary, confidentiality rule and instructions.',
+        format: 'Text, 3 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_staff_survey_2025_data_guide.txt`,
+      },
+    ],
+    activity: {
+      intro:
+        'Part A asks you to design a short staff survey; Part B asks you to interpret the Mwangaza results. Download the survey file and its data guide.',
+      steps: [
+        'Part A: write five survey statements for county staff about a public service process you know (for example permits, clinic supplies or school bursaries). Each must ask about one thing, in neutral words, about something staff experience directly.',
+        'Part A: give the response scale you would use, and one sentence on how you would protect respondents\u2019 anonymity.',
+        'Part B: calculate the response rate overall and for each role.',
+        'Part B: for each statement, calculate the share who agree (4 or 5) among those who answered, overall and by role. Use =COUNTIFS(B2:B49,"Supply chain officer",E2:E49,">=4") divided by =COUNTIFS(B2:B49,"Supply chain officer",E2:E49,"<>") for statement 1, and so on.',
+        'Part B: identify the statement with the largest gap between roles, and give two possible explanations.',
+        'Part B: name two reasons the results might not represent all 64 procurement staff.',
+      ],
+      solution: {
+        blocks: [
+          {
+            heading: 'Part A: what good statements look like',
+            list: [
+              'Each addresses one experience, such as "Stock requests I submit are acknowledged within two working days".',
+              'None suggests an answer or assumes a problem.',
+              'They use the same balanced five-point scale, and at least one is worded negatively to detect acquiescence.',
+              'Anonymity: no names or posts, banded tenure, reporting only for groups of 10 or more.',
+            ],
+          },
+          {
+            heading: 'Part B: verified results',
+            table: {
+              columns: ['Result', 'Value'],
+              cells: [
+                ['Response rate, all', '48 of 64 = 75.0%'],
+                ['Supply chain officers', '19 of 22 = 86.4%'],
+                ['Department officers', '29 of 42 = 69.0%'],
+                ['Largest gap between roles', 'Specifications clear: 0.0% of supply chain officers agree (n=19) against 50.0% of department officers (n=28)'],
+                ['Unanswered items', '10 blanks across all statements; shares use only those who answered'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Possible explanations and limits',
+            list: [
+              'The specification gap may reflect different standards (departments know what they need; supply chain officers know what can be advertised and evaluated), or reluctance to criticise one\u2019s own work (social desirability).',
+              'Results may not represent everyone because department officers responded at a lower rate, because dissatisfied staff may be more motivated to answer, and because some may have softened answers despite anonymity.',
+            ],
+          },
+        ],
+      },
+    },
+    keyTerms: [
+      { term: 'Response rate', meaning: 'Responses received divided by people invited.' },
+      { term: 'Leading question', meaning: 'A question worded to push respondents towards a particular answer.' },
+      { term: 'Double-barrelled question', meaning: 'A question that asks about two things at once.' },
+      { term: 'Non-response bias', meaning: 'Distortion caused by differences between those who respond and those who do not.' },
+      { term: 'Perception gap', meaning: 'A difference in how two groups see the same process.' },
+    ],
+    quiz: {
+      passingScore: 6,
+      questions: [
+        {
+          id: 'q1',
+          question: 'What can a staff survey show that the procurement register cannot?',
+          options: [
+            'How many tenders were awarded.',
+            'How staff experience the process and where they believe it breaks down.',
+            'The value of each contract.',
+            'The exact date of each award.',
+          ],
+          correctIndex: 1,
+          feedback: 'Registers record what happened; surveys capture experiences, perceptions and reasons.',
+        },
+        {
+          id: 'q2',
+          question: 'Which question is double-barrelled?',
+          options: [
+            'Approvals I need arrive within the expected time.',
+            'Specifications are clear and submitted on time.',
+            'I can find out the status of a requisition without chasing people.',
+            'I can raise a problem with my supervisor without negative consequences.',
+          ],
+          correctIndex: 1,
+          feedback: 'It asks about clarity and timeliness together. A respondent who agrees with one and not the other cannot answer accurately.',
+        },
+        {
+          id: 'q3',
+          question: 'Mwangaza invited 64 staff and received 48 responses. What is the response rate?',
+          options: ['48.0%', '64.0%', '75.0%', '133.3%'],
+          correctIndex: 2,
+          feedback: '48 \u00f7 64 \u00d7 100 = 75.0%.',
+        },
+        {
+          id: 'q4',
+          question: 'Why should results for a group of three officers not be reported?',
+          options: [
+            'Because three is not a whole percentage.',
+            'Because individuals could be identified, which breaks confidentiality and discourages honest answers.',
+            'Because small groups always answer positively.',
+            'Because their answers are less important.',
+          ],
+          correctIndex: 1,
+          feedback: 'Reporting tiny groups can reveal who said what. The course reports only groups with at least 10 responses.',
+        },
+        {
+          id: 'q5',
+          question: 'Which result shows the largest difference between the two roles in the Mwangaza survey?',
+          options: [
+            'Approvals arrive in expected time.',
+            'Communication works well.',
+            'Specifications are clear enough to advertise.',
+            'Status of a requisition is visible.',
+          ],
+          correctIndex: 2,
+          feedback: '0.0% of supply chain officers agree, against 50.0% of department officers: a perception gap between the people who write specifications and those who advertise them.',
+        },
+        {
+          id: 'b1',
+          question: 'Bias identification: staff who are unhappy with procurement are more likely to complete the survey than staff who are content. Which bias is this?',
+          options: ['Recall bias', 'Non-response bias', 'Acquiescence bias', 'Social desirability bias'],
+          correctIndex: 1,
+          feedback: 'When who responds depends on their views, the respondents differ from the population. That is non-response bias.',
+        },
+        {
+          id: 'b2',
+          question: 'Bias identification: officers rate their own department\u2019s specifications as clear because admitting otherwise would reflect badly on them. Which bias is most likely?',
+          options: ['Social desirability bias', 'Recall bias', 'Non-response bias', 'Sampling error'],
+          correctIndex: 0,
+          feedback: 'Answering in a way that presents oneself favourably is social desirability bias.',
+        },
+        {
+          id: 'b3',
+          question: 'Bias identification: a survey asks officers to rate "procurement over the past five years", and most answers reflect a major delay last month. Which bias is this?',
+          options: ['Acquiescence bias', 'Recall bias', 'Non-response bias', 'Leading question'],
+          correctIndex: 1,
+          feedback: 'Recent or dramatic events dominate memory. Asking about a short, recent, specific period reduces recall bias.',
+        },
+      ],
+    },
+    reflection:
+      'Reflect on the Mwangaza survey results. In about 150 words, explain what you would recommend the county do next about the specification gap and the approval delays, and how you would check the survey\u2019s findings against the procurement register before acting.',
+    requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
+  },
+
+  // ── Module 6 ────────────────────────────────────────────────────────────
+  'module-6': {
+    title: 'Evaluating Government Programs',
+    estimatedTime: '3 hours',
+    goals: [
+      'Distinguish correlation from causation in government data.',
+      'Use counterfactual reasoning to define a programme\u2019s impact.',
+      'Explain treatment and comparison groups, and why randomisation helps.',
+      'Calculate and interpret a simple difference-in-differences estimate.',
+      'Identify selection bias, spillovers and uncertainty, and report evaluation results responsibly.',
+    ],
+    lessons: [
+      {
+        title: 'Correlation versus causation',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Define correlation and causation.',
+          'Identify confounding factors and reverse causation.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Correlation', meaning: 'Two things tend to move together: when one is higher, the other tends to be higher (or lower).' },
+              { term: 'Causation', meaning: 'A change in one thing produces a change in the other.' },
+              { term: 'Confounder', meaning: 'A third factor that affects both things and makes them move together without one causing the other.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Earlier modules kept warning that differences do not prove causes. In Module 1, online permit applications were decided faster than walk-in ones. In Module 2, the office with a case-tracking system performed better. In Module 4, the department with the most single-bid tenders also had the most overruns. Each is a correlation. Each invites a causal story, and each could have another explanation.',
+            ],
+          },
+          {
+            heading: 'Three alternative explanations to check',
+            list: [
+              'Confounding: online applicants may run simpler businesses with complete documents. Simplicity could explain both their choice of channel and their faster decisions.',
+              'Reverse causation: perhaps the faster office was given the tracking system because it was already well managed, rather than performing well because of the system.',
+              'Chance: with few observations, patterns can appear by coincidence.',
+            ],
+          },
+          {
+            paragraphs: [
+              'Policy decisions often rest on causal claims: "this reform will cut delays". This module introduces the reasoning and simple tools that let an analyst test such a claim more credibly than by comparing two numbers.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Wards with more county health workers have more recorded malaria cases. Does adding health workers cause malaria? What is a more likely explanation?',
+          answer: 'No. Health workers are probably sent where malaria is common (reverse causation), and more health workers also means more cases are diagnosed and recorded (a measurement effect).',
+        },
+        takeaway: 'A correlation is a starting point; before claiming a cause, rule out confounding, reverse causation and chance.',
+      },
+      {
+        title: 'Counterfactual reasoning',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Define the counterfactual and impact.',
+          'Explain why before-and-after comparisons can mislead.',
+          'Introduce the Mwangaza permit pilot.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Impact', meaning: 'The difference between what happened with a programme and what would have happened without it.' },
+              { term: 'Counterfactual', meaning: 'What would have happened without the programme. It can never be observed directly, so it must be estimated.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Impact evaluation is the task of estimating the counterfactual well. The simplest approach compares the same place before and after a programme. That works only if nothing else changed over the period, which is rarely true: seasons change, staff are hired, systems improve, the economy moves.',
+            ],
+          },
+          {
+            heading: 'The case: a revised permit procedure',
+            paragraphs: [
+              'After Module 2\u2019s comparison, Mwangaza County decided to pilot a revised permit procedure at Ziwani Service Office from July 2025: documents are checked against a written checklist when an application is received, so incomplete files are caught on day one, and applicants receive SMS updates on their status. Kati Service Office continued as before. The county now wants to know whether the revised procedure reduced processing times.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Average monthly processing days, January to December 2025 (fictional)',
+              columns: ['Office', 'Before (Jan to Jun)', 'After (Jul to Dec)', 'Change'],
+              cells: [
+                ['Ziwani (pilot)', '14.38', '10.22', '\u22124.17'],
+                ['Kati (no change)', '7.50', '6.83', '\u22120.67'],
+              ],
+              rowHeaders: true,
+              note: 'Averages of monthly figures, six months each, from mwangaza_permit_pilot_2025.csv. January to June repeats the Module 2 records. Changes are calculated from unrounded averages.',
+            },
+          },
+          {
+            paragraphs: [
+              'Ziwani\u2019s processing time fell by about 4.2 days. Was all of that the revised procedure? Kati, which changed nothing, also improved slightly. Something else, perhaps seasonal demand or a county-wide change, seems to have helped both offices. A before-and-after comparison at Ziwani alone would credit the procedure with that general improvement too.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why can a counterfactual never be observed directly?',
+          answer: 'Because the same office in the same period cannot both use and not use the procedure. We see only what happened; what would have happened otherwise must be estimated, usually from a comparison group.',
+        },
+        takeaway: 'Impact is the difference from the counterfactual; before-and-after comparisons assume nothing else changed, which is rarely true.',
+      },
+      {
+        title: 'Treatment and comparison groups',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Define treatment and comparison groups.',
+          'Calculate a difference-in-differences estimate step by step.',
+          'State the parallel trends assumption.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Treatment group', meaning: 'The units that receive the programme: here, Ziwani Service Office.' },
+              { term: 'Comparison group', meaning: 'Similar units that do not receive it, used to estimate the counterfactual: here, Kati Service Office.' },
+              { term: 'Difference-in-differences', meaning: 'An estimate of impact: the change in the treatment group minus the change in the comparison group over the same period.' },
+            ],
+          },
+          {
+            heading: 'Difference-in-differences, step by step',
+            example: {
+              title: 'Estimating the pilot\u2019s effect',
+              steps: [
+                'Change at Ziwani: 10.22 \u2212 14.38 = \u22124.17 days (using unrounded averages).',
+                'Change at Kati over the same months: 6.83 \u2212 7.50 = \u22120.67 days. This estimates what would have happened at Ziwani without the pilot.',
+                'Difference-in-differences: \u22124.17 \u2212 (\u22120.67) = \u22123.50 days.',
+              ],
+              result: 'The estimate suggests the revised procedure reduced Ziwani\u2019s average processing time by about 3.5 days, rather than the 4.2 days a simple before-and-after comparison suggests.',
+            },
+          },
+          {
+            paragraphs: [
+              'The same answer comes from comparing gaps. Before the pilot, Ziwani was 6.88 days slower than Kati; afterwards it was 3.38 days slower. The gap narrowed by 3.50 days.',
+            ],
+          },
+          {
+            heading: 'The key assumption',
+            paragraphs: [
+              'Difference-in-differences assumes parallel trends: without the pilot, Ziwani\u2019s processing time would have changed by the same amount as Kati\u2019s. The offices do not need to start at the same level; they need to be moving in the same way. You can partly check this by looking at earlier months: if the offices\u2019 figures moved together before July, the assumption is more plausible. If Ziwani was already improving faster, the estimate will overstate the pilot\u2019s effect.',
+            ],
+          },
+        ],
+        check: {
+          question: 'If Kati had improved by 3 days over the same period instead of 0.67, what would the difference-in-differences estimate be?',
+          answer: '\u22124.17 \u2212 (\u22123) = \u22121.17 days. More of Ziwani\u2019s improvement would then be attributed to general trends, and less to the pilot.',
+        },
+        takeaway: 'Subtract the comparison group\u2019s change from the treatment group\u2019s change; the estimate is only as good as the parallel trends assumption.',
+      },
+      {
+        title: 'Introduction to randomized controlled trials',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Explain how random assignment creates a credible counterfactual.',
+          'Describe when a randomized trial is feasible and ethical in government.',
+          'Recognise a published randomized evaluation from Kenya.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'In a randomized controlled trial (RCT), units are assigned to the treatment or comparison group by chance, for example by lottery. With enough units, random assignment makes the groups similar on average in every respect, measured or not. Any later difference between them can then be attributed to the programme with much more confidence than in a comparison of groups that chose, or were chosen, differently.',
+              'Mwangaza could not randomise with two offices: two units are far too few, and the pilot site was chosen because it was struggling. But a county with many similar units (wards, clinics, schools, applications) often can.',
+            ],
+          },
+          {
+            heading: 'A published example from Kenya',
+            paragraphs: [
+              'One of the best-known randomized evaluations in development economics took place in Busia District, Kenya, in the late 1990s. A school-based deworming programme was phased in across 75 primary schools in randomly assigned groups. Because the order was random, schools that started later served as a comparison for those that started earlier. The study by Edward Miguel and Michael Kremer, published in 2004, found that deworming reduced pupil absence. Phasing in a programme that cannot reach everyone at once is a common way to randomise fairly.',
+            ],
+          },
+          {
+            heading: 'When randomisation can work in government',
+            list: [
+              'There are many similar units and not enough resources to serve all of them at once.',
+              'The order of roll-out can fairly be decided by lottery.',
+              'Withholding or delaying the programme for some units does not cause harm.',
+              'The outcome can be measured in the same way for both groups.',
+            ],
+          },
+          {
+            callout: { label: 'Ethics', text: 'Randomisation is not appropriate where a programme is a legal entitlement, where delaying it would cause harm, or where it is already known to work. Evaluations involving people should be reviewed for ethics and should protect participants\u2019 data.' },
+          },
+        ],
+        check: {
+          question: 'Mwangaza wants to test SMS reminders for permit renewals across 400 businesses. Could it randomise? How?',
+          answer: 'Yes. With 400 similar units it could randomly assign half to receive reminders and half not (or to receive them later), then compare on-time renewal rates. Missing a reminder delays a renewal but does not cause serious harm, so it is reasonable to randomise.',
+        },
+        takeaway: 'Random assignment makes treatment and comparison groups alike on average, giving a credible counterfactual when there are many units and roll-out can fairly be randomised.',
+      },
+      {
+        title: 'Common evaluation challenges',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Recognise selection bias, regression to the mean, spillovers and small numbers.',
+          'Apply them to the Mwangaza pilot.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Selection bias', meaning: 'The treatment group differs from the comparison group in ways that affect the outcome, because of how units were chosen or chose themselves.' },
+              { term: 'Regression to the mean', meaning: 'Units chosen because they had unusually extreme results tend to move back towards average later, even without any programme.' },
+              { term: 'Spillover', meaning: 'The programme affects the comparison group as well, for example when staff or ideas move between units.' },
+            ],
+          },
+          {
+            heading: 'Applying them to the pilot',
+            list: [
+              'Selection: Ziwani was chosen because it was the slower office. Offices chosen for poor performance may differ from the comparison in other ways, such as their applicants or their management.',
+              'Regression to the mean: if Ziwani\u2019s first half of 2025 was unusually bad, some improvement might have come anyway. Looking at Ziwani\u2019s figures from earlier years would help.',
+              'Spillovers: if Kati staff heard about the checklist and started using it informally, Kati\u2019s improvement would partly reflect the pilot, and the estimate would understate the effect.',
+              'Other changes: if Ziwani also received new staff or computers in July, the estimate would credit the procedure with their effect.',
+              'Small numbers: six monthly figures per office per period. Month-to-month variation is large relative to the effect; the estimate is uncertain.',
+            ],
+          },
+          {
+            heading: 'Uncertainty',
+            paragraphs: [
+              'Ziwani\u2019s monthly averages before the pilot ranged from 12.1 to 16.2 days. With so much variation, a different six months might have produced a somewhat different estimate. Statistical methods can put a range around the estimate; at a minimum, report it as approximate ("about 3.5 days") and avoid false precision.',
+            ],
+          },
+        ],
+        check: {
+          question: 'How would spillovers to Kati affect the difference-in-differences estimate?',
+          answer: 'They would make Kati improve more than it otherwise would, so subtracting Kati\u2019s change would remove some genuine effect of the pilot. The estimate would understate the procedure\u2019s impact.',
+        },
+        takeaway: 'Check how the treatment group was chosen, whether it was at an extreme, whether the comparison was affected, what else changed, and how much the figures vary.',
+      },
+      {
+        title: 'Interpreting evaluation findings responsibly',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Write a balanced evaluation finding.',
+          'Distinguish an estimate from a guarantee about scaling up.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'An evaluation result is an estimate about a particular programme, place and period. Reporting it responsibly means stating the estimate, the method, the main assumptions and the main uncertainties, and being careful about what it implies for other places.',
+            ],
+          },
+          {
+            example: {
+              title: 'A balanced finding for the Mwangaza pilot',
+              paragraphs: [
+                'Between the first and second halves of 2025, average permit processing time fell by 4.2 days at Ziwani, which piloted a revised procedure, and by 0.7 days at Kati, which did not. Comparing the two suggests the procedure reduced processing time by about 3.5 days. This relies on the assumption that Ziwani would otherwise have followed Kati\u2019s trend. Ziwani was chosen because it was slow, so part of the improvement may be a return towards normal; monthly figures vary widely; and only two offices were compared. The result supports extending the procedure, with continued measurement, rather than proving it will cut times by 3.5 days everywhere.',
+              ],
+            },
+          },
+          {
+            heading: 'Before scaling up',
+            list: [
+              'Would the procedure work the same way in offices with different staff, systems and applicants?',
+              'Can it be rolled out in a way that allows further evaluation, for example in phases?',
+              'What did it cost, and did quality hold up (for example, reopened cases)?',
+              'Do staff and applicants find it workable?',
+            ],
+          },
+        ],
+        check: {
+          question: 'A councillor says: "The pilot proves the new procedure cuts 3.5 days. Let\u2019s promise every trader a 3.5-day faster permit." What would you say?',
+          answer: 'That 3.5 days is an approximate estimate from one office, resting on assumptions, with considerable uncertainty. Results may differ elsewhere. It supports a phased roll-out with continued measurement, not a promise of a specific improvement.',
+        },
+        takeaway: 'Report the estimate with its method, assumptions and uncertainty, and treat scaling up as a new question to test.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Mwangaza permit procedure pilot, 2025 (CSV)',
+        description: 'Monthly processing days at Kati and Ziwani, before and after the pilot: 24 rows.',
+        format: 'CSV, 2 KB',
+        href: `${DOWNLOADS}/mwangaza_permit_pilot_2025.csv`,
+      },
+      {
+        title: 'Data guide for the pilot file (TXT)',
+        description: 'Description, data dictionary, fictional-data notice and calculation instructions.',
+        format: 'Text, 2 KB',
+        href: `${DOWNLOADS}/mwangaza_permit_pilot_2025_data_guide.txt`,
+      },
+    ],
+    activity: {
+      intro:
+        'Part A asks you to calculate the pilot\u2019s estimated effect; Part B asks you to design a better evaluation. Download the pilot file and its data guide.',
+      steps: [
+        'Part A: use =AVERAGEIFS(F2:F25,A2:A25,"Ziwani Service Office",C2:C25,"Before*") and the matching formulas to find the four averages.',
+        'Part A: calculate the change at each office and the difference-in-differences.',
+        'Part A: in two sentences, explain why the difference-in-differences differs from Ziwani\u2019s before-and-after change.',
+        'Evaluation design worksheet (Part B): Mwangaza plans to roll the revised procedure out to 20 ward sub-offices over a year. Describe: the question; the outcome measure; how sub-offices would be assigned to start early or late; the comparison; the data needed; and two risks to the evaluation.',
+      ],
+      solution: {
+        blocks: [
+          {
+            heading: 'Part A: verified results',
+            table: {
+              columns: ['Figure', 'Value'],
+              cells: [
+                ['Ziwani before / after', '14.38 / 10.22 days'],
+                ['Kati before / after', '7.50 / 6.83 days'],
+                ['Change at Ziwani', '\u22124.17 days'],
+                ['Change at Kati', '\u22120.67 days'],
+                ['Difference-in-differences', '\u22123.50 days'],
+              ],
+              rowHeaders: true,
+              note: 'Columns: A office, C period, F average_processing_days. The wildcard "Before*" matches "Before (Jan-Jun 2025)". Unrounded averages give exactly \u22123.50.',
+            },
+          },
+          {
+            paragraphs: [
+              'The before-and-after change at Ziwani (\u22124.17) includes improvements that would have happened anyway. Kati\u2019s change (\u22120.67) estimates that general improvement, so subtracting it gives a fairer estimate of the procedure\u2019s effect (\u22123.50).',
+            ],
+          },
+          {
+            heading: 'Part B: elements of a strong design',
+            list: [
+              'Question: does the revised procedure reduce processing time without increasing reopened cases?',
+              'Outcome: monthly average processing days, plus reopened cases per 100 completed.',
+              'Assignment: a public lottery decides which 10 sub-offices start in the first half of the year and which 10 in the second half.',
+              'Comparison: late starters serve as the comparison for early starters during the first half.',
+              'Data: monthly case records from every sub-office, from at least six months before roll-out.',
+              'Risks: staff moving between sub-offices (spillovers); early starters receiving extra support; incomplete records in some sub-offices.',
+            ],
+          },
+        ],
+      },
+    },
+    keyTerms: [
+      { term: 'Counterfactual', meaning: 'What would have happened without the programme.' },
+      { term: 'Difference-in-differences', meaning: 'Treatment group\u2019s change minus comparison group\u2019s change over the same period.' },
+      { term: 'Parallel trends', meaning: 'The assumption that, without the programme, both groups would have changed by the same amount.' },
+      { term: 'Randomized controlled trial', meaning: 'An evaluation in which units are assigned to treatment or comparison by chance.' },
+      { term: 'Selection bias', meaning: 'Bias from differences between groups caused by how units were chosen.' },
+    ],
+    quiz: {
+      passingScore: 5,
+      questions: [
+        {
+          id: 'q1',
+          question: 'Offices with case-tracking systems process applications faster. Which is a possible alternative explanation?',
+          options: [
+            'Tracking systems always speed up work.',
+            'Better-managed offices may have been given the systems first.',
+            'The data must be wrong.',
+            'Faster offices need no further study.',
+          ],
+          correctIndex: 1,
+          feedback: 'If systems went to offices that were already performing well, the correlation could reflect selection or reverse causation rather than the effect of the system.',
+        },
+        {
+          id: 'q2',
+          question: 'What is the counterfactual in the Mwangaza pilot?',
+          options: [
+            'Kati\u2019s processing time before the pilot.',
+            'Ziwani\u2019s processing time from July to December 2025 had it not used the revised procedure.',
+            'The county\u2019s target processing time.',
+            'Ziwani\u2019s processing time before the pilot.',
+          ],
+          correctIndex: 1,
+          feedback: 'The counterfactual is what would have happened to the treated unit, in the same period, without the programme.',
+        },
+        {
+          id: 'q3',
+          question: 'Ziwani\u2019s average fell by 4.17 days and Kati\u2019s by 0.67 days. What is the difference-in-differences estimate?',
+          options: ['\u22124.84 days', '\u22124.17 days', '\u22123.50 days', '\u22120.67 days'],
+          correctIndex: 2,
+          feedback: '\u22124.17 \u2212 (\u22120.67) = \u22123.50 days.',
+        },
+        {
+          id: 'q4',
+          question: 'What does the parallel trends assumption require?',
+          options: [
+            'Both offices had the same processing time before the pilot.',
+            'Without the pilot, both offices\u2019 processing times would have changed by the same amount.',
+            'Both offices received the pilot.',
+            'Processing times never change over time.',
+          ],
+          correctIndex: 1,
+          feedback: 'The groups may start at different levels; the assumption concerns how they would have changed.',
+        },
+        {
+          id: 'q5',
+          question: 'Why does random assignment strengthen an evaluation?',
+          options: [
+            'It guarantees the programme will work.',
+            'It makes treatment and comparison groups similar on average, including on things that were not measured.',
+            'It removes the need to collect data.',
+            'It makes the evaluation cheaper.',
+          ],
+          correctIndex: 1,
+          feedback: 'Chance assignment balances the groups on average, so later differences can be attributed to the programme more credibly.',
+        },
+        {
+          id: 'q6',
+          question: 'Ziwani was chosen for the pilot because it had the worst processing times. Which challenge does this raise most directly?',
+          options: ['Spillovers', 'Regression to the mean', 'Recall bias', 'Acquiescence bias'],
+          correctIndex: 1,
+          feedback: 'Units chosen for extreme results tend to move back towards average anyway, which can be mistaken for an effect of the programme.',
+        },
+        {
+          id: 'q7',
+          question: 'Which statement reports the pilot result most responsibly?',
+          options: [
+            'The new procedure cuts processing time by exactly 3.5 days.',
+            'The pilot failed because Kati also improved.',
+            'Comparing the offices suggests the procedure reduced processing time by about 3.5 days, under assumptions and with considerable uncertainty.',
+            'The pilot proves the procedure will work in every office.',
+          ],
+          correctIndex: 2,
+          feedback: 'A responsible finding gives the estimate, the method, the main assumption and the uncertainty, without claiming it will hold everywhere.',
+        },
+      ],
+    },
+    reflection:
+      'Evaluation reflection: think of a programme in your own country, county or community that was declared a success. In about 150 words, describe what evidence was used, what the counterfactual would have been, and one alternative explanation for the improvement that the evidence did not rule out.',
+    requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
+  },
 };
