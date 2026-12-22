@@ -26,10 +26,16 @@
  */
 
 import { DIASPORA_PRACTICE } from './practice/diaspora-remittance-economy.js';
+import { ECONOMICS_PRACTICE } from './practice/understanding-african-economies.js';
+import { SOKO_PRACTICE } from './practice/sauti-za-soko.js';
+import { WEALTH_PRACTICE } from './practice/building-wealth-together.js';
 import { gradeLessonAnswers, lessonQuestionProblems } from './template-lessons.js';
 
 export const PRACTICE_SETS = {
   'diaspora-remittance-economy': DIASPORA_PRACTICE,
+  'understanding-african-economies-and-the-global-system': ECONOMICS_PRACTICE,
+  'sauti-za-soko': SOKO_PRACTICE,
+  'building-wealth-together': WEALTH_PRACTICE,
 };
 
 /** The practice sets of one module (with answer keys), or []. */
