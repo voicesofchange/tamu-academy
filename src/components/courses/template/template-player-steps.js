@@ -25,6 +25,12 @@ export function moduleSteps(module) {
   if (module.video) steps.push({ id: 'media', labelKey: 'stepMedia', requirement: 'media' });
   if (Array.isArray(module.goals) && module.goals.length > 0) steps.push({ id: 'goals', labelKey: 'stepGoals' });
   steps.push({ id: 'lesson', labelKey: 'stepLesson', requirement: 'lesson' });
+  // A module with structured lessons lists each one, so the outline can jump
+  // straight to it. The lesson titles arrive already translated.
+  (Array.isArray(module.lessons) ? module.lessons : []).forEach((lesson, index) => {
+    steps.push({ id: `lesson-${index + 1}`, label: lesson.title });
+  });
+  if (Array.isArray(module.resources) && module.resources.length > 0) steps.push({ id: 'resources', labelKey: 'stepResources' });
   if (module.activity) steps.push({ id: 'activity', labelKey: 'stepActivity', requirement: 'activity' });
   if (Array.isArray(module.keyTerms) && module.keyTerms.length > 0) steps.push({ id: 'key-terms', labelKey: 'stepKeyTerms' });
   if (module.quiz) steps.push({ id: 'knowledge-check', labelKey: 'stepKnowledgeCheck', requirement: 'knowledge_check' });

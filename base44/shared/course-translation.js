@@ -50,6 +50,9 @@ export const PROTECTED_TERMS = [
   'boda boda',
   'jua kali',
   'harambee',
+  // The Government Analytics course's fictional county keeps its name in
+  // every language. Added last so earlier tokens keep their numbers.
+  'Mwangaza',
 ];
 
 /**

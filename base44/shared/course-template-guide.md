@@ -60,6 +60,36 @@ export const TEMPLATE_CURRICULUM = {
 - `video`, `video.watchUrl` and any links are shown as links; nothing is
   embedded and no URL is invented for you.
 
+### Structured lessons, downloads and answer guidance (optional)
+
+A module can also carry structured lessons, downloads and worked answers. They
+render after any `lessonSections`, and each lesson appears in the course
+player's outline:
+
+```js
+lessons: [{
+  title: '…', estimatedTime: '25 minutes', objectives: ['…'],
+  blocks: [
+    { heading: '…', paragraphs: ['…'] },                 // text
+    { heading: '…', intro: '…', list: ['…'], ordered: true },
+    { definitions: [{ term: '…', meaning: '…' }] },
+    { table: { caption: '…', columns: ['…'], cells: [['…']], rowHeaders: true, note: '…' } },
+    { example: { title: '…', paragraphs: ['…'], steps: ['…'], result: '…' } },
+    { callout: { label: '…', text: '…' } },
+  ],
+  check: { question: '…', answer: '…' },   // a self-check; the answer is revealed, not graded
+  takeaway: '…',
+}],
+resources: [{ title: '…', description: '…', format: 'CSV, 3 KB', href: '/downloads/…' }],
+activity: { intro: '…', steps: ['…'], solution: { blocks: [/* same block shapes */] } },
+```
+
+- A block's kind is read from the field it carries, so no type value passes
+  through translation.
+- `href` is never translated. Files under `public/` are served as they are.
+- Self-check answers and activity solutions reach the browser; graded quiz
+  answer keys never do.
+
 ## 2. Add the registry entry
 
 In `base44/shared/course-template-config.js`, add one entry to

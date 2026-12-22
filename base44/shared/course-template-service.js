@@ -38,6 +38,8 @@ export const TEMPLATE_TRANSLATED_SECTIONS = [
   'video',
   'goals',
   'lessonSections',
+  'lessons',
+  'resources',
   'activity',
   'keyTerms',
   'quiz',
