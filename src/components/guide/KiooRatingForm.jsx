@@ -15,8 +15,8 @@ export default function KiooRatingForm({
   submitLabel,
   onSubmit,
   submitting,
-  defaultRatings,
-  defaultNote,
+  defaultRatings = undefined,
+  defaultNote = undefined,
 }) {
   const { kiooStatements, ui } = useGuideStrings();
   const [ratings, setRatings] = useState(defaultRatings || {});

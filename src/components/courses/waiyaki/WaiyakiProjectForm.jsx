@@ -28,6 +28,8 @@ const bodyText = {
   fontWeight: 300,
 };
 
+/** @type {import('react').CSSProperties} */
+
 const fieldStyle = {
   width: '100%',
   boxSizing: 'border-box',

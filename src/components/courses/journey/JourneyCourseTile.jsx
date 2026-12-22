@@ -68,7 +68,7 @@ export default function JourneyCourseTile({
   description,
   status,
   visual,
-  progress,
+  progress = undefined,
   actions = [],
   index = 0,
 }) {

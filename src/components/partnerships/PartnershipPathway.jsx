@@ -49,6 +49,8 @@ const CONTENT = {
   note: 'Tamu Academy is an emerging organization, and partnership inquiries are reviewed as capacity allows. Submitting an inquiry does not guarantee a partnership, admission or funding.',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const cardStyle = {
   padding: '1.6rem',
   border: '1px solid rgba(232,184,91,0.18)',

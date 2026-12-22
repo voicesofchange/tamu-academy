@@ -18,8 +18,8 @@ const UI_TEXT = {
  */
 export default function SaverMediaBlock({
   title,
-  meta,
-  note,
+  meta = undefined,
+  note = undefined,
   loadLabel: loadLabelProp,
   alternativeHref,
   alternativeLabel,

@@ -39,6 +39,8 @@ const SUGGESTED_QUESTIONS = [
 const PRIVACY_NOTICE =
   'Please do not share private reflections, assessment answers, medical information, passwords, or personal stories in this chat.';
 
+/** @type {import('react').CSSProperties} */
+
 const BTN_STYLE = {
   position: 'fixed',
   right: 'clamp(1rem, 3vw, 2rem)',
@@ -60,6 +62,8 @@ const BTN_STYLE = {
   boxShadow: '0 4px 18px rgba(0,0,0,0.35)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const OVERLAY = {
   position: 'fixed',
   inset: 0,
@@ -70,6 +74,8 @@ const OVERLAY = {
   justifyContent: 'flex-end',
   padding: 'clamp(0.75rem, 3vw, 2rem)',
 };
+
+/** @type {import('react').CSSProperties} */
 
 const PANEL = {
   width: 'min(420px, 100vw)',

@@ -19,6 +19,8 @@ const panelStyle = {
   backgroundColor: 'rgba(243,234,216,0.015)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const cellStyle = {
   padding: '0.45rem 0.6rem',
   borderBottom: '1px solid rgba(232,184,91,0.12)',

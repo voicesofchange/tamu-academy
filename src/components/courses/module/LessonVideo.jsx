@@ -16,7 +16,7 @@ const CONTENT = {
   saverNote: 'Data-Saver mode keeps the player closed until you ask for it, so this lesson opens without the video loading.',
 };
 
-export default function LessonVideo({ video, fallbackText }) {
+export default function LessonVideo({ video, fallbackText = undefined }) {
   const { content: c } = useTranslatedContent('lesson-video', CONTENT);
   const { isDataSaver } = useDisplayMode();
   const captionedUrl = useCaptionedEmbedUrl(video && video.embedUrl);

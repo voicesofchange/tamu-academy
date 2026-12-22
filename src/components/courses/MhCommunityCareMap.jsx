@@ -32,6 +32,8 @@ const privacyBoxStyle = {
   backgroundColor: 'rgba(232,184,91,0.05)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const textareaStyle = {
   width: '100%',
   boxSizing: 'border-box',

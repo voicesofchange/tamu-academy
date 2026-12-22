@@ -5,6 +5,8 @@ import { useModulePreview } from '@/components/courses/preview/ModulePreviewCont
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.75, fontWeight: 300 };
 
+/** @type {import('react').CSSProperties} */
+
 const inputStyle = {
   width: '100%',
   padding: '0.7rem 0.85rem',

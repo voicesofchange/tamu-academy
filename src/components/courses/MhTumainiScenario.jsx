@@ -90,6 +90,8 @@ const finalMessageBoxStyle = {
   backgroundColor: 'rgba(243,234,216,0.03)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const stepContainerStyle = {
   display: 'flex',
   gap: '0.5rem',

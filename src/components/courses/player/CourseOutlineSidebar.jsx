@@ -32,7 +32,7 @@ function ModuleIcon({ state }) {
   return <Circle {...common} color={muted} strokeWidth={1.7} />;
 }
 
-export default function CourseOutlineSidebar({ course, currentRoute, steps = [], onClose, onNavigate }) {
+export default function CourseOutlineSidebar({ course, currentRoute, steps = [], onClose = undefined, onNavigate = undefined }) {
   const L = useCoursePlayerLabels();
   const P = usePreviewLabels();
   const byRoute = new Map(course.modules.map((item) => [item.route, item]));

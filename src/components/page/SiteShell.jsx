@@ -19,7 +19,7 @@ import StructuredData from '@/components/seo/StructuredData';
  * unlike 'hidden', does not turn the frame into a scroll container — so
  * position: sticky keeps working inside it.
  */
-export default function SiteShell({ children, mainStyle, overflowX = 'hidden' }) {
+export default function SiteShell({ children, mainStyle = undefined, overflowX = 'hidden' }) {
   return (
     <div
       style={{

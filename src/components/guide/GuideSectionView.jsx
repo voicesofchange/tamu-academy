@@ -52,7 +52,7 @@ export default function GuideSectionView({ section }) {
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
           <div>
             <span className="font-guide-body" style={{ ...darkText.eyebrow, display: 'block', marginBottom: '0.4rem' }}>
-              {ui.exercises}
+              {ui.exercisesHeading}
             </span>
             <h2 className="font-guide-heading" style={{ ...darkText.heading, fontSize: 'clamp(1.35rem, 3vw, 1.85rem)', lineHeight: 1.25, margin: 0 }}>
               {ui.writeAnswers}

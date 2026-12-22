@@ -40,7 +40,7 @@ export default function FeaturedStories() {
         const sorted = [...(page.items || [])].sort((a, b) => {
           if (a.status === 'featured' && b.status !== 'featured') return -1;
           if (b.status === 'featured' && a.status !== 'featured') return 1;
-          return new Date(b.created_date) - new Date(a.created_date);
+          return new Date(b.created_date).getTime() - new Date(a.created_date).getTime();
         });
         setStories(sorted);
         setLoading(false);

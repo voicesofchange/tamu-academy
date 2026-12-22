@@ -12,6 +12,8 @@ import { base44 } from '@/api/base44Client';
 const bodyText = { color: 'rgba(243,234,216,0.7)', fontSize: '0.9rem', lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", fontWeight: 300, margin: 0 };
 const cardStyle = { padding: '1.5rem 1.75rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.015)' };
 
+/** @type {import('react').CSSProperties} */
+
 const inputStyle = {
   width: '100%',
   backgroundColor: 'rgba(243,234,216,0.04)',

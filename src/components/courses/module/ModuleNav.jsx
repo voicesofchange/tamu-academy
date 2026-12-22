@@ -41,7 +41,7 @@ const CONTENT = {
   returnToCourse: 'Return to Course',
 };
 
-export default function ModuleNav({ coursePath, courseSlug, prevModule, nextModule, nextLabel, endOfCourse }) {
+export default function ModuleNav({ coursePath, courseSlug, prevModule, nextModule, nextLabel, endOfCourse = undefined }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-module-modulenav', UI_TEXT);
   const { content: c } = useTranslatedContent('module-nav', CONTENT);
   const prevPath = prevModule && prevModule.route ? `/courses/${courseSlug}/${prevModule.route}` : null;

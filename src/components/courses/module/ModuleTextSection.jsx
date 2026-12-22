@@ -15,10 +15,10 @@ const quietBody = { ...bodyText, fontStyle: 'italic', color: 'rgba(243,234,216,0
 export default function ModuleTextSection({
   eyebrow,
   heading,
-  paragraphs,
-  items,
-  intro,
-  placeholder,
+  paragraphs = undefined,
+  items = undefined,
+  intro = undefined,
+  placeholder = undefined,
   ordered = true,
 }) {
   const hasParagraphs = Array.isArray(paragraphs) && paragraphs.length > 0;

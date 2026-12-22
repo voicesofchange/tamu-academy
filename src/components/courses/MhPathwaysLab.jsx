@@ -8,11 +8,14 @@ const subHeading = { color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.4vw, 1.35rem)'
 const partHeading = { color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.8vw, 1.5rem)', fontWeight: 400, lineHeight: 1.25, margin: '2.6rem 0 0.85rem' };
 const promptStyle = { color: 'rgba(243,234,216,0.62)', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: '0.95rem', fontStyle: 'italic', fontWeight: 300 };
 const labelStyle = { color: 'rgba(243,234,216,0.85)', fontSize: '0.8rem', letterSpacing: '0.03em', display: 'block', marginBottom: '0.4rem' };
+/** @type {import('react').CSSProperties} */
 const fieldStyle = { width: '100%', backgroundColor: 'rgba(243,234,216,0.03)', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', padding: '0.7rem 0.9rem', color: '#f8f0df', fontSize: '0.92rem', lineHeight: 1.6, resize: 'vertical', fontFamily: 'inherit' };
 const boxStyle = { padding: '1.4rem 1.6rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' };
 const privacyBoxStyle = { padding: '1.4rem 1.6rem', border: '1px solid rgba(232,184,91,0.3)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.05)' };
 const clearBtnStyle = { display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'rgba(232,184,91,0.9)', fontSize: '0.72rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, border: '1px solid rgba(232,184,91,0.35)', borderRadius: '2px', padding: '0.6rem 1.1rem', background: 'transparent', cursor: 'pointer', fontFamily: 'inherit' };
+/** @type {import('react').CSSProperties} */
 const tableStyle = { width: '100%', borderCollapse: 'collapse', marginBottom: '1rem', fontSize: '0.88rem' };
+/** @type {import('react').CSSProperties} */
 const thStyle = { border: '1px solid rgba(232,184,91,0.22)', padding: '0.6rem 0.7rem', textAlign: 'left', color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500 };
 const tdStyle = { border: '1px solid rgba(232,184,91,0.18)', padding: '0.6rem 0.7rem', color: 'rgba(243,234,216,0.78)', verticalAlign: 'top' };
 const tdInputStyle = { width: '100%', backgroundColor: 'rgba(243,234,216,0.03)', border: 'none', color: '#f8f0df', fontSize: '0.88rem', lineHeight: 1.5, fontFamily: 'inherit', outline: 'none' };

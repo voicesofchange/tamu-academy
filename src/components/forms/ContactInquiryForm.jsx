@@ -113,6 +113,8 @@ const CONTENT = {
   exploreProgrammes: 'Explore Programs',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const inputStyle = {
   width: '100%',
   backgroundColor: 'rgba(243,234,216,0.04)',
@@ -157,7 +159,7 @@ function FieldError({ id, message }) {
   return <p id={id} role="alert" style={errorStyle}>{message}</p>;
 }
 
-export default function ContactInquiryForm({ presetType, presetProgramme, sourcePage, successVariant }) {
+export default function ContactInquiryForm({ presetType = undefined, presetProgramme = undefined, sourcePage = undefined, successVariant = undefined }) {
   const { content: uiText } = useTranslatedContent('ui-components-forms-contactinquiryform', UI_TEXT);
   const { content: c } = useTranslatedContent('contact-form', CONTENT);
   const urlParams = new URLSearchParams(window.location.search);

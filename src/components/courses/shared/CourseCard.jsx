@@ -29,7 +29,7 @@ const CONTENT = {
  *
  * Props: slug | upcoming; headingLevel ('h2' | 'h3', default 'h3').
  */
-export default function CourseCard({ slug, upcoming = null, headingLevel = 'h3' }) {
+export default function CourseCard({ slug = undefined, upcoming = null, headingLevel = 'h3' }) {
   const facts = useCourseFactText();
   const { content: c } = useTranslatedContent('course-card', CONTENT);
   const course = slug ? facts.course(slug) : null;

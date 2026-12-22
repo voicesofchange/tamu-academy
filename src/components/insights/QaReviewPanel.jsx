@@ -33,7 +33,7 @@ const subNote = {
   lineHeight: 1.6,
 };
 
-function Block({ heading, note, children }) {
+function Block({ heading, note = undefined, children }) {
   return (
     <section style={{ marginBottom: '3.5rem' }}>
       <h3 className="font-heading" style={subHeading}>{heading}</h3>

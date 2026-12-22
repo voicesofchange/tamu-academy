@@ -23,7 +23,7 @@ const eyebrowStyle = {
  * In the free Module 1 preview, a section that saves work (by its id) is
  * gated by PreviewSectionGate; outside the preview it renders unchanged.
  */
-export default function ModuleLessonSection({ id, eyebrow, heading, children }) {
+export default function ModuleLessonSection({ id = undefined, eyebrow = undefined, heading = undefined, children }) {
   const { isDataSaver } = useDisplayMode();
 
   const body = (

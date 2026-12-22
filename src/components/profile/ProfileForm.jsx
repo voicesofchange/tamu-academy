@@ -45,6 +45,8 @@ const CONTENT = {
   errNameLength: 'Name must be 120 characters or fewer.',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const inputStyle = {
   width: '100%',
   backgroundColor: 'rgba(243,234,216,0.04)',
