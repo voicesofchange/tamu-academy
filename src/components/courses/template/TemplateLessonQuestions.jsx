@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { base44 } from '@/api/base44Client';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
+import { useModulePreview, usePreviewLabels } from '@/components/courses/preview/ModulePreviewContext';
+import PreviewSignupCard from '@/components/courses/preview/PreviewSignupCard';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.75, fontWeight: 300 };
 const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
@@ -51,6 +53,10 @@ const CONTENT = {
  * is recorded for merely seeing the questions; the lesson is complete only
  * when the server has graded every answer correct.
  *
+ * In the free Module 1 preview (a visitor who is not signed in) the questions
+ * stay readable but cannot be submitted, under the same "create a free
+ * account" card as the module's knowledge check: grading needs an account.
+ *
  * Props: courseSlug, moduleRoute, lessonId, questions (without keys),
  * completed (from saved progress), canSave, onResult(result).
  */
@@ -59,8 +65,22 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
   const [answers, setAnswers] = useState({});
   const [result, setResult] = useState(null);
   const [state, setState] = useState('idle');
+  const { preview } = useModulePreview();
+  const previewLabels = usePreviewLabels();
 
   if (!Array.isArray(questions) || questions.length === 0) return null;
+  if (preview) {
+    return (
+      <div style={{ marginTop: '1.5rem' }}>
+        <div style={{ marginBottom: '1rem' }}>
+          <PreviewSignupCard title={previewLabels.sectionGated} compact />
+        </div>
+        <div inert="" aria-hidden="true" style={{ opacity: 0.45, pointerEvents: 'none', userSelect: 'none' }}>
+          <QuestionList questions={questions} c={c} />
+        </div>
+      </div>
+    );
+  }
   const allAnswered = questions.every((question) => typeof answers[question.id] === 'number');
   const feedbackFor = (id) => (result ? result.feedback.find((entry) => entry.questionId === id) : null);
 
@@ -159,6 +179,28 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
         </div>
       )}
       {state === 'error' && <p className="font-body" role="alert" style={{ color: '#e8955c', fontSize: '0.88rem', margin: '0.75rem 0 0' }}>{c.error}</p>}
+    </section>
+  );
+}
+
+/** The questions as plain, read-only text (used in the free preview). */
+function QuestionList({ questions, c }) {
+  return (
+    <section style={{ padding: '1.25rem 1.35rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', background: 'rgba(232,184,91,0.04)' }}>
+      <span className="font-body" style={eyebrow}>{c.eyebrow}</span>
+      {questions.map((question, index) => (
+        <div key={question.id} style={{ margin: '0 0 1.1rem' }}>
+          <p className="font-body" style={{ ...bodyText, color: '#f8f0df', margin: '0 0 0.4rem' }}>
+            <span style={{ display: 'block', color: 'rgba(243,234,216,0.6)', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
+              {index + 1}. {question.questionType === 'true_false' ? c.trueFalse : c.multipleChoice}
+            </span>
+            {question.prompt}
+          </p>
+          <ul className="font-body" style={{ ...bodyText, margin: 0, paddingLeft: '1.25rem' }}>
+            {(question.options || []).map((option, optionIndex) => <li key={optionIndex}>{option}</li>)}
+          </ul>
+        </div>
+      ))}
     </section>
   );
 }
