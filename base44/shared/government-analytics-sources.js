@@ -119,16 +119,28 @@ const LOOKING_LIKE_A_STATE = {
   url: 'https://doi.org/10.1080/00220388.2012.709614',
 };
 
+const BEHN_CITISTAT = {
+  title: 'The Varieties of CitiStat (Robert D. Behn), Public Administration Review 66(3)',
+  publisher: 'Wiley, for the American Society for Public Administration',
+  year: '2006',
+  url: 'https://doi.org/10.1111/j.1540-6210.2006.00592.x',
+};
+const STRATHERN_GOODHART = {
+  title: '\u2018Improving ratings\u2019: audit in the British University system (Marilyn Strathern), European Review 5(3). Discusses Goodhart\u2019s law and gives its best-known paraphrase.',
+  publisher: 'Cambridge University Press',
+  year: '1997',
+  url: 'https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4',
+};
+
 const SOURCES = {
   'module-1': {
     sources: [
       { claim: 'Kenya\u2019s Constitution of 2010 established 47 counties as a separate level of government.', ...KENYA_CONSTITUTION },
       { claim: 'The Controller of Budget reports on how county budgets are implemented.', ...CONTROLLER_OF_BUDGET },
       { claim: 'The Auditor-General audits county government accounts.', ...AUDITOR_GENERAL },
+      { claim: 'Several city governments in the United States have run regular "stat" performance-review meetings for years.', ...BEHN_CITISTAT },
     ],
-    unsourced: [
-      'Several city governments in the United States have run regular "stat" performance-review meetings for years. (A specific published study or official description is to be added at editorial review.)',
-    ],
+    unsourced: [],
   },
   'module-2': {
     sources: [
@@ -152,10 +164,9 @@ const SOURCES = {
   'module-4': {
     sources: [
       { claim: 'The Open Contracting Partnership and others describe indicators such as single bidding as possible red flags that justify closer review, not proof of wrongdoing.', ...OCP },
+      { claim: 'Goodhart\u2019s law: the observation, attributed to the economist Charles Goodhart and often paraphrased by later writers, that a measure used as a target tends to lose its value as a measure.', ...STRATHERN_GOODHART },
     ],
-    unsourced: [
-      'Goodhart\u2019s law: the observation, usually attributed to the economist Charles Goodhart and often paraphrased by later writers, that a measure used as a target tends to lose its value as a measure. (A primary citation is to be added at editorial review.)',
-    ],
+    unsourced: [],
   },
   'module-5': {
     sources: [
