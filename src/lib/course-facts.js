@@ -15,14 +15,26 @@ import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-track
  * "2–3 hours per module, plus the capstone").
  */
 
-/** The five learning areas, in catalog order. */
+/**
+ * The five learning areas, in catalog order, with the number each area is
+ * known by ("Learning Area 04" is Public Policy & Governance). This is the
+ * only place the numbers are set: the homepage, the Courses page and My
+ * Courses all read them from here. Waiyaki wa Hinga (05) is presented as the
+ * heritage collection rather than by number.
+ */
 export const LEARNING_AREAS = [
-  { id: 'economics-and-development', label: 'Economics & Development' },
-  { id: 'mind-and-wellbeing', label: 'Mind & Wellbeing' },
-  { id: 'waiyaki-wa-hinga', label: 'Waiyaki wa Hinga Heritage & Leadership' },
-  { id: 'ai-technology-and-digital-futures', label: 'AI, Technology & Digital Futures' },
-  { id: 'public-policy-and-governance', label: 'Public Policy & Governance' },
+  { id: 'mind-and-wellbeing', number: '01', label: 'Mind & Wellbeing' },
+  { id: 'economics-and-development', number: '02', label: 'Economics & Development' },
+  { id: 'ai-technology-and-digital-futures', number: '03', label: 'AI, Technology & Digital Futures' },
+  { id: 'public-policy-and-governance', number: '04', label: 'Public Policy & Governance' },
+  { id: 'waiyaki-wa-hinga', number: '05', label: 'Waiyaki wa Hinga Heritage & Leadership', heritage: true },
 ];
+
+/** The two-digit number of a learning area ('04'), or '' if unknown. */
+export function getLearningAreaNumber(areaId) {
+  const area = LEARNING_AREAS.find((a) => a.id === areaId);
+  return area ? area.number : '';
+}
 
 /** The languages every page and lesson can be read in. */
 export const COURSE_LANGUAGES = ['EN', 'SW', 'ES', 'FR'];

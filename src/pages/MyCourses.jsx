@@ -31,6 +31,7 @@ import { useAuth } from '@/lib/AuthContext';
 import { useDisplayMode } from '@/lib/display-mode';
 import { getProfile } from '@/lib/learner-profile';
 import { DASHBOARD_GROUPS, DASHBOARD_FALLBACK, DASHBOARD_VIEWS, getDashboardGroup } from '@/lib/learner-dashboard';
+import { getCourseAreaId, getLearningAreaNumber } from '@/lib/course-facts';
 
 // The same opening band the Courses page uses.
 const HERO_IMG = 'https://media.base44.com/images/public/6a3c91b4c28c3d06e2889307/c5d7236bd_generated_12fdce95.jpg';
@@ -62,10 +63,12 @@ const ALL_COURSES = [
  */
 const hasCompletionPage = (slug) => COURSE_META[slug]?.hasCompletionPage !== false;
 
+// A course tile's number is its learning area's number (course-facts.js).
+const areaNumberOf = (slug) => getLearningAreaNumber(getCourseAreaId(slug));
+
 // Each course keeps the same tile face it wears on the Courses page.
 const COURSE_VISUALS = {
   [MENTAL_HEALTH_COURSE.slug]: {
-    number: '01',
     icon: 'Heart',
     accent: 'rgba(197,90,56,0.28)',
     meta: [
@@ -75,7 +78,6 @@ const COURSE_VISUALS = {
     ],
   },
   [ECONOMICS_COURSE.slug]: {
-    number: '02',
     icon: 'TrendingUp',
     accent: 'rgba(217,155,55,0.30)',
     meta: [
@@ -85,7 +87,6 @@ const COURSE_VISUALS = {
     ],
   },
   [SAUTI_ZA_SOKO_COURSE_SLUG]: {
-    number: '02',
     icon: 'Store',
     accent: 'rgba(217,155,55,0.30)',
     meta: [
@@ -95,7 +96,6 @@ const COURSE_VISUALS = {
     ],
   },
   [WAIYAKI_COURSE_SLUG]: {
-    number: '05',
     icon: 'Scroll',
     accent: 'rgba(197,130,50,0.26)',
     meta: [
@@ -105,7 +105,6 @@ const COURSE_VISUALS = {
     ],
   },
   [DIASPORA_REMITTANCE_COURSE.slug]: {
-    number: '02',
     icon: 'Banknote',
     accent: 'rgba(217,155,55,0.30)',
     meta: [
@@ -115,7 +114,6 @@ const COURSE_VISUALS = {
     ],
   },
   [BUILDING_WEALTH_TOGETHER_COURSE.slug]: {
-    number: '02',
     icon: 'Users',
     accent: 'rgba(217,155,55,0.30)',
     meta: [
@@ -125,7 +123,6 @@ const COURSE_VISUALS = {
     ],
   },
   'government-analytics': {
-    number: '04',
     icon: 'Landmark',
     accent: 'rgba(122,90,56,0.30)',
     meta: [
@@ -364,7 +361,7 @@ export default function MyCourses() {
               <JourneyCourseTile
                 key={course.slug}
                 index={index}
-                number={courseVisuals[course.slug]?.number}
+                number={areaNumberOf(course.slug)}
                 title={course.title}
                 description={course.subtitle}
                 status={statusFor(course.slug)}
@@ -383,7 +380,7 @@ export default function MyCourses() {
             <JourneyBand tone="tint" eyebrow={c.resumeEyebrow} heading={c.resumeHeading}>
               <div style={{ maxWidth: '520px' }}>
                 <JourneyCourseTile
-                  number={courseVisuals[resumeTarget.slug]?.number}
+                  number={areaNumberOf(resumeTarget.slug)}
                   title={`${resumeTarget.firstIncomplete.number}: ${resumeTarget.firstIncomplete.title}`}
                   description={resumeTarget.meta?.title}
                   status={statusFor(resumeTarget.slug)}
@@ -431,7 +428,7 @@ export default function MyCourses() {
                   <JourneyCourseTile
                     key={enr.slug}
                     index={index}
-                    number={courseVisuals[enr.slug]?.number}
+                    number={areaNumberOf(enr.slug)}
                     title={meta?.title}
                     description={meta?.subtitle}
                     status={statusFor(enr.slug)}
