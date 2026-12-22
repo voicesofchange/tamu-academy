@@ -26,6 +26,8 @@ const CONTENT = {
   liveOne: '1 live course',
   comingSoon: 'Coming soon',
   showCourses: 'Show these courses',
+  learningArea: 'Learning Area {number}',
+  heritageLabel: 'Heritage and Leadership Collection',
   areas: {
     'economics-and-development': 'Markets, money, trade and development, from household budgets to the global economy.',
     'mind-and-wellbeing': 'Mental health, culture and community care, grounded in Ubuntu and collective healing.',
@@ -68,6 +70,7 @@ export default function HomeLearningAreas({ onSelect = () => {} }) {
             return (
               <li key={area.id} className={`ha-tile${count ? '' : ' is-soon'}`}>
                 <Icon size={22} strokeWidth={1.5} aria-hidden="true" className="ha-icon" />
+                <p className="font-body ha-number">{area.heritage ? c.heritageLabel : fillTemplate(c.learningArea, { number: area.number })}</p>
                 <h3 className="font-heading ha-title">{facts.area(area.id)}</h3>
                 <p className="font-body ha-desc">{(c.areas && c.areas[area.id]) || CONTENT.areas[area.id]}</p>
                 <p className="font-body ha-count">
@@ -101,6 +104,7 @@ const AREAS_CSS = `
 .ha-tile { display: flex; flex-direction: column; padding: 1.2rem 1.15rem 1.25rem; border: 1px solid rgba(232,184,91,0.2); border-radius: 10px; background: rgba(243,234,216,0.025); }
 .ha-tile.is-soon { border-style: dashed; }
 .ha-icon { color: #e8b85b; margin-bottom: 0.7rem; }
+.ha-number { margin: 0.55rem 0 0; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #e8b85b; }
 .ha-title { color: #f8f0df; font-size: 1.08rem; font-weight: 500; line-height: 1.25; margin: 0 0 0.45rem; }
 .ha-desc { color: rgba(243,234,216,0.68); font-size: 0.82rem; line-height: 1.55; margin: 0 0 0.85rem; flex: 1; }
 .ha-count { color: #e8b85b; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }

@@ -12,6 +12,7 @@ import CourseCard from '@/components/courses/shared/CourseCard';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { HOME_STATS } from '@/lib/home-course-catalog';
+import { getLearningAreaNumber } from '@/lib/course-facts';
 import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { Check } from 'lucide-react';
 import { ECONOMICS_DEVELOPMENT_TRACKS } from '@/lib/economics-tracks';
@@ -47,7 +48,6 @@ const CONTENT = {
   courseAreas: [
     {
       id: 'mind-and-wellbeing',
-      number: '01',
       area: 'Mind and Wellbeing',
       courses: [
         {
@@ -71,7 +71,6 @@ const CONTENT = {
     },
     {
       id: 'economics-and-development',
-      number: '02',
       area: 'Economics and Development',
       courses: [
         {
@@ -143,7 +142,6 @@ const CONTENT = {
     },
     {
       id: 'ai-technology-and-digital-futures',
-      number: '03',
       area: 'AI, Technology and Digital Futures',
       courses: [
         {
@@ -165,7 +163,6 @@ const CONTENT = {
     },
     {
       id: 'public-policy-and-governance',
-      number: '04',
       area: 'Public Policy and Governance',
       courses: [
         {
@@ -202,7 +199,6 @@ const CONTENT = {
     },
     {
       id: 'waiyaki-wa-hinga',
-      number: '05',
       area: 'Waiyaki wa Hinga Heritage and Leadership Collection',
       heritage: true,
       courses: [
@@ -310,7 +306,7 @@ export default function Courses() {
           {c.courseAreas.map((area, ai) => (
             <div key={area.id} id={area.id} style={{ marginBottom: ai < c.courseAreas.length - 1 ? '3.5rem' : 0, scrollMarginTop: '110px' }}>
               <div style={{ marginBottom: '2rem' }}>
-                <span className="font-body" style={eyebrowStyle('#85561a')}>{area.heritage ? c.heritageLabel : `${c.learningAreaLabel} ${area.number}`}</span>
+                <span className="font-body" style={eyebrowStyle('#85561a')}>{area.heritage ? c.heritageLabel : `${c.learningAreaLabel} ${getLearningAreaNumber(area.id)}`}</span>
                 <h2 className="font-heading" style={{ fontSize: 'clamp(1.8rem,3.5vw,43px)', lineHeight: 1.08, fontWeight: 400, margin: '10px 0 0', color: '#39251b' }}>{facts.area(area.id) || area.area}</h2>
               </div>
               {area.heritage && (
