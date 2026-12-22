@@ -15,6 +15,7 @@ import { recordModuleOpened } from '../../shared/module-open-tracking.js';
 import { isModulePreviewRequest } from '../../shared/module-preview.js';
 import { getTemplateModuleMeta, isTemplateModulePublished } from '../../shared/course-template-config.js';
 import { getTemplateModuleSources } from '../../shared/template-course-sources.js';
+import { parseLessonsCompleted } from '../../shared/template-lessons.js';
 
 /**
  * getTemplateCourseModule — the single module endpoint for every course built
@@ -99,6 +100,32 @@ export default async function (req: Request): Promise<Response> {
     const row = preview ? null : await findProgressRow(base44, user.id, courseSlug, moduleRoute);
     const done = completedSteps(row, requirements);
 
+    // The learner's own assessment history for this module: module knowledge
+    // check and lesson-check attempts, newest first. Never another learner's.
+    let attempts: Array<Record<string, unknown>> = [];
+    if (!preview) {
+      try {
+        const rows = await base44.asServiceRole.entities.QuizAttempt.filter({
+          learner_id: user.id,
+          course_slug: courseSlug,
+          module_slug: moduleRoute,
+        });
+        attempts = (Array.isArray(rows) ? rows : [])
+          .sort((a, b) => String(b.submitted_at || '').localeCompare(String(a.submitted_at || '')))
+          .slice(0, 30)
+          .map((attempt) => ({
+            kind: attempt.attempt_kind === 'lesson_check' ? 'lesson_check' : 'module_quiz',
+            lessonId: attempt.lesson_id || null,
+            score: attempt.score,
+            total: attempt.total_questions,
+            passed: !!attempt.passed,
+            submittedAt: attempt.submitted_at,
+          }));
+      } catch (err) {
+        console.error('[getTemplateCourseModule] Failed to read attempts:', err && err.message);
+      }
+    }
+
     // The module's source list is quoted material — titles and URLs as
     // published — so it is attached after translation and never translated.
     const sources = getTemplateModuleSources(courseSlug, moduleRoute);
@@ -128,6 +155,8 @@ export default async function (req: Request): Promise<Response> {
           completedSteps: done,
           outstandingSteps: outstandingSteps(row, requirements),
           canRecordProgress: access.canRecordProgress,
+          lessonsCompleted: parseLessonsCompleted(row),
+          attempts,
         },
       },
     });

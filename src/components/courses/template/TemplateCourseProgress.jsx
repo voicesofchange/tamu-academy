@@ -13,6 +13,7 @@ const CONTENT = {
   stepLabels: {
     media: 'Watch or listen to the module\u2019s recorded material.',
     lesson: 'Read the lesson and follow the worked example.',
+    lessonGraded: 'Complete every lesson by answering its questions correctly.',
     activity: 'Complete the Try it activity.',
     scenario: 'Work through the scenario and write your position.',
     knowledge_check: 'Pass the knowledge check.',
@@ -71,7 +72,7 @@ const completeStyle = {
  * In the course player the footer's "Mark Complete & Continue" does the
  * completing, so the player passes showCompleteButton={false}.
  */
-export default function TemplateCourseProgress({ courseSlug, moduleRoute, requirements, progress, onRefresh, showCompleteButton = true }) {
+export default function TemplateCourseProgress({ courseSlug, moduleRoute, requirements, progress, onRefresh, showCompleteButton = true, gradedLessons = false }) {
   const { content: c } = useTranslatedContent('template-course-progress', CONTENT);
   const [busy, setBusy] = useState(null);
   const [note, setNote] = useState(null);
@@ -150,10 +151,10 @@ export default function TemplateCourseProgress({ courseSlug, moduleRoute, requir
                   {done ? '\u2713' : '\u25CB'}
                 </span>
                 <span className="font-body" style={{ ...bodyText, margin: 0 }}>
-                  {(c.stepLabels && c.stepLabels[step]) || step.replace(/_/g, ' ')}
+                  {(c.stepLabels && c.stepLabels[gradedLessons && step === 'lesson' ? 'lessonGraded' : step]) || step.replace(/_/g, ' ')}
                 </span>
               </div>
-              {!done && !SERVER_RECORDED.has(step) && canSave && (
+              {!done && !SERVER_RECORDED.has(step) && !(gradedLessons && step === 'lesson') && canSave && (
                 <button
                   type="button"
                   onClick={() => markStep(step)}

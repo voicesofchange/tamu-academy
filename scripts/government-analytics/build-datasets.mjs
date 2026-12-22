@@ -150,6 +150,8 @@ let serviceOfficeRows = [];
     over_14_days: decided.filter((r) => Number(r.days_to_decision) > 14).length,
     approval_rate_of_decided_pct: round((records.filter((r) => r.decision === 'Approved').length / decided.length) * 100),
     applications_by_ward: Object.fromEntries(wards.map((w) => [w, records.filter((r) => r.ward === w).length])),
+    // Charted in Module 1, Lesson 3.
+    applications_by_month_received: Object.fromEntries(['2025-01', '2025-02', '2025-03'].map((m) => [m, records.filter((r) => String(r.date_received).startsWith(m)).length])),
   };
   files['mwangaza_permit_applications_q1_2025_data_guide.txt'] = dataGuide({
     title: 'Mwangaza County business permit applications, January to March 2025',

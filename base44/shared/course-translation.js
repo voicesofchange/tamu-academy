@@ -79,6 +79,9 @@ const STRUCTURAL_KEYS = new Set([
   'correctAnswerIndex',
   'formatVersion',
   'publishedAt',
+  // Course-template lesson questions and optional lesson media.
+  'questionType',
+  'mediaType',
 ]);
 
 /**

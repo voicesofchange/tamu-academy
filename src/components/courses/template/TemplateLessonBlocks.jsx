@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
@@ -12,6 +12,7 @@ const summaryStyle = { cursor: 'pointer', color: '#e8b85b', fontSize: '0.86rem',
 // Visible labels around the lesson content, translated with the page.
 const LABELS = {
   lessonLabel: 'Lesson {n}',
+  lessonOfTotal: 'Lesson {n} of {total}',
   estimatedTime: 'Estimated time: {time}',
   objectives: 'By the end of this lesson you will be able to',
   workedExample: 'Worked example',
@@ -23,6 +24,15 @@ const LABELS = {
   answerGuidanceNote: 'Try the exercise yourself first, then compare your work with this guidance.',
   downloads: 'Downloads',
   tableScrollHint: 'On a small screen, scroll the table sideways to see every column.',
+  chartLabel: 'Chart',
+  diagramLabel: 'Diagram',
+  stepOf: 'Step {n} of {total}',
+  optionalMedia: 'Optional video',
+  mediaNote: 'Optional. The written lesson covers everything you need, so you can skip this.',
+  loadVideo: 'Load the video',
+  watchOnSite: 'Watch on the original site',
+  readTranscript: 'Read the transcript',
+  duration: 'Length: {time}',
 };
 
 /** The anchor id of one lesson, shared with the course player's outline. */
@@ -85,6 +95,121 @@ function DataTable({ table, labels }) {
 }
 
 /**
+ * A bar chart drawn with plain HTML and CSS: no chart library, no image, and
+ * every value is printed as text so it reads aloud and survives low bandwidth.
+ *   { caption, unit?, bars: [{ label, value }], note? }
+ */
+function BarChart({ chart, labels }) {
+  const bars = Array.isArray(chart.bars) ? chart.bars.filter((bar) => typeof bar.value === 'number') : [];
+  if (bars.length === 0) return null;
+  const max = Math.max(...bars.map((bar) => bar.value), 0) || 1;
+  return (
+    <figure style={{ margin: '1.25rem 0', padding: '1rem 1.1rem', border: '1px solid rgba(243,234,216,0.14)', borderRadius: '4px' }}>
+      <span className="font-body" style={eyebrow}>{labels.chartLabel}</span>
+      {chart.caption && (
+        <figcaption className="font-body" style={{ ...bodyText, fontSize: '0.9rem', color: '#f8f0df', marginBottom: '0.85rem' }}>{chart.caption}</figcaption>
+      )}
+      <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '0.6rem' }}>
+        {bars.map((bar, index) => (
+          <li key={index} className="font-body" style={{ fontSize: '0.86rem', color: 'rgba(243,234,216,0.82)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', gap: '0.75rem', marginBottom: '0.25rem' }}>
+              <span>{bar.label}</span>
+              <strong style={{ color: '#f8f0df', fontWeight: 500, whiteSpace: 'nowrap' }}>
+                {bar.value.toLocaleString('en-US')}{chart.unit ? ` ${chart.unit}` : ''}
+              </strong>
+            </div>
+            <div aria-hidden="true" style={{ height: '10px', background: 'rgba(243,234,216,0.08)', borderRadius: '2px' }}>
+              <div style={{ width: `${Math.max(2, (bar.value / max) * 100)}%`, height: '100%', background: '#e8b85b', borderRadius: '2px' }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+      {chart.note && <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', color: 'rgba(243,234,216,0.62)', margin: '0.75rem 0 0' }}>{chart.note}</p>}
+    </figure>
+  );
+}
+
+/**
+ * A process diagram: numbered steps joined by arrows, as an ordered list.
+ *   { caption, steps: [{ title, text? }] }
+ */
+function FlowDiagram({ diagram, labels }) {
+  const steps = Array.isArray(diagram.steps) ? diagram.steps : [];
+  if (steps.length === 0) return null;
+  return (
+    <figure style={{ margin: '1.25rem 0', padding: '1rem 1.1rem', border: '1px solid rgba(243,234,216,0.14)', borderRadius: '4px' }}>
+      <span className="font-body" style={eyebrow}>{labels.diagramLabel}</span>
+      {diagram.caption && (
+        <figcaption className="font-body" style={{ ...bodyText, fontSize: '0.9rem', color: '#f8f0df', marginBottom: '0.85rem' }}>{diagram.caption}</figcaption>
+      )}
+      <ol className="tpl-flow" style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+        {steps.map((step, index) => (
+          <li key={index} className="tpl-flow-step">
+            <span className="sr-only">{fillTemplate(labels.stepOf, { n: index + 1, total: steps.length })}: </span>
+            <span className="font-body" style={{ display: 'block', color: '#f8f0df', fontSize: '0.92rem', fontWeight: 500 }}>
+              <span aria-hidden="true" style={{ color: '#e8b85b', marginRight: '0.4rem' }}>{index + 1}</span>{step.title}
+            </span>
+            {step.text && <span className="font-body" style={{ display: 'block', ...bodyText, fontSize: '0.84rem', lineHeight: 1.6, marginTop: '0.25rem' }}>{step.text}</span>}
+          </li>
+        ))}
+      </ol>
+      {diagram.note && <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', color: 'rgba(243,234,216,0.62)', margin: '0.75rem 0 0' }}>{diagram.note}</p>}
+    </figure>
+  );
+}
+
+const isHttps = (value) => typeof value === 'string' && /^https:\/\//.test(value);
+
+/**
+ * A lesson's optional media slot. It renders nothing unless the lesson's
+ * `media` carries a real https address, so a lesson without media never shows
+ * an empty or broken player. An embedded video loads only when the learner
+ * asks for it, to spare limited connections; the written lesson always covers
+ * the same ground.
+ *   media: { mediaType: 'video', title, embedUrl?, watchUrl?, duration?, transcript? }
+ */
+export function LessonMedia({ media, labels }) {
+  const [loaded, setLoaded] = useState(false);
+  if (!media || (!isHttps(media.embedUrl) && !isHttps(media.watchUrl))) return null;
+  return (
+    <aside style={{ ...panel, borderColor: 'rgba(243,234,216,0.2)', background: 'rgba(243,234,216,0.03)', margin: '0 0 1.5rem' }}>
+      <span className="font-body" style={eyebrow}>{labels.optionalMedia}</span>
+      {media.title && <p className="font-body" style={{ color: '#f8f0df', fontWeight: 500, margin: '0 0 0.35rem' }}>{media.title}</p>}
+      <p className="font-body" style={{ ...bodyText, fontSize: '0.86rem', margin: '0 0 0.75rem' }}>
+        {labels.mediaNote}{media.duration ? ` ${fillTemplate(labels.duration, { time: media.duration })}` : ''}
+      </p>
+      {isHttps(media.embedUrl) && (loaded ? (
+        <div style={{ position: 'relative', paddingTop: '56.25%', marginBottom: '0.75rem' }}>
+          <iframe
+            src={media.embedUrl}
+            title={media.title || labels.optionalMedia}
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowFullScreen
+            style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0, borderRadius: '4px' }}
+          />
+        </div>
+      ) : (
+        <button type="button" onClick={() => setLoaded(true)} className="font-body" style={{ ...summaryStyle, background: 'transparent', border: '1px solid rgba(232,184,91,0.45)', borderRadius: '2px', padding: '0.45rem 0.9rem', marginBottom: '0.75rem' }}>
+          {labels.loadVideo}
+        </button>
+      ))}
+      {isHttps(media.watchUrl) && (
+        <p className="font-body" style={{ margin: '0 0 0.5rem' }}>
+          <a href={media.watchUrl} target="_blank" rel="noopener noreferrer" style={{ color: '#e8b85b', fontSize: '0.86rem', textDecoration: 'underline', textUnderlineOffset: '3px' }}>{labels.watchOnSite}</a>
+        </p>
+      )}
+      {media.transcript && (
+        <details>
+          <summary className="font-body" style={summaryStyle}>{labels.readTranscript}</summary>
+          <p className="font-body" style={{ ...bodyText, margin: '0.6rem 0 0', whiteSpace: 'pre-line' }}>{media.transcript}</p>
+        </details>
+      )}
+    </aside>
+  );
+}
+
+/**
  * One block of a lesson. A block's kind is read from the field it carries, so
  * no type value ever passes through translation:
  *   { heading?, paragraphs }            text
@@ -93,6 +218,8 @@ function DataTable({ table, labels }) {
  *   { table: { caption, columns, cells, rowHeaders?, note? } }
  *   { example: { title, paragraphs?, steps?, result? } }   a worked example
  *   { callout: { label, text } }        a highlighted note
+ *   { chart: { caption, unit?, bars: [{ label, value }], note? } }  a bar chart
+ *   { diagram: { caption, steps: [{ title, text? }], note? } }      a process diagram
  */
 export function LessonBlock({ block, labels }) {
   return (
@@ -133,6 +260,8 @@ export function LessonBlock({ block, labels }) {
           {block.example.result && <p className="font-body" style={{ ...bodyText, color: '#f8f0df', margin: 0 }}>{block.example.result}</p>}
         </aside>
       )}
+      {block.chart && <BarChart chart={block.chart} labels={labels} />}
+      {block.diagram && <FlowDiagram diagram={block.diagram} labels={labels} />}
       {block.callout && (
         <aside style={{ ...panel, margin: '1.25rem 0' }}>
           {block.callout.label && <span className="font-body" style={eyebrow}>{block.callout.label}</span>}
@@ -150,14 +279,30 @@ export function LessonBlock({ block, labels }) {
  * the module's knowledge check is graded on the server.
  */
 export default function TemplateLessonBlocks({ lessons }) {
-  const { content: labels } = useTranslatedContent('template-lesson-blocks', LABELS);
   if (!Array.isArray(lessons) || lessons.length === 0) return null;
-  return lessons.map((lesson, index) => (
-    <article key={index} id={lessonAnchorId(index)} className="workbook-block" style={{ marginBottom: '2.75rem', scrollMarginTop: '120px' }}>
-      <span className="font-body" style={eyebrow}>{fillTemplate(labels.lessonLabel, { n: index + 1 })}</span>
-      <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.5vw, 1.55rem)', fontWeight: 400, margin: '0 0 0.4rem' }}>
+  return lessons.map((lesson, index) => <LessonArticle key={index} lesson={lesson} index={index} />);
+}
+
+/**
+ * One structured lesson: number, title, time, objectives, the optional media
+ * slot, its teaching blocks, its check and its key takeaway.
+ *
+ * `check` replaces the lesson's own check: the lesson pager passes the graded
+ * questions here. Without it, a lesson's `check` is shown as a self-check
+ * whose answer the learner reveals (lessons written before graded questions).
+ * `headingLevel` lets the pager make the lesson title the page's main heading.
+ */
+export function LessonArticle({ lesson, index, check, total, headingLevel = 'h3' }) {
+  const { content: labels } = useTranslatedContent('template-lesson-blocks', LABELS);
+  const Heading = headingLevel;
+  return (
+    <article id={lessonAnchorId(index)} className="workbook-block" style={{ marginBottom: '2.75rem', scrollMarginTop: '120px' }}>
+      <span className="font-body" style={eyebrow}>
+        {total ? fillTemplate(labels.lessonOfTotal, { n: index + 1, total }) : fillTemplate(labels.lessonLabel, { n: index + 1 })}
+      </span>
+      <Heading className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.5vw, 1.55rem)', fontWeight: 400, margin: '0 0 0.4rem' }}>
         {lesson.title}
-      </h3>
+      </Heading>
       {lesson.estimatedTime && (
         <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', color: 'rgba(243,234,216,0.62)', margin: '0 0 1rem' }}>
           {fillTemplate(labels.estimatedTime, { time: lesson.estimatedTime })}
@@ -171,8 +316,9 @@ export default function TemplateLessonBlocks({ lessons }) {
           </ul>
         </div>
       )}
+      <LessonMedia media={lesson.media} labels={labels} />
       {(lesson.blocks || []).map((block, blockIndex) => <LessonBlock key={blockIndex} block={block} labels={labels} />)}
-      {lesson.check && (
+      {check || (lesson.check && (
         <aside style={panel}>
           <span className="font-body" style={eyebrow}>{labels.learningCheck}</span>
           <p className="font-body" style={{ ...bodyText, margin: '0 0 0.6rem' }}>{lesson.check.question}</p>
@@ -181,14 +327,14 @@ export default function TemplateLessonBlocks({ lessons }) {
             <p className="font-body" style={{ ...bodyText, margin: '0.6rem 0 0' }}>{lesson.check.answer}</p>
           </details>
         </aside>
-      )}
+      ))}
       {lesson.takeaway && (
         <p className="font-body" style={{ ...bodyText, margin: '1.25rem 0 0', paddingLeft: '0.9rem', borderLeft: '3px solid #e8b85b' }}>
           <strong style={{ color: '#f8f0df', fontWeight: 500 }}>{labels.keyTakeaway}: </strong>{lesson.takeaway}
         </p>
       )}
     </article>
-  ));
+  );
 }
 
 /** An exercise's worked answers, closed until the learner opens them. */

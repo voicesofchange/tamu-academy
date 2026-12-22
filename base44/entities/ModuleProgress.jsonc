@@ -79,6 +79,11 @@
       "format": "date-time",
       "title": "Interactive Scenario Completed At"
     },
+    "lessons_completed": {
+      "type": "string",
+      "title": "Lessons Completed",
+      "description": "JSON array of the lesson ids this learner has completed in a course-template module. Set only by checkTemplateLessonQuestions, when every question of the lesson is answered correctly."
+    },
     "capstone_submitted_at": {
       "type": "string",
       "format": "date-time",

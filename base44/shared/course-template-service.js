@@ -27,6 +27,7 @@ import {
   getTemplateModuleRequirements,
 } from './course-template-curriculum.js';
 import { computeCourseProgress } from './enrollment-progress.js';
+import { hasInteractiveLessons, withoutLessonAnswerKeys } from './template-lessons.js';
 
 /**
  * Learner-facing module sections the shared translation layer may translate.
@@ -58,8 +59,16 @@ export function templateModuleRequirements(courseSlug, moduleRoute) {
   return getTemplateModuleRequirements(courseSlug, moduleRoute);
 }
 
-/** The module content with every quiz answer key removed. */
+/**
+ * The module content with every answer key removed: the module quiz's
+ * correctIndex, and each graded lesson question's correctIndex and
+ * explanation (released by the grader once the learner answers).
+ */
 export function withoutAnswerKey(content) {
+  return withoutQuizAnswerKey(withoutLessonAnswerKeys(content));
+}
+
+function withoutQuizAnswerKey(content) {
   if (!content || !content.quiz) return content;
   const questions = Array.isArray(content.quiz.questions) ? content.quiz.questions : [];
   return {
@@ -161,6 +170,11 @@ export async function recordCompletionStep(
   { learnerId, courseSlug, moduleRoute, requirements, step },
 ) {
   if (step === KNOWLEDGE_CHECK_STEP || SERVER_RECORDED_STEPS.has(step)) return { ok: false, reason: 'not_self_attested' };
+  // A module whose lessons end with graded questions records its lesson step
+  // when the last lesson is answered correctly (checkTemplateLessonQuestions).
+  if (step === 'lesson' && hasInteractiveLessons(templateModuleContent(courseSlug, moduleRoute))) {
+    return { ok: false, reason: 'not_self_attested' };
+  }
   if (!COMPLETION_STEP_FIELDS[step]) return { ok: false, reason: 'unknown_step' };
   if (!requirements.includes(step)) return { ok: false, reason: 'not_required' };
 

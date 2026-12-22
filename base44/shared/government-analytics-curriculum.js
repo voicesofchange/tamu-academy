@@ -36,6 +36,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm1-l1',
         title: 'Introduction to government analytics',
         estimatedTime: '25 minutes',
         objectives: [
@@ -79,13 +80,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           },
           { callout: { label: 'About the case', text: FICTION_NOTE } },
         ],
-        check: {
-          question: 'A county officer notices that ward clinics run out of medicines more often in the rainy season and checks the delivery records to find out why. Is this government analytics?',
-          answer: 'Yes. The officer is using the government\u2019s own administrative records (delivery records) to understand a performance problem (stock-outs) and its possible causes. No advanced tools are needed for it to count as analytics.',
-        },
+        questions: [
+          {
+            id: 'm1-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A county officer notices that ward clinics run out of medicines more often in the rainy season and checks the delivery records to find out why. Is this government analytics?',
+            options: [
+              'No: government analytics needs statistical software.',
+              'No: medicines are a health policy matter, so this is policy analysis.',
+              'No: only the national government can carry out analytics.',
+              'Yes: the officer is using the government\u2019s own records to understand a performance problem and its possible causes.',
+            ],
+            correctIndex: 3,
+            explanation: 'The officer uses administrative records (deliveries) to understand a service problem (stock-outs). No advanced tool is needed, and counties analyse their own services all the time.',
+          },
+          {
+            id: 'm1-l1-q2',
+            questionType: 'true_false',
+            prompt: 'Government analytics mainly asks which policies a government should adopt.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Choosing policies is policy analysis. Government analytics asks how well the government does what it already does: for example, whether fertiliser was procured on time and delivered to the people it was meant for.',
+          },
+          {
+            id: 'm1-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which of these is a "why" question about government performance?',
+            options: [
+              'How long does a business permit take on average?',
+              'Are permit delays caused by missing documents or by a slow approval chain?',
+              'Did the new procedure shorten processing times?',
+              'How many permits were issued last year?',
+            ],
+            correctIndex: 1,
+            explanation: 'It asks for the cause of the performance. The first and last options ask how the government is performing, and the third asks whether a change helped.',
+          },
+        ],
         takeaway: 'Government analytics uses the records and evidence a government already produces to understand how well it delivers services, why, and what would improve them.',
       },
       {
+        id: 'm1-l2',
         title: 'The difference between data, information and evidence',
         estimatedTime: '25 minutes',
         objectives: [
@@ -126,6 +160,17 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            diagram: {
+              caption: 'From data to a decision',
+              steps: [
+                { title: 'Data', text: 'Recorded facts, such as one row for each permit application.' },
+                { title: 'Information', text: 'Data organised or summarised: counts, averages, comparisons.' },
+                { title: 'Evidence', text: 'Information tested against a specific question for relevance, reliability and sufficiency.' },
+                { title: 'Decision', text: 'Someone with authority acts on the evidence, and keeps checking whether it helped.' },
+              ],
+            },
+          },
+          {
             heading: 'Three tests before you call something evidence',
             list: [
               'Relevance: does the information actually bear on the question being asked?',
@@ -135,13 +180,36 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ordered: true,
           },
         ],
-        check: {
-          question: 'A report says: "Applications decided in March averaged 11 days, so the new manager has fixed the delays." Which of the three tests is weakest here, and why?',
-          answer: 'Sufficiency, and arguably relevance. One month of figures is not enough to show a lasting change, and the figure does not rule out other explanations, such as fewer applications arriving in March or difficult applications still pending and therefore not counted.',
-        },
+        questions: [
+          {
+            id: 'm1-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: '"BP-2025-018 received 8 January 2025, walk-in, approved after 13 days." This record is best described as:',
+            options: ['Data', 'Information', 'Evidence', 'A conclusion'],
+            correctIndex: 0,
+            explanation: 'It is one recorded fact about one application, with no organisation or interpretation. Counting or averaging many such rows produces information.',
+          },
+          {
+            id: 'm1-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'A report says: "Applications decided in March averaged 11 days, so the new manager has fixed the delays." Which of the three tests is weakest?',
+            options: ['Relevance', 'Reliability', 'Sufficiency', 'None: the claim is well supported.'],
+            correctIndex: 2,
+            explanation: 'One month of figures is not enough to show a lasting change. It also does not rule out other explanations, such as fewer applications arriving that month, or slow applications still pending and therefore not counted.',
+          },
+          {
+            id: 'm1-l2-q3',
+            questionType: 'true_false',
+            prompt: 'Walk-in applications averaged 17.0 days and online applications 8.0 days. These records show that the walk-in counter causes the delays.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The records show a difference, not its cause. Online applicants may run different businesses, submit more complete documents or apply at quieter times. Module 6 looks at how to test causes.',
+          },
+        ],
         takeaway: 'Data becomes information when it is organised, and information becomes evidence only when it is tested against a specific question for relevance, reliability and sufficiency.',
       },
       {
+        id: 'm1-l3',
         title: 'Where governments generate administrative data',
         estimatedTime: '25 minutes',
         objectives: [
@@ -154,6 +222,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             definitions: [
               { term: 'Administrative data', meaning: 'Records that a government creates while running its programmes and services, rather than for research. Examples include payroll, procurement, budget and case records.' },
             ],
+          },
+          {
+            chart: {
+              caption: 'Mwangaza County business permit applications received each month, January to March 2025',
+              unit: 'applications',
+              bars: [
+                { label: 'January 2025', value: 12 },
+                { label: 'February 2025', value: 19 },
+                { label: 'March 2025', value: 9 },
+              ],
+              note: 'Counted from the date_received column of the fictional file mwangaza_permit_applications_q1_2025.csv (40 applications). The register was kept to process applications, yet it also shows how demand changed from month to month.',
+            },
           },
           {
             paragraphs: [
@@ -190,13 +270,41 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Mwangaza County wants to know whether traders are satisfied with the permit process. Can its permit register answer that? What could?',
-          answer: 'Not directly. The register records dates and decisions, not satisfaction. It can show waiting times, which may relate to satisfaction, but a user survey, complaints records or interviews would be needed to measure satisfaction itself.',
-        },
+        questions: [
+          {
+            id: 'm1-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Mwangaza County wants to know whether traders are satisfied with the permit process. Can its permit register answer that?',
+            options: [
+              'Yes: processing times measure satisfaction directly.',
+              'No: the register records dates and decisions, so a user survey, complaints records or interviews would be needed.',
+              'Yes: the decision column shows whether traders were satisfied.',
+              'No: administrative data can never be trusted.',
+            ],
+            correctIndex: 1,
+            explanation: 'The register shows waiting times, which may relate to satisfaction, but it does not record how traders experienced the service. Asking traders, or reading their complaints, is needed for that.',
+          },
+          {
+            id: 'm1-l3-q2',
+            questionType: 'true_false',
+            prompt: 'Administrative data is usually collected so that researchers can study how a service performs.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'It is a by-product of running the service: an application is recorded so it can be processed. That is why it covers everyone who used the service, but records only what the process needed.',
+          },
+          {
+            id: 'm1-l3-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which source would best show how much of a county\u2019s budget goes to wages?',
+            options: ['Procurement records', 'Revenue records', 'Payroll and human resources records', 'Service and case records'],
+            correctIndex: 2,
+            explanation: 'Payroll records list staff, posts and salaries, which is what a wage bill is made of. Procurement covers goods and services bought, and revenue covers money collected.',
+          },
+        ],
         takeaway: 'Administrative data is comprehensive and already paid for, but it records only what the process needed; knowing its source tells you what questions it can and cannot answer.',
       },
       {
+        id: 'm1-l4',
         title: 'How analytics can improve public administration',
         estimatedTime: '20 minutes',
         objectives: [
@@ -219,6 +327,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ordered: true,
           },
           {
+            diagram: {
+              caption: 'A simple analytics routine for a county office',
+              steps: [
+                { title: 'Measure', text: 'Define a few indicators and calculate them the same way each time.' },
+                { title: 'Compare', text: 'Look across offices, channels or months to see where performance differs.' },
+                { title: 'Act', text: 'Agree one change, with a named person responsible for it.' },
+                { title: 'Monitor', text: 'Track the same indicators to see whether the change helped.' },
+              ],
+              note: 'The last step feeds back into the first: monitoring produces the next round of measures.',
+            },
+          },
+          {
             heading: 'A comparison from elsewhere',
             paragraphs: [
               'Many governments now run regular performance routines in which managers review a small set of indicators and agree follow-up actions; in the United States, several city governments have used such routines for years under names such as "stat" meetings. The lesson from these practices is not the meetings themselves but the discipline behind them: a few clearly defined measures, reviewed regularly, with named people responsible for acting on them. The same discipline can work in a county with a spreadsheet and a monthly meeting.',
@@ -231,13 +351,36 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Which of the four uses of analytics does this describe: "After the queue system was introduced, the manager checked the average waiting time each month"?',
-          answer: 'Monitoring change. The same indicator is tracked over time to see whether the reform is moving performance in the intended direction.',
-        },
+        questions: [
+          {
+            id: 'm1-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: '"After the queue system was introduced, the manager checked the average waiting time each month." Which use of analytics is this?',
+            options: ['Seeing the problem clearly', 'Finding where to look', 'Monitoring change', 'Strengthening accountability'],
+            correctIndex: 2,
+            explanation: 'The same indicator is tracked over time to see whether a reform is moving performance in the intended direction.',
+          },
+          {
+            id: 'm1-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Comparing channels showed that walk-in permit applications took longer than online ones. Which use of analytics is this?',
+            options: ['Seeing the problem clearly', 'Finding where to look', 'Monitoring change', 'Strengthening accountability'],
+            correctIndex: 1,
+            explanation: 'The comparison points managers to the part of the process that differs, so they know where to investigate first. It does not yet explain why.',
+          },
+          {
+            id: 'm1-l4-q3',
+            questionType: 'true_false',
+            prompt: 'If an office is praised only for processing speed, staff may close difficult files quickly and reopen them later.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'An indicator people are judged on can change their behaviour in unintended ways. Tracking quality, such as reopened files, alongside speed helps to catch this.',
+          },
+        ],
         takeaway: 'Analytics improves administration by clarifying problems, directing attention, monitoring change and supporting accountability, but only when someone can and will act on it.',
       },
       {
+        id: 'm1-l5',
         title: 'What government data can and cannot tell us',
         estimatedTime: '25 minutes',
         objectives: [
@@ -280,6 +423,20 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Mwangaza County business permit applications by ward, January to March 2025',
+              unit: 'applications',
+              bars: [
+                { label: 'Barabara', value: 13 },
+                { label: 'Kati', value: 10 },
+                { label: 'Milimani', value: 6 },
+                { label: 'Mto Safi', value: 6 },
+                { label: 'Ziwani', value: 5 },
+              ],
+              note: 'These are counts from the fictional permit file. Without the number of businesses in each ward, they cannot show where traders apply most often relative to the size of the ward\u2019s economy.',
+            },
+          },
+          {
             heading: 'Three common misreadings',
             list: [
               'Reading a count as a rate: "Barabara ward had the most applications" may only mean Barabara has the most businesses.',
@@ -288,10 +445,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why might the average time to a decision understate the delays traders experience?',
-          answer: 'Because the average includes only decided applications. Applications still pending have waited and are still waiting, so excluding them leaves out some of the longest waits.',
-        },
+        questions: [
+          {
+            id: 'm1-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why might the average time to a decision (13.6 days) understate the delays traders experience?',
+            options: [
+              'AVERAGE counts blank cells as zero.',
+              'Online applications are excluded from the average.',
+              'Pending applications, which have already waited and are still waiting, are left out of the average.',
+              'The median (12.5 days) is lower than the average.',
+            ],
+            correctIndex: 2,
+            explanation: 'AVERAGE skips blank cells, so the 8 pending applications are not counted. They include some of the longest waits: one was received on 3 January and had no decision by the end of March.',
+          },
+          {
+            id: 'm1-l5-q2',
+            questionType: 'true_false',
+            prompt: 'Barabara ward had the most applications (13 of 40), so Barabara\u2019s traders apply for permits more often than traders in other wards.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'This reads a count as a rate. Barabara may simply have more businesses. To compare how often traders apply, you would divide by the number of businesses in each ward.',
+          },
+          {
+            id: 'm1-l5-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which question can the Mwangaza permit records answer?',
+            options: [
+              'Why individual applications were delayed.',
+              'How many businesses operate without a permit.',
+              'How traders experienced the process.',
+              'How many applications were still pending when the file was extracted?',
+            ],
+            correctIndex: 3,
+            explanation: 'The decision column records Pending for applications without a decision. The other questions need information the register does not hold: causes of delay, a business census, or traders\u2019 own accounts.',
+          },
+        ],
         takeaway: 'State what a dataset covers and leaves out, report averages with their base, and do not read counts as rates, differences as causes or short periods as trends.',
       },
     ],
@@ -312,6 +501,53 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'Mwangaza County\u2019s executive has asked whether business permits take too long. Before anyone calculates anything, decide what the permit records can and cannot answer. Download the permit file and its data guide, then work through these steps.',
+      lab: {
+        scenario:
+          'Traders in Mwangaza County complain that business permits take too long. The county executive has asked the Department of Trade and Enterprise for a short, honest answer: how long do permits actually take, is there a pattern, and what can the department\u2019s own records not tell us? You have the permit register for January to March 2025 and a spreadsheet program.',
+        objectives: [
+          'Open a CSV file in a spreadsheet and read its columns.',
+          'Sort and filter records.',
+          'Count records with COUNTA and COUNTIF.',
+          'Calculate an average and a median, and report the average with its base.',
+          'Compare two groups using a filter or AVERAGEIF.',
+          'Separate the questions the records can answer from those they cannot.',
+        ],
+        dataset: {
+          title: 'Mwangaza County permit applications, January to March 2025',
+          href: `${DOWNLOADS}/mwangaza_permit_applications_q1_2025.csv`,
+          format: 'CSV',
+          rows: 40,
+          unit: 'one business permit application',
+          description:
+            'Every business permit application the fictional Department of Trade and Enterprise received from 1 January to 31 March 2025, with its ward, business category, channel (Online or Walk-in), decision, dates and fee. Pending applications have no decision date and no days_to_decision. The data guide in the downloads explains every column.',
+        },
+        steps: [
+          'Open the CSV in Excel, Google Sheets or LibreOffice Calc. Check the header row: column A is application_id, E is application_channel, F is decision and H is days_to_decision. The data is in rows 2 to 41.',
+          'Count the applications, then count how many were Approved, Rejected and Pending.',
+          'Sort the sheet by days_to_decision, largest first. Note the longest decision time, and notice that the pending applications, with blank cells, end up at the bottom.',
+          'Calculate the average and the median days to a decision. Count how many applications the average covers: that number is its base.',
+          'Filter application_channel to Online and note the average days to a decision; repeat for Walk-in. (AVERAGEIF gives the same results without filtering.)',
+          'Count the decided applications that took more than 14 days.',
+          'Write three questions about permit delays that these records can answer, and three they cannot, with the extra information each would need.',
+          'Answer the interpretation questions below, then compare your work with the answer guide.',
+        ],
+        calculations: [
+          { label: 'Applications received', formula: '=COUNTA(A2:A41)' },
+          { label: 'Pending applications (repeat with "Approved" and "Rejected")', formula: '=COUNTIF(F2:F41,"Pending")' },
+          { label: 'Average days to a decision (blank cells are skipped)', formula: '=AVERAGE(H2:H41)' },
+          { label: 'The base: decided applications the average covers', formula: '=COUNT(H2:H41)' },
+          { label: 'Median days to a decision', formula: '=MEDIAN(H2:H41)' },
+          { label: 'Online applications: average days to a decision', formula: '=AVERAGEIF(E2:E41,"Online",H2:H41)' },
+          { label: 'Walk-in applications: average days to a decision', formula: '=AVERAGEIF(E2:E41,"Walk-in",H2:H41)' },
+          { label: 'Decided applications that took more than 14 days', formula: '=COUNTIF(H2:H41,">14")' },
+          { label: 'If a formula shows an error: some language settings use a semicolon between parts', formula: '=COUNTIF(F2:F41;"Pending")' },
+        ],
+        questions: [
+          'What does the average leave out, and why does that matter for the traders\u2019 complaint?',
+          'Walk-in applications took longer on average than online ones. Give two explanations other than the walk-in counter itself.',
+          'In three or four sentences, tell the county executive what the records show about delays, and what they do not show.',
+        ],
+      },
       steps: [
         'Open the file and count the applications. Count how many are Approved, Rejected and Pending.',
         'Use =AVERAGE() on the days_to_decision column. Write the result with its base: how many applications does it cover?',
@@ -334,9 +570,10 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
                 ['Online: decided, average days', '12 decided, 8.0 days'],
                 ['Walk-in: decided, average days', '20 decided, 17.0 days'],
                 ['Decided applications that took more than 14 days', '13 of 32'],
+                ['Longest decision time', '30 days (BP-2025-010)'],
               ],
               rowHeaders: true,
-              note: 'Formulas: =COUNTA(A2:A41) counts applications; =COUNTIF(F2:F41,"Pending") counts pending ones; =AVERAGE(H2:H41) averages decided applications only; =AVERAGEIF(E2:E41,"Online",H2:H41) gives the online average.',
+              note: 'Formulas: =COUNTA(A2:A41) counts applications; =COUNTIF(F2:F41,"Pending") counts pending ones; =AVERAGE(H2:H41) averages decided applications only, and =COUNT(H2:H41) gives its base of 32; =MEDIAN(H2:H41) gives the median; =AVERAGEIF(E2:E41,"Online",H2:H41) gives the online average; =COUNTIF(H2:H41,">14") counts the long waits.',
             },
           },
           {
@@ -353,6 +590,13 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               'Why individual applications were delayed: you would need a record of each step and of missing documents, or interviews with staff.',
               'Whether traders are satisfied: you would need a user survey or complaints records.',
               'How many businesses never applied: you would need a business census or ward-level inspection records.',
+            ],
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'The average covers only the 32 decided applications. The 8 pending ones have already waited and are still waiting, so leaving them out makes the process look faster than traders experience it.',
+              'Online applicants may submit more complete documents, run simpler kinds of business, or apply at quieter times; walk-in applications may also include cases that started online and needed help. The records cannot tell these explanations apart.',
             ],
           },
           {
