@@ -2044,6 +2044,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm4-l1',
         title: 'Why government performance indicators matter',
         estimatedTime: '25 minutes',
         objectives: [
@@ -2071,13 +2072,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           },
           { callout: { label: 'About the case', text: FICTION_NOTE } },
         ],
-        check: {
-          question: 'Why is "procurement is slow" not a performance indicator, while "average days from requisition to award" is?',
-          answer: 'Because the second is precisely defined and measurable: two analysts given the same register would calculate the same number, and it can be tracked over time and compared across departments. The first is a judgement.',
-        },
+        questions: [
+          {
+            id: 'm4-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why is "procurement is slow" not a performance indicator, while "average days from requisition to award" is?',
+            options: [
+              'Because the first uses fewer words.',
+              'Because the second is precisely defined and measurable, so two analysts given the same register would calculate the same number.',
+              'Because only figures above 50 count as indicators.',
+              'Because complaints are never useful evidence.',
+            ],
+            correctIndex: 1,
+            explanation: 'An indicator needs a precise definition that can be measured, tracked over time and compared across units. "Procurement is slow" is a judgement.',
+          },
+          {
+            id: 'm4-l1-q2',
+            questionType: 'true_false',
+            prompt: 'A good indicator is one that can easily be improved without improving the underlying service.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The opposite: a good indicator is hard to improve without improving the service. Otherwise people can move the number while the service stays the same.',
+          },
+          {
+            id: 'm4-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which of these is a well-defined indicator?',
+            options: [
+              'Procurement quality',
+              'How busy the supply chain unit feels',
+              'Whether suppliers are happy',
+              'The share of competitive tenders with a recorded bid count that received exactly one bid',
+            ],
+            correctIndex: 3,
+            explanation: 'It states exactly which cases count (numerator) and out of which (denominator), so anyone with the register would get the same figure.',
+          },
+        ],
         takeaway: 'Indicators turn anecdote into comparable evidence, provided they are relevant, precisely defined, measurable and hard to game.',
       },
       {
+        id: 'm4-l2',
         title: 'Distinguishing counts, rates and percentages',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2103,6 +2137,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            diagram: {
+              caption: 'Building a rate you can defend',
+              steps: [
+                { title: 'Ask the question', text: 'What exactly do you want to know?' },
+                { title: 'Choose the denominator', text: 'All the cases that could have had the characteristic.' },
+                { title: 'Keep valid observations', text: 'Drop cases that do not meet the definition or lack the data.' },
+                { title: 'Count the numerator', text: 'The valid cases that have the characteristic.' },
+                { title: 'Divide and report', text: 'Give the result with its numerator and denominator.' },
+              ],
+            },
+          },
+          {
             heading: 'Building the single-bidder rate',
             example: {
               title: 'From 120 tenders to 90 valid observations',
@@ -2121,13 +2167,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'If direct procurements were wrongly included in the denominator and numerator, would the single-bidder rate go up or down? Why?',
-          answer: 'Up. Every direct procurement has exactly one supplier, so adding them adds to both the numerator and the denominator, pushing the rate towards 100% for reasons unrelated to competition.',
-        },
+        questions: [
+          {
+            id: 'm4-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'If direct procurements were wrongly included in the single-bidder rate, what would happen to the rate?',
+            options: [
+              'It would go down.',
+              'It would stay the same.',
+              'It would go up, because each direct procurement has one supplier and adds to both the numerator and the denominator.',
+              'It could no longer be calculated.',
+            ],
+            correctIndex: 2,
+            explanation: 'Adding cases that always have one supplier pushes the rate towards 100% for reasons unrelated to failed competition.',
+          },
+          {
+            id: 'm4-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'What is the denominator of Mwangaza\u2019s single-bidder rate?',
+            options: [
+              'All 120 tenders',
+              'The 112 awarded tenders',
+              'The 9 tenders with one bid',
+              'The 90 competitive tenders with a recorded bid count',
+            ],
+            correctIndex: 3,
+            explanation: 'Cancelled tenders, direct procurements and tenders with no recorded bid count are removed, leaving 90 valid observations. The 9 single-bid tenders are the numerator.',
+          },
+          {
+            id: 'm4-l2-q3',
+            questionType: 'true_false',
+            prompt: 'A department that buys more will usually have more single-bidder tenders simply because it buys more, which is why rates are used to compare departments.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Counts grow with workload. Dividing by a relevant base separates performance from size.',
+          },
+        ],
         takeaway: 'Every rate needs a stated numerator, denominator and set of valid observations; choose the denominator that matches the question.',
       },
       {
+        id: 'm4-l3',
         title: 'Measuring administrative efficiency',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2161,6 +2240,20 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            chart: {
+              caption: 'Mean days from requisition to award, by procurement method, 2024/25',
+              unit: 'days',
+              decimals: 1,
+              bars: [
+                { label: 'Open tender', value: 91.5 },
+                { label: 'Restricted tender', value: 66.4 },
+                { label: 'Request for quotations', value: 27.9 },
+                { label: 'Direct procurement', value: 12.8 },
+              ],
+              note: 'Valid processing times only, from the fictional cleaned register.',
+            },
+          },
+          {
             heading: 'Processing time depends on the method',
             table: {
               caption: 'Mean days from requisition to award, by procurement method (fictional)',
@@ -2181,13 +2274,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why are tenders 030 and 072 excluded from processing time, even though they were awarded?',
-          answer: 'Because their recorded award date is earlier than their requisition date, which is impossible. Including them would add negative durations. They are kept in the register, flagged, and excluded from this indicator until the dates are corrected.',
-        },
+        questions: [
+          {
+            id: 'm4-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why are tenders 030 and 072 excluded from the processing-time indicator, even though they were awarded?',
+            options: [
+              'They were cancelled.',
+              'They are direct procurements.',
+              'Their recorded award date is earlier than their requisition date, so they would add impossible negative durations.',
+              'Their contract values are too large.',
+            ],
+            correctIndex: 2,
+            explanation: 'They stay in the register, flagged, and are left out of this indicator until the dates are corrected.',
+          },
+          {
+            id: 'm4-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: 'The median processing time is 69 days. What is the median?',
+            options: [
+              'The sum of all processing times divided by their number',
+              'The middle value when the processing times are sorted',
+              'The most common processing time',
+              'The longest time minus the shortest',
+            ],
+            correctIndex: 1,
+            explanation: 'The first option describes the mean (63.2 days). Many quick direct procurements and quotations pull the mean below the median.',
+          },
+          {
+            id: 'm4-l3-q3',
+            questionType: 'true_false',
+            prompt: 'Open tenders take longest partly because their extra steps exist to secure competition and fairness.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Advertising, evaluation and formal award take time for good reasons. The useful question is whether each step takes longer than it should.',
+          },
+        ],
         takeaway: 'Define processing time precisely, report its base, give the median alongside the mean, and compare like with like across methods.',
       },
       {
+        id: 'm4-l4',
         title: 'Measuring procurement performance',
         estimatedTime: '35 minutes',
         objectives: [
@@ -2238,13 +2364,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'What these indicators cannot tell you', text: 'A single bid may reflect a specialised contract or few local suppliers, not a closed process. An overrun may reflect a justified variation, such as extra road works after floods, or weak planning. The average contract value mostly reflects what was bought. Each indicator tells you where to look; documents and conversations tell you why.' },
           },
         ],
-        check: {
-          question: 'Ongoing contracts have no final payment. Why are they left out of the cost overrun rate rather than counted as "no overrun"?',
-          answer: 'Because we do not yet know whether they will overrun. Counting them as zero would make the rate look better than the evidence supports. The valid observations are completed contracts with a final payment.',
-        },
+        questions: [
+          {
+            id: 'm4-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Ongoing contracts have no final payment. Why are they left out of the cost overrun rate rather than counted as "no overrun"?',
+            options: [
+              'Because we do not yet know whether they will overrun; counting them as zero would make the rate look better than the evidence supports.',
+              'Because ongoing contracts are always on budget.',
+              'Because they have no contract value.',
+              'Because they were cancelled.',
+            ],
+            correctIndex: 0,
+            explanation: 'The valid observations are completed contracts with a final payment and no value flag: 69 contracts.',
+          },
+          {
+            id: 'm4-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: '12 of 69 valid completed contracts had a final payment above the contract value. What is the cost overrun rate, to one decimal place?',
+            options: [
+              '12.0%',
+              '5.8%',
+              '57.5%',
+              '17.4%',
+            ],
+            correctIndex: 3,
+            explanation: '12 \u00f7 69 \u00d7 100 = 17.4%. The count (12) on its own is not a rate.',
+          },
+          {
+            id: 'm4-l4-q3',
+            questionType: 'true_false',
+            prompt: 'A high single-bidder rate is a possible "red flag" that justifies a closer look, not proof that something went wrong.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'A single bid may reflect a specialised contract or few local suppliers. The indicator says where to look; documents and conversations say why.',
+          },
+        ],
         takeaway: 'Speed, competition, cost control and value need separate indicators, each with a clear definition; together they show where to look.',
       },
       {
+        id: 'm4-l5',
         title: 'Interpreting government performance indicators',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2285,13 +2444,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Water and Environment has a 20.0% overrun rate. How many contracts is that, and why should you be careful with it?',
-          answer: 'It is 2 of 10 completed contracts. With so few contracts, one more or one fewer overrun changes the rate by 10 percentage points, so the figure is fragile and should be reported with its counts.',
-        },
+        questions: [
+          {
+            id: 'm4-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Water and Environment has a 20.0% cost overrun rate. What is behind it, and why be careful?',
+            options: [
+              '20 of 100 contracts, so it is a reliable figure.',
+              '2 of 10 contracts: one more or one fewer overrun would move the rate by 10 percentage points.',
+              '2 of 20 contracts, so the true rate is 10%.',
+              '10 of 50 contracts, so it is typical of the county.',
+            ],
+            correctIndex: 1,
+            explanation: 'With so few contracts the rate is fragile. Report it with its counts: 2 of 10.',
+          },
+          {
+            id: 'm4-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which department stands out on all three performance measures: processing time, single-bidder rate and cost overruns?',
+            options: [
+              'Education and Youth',
+              'Health Services',
+              'Roads and Public Works',
+              'Trade and Enterprise',
+            ],
+            correctIndex: 2,
+            explanation: 'Roads had the longest processing time (85.5 days), the highest single-bidder rate (4 of 13) and the highest overrun rate (4 of 11).',
+          },
+          {
+            id: 'm4-l5-q3',
+            questionType: 'true_false',
+            prompt: 'Because Roads and Public Works buys larger, more complex works, its results need no further review.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The type of purchase shapes the next questions, such as advertising periods, specifications and approved variations, but it does not excuse the pattern. A sample review is the recommended next step.',
+          },
+        ],
         takeaway: 'Read indicators together, alongside what each unit does, and write interpretations that say where to look and what is not yet known.',
       },
       {
+        id: 'm4-l6',
         title: 'Understanding limitations and misleading comparisons',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2323,6 +2515,22 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Mean days on open tenders only, by department, 2024/25',
+              unit: 'days',
+              decimals: 1,
+              bars: [
+                { label: 'Roads and Public Works', value: 110.7 },
+                { label: 'Health Services', value: 98.4 },
+                { label: 'Education and Youth', value: 88.0 },
+                { label: 'Water and Environment', value: 86.3 },
+                { label: 'Agriculture and Livestock', value: 84.6 },
+                { label: 'Trade and Enterprise', value: 81.3 },
+              ],
+              note: 'Comparing like with like: on open tenders, Health Services is the second slowest even though its overall average is close to the county\u2019s.',
+            },
+          },
+          {
             heading: 'Small numbers',
             paragraphs: [
               'Rates based on a handful of cases swing widely. Trade and Enterprise\u2019s 0.0% overrun rate rests on 9 contracts. Report counts with rates, avoid ranking units on tiny bases, and look at several periods before calling something a trend.',
@@ -2338,10 +2546,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Comparison', text: 'Comparing performance across very different countries raises the same issues at a larger scale. A national average procurement time says little unless the mix of purchases, legal steps and market conditions is comparable.' },
           },
         ],
-        check: {
-          question: 'A report ranks Health Services as "average" on procurement speed. Using the open-tender table, what would you add?',
-          answer: 'That Health Services\u2019 open tenders are among the slowest (98.4 days, second only to Roads); its overall average looks moderate because it also uses many quick methods. The comparison should be made within procurement method.',
-        },
+        questions: [
+          {
+            id: 'm4-l6-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A report ranks Health Services as "average" on procurement speed. Using the open-tender table, what would you add?',
+            options: [
+              'That Health Services is the fastest department.',
+              'That Health Services\u2019 open tenders are the second slowest (98.4 days); its overall average looks moderate because it also uses many quick methods.',
+              'That Health Services uses no open tenders.',
+              'That Health Services\u2019 data must be wrong.',
+            ],
+            correctIndex: 1,
+            explanation: 'Comparing averages across different mixes of methods hides slow open tenders. Compare within method.',
+          },
+          {
+            id: 'm4-l6-q2',
+            questionType: 'multiple_choice',
+            prompt: 'What is a composition effect?',
+            options: [
+              'A data-entry error in one department',
+              'A difference in averages caused by a different mix of cases rather than different performance on comparable cases',
+              'A rule for writing management notes',
+              'A rate based on fewer than ten cases',
+            ],
+            correctIndex: 1,
+            explanation: 'Departments buy different things through different methods, so their overall averages are not like-for-like comparisons.',
+          },
+          {
+            id: 'm4-l6-q3',
+            questionType: 'true_false',
+            prompt: 'If departments were judged only on processing speed, some might split purchases to fall under quotation limits.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Targets on a single indicator invite behaviour that improves the number but not the service. Track speed together with competition and cost.',
+          },
+        ],
         takeaway: 'Compare like with like, show counts beside rates, and track a balanced set of indicators so that targets do not distort the service.',
       },
     ],
@@ -2362,6 +2602,52 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'The Finance CECM wants a one-page note on procurement performance. Download the cleaned register and its data guide, and calculate the four indicators for the whole county and for each department.',
+      lab: {
+        scenario:
+          'Departments in Mwangaza County complain that purchases take too long. The County Executive Committee Member for Finance wants a one-page note: how long procurement takes, how competitive it is, how often contracts cost more than agreed, how large contracts typically are, and which department most needs review. You have the cleaned 2024/25 procurement register.',
+        objectives: [
+          'State the numerator, denominator and valid observations for each indicator.',
+          'Calculate a mean, a median and its base.',
+          'Count with several conditions using COUNTIFS.',
+          'Build a helper column with IF and AND to make a rule visible.',
+          'Average with conditions using AVERAGEIFS, and compare departments.',
+          'Write a short, careful management note.',
+        ],
+        dataset: {
+          title: 'Mwangaza County procurement register 2024/25, cleaned',
+          href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_clean.csv`,
+          format: 'CSV',
+          rows: 120,
+          unit: 'one tender',
+          description:
+            'The fictional register after the Module 3 cleaning rules: duplicates removed, department names standardised, and two new columns: processing_days (blank where it cannot be calculated) and data_quality_flag (award_before_requisition or contract_value_suspect_units).',
+        },
+        steps: [
+          'Open the CSV. Check the columns: B department, D procurement_method, G number_of_bids, I contract_value_ksh, J final_payment_ksh, K contract_status, M processing_days, N data_quality_flag. The data is in rows 2 to 121.',
+          'Processing time: calculate the mean, the median and the number of valid observations from column M.',
+          'Single-bidder rate: count competitive (not Direct procurement), non-cancelled tenders with exactly one bid, and divide by those with a recorded bid count.',
+          'Cost overrun rate: in column O, build the helper column below, copy it down to row 121, and average it.',
+          'Average contract value: average contract_value_ksh for awarded tenders with no value flag.',
+          'Repeat the indicators for each department by adding a department condition, for example for Roads and Public Works.',
+          'Answer the interpretation questions below, then compare your work with the answer guide.',
+        ],
+        calculations: [
+          { label: 'Mean processing days (blank cells are skipped)', formula: '=AVERAGE(M2:M121)' },
+          { label: 'Valid observations for processing time', formula: '=COUNT(M2:M121)' },
+          { label: 'Median processing days', formula: '=MEDIAN(M2:M121)' },
+          { label: 'Single-bid tenders (the numerator)', formula: '=COUNTIFS(D2:D121,"<>Direct procurement",K2:K121,"<>Cancelled",G2:G121,1)' },
+          { label: 'Competitive tenders with a recorded bid count (the denominator)', formula: '=COUNTIFS(D2:D121,"<>Direct procurement",K2:K121,"<>Cancelled",G2:G121,"<>")' },
+          { label: 'Overrun helper column (type in O2, copy down): 1 overrun, 0 none, blank does not count', formula: '=IF(AND(K2="Completed",J2<>"",N2<>"contract_value_suspect_units"),IF(J2>I2,1,0),"")' },
+          { label: 'Cost overrun rate (as a decimal; \u00d7 100 for %)', formula: '=AVERAGE(O2:O121)' },
+          { label: 'Average contract value', formula: '=AVERAGEIFS(I2:I121,K2:K121,"<>Cancelled",N2:N121,"<>contract_value_suspect_units")' },
+          { label: 'Mean processing days for one department', formula: '=AVERAGEIFS(M2:M121,B2:B121,"Roads and Public Works")' },
+        ],
+        questions: [
+          'Which department would you review first, and which three figures support that choice?',
+          'Water and Environment\u2019s overrun rate is 20.0%. Why should it be reported with its counts?',
+          'Write a management note of about 120 words: the overall picture, the department that most needs review, one caution about interpretation, and one data issue to fix.',
+        ],
+      },
       steps: [
         'Average processing time: =AVERAGE over processing_days, with =COUNT to report the base. Also find the median with =MEDIAN.',
         'Single-bidder rate: count competitive (not Direct procurement), non-cancelled tenders with exactly one bid, and divide by those with a recorded bid count.',
@@ -2390,6 +2676,13 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             list: [
               '=AVERAGEIFS(M2:M121,B2:B121,"Roads and Public Works") returns 85.5.',
               '=COUNTIFS(B2:B121,"Roads and Public Works",M2:M121,"<>") returns 16 valid observations.',
+            ],
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Roads and Public Works: the longest mean processing time (85.5 days), the highest single-bidder rate (4 of 13) and the highest overrun rate (4 of 11). Its purchases are larger and more complex, which shapes what to review, not whether to review.',
+              'It rests on 2 of 10 completed contracts, so one contract more or less would move it by 10 percentage points. A count shows how fragile a rate is.',
             ],
           },
           {
@@ -2520,6 +2813,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm5-l1',
         title: 'Why public servant experiences matter',
         estimatedTime: '25 minutes',
         objectives: [
@@ -2541,13 +2835,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           },
           { callout: { label: 'About the case', text: FICTION_NOTE } },
         ],
-        check: {
-          question: 'The procurement register shows Roads tenders take 85.5 days on average. Name one thing a staff survey could add that the register cannot.',
-          answer: 'For example: where officers experience the delay (approvals, specification revisions, evaluation), whether they can track files, or whether they feel able to raise problems. The register records dates, not experiences or reasons.',
-        },
+        questions: [
+          {
+            id: 'm5-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'The procurement register shows that Roads tenders take 85.5 days on average. What could a staff survey add that the register cannot?',
+            options: [
+              'The contract value of each Roads tender',
+              'The award date of each tender',
+              'Where officers experience the delay and whether they can track files',
+              'The number of bids each tender received',
+            ],
+            correctIndex: 2,
+            explanation: 'The register records dates and amounts. Experiences, perceived causes of delay and the ability to raise problems need to be asked.',
+          },
+          {
+            id: 'm5-l1-q2',
+            questionType: 'true_false',
+            prompt: 'Staff who feel unable to raise problems are less likely to report errors or misconduct.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'That is one reason staff experiences matter for their own sake, not only as evidence about delays.',
+          },
+          {
+            id: 'm5-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Why did Mwangaza survey both supply chain officers and department officers?',
+            options: [
+              'To get evidence on the two groups\u2019 competing accounts, rather than relying on anecdotes from either side',
+              'To find out which officers to blame',
+              'Because the law requires two surveys',
+              'Because department officers handle every tender',
+            ],
+            correctIndex: 0,
+            explanation: 'The two groups told different stories. Asking both the same questions turns competing anecdotes into comparable evidence.',
+          },
+        ],
         takeaway: 'Public servants see where processes break down; asking them systematically turns anecdote into evidence and builds support for change.',
       },
       {
+        id: 'm5-l2',
         title: 'Administrative data versus survey evidence',
         estimatedTime: '25 minutes',
         objectives: [
@@ -2576,13 +2903,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Supply chain officers say approvals cause most delays. Which administrative data could test that claim?',
-          answer: 'Records of when each approval was requested and granted, if the system keeps them. Comparing the time spent waiting for approvals with the time spent on other steps would show whether approvals are the main source of delay.',
-        },
+        questions: [
+          {
+            id: 'm5-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Supply chain officers say approvals cause most delays. Which administrative data could test that claim?',
+            options: [
+              'A second survey of the same officers',
+              'Records of when each approval was requested and granted',
+              'The contract values',
+              'The offices\u2019 budgets',
+            ],
+            correctIndex: 1,
+            explanation: 'Comparing time spent waiting for approvals with time spent on other steps would show whether approvals really are the main source of delay.',
+          },
+          {
+            id: 'm5-l2-q2',
+            questionType: 'true_false',
+            prompt: 'When administrative data and survey results disagree, the comparison is useless.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'A conflict is informative: perhaps the delay is not where people believe it is. Agreement and disagreement both help.',
+          },
+          {
+            id: 'm5-l2-q3',
+            questionType: 'multiple_choice',
+            prompt: 'What is the main weakness of a staff survey compared with administrative data?',
+            options: [
+              'It records only what the process required.',
+              'It costs nothing.',
+              'It always covers every case.',
+              'Answers can be biased by how questions are asked and by who answers.',
+            ],
+            correctIndex: 3,
+            explanation: 'The first option is the main weakness of administrative data. Surveys capture perceptions and reasons, but wording and response patterns can bias them.',
+          },
+        ],
         takeaway: 'Administrative data measures what happened; surveys help explain why. Use them together and look for agreement or conflict.',
       },
       {
+        id: 'm5-l3',
         title: 'Designing clear and neutral survey questions',
         estimatedTime: '35 minutes',
         objectives: [
@@ -2610,6 +2970,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            diagram: {
+              caption: 'Writing a survey statement',
+              steps: [
+                { title: 'One thing', text: 'Ask about a single experience.' },
+                { title: 'Neutral words', text: 'Suggest no answer and assume no problem.' },
+                { title: 'Within their knowledge', text: 'Ask only about what respondents do or see.' },
+                { title: 'Balanced scale', text: 'Equal positive and negative options, same direction throughout.' },
+                { title: 'Test it', text: 'Try it with a few people from each group and revise.' },
+              ],
+            },
+          },
+          {
             heading: 'Response scales',
             list: [
               'Use a balanced scale with equal positive and negative options, for example 1 strongly disagree, 2 disagree, 3 neither agree nor disagree, 4 agree, 5 strongly agree.',
@@ -2630,13 +3002,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ordered: true,
           },
         ],
-        check: {
-          question: 'What is wrong with "The supply chain unit is slow and unhelpful", and how would you fix it?',
-          answer: 'It is double-barrelled (slow and unhelpful) and loaded (it assumes a negative). Split it into two neutral statements, for example "Requisitions I submit are advertised within the expected time" and "Supply chain officers answer my questions about requisitions promptly", each with an agree to disagree scale.',
-        },
+        questions: [
+          {
+            id: 'm5-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'What is wrong with the statement "The supply chain unit is slow and unhelpful"?',
+            options: [
+              'It is too short.',
+              'It is double-barrelled and loaded: it asks about two things and assumes a negative.',
+              'It uses an agreement scale.',
+              'It asks about a recent experience.',
+            ],
+            correctIndex: 1,
+            explanation: 'Split it into two neutral statements, for example "Requisitions I submit are advertised within the expected time" and "Supply chain officers answer my questions about requisitions promptly".',
+          },
+          {
+            id: 'm5-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which of these questions is leading?',
+            options: [
+              'Approvals I need from senior officers arrive within the expected time.',
+              'I can find out the status of a requisition without having to chase people.',
+              'Don\u2019t you agree that approvals are far too slow?',
+              'About how many hours a week do you spend completing procurement forms?',
+            ],
+            correctIndex: 2,
+            explanation: 'It suggests the answer it expects. The other three ask neutrally about one thing the respondent knows.',
+          },
+          {
+            id: 'm5-l3-q3',
+            questionType: 'true_false',
+            prompt: 'A balanced response scale has equal numbers of positive and negative options.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'For example: strongly disagree, disagree, neither agree nor disagree, agree, strongly agree.',
+          },
+        ],
         takeaway: 'Ask about one thing, in plain and neutral words, about what the respondent knows, on a balanced scale; then test the questions.',
       },
       {
+        id: 'm5-l4',
         title: 'Survey sampling and confidentiality',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2665,6 +3070,19 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Survey response rates, August 2025',
+              unit: '%',
+              decimals: 1,
+              bars: [
+                { label: 'Supply chain officers (19 of 22)', value: 86.4 },
+                { label: 'Department requisitioning officers (29 of 42)', value: 69.0 },
+                { label: 'All invited staff (48 of 64)', value: 75.0 },
+              ],
+              note: 'From the fictional file mwangaza_procurement_staff_survey_2025.csv.',
+            },
+          },
+          {
             paragraphs: [
               'A high overall rate can hide uneven rates between groups. Supply chain officers, who raised the complaint, responded at a higher rate than department officers. If the people who responded differ from those who did not, results can be biased even when the total looks healthy.',
             ],
@@ -2676,13 +3094,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'A manager asks for survey results for the three supply chain officers who work on Roads tenders. What should you reply?',
-          answer: 'That the group is too small to report without identifying people. Results can be given for supply chain officers as a whole (19 responses), which protects confidentiality and keeps future responses honest.',
-        },
+        questions: [
+          {
+            id: 'm5-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A manager asks for the survey results of the three supply chain officers who work on Roads tenders. What should you reply?',
+            options: [
+              'Send them: managers have a right to see results.',
+              'Send them with the names removed.',
+              'Delete their responses.',
+              'The group is too small to report without identifying people; results can be given for all supply chain officers (19 responses).',
+            ],
+            correctIndex: 3,
+            explanation: 'Reporting tiny groups can reveal who said what, which breaks confidentiality and discourages honest answers in future. The course reports only groups of at least 10.',
+          },
+          {
+            id: 'm5-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: '29 of the 42 department officers who were invited responded. What is their response rate, to one decimal place?',
+            options: [
+              '69.0%',
+              '29.0%',
+              '144.8%',
+              '31.0%',
+            ],
+            correctIndex: 0,
+            explanation: '29 \u00f7 42 \u00d7 100 = 69.0%. Dividing the other way round (42 \u00f7 29) gives 144.8%, which is not a response rate.',
+          },
+          {
+            id: 'm5-l4-q3',
+            questionType: 'true_false',
+            prompt: 'A healthy overall response rate guarantees that the results represent every group.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The overall 75.0% hides 86.4% for supply chain officers and 69.0% for department officers. Uneven response can bias results.',
+          },
+        ],
         takeaway: 'Report response rates by group, protect anonymity in both collection and reporting, and never report groups too small to hide individuals.',
       },
       {
+        id: 'm5-l5',
         title: 'Understanding response bias',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2719,13 +3170,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Almost everyone agrees with every positively worded statement in a survey. Which bias might be at work, and what design change would reveal it?',
-          answer: 'Acquiescence bias, possibly with social desirability. Including some negatively worded statements would show whether people agree with everything or answer according to content.',
-        },
+        questions: [
+          {
+            id: 'm5-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Almost everyone agrees with every positively worded statement in a survey. Which bias might be at work, and what would reveal it?',
+            options: [
+              'Recall bias; ask about the last five years instead.',
+              'Acquiescence bias; include some negatively worded statements.',
+              'Non-response bias; invite fewer people.',
+              'No bias; the staff are simply satisfied.',
+            ],
+            correctIndex: 1,
+            explanation: 'Negatively worded statements show whether people agree with everything or answer according to content. Social desirability may also play a part.',
+          },
+          {
+            id: 'm5-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Asking about "the last three months" rather than general impressions mainly reduces which bias?',
+            options: [
+              'Recall bias',
+              'Acquiescence bias',
+              'Non-response bias',
+              'Social desirability bias',
+            ],
+            correctIndex: 0,
+            explanation: 'Memory favours recent and dramatic events. Asking about a short, recent, specific period makes answers more accurate.',
+          },
+          {
+            id: 'm5-l5-q3',
+            questionType: 'true_false',
+            prompt: 'Combining survey results with administrative data helps, because records are not affected by how people answer.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Records and perceptions have different weaknesses, so where they agree the evidence is stronger.',
+          },
+        ],
         takeaway: 'Non-response, social desirability, acquiescence, fear and recall can all distort answers; design against them and report results with their limits.',
       },
       {
+        id: 'm5-l6',
         title: 'Interpreting survey findings',
         estimatedTime: '30 minutes',
         objectives: [
@@ -2755,6 +3239,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Share who agree that specifications are clear enough to advertise, by role',
+              unit: '%',
+              decimals: 1,
+              bars: [
+                { label: 'Supply chain officers (n=19)', value: 0 },
+                { label: 'Department requisitioning officers (n=28)', value: 50 },
+              ],
+              note: 'The largest gap between the two groups in the survey.',
+            },
+          },
+          {
             heading: 'What the results suggest',
             list: [
               'Approvals: no respondent in either group agreed that approvals arrive on time. Both sides of the process see the same problem.',
@@ -2767,10 +3263,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Interpret with care', text: 'These are perceptions from 48 of 64 staff in one month. They point to where the process is felt to break down, and they are strongest where they agree with administrative evidence. Before acting, check approval times in the records and discuss the specification gap with both groups.' },
           },
         ],
-        check: {
-          question: 'Why is the specification result more useful for designing a reform than the overall 29.8% agreement figure?',
-          answer: 'Because the overall figure hides a large disagreement between roles. Supply chain officers find specifications unclear while half of department officers believe they are clear, which suggests different expectations, a problem that needs joint standards or guidance rather than blame on one side.',
-        },
+        questions: [
+          {
+            id: 'm5-l6-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why is the specification result by role more useful for designing a reform than the overall 29.8% agreement figure?',
+            options: [
+              'Because 29.8% is too low to matter.',
+              'Because overall figures are always wrong.',
+              'Because the overall figure hides a large gap: no supply chain officer agrees, against half of department officers.',
+              'Because the specification question is easier to answer.',
+            ],
+            correctIndex: 2,
+            explanation: 'Different expectations between the two groups call for joint standards or guidance, not blame on one side.',
+          },
+          {
+            id: 'm5-l6-q2',
+            questionType: 'multiple_choice',
+            prompt: 'In this course, "share who agree" with a statement means:',
+            options: [
+              'The average score from 1 to 5',
+              'The share who chose 4 or 5, among those who answered that statement',
+              'The share of everyone invited who answered',
+              'The share who chose 5',
+            ],
+            correctIndex: 1,
+            explanation: 'Report the number who answered (n) beside it, because some people skip questions.',
+          },
+          {
+            id: 'm5-l6-q3',
+            questionType: 'true_false',
+            prompt: 'No respondent in either group agreed that approvals arrive within the expected time.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: '0.0% of 18 supply chain officers and 0.0% of 28 department officers agreed: both sides see the same problem.',
+          },
+        ],
         takeaway: 'Summarise with shares and their bases, look for gaps between groups, and treat survey results as perceptions to be checked against records.',
       },
     ],
@@ -2791,6 +3319,48 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'Part A asks you to design a short staff survey; Part B asks you to interpret the Mwangaza results. Download the survey file and its data guide.',
+      lab: {
+        scenario:
+          'Mwangaza County\u2019s supply chain officers say approvals are slow and communication with departments is poor; the departments\u2019 officers tell a different story. In August 2025 the county surveyed all 64 procurement staff. In Part A you design a short survey of your own; in Part B you analyse the Mwangaza responses.',
+        objectives: [
+          'Write clear, neutral survey statements and choose a balanced scale.',
+          'Plan how respondents\u2019 anonymity will be protected.',
+          'Calculate response rates overall and by group.',
+          'Calculate the share who agree among those who answered, with COUNTIFS.',
+          'Compare two groups and recognise possible biases.',
+        ],
+        dataset: {
+          title: 'Mwangaza procurement staff survey, 2025',
+          href: `${DOWNLOADS}/mwangaza_procurement_staff_survey_2025.csv`,
+          format: 'CSV',
+          rows: 48,
+          unit: 'one anonymous survey response',
+          description:
+            'Responses from 48 of the 64 fictional procurement staff invited: role, department, tenure band and answers to five statements on a scale of 1 (strongly disagree) to 5 (strongly agree). Blank cells are statements the person skipped. There are no names or posts.',
+        },
+        steps: [
+          'Part A: write five survey statements for county staff about a public service process you know, for example permits, clinic supplies or school bursaries. Each must ask about one thing, in neutral words, about something staff experience directly.',
+          'Part A: give the response scale you would use and one sentence on how you would protect respondents\u2019 anonymity.',
+          'Part B: open the CSV. Check the columns: A response_id, B role, C department, D tenure_band, E to I the five statements (q1 status visible, q2 approvals timely, q3 specifications clear, q4 safe to raise a problem, q5 communication). The data is in rows 2 to 49.',
+          'Part B: calculate the response rate overall and for each role. 22 supply chain officers and 42 department officers were invited.',
+          'Part B: for each statement, calculate the share who agree (4 or 5) among those who answered, overall and by role.',
+          'Part B: find the statement with the largest gap between roles.',
+          'Answer the interpretation questions below, then compare your work with the answer guide.',
+        ],
+        calculations: [
+          { label: 'Overall response rate (%)', formula: '=COUNTA(A2:A49)/64*100' },
+          { label: 'Supply chain officers\u2019 response rate (%)', formula: '=COUNTIF(B2:B49,"Supply chain officer")/22*100' },
+          { label: 'Department officers\u2019 response rate (%)', formula: '=COUNTIF(B2:B49,"Department requisitioning officer")/42*100' },
+          { label: 'Supply chain officers who agree with statement 1 (4 or 5)', formula: '=COUNTIFS(B2:B49,"Supply chain officer",E2:E49,">=4")' },
+          { label: 'Supply chain officers who answered statement 1', formula: '=COUNTIFS(B2:B49,"Supply chain officer",E2:E49,"<>")' },
+          { label: 'Share of all respondents who agree with statement 3 (%)', formula: '=COUNTIF(G2:G49,">=4")/COUNT(G2:G49)*100' },
+        ],
+        questions: [
+          'Which statement shows the largest gap between roles? Give two possible explanations.',
+          'Give two reasons the results might not represent all 64 procurement staff.',
+          'What would you check in the procurement register before acting on the approval finding?',
+        ],
+      },
       steps: [
         'Part A: write five survey statements for county staff about a public service process you know (for example permits, clinic supplies or school bursaries). Each must ask about one thing, in neutral words, about something staff experience directly.',
         'Part A: give the response scale you would use, and one sentence on how you would protect respondents\u2019 anonymity.',
@@ -2823,6 +3393,13 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               ],
               rowHeaders: true,
             },
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Specifications: 0.0% of supply chain officers agree (n=19) against 50.0% of department officers (n=28).',
+              'Before acting on approvals, check the time between approval requests and decisions in the records, if they are kept, and compare it with the time spent on other steps.',
+            ],
           },
           {
             heading: 'Possible explanations and limits',

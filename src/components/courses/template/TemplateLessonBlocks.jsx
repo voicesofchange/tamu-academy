@@ -97,8 +97,17 @@ function DataTable({ table, labels }) {
 /**
  * A bar chart drawn with plain HTML and CSS: no chart library, no image, and
  * every value is printed as text so it reads aloud and survives low bandwidth.
- *   { caption, unit?, bars: [{ label, value }], note? }
+ *   { caption, unit?, decimals?, bars: [{ label, value }], note? }
+ * A unit of '%' is written without a space; `decimals` fixes the number of
+ * decimal places (so 69.0% does not read as 69%).
  */
+export function formatChartValue(value, chart) {
+  const digits = Number.isInteger(chart.decimals) ? { minimumFractionDigits: chart.decimals, maximumFractionDigits: chart.decimals } : {};
+  const number = value.toLocaleString('en-US', digits);
+  if (!chart.unit) return number;
+  return chart.unit === '%' ? `${number}%` : `${number} ${chart.unit}`;
+}
+
 function BarChart({ chart, labels }) {
   const bars = Array.isArray(chart.bars) ? chart.bars.filter((bar) => typeof bar.value === 'number') : [];
   if (bars.length === 0) return null;
@@ -115,7 +124,7 @@ function BarChart({ chart, labels }) {
             <div style={{ display: 'flex', justifyContent: 'space-between', gap: '0.75rem', marginBottom: '0.25rem' }}>
               <span>{bar.label}</span>
               <strong style={{ color: '#f8f0df', fontWeight: 500, whiteSpace: 'nowrap' }}>
-                {bar.value.toLocaleString('en-US')}{chart.unit ? ` ${chart.unit}` : ''}
+                {formatChartValue(bar.value, chart)}
               </strong>
             </div>
             <div aria-hidden="true" style={{ height: '10px', background: 'rgba(243,234,216,0.08)', borderRadius: '2px' }}>

@@ -24,7 +24,6 @@ const N = Number(ROUTE.split('-')[1]);
 const TOTAL = M1.lessons.length;
 const L1Q = M1.lessons[0].questions.length;
 const blocksOf = (lesson) => lesson.blocks || [];
-const fmt = (n) => n.toLocaleString('en-US');
 const names = ['enrollTemplateCourse', 'getTemplateCourseModule', 'updateTemplateCourseProgress', 'checkTemplateCourseQuiz', 'checkTemplateLessonQuestions', 'completeTemplateCourseModule'];
 const H = {};
 for (const n of names) H[n] = (await import(`${R}/functions/${n}/entry.ts`)).default;
@@ -147,7 +146,8 @@ for (const [i, lesson] of M1.lessons.entries()) {
   await go(page, `/courses/government-analytics/${ROUTE}?lesson=${i + 1}`);
   t = await text(page);
   for (const chart of charts) {
-    check(`lesson ${i + 1} chart shows every value as text`, chart.bars.every((bar) => t.includes(`${bar.label} ${fmt(bar.value)}${chart.unit ? ` ${chart.unit}` : ''}`)), chart.caption);
+    const shown = (v) => { const d = Number.isInteger(chart.decimals) ? { minimumFractionDigits: chart.decimals, maximumFractionDigits: chart.decimals } : {}; const n = v.toLocaleString('en-US', d); return !chart.unit ? n : chart.unit === '%' ? `${n}%` : `${n} ${chart.unit}`; };
+    check(`lesson ${i + 1} chart shows every value as text`, chart.bars.every((bar) => t.includes(`${bar.label} ${shown(bar.value)}`)), chart.caption);
   }
   for (const diagram of diagrams) {
     const steps = await page.$$eval(`#tpl-step-lesson-${i + 1} .tpl-flow-step`, (els) => els.length);
