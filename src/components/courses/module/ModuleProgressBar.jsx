@@ -19,7 +19,7 @@ export default function ModuleProgressBar({ current, total, completed = 0 }) {
     <div style={{ marginBottom: '2.5rem' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.6rem' }}>
         <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>{fillTemplate(uiText.moduleOf, { v0: current, v1: total })}</span>
-        <span className="font-body" style={{ color: 'rgba(243,234,216,0.4)', fontSize: '0.6rem', letterSpacing: '0.1em', fontWeight: 300 }}>{fillTemplate(uiText.completed, { v0: completed })}</span>
+        <span className="font-body" style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.6rem', letterSpacing: '0.1em', fontWeight: 300 }}>{fillTemplate(uiText.completed, { v0: completed })}</span>
       </div>
       <div style={{ display: 'flex', gap: '4px' }}>
         {Array.from({ length: total }, (_, i) => {

@@ -160,7 +160,7 @@ export default function MhKijaniScenario({ courseSlug, moduleSlug, scenario }) {
             {activeDecision.options.map((opt, i) => {
               const isSelected = selections[activeDecisionId] === i;
               return (
-                <li key={i} style={{ marginBottom: '0.85rem' }}>
+                <li role="none" key={i} style={{ marginBottom: '0.85rem' }}>
                   <label style={isSelected ? optionSelected : optionBase}>
                     <input type="radio" name={`m6-scenario-${activeDecisionId}`} value={i} checked={isSelected || false} disabled={isPending}
                       onChange={() => handleSelect(activeDecisionId, i)} style={{ marginTop: '0.18rem' }} aria-label={fillTemplate(t('mhLab.option'), { letter: optionLabel(i), text: opt })} />

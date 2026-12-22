@@ -45,6 +45,7 @@ function ScaledCertificate({ courseTitle, learnerName }) {
           courseTitle={courseTitle}
           completedAt={null}
           certificateId="TAMU-XXXXXXXX"
+          embedded
         />
       </div>
     </div>

@@ -433,7 +433,7 @@ export default function MhTumainiScenario({ courseSlug, moduleSlug, scenario }) 
             {activeDecision.options.map((opt, i) => {
               const isSelected = selections[activeDecisionId] === i;
               return (
-                <li key={i} style={{ marginBottom: '0.85rem' }}>
+                <li role="none" key={i} style={{ marginBottom: '0.85rem' }}>
                   <label style={isSelected ? optionSelected : optionBase}>
                     <input
                       type="radio"

@@ -169,14 +169,14 @@ function CheckIcon({ met }) {
 function RequirementRow({ reqKey, label, note, status, doneLabel, pendingLabel }) {
   const met = status && status[reqKey] === true;
   return (
-    <div style={requirementRowStyle}>
+    <div role="listitem" style={requirementRowStyle}>
       <CheckIcon met={met} />
       <div>
         <p className="font-body" style={{ ...bodyText, margin: 0, marginBottom: note ? '0.3rem' : 0 }}>
           {label}
         </p>
         {note && (
-          <p className="font-body" style={{ ...bodyText, margin: 0, fontSize: '0.84rem', color: 'rgba(243,234,216,0.48)', fontStyle: 'italic' }}>
+          <p className="font-body" style={{ ...bodyText, margin: 0, fontSize: '0.84rem', color: 'rgba(243,234,216,0.6)', fontStyle: 'italic' }}>
             {note}
           </p>
         )}
@@ -190,10 +190,9 @@ function RequirementRow({ reqKey, label, note, status, doneLabel, pendingLabel }
           letterSpacing: '0.1em',
           textTransform: 'uppercase',
           fontWeight: 500,
-          color: met ? 'rgba(232,184,91,0.75)' : 'rgba(243,234,216,0.35)',
+          color: met ? 'rgba(232,184,91,0.75)' : 'rgba(243,234,216,0.6)',
           paddingTop: '2px',
         }}
-        aria-label={met ? doneLabel : pendingLabel}
       >
         {met ? doneLabel : pendingLabel}
       </span>

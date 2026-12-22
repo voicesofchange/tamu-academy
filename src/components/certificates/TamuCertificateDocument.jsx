@@ -30,7 +30,7 @@ const serif = "'Cormorant Garamond', Georgia, serif";
  * signature rule, and a handwritten signature is only ever added once an
  * approved image is explicitly uploaded.
  *
- * Props: { learnerName, courseTitle, completedAt, certificateId, isPreview }
+ * Props: { learnerName, courseTitle, completedAt, certificateId, isPreview, embedded }
  */
 export default function TamuCertificateDocument({
   learnerName,
@@ -38,7 +38,12 @@ export default function TamuCertificateDocument({
   completedAt,
   certificateId,
   isPreview = false,
+  embedded = false,
 }) {
+  // On a certificate page this is the page's main heading. Embedded in
+  // another page (the sample on a course overview), that page already has
+  // its own <h1>, so the certificate heading is plain text.
+  const HeadingTag = embedded ? 'p' : 'h1';
   // The fixed wording follows the learner's language; the learner's name and
   // the course title are the certificate's recorded values and never change.
   const { copy, language } = useCertificateCopy();
@@ -107,7 +112,7 @@ export default function TamuCertificateDocument({
 
       {/* ── Main heading with gold accent rule ──────────────────────────── */}
       <section style={{ position: 'relative' }}>
-        <h1
+        <HeadingTag
           className="tamu-cert-navy"
           style={{
             fontFamily: serif,
@@ -121,7 +126,7 @@ export default function TamuCertificateDocument({
           }}
         >
           {copy.heading}
-        </h1>
+        </HeadingTag>
         <div
           aria-hidden="true"
           style={{

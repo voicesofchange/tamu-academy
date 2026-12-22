@@ -203,7 +203,7 @@ export default function MhInteractiveScenario({ courseSlug, moduleSlug, scenario
               style = optionSelected;
             }
             return (
-              <li key={i} style={{ marginBottom: '0.85rem' }}>
+              <li role="none" key={i} style={{ marginBottom: '0.85rem' }}>
                 <label style={style}>
                   <input
                     type="radio"
