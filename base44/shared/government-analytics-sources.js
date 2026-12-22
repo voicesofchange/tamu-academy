@@ -50,6 +50,45 @@ const FEVS = {
   url: 'https://www.opm.gov/fevs/',
 };
 
+const PPADA = {
+  title: 'Public Procurement and Asset Disposal Act, 2015 (No. 33 of 2015)',
+  publisher: 'Kenya Law, National Council for Law Reporting',
+  year: '2015',
+  url: 'https://new.kenyalaw.org/',
+};
+const DATA_PROTECTION_ACT = {
+  title: 'Data Protection Act, 2019 (No. 24 of 2019)',
+  publisher: 'Kenya Law, National Council for Law Reporting',
+  year: '2019',
+  url: 'https://new.kenyalaw.org/',
+};
+const ODPC = {
+  title: 'Office of the Data Protection Commissioner',
+  publisher: 'Office of the Data Protection Commissioner, Kenya',
+  url: 'https://www.odpc.go.ke/',
+};
+const ACCESS_TO_INFORMATION_ACT = {
+  title: 'Access to Information Act, 2016 (No. 31 of 2016)',
+  publisher: 'Kenya Law, National Council for Law Reporting',
+  year: '2016',
+  url: 'https://new.kenyalaw.org/',
+};
+const USASPENDING = {
+  title: 'USAspending.gov',
+  publisher: 'U.S. Department of the Treasury',
+  url: 'https://www.usaspending.gov/',
+};
+const OCDS = {
+  title: 'Open Contracting Data Standard',
+  publisher: 'Open Contracting Partnership',
+  url: 'https://standard.open-contracting.org/',
+};
+const OCP = {
+  title: 'Red flags and procurement indicators (Open Contracting Partnership resources)',
+  publisher: 'Open Contracting Partnership',
+  url: 'https://www.open-contracting.org/',
+};
+
 const SOURCES = {
   'module-1': {
     sources: [
@@ -68,6 +107,25 @@ const SOURCES = {
       { claim: 'The United States federal government surveys its employees annually about leadership, engagement and working conditions.', ...FEVS },
     ],
     unsourced: [],
+  },
+  'module-3': {
+    sources: [
+      { claim: 'County public procurement in Kenya is governed by the Public Procurement and Asset Disposal Act, 2015.', ...PPADA },
+      { claim: 'The Data Protection Act, 2019 sets principles for processing personal data, including purpose limitation, data minimisation and security.', ...DATA_PROTECTION_ACT },
+      { claim: 'The Data Protection Act, 2019 established the Office of the Data Protection Commissioner.', ...ODPC },
+      { claim: 'The Access to Information Act, 2016 gives citizens a right to information held by public bodies, with exceptions including the protection of personal privacy.', ...ACCESS_TO_INFORMATION_ACT },
+      { claim: 'United States federal spending data is published on USAspending.gov.', ...USASPENDING },
+      { claim: 'The Open Contracting Data Standard offers a common format for publishing procurement records.', ...OCDS },
+    ],
+    unsourced: [],
+  },
+  'module-4': {
+    sources: [
+      { claim: 'The Open Contracting Partnership and others describe indicators such as single bidding as possible red flags that justify closer review, not proof of wrongdoing.', ...OCP },
+    ],
+    unsourced: [
+      'Goodhart\u2019s law: the observation, usually attributed to the economist Charles Goodhart and often paraphrased by later writers, that a measure used as a target tends to lose its value as a measure. (A primary citation is to be added at editorial review.)',
+    ],
   },
 };
 
