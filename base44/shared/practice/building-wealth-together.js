@@ -47,7 +47,12 @@ export const WEALTH_PRACTICE = {
           id: 'wealth-m1-rotation-q2',
           questionType: 'multiple_choice',
           prompt: 'Member 1 receives the pot in month one. What does she still owe the group after that?',
-          options: ['Nothing', '10,000, paid as 2,000 a month for five months', '12,000', '2,000'],
+          options: [
+            'Nothing',
+            '10,000, paid as 2,000 a month for five months',
+            '12,000',
+            '2,000',
+          ],
           correctIndex: 1,
           explanation: 'She pays 2,000 in each of the next five months. In effect she received an interest-free advance and repays it slowly.',
         },
@@ -141,12 +146,12 @@ export const WEALTH_PRACTICE = {
           questionType: 'multiple_choice',
           prompt: 'Which statement is correct?',
           options: [
-            'Loan B costs less in total and spreads repayment over ten months',
             'Loan A is cheaper because it is repaid sooner',
             'Both cost the same',
             'Loan B costs 550 in total',
+            'Loan B costs less in total and spreads repayment over ten months',
           ],
-          correctIndex: 0,
+          correctIndex: 3,
           explanation: 'Loan B costs 500 against 750, about 12% a year against about 180%, and 550 a month is easier to meet than 5,750 at once.',
         },
         {
@@ -174,12 +179,12 @@ export const WEALTH_PRACTICE = {
           questionType: 'multiple_choice',
           prompt: 'Which piece of evidence is strongest?',
           options: [
+            'Twelve workers paid in advance for a trial week, and nine paid again the following week',
             'Twenty workers say they "would definitely buy" a lunch',
             'Her family says the idea is wonderful',
-            'Twelve workers paid in advance for a trial week, and nine paid again the following week',
             'A post about her idea received many likes',
           ],
-          correctIndex: 2,
+          correctIndex: 0,
           explanation: 'Money paid, and paid again, is stronger evidence than opinions or promises. Repeat purchases show the need is real.',
         },
         {
@@ -188,11 +193,11 @@ export const WEALTH_PRACTICE = {
           prompt: 'Which question gives Nia the most reliable information?',
           options: [
             '"Would you buy my lunches?"',
+            '"What did you eat for lunch yesterday, and what did it cost?"',
             '"Don\u2019t you think my lunches are a great idea?"',
             '"How much would you pay for the best lunch ever?"',
-            '"What did you eat for lunch yesterday, and what did it cost?"',
           ],
-          correctIndex: 3,
+          correctIndex: 1,
           explanation: 'Questions about what people already do and spend are more reliable than questions about what they might do.',
         },
         {
@@ -266,7 +271,12 @@ export const WEALTH_PRACTICE = {
           id: 'wealth-m6-forecast-q1',
           questionType: 'multiple_choice',
           prompt: 'In which week is his balance lowest?',
-          options: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+          options: [
+            'Week 1',
+            'Week 2',
+            'Week 3',
+            'Week 4',
+          ],
           correctIndex: 3,
           explanation: 'Balances run 11,000, 7,500, 8,500 and 7,000. Week 4 is the week to prepare for.',
         },
@@ -309,11 +319,11 @@ export const WEALTH_PRACTICE = {
           prompt: 'Which response best reflects accountability with Ubuntu?',
           options: [
             'Remove her immediately and say nothing more',
-            'Ignore it, because she is a friend',
             'Reconcile the records openly with her, agree a simple fix such as two people counting together, and apply it to every treasurer',
+            'Ignore it, because she is a friend',
             'Stop keeping records',
           ],
-          correctIndex: 2,
+          correctIndex: 1,
           explanation: 'Accountability protects the group without humiliating a member. A fixed process applied to everyone prevents a repeat.',
         },
         {
@@ -343,10 +353,10 @@ export const WEALTH_PRACTICE = {
           options: [
             'Both quickly, by a show of hands tonight',
             'Both slowly, with weeks of study',
-            'The meeting day quickly, because it is easy to change; the land loan with more time, evidence and safeguards, because it is hard to reverse',
             'Let the chairperson decide both alone',
+            'The meeting day quickly, because it is easy to change; the land loan with more time, evidence and safeguards, because it is hard to reverse',
           ],
-          correctIndex: 2,
+          correctIndex: 3,
           explanation: 'Irreversible decisions deserve more time and evidence than reversible ones.',
         },
         {
@@ -388,11 +398,11 @@ export const WEALTH_PRACTICE = {
           prompt: 'The budget is fixed and the deadline cannot move. Under the project triangle, what must change?',
           options: [
             'Nothing',
+            'The scope: what is built in this phase',
             'Only the color of the tank',
             'The goal, by dropping the deadline',
-            'The scope: what is built in this phase',
           ],
-          correctIndex: 3,
+          correctIndex: 1,
           explanation: 'Time, cost and scope are linked. If two are fixed, the third must give, for example by installing gutters later.',
         },
         {

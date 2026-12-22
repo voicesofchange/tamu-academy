@@ -288,12 +288,12 @@ export const TEMPLATE_CURRICULUM = {
             id: 'q1',
             question: 'Which description best fits a remittance as this module defines it?',
             options: [
-              'A loan from an international bank to a government.',
               'Money sent by one household to another across a border, usually without repayment.',
+              'A loan from an international bank to a government.',
               'A share purchase in a foreign company.',
               'Aid given by one country to another.',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'A remittance is household to household and carries no expectation of repayment, which is what separates it from lending, investment and aid.',
           },
@@ -302,11 +302,11 @@ export const TEMPLATE_CURRICULUM = {
             question: 'Why does the module describe remittances as counter-cyclical?',
             options: [
               'They fall when the receiving economy improves.',
-              'They rise when the receiving country is in difficulty.',
               'They are paid back when the economy recovers.',
+              'They rise when the receiving country is in difficulty.',
               'They move in step with foreign investment.',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Families send more when the household at home is under pressure, so the flow moves against the direction of the receiving economy.',
           },
@@ -316,10 +316,10 @@ export const TEMPLATE_CURRICULUM = {
             options: [
               'They overstate the amount received.',
               'They record the amount accurately.',
-              'They understate the amount received.',
               'They record it as foreign direct investment.',
+              'They understate the amount received.',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'Informal transfers leave no record, so the recorded flow is smaller than the real one. That gap shapes how the country looks to lenders and analysts.',
           },
@@ -408,12 +408,12 @@ export const TEMPLATE_CURRICULUM = {
             id: 'q2',
             question: 'Why is comparing transfer fees alone misleading?',
             options: [
-              'Fees are always too small to matter.',
               'The exchange rate also carries a margin that the sender pays without seeing it as a charge.',
+              'Fees are always too small to matter.',
               'Fees are set by the receiving country.',
               'Only banks charge fees.',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'The margin sits inside the rate rather than on the receipt, so a low fee can hide an expensive transfer.',
           },
@@ -422,11 +422,11 @@ export const TEMPLATE_CURRICULUM = {
             question: 'What most reliably makes a corridor cheaper, according to the module?',
             options: [
               'A shorter distance between the two countries.',
-              'More competing providers and interoperable payment systems.',
               'A larger sending country population.',
+              'More competing providers and interoperable payment systems.',
               'Higher transfer volumes from a single provider.',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Competition and interoperability put pressure on both the fee and the rate. Distance explains far less than the structure of the market.',
           },
@@ -435,11 +435,11 @@ export const TEMPLATE_CURRICULUM = {
             question: 'What does the sustainable development goal target for remittance costs ask for?',
             options: [
               'Free transfers by 2030.',
-              'Less than three per cent on average, and no corridor above five per cent.',
               'A flat fee of three units per transfer.',
               'A single provider per corridor.',
+              'Less than three per cent on average, and no corridor above five per cent.',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'The target is a percentage of the amount sent, with a stricter ceiling for the most expensive corridors.',
           },
@@ -506,12 +506,12 @@ export const TEMPLATE_CURRICULUM = {
             id: 'q1',
             question: 'Why does the module describe spending on food, school fees and medicine as investment rather than waste?',
             options: [
-              'Because it is counted as investment in national accounts.',
               'Because it sustains the household\u2019s capacity to work, study and earn.',
+              'Because it is counted as investment in national accounts.',
               'Because it is tax deductible.',
               'Because it is spent locally by definition.',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Investment in people is still investment. Health and schooling raise what the household can do next.',
           },
@@ -533,11 +533,11 @@ export const TEMPLATE_CURRICULUM = {
             question: 'Which arrangement keeps the most value in the receiving community?',
             options: [
               'Spending at a shop supplied from outside the region.',
-              'Spending with a local trader who buys from nearby producers.',
               'Transferring the money onward to a third country.',
+              'Spending with a local trader who buys from nearby producers.',
               'Holding the money in a foreign currency account.',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Value capture depends on how many times the money is used in place before it leaves. Local supply chains keep it longer.',
           },
@@ -547,10 +547,10 @@ export const TEMPLATE_CURRICULUM = {
             options: [
               'Taxing incoming transfers.',
               'Limiting the number of providers to simplify the market.',
-              'Extending agent networks and interoperable digital payments to rural areas.',
               'Requiring transfers to pass through a single state bank.',
+              'Extending agent networks and interoperable digital payments to rural areas.',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'Access and competition are what lower the price. Restricting providers or taxing the flow works in the opposite direction.',
           },

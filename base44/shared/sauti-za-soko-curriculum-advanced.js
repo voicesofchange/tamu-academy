@@ -229,12 +229,12 @@ export const SOKO_ADVANCED_MODULES = {
           id: 1,
           prompt: 'Why are most decisions about market fees, stalls and licences made at county level in Kenya?',
           options: [
-            'Because national government does not collect revenue',
             'Because devolution under the 2010 Constitution moved local services, licensing and much local regulation to 47 counties',
+            'Because national government does not collect revenue',
             'Because markets are privately owned',
             'Because county governments set national tax rates',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'Devolution moved substantial responsibility and budget to county governments, which is why market decisions are usually county decisions.',
         },
@@ -256,11 +256,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'Why should a proposal include a fallback?',
           options: [
             'Because officials prefer longer documents',
-            'Because it keeps negotiation open when the first proposal is refused',
             'Because it is legally required',
+            'Because it keeps negotiation open when the first proposal is refused',
             'Because it makes the case sound less demanding',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'A clear proposal with a realistic alternative gives officials a choice they can act on and keeps the conversation open.',
         },
@@ -269,11 +269,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'What does public participation require of a traders\u2019 association in practice?',
           options: [
             'Attending a protest outside the county offices',
-            'Watching for notices, reading the draft, submitting an evidenced memorandum within the stated period, and keeping a dated copy',
             'Waiting until the decision is implemented and then objecting',
             'Paying a fee to be heard',
+            'Watching for notices, reading the draft, submitting an evidenced memorandum within the stated period, and keeping a dated copy',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'Participation is a formal process with time limits. A short, evidenced, specific submission within the period is what counts.',
         },
@@ -281,12 +281,12 @@ export const SOKO_ADVANCED_MODULES = {
           id: 5,
           prompt: 'Why does following up after a decision matter?',
           options: [
-            'Because it is required by law',
             'Because it checks what was implemented against what was promised, and builds the continuity that makes a traders\u2019 group taken seriously over years',
+            'Because it is required by law',
             'Because it allows a second protest',
             'Because the county publishes results annually',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'Requesting the decision and its reasons, then checking implementation, is what turns one hearing into standing credibility.',
         },
@@ -539,11 +539,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'Which practice most directly prevents a group\u2019s money from drifting?',
           options: [
             'Keeping the group small',
-            'Reading the accounts aloud at each meeting and requiring two signatories',
             'Lending only to founding members',
+            'Reading the accounts aloud at each meeting and requiring two signatories',
             'Keeping the records with the treasurer alone',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'Transparency and split responsibility are controls. One person holding both the money and the record is the common failure point.',
         },
@@ -552,11 +552,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'What is the main economic benefit of shared storage for a trading group?',
           options: [
             'It reduces the county market fee',
-            'It allows members to wait for a better price instead of selling immediately into a weak market',
             'It increases the quantity of stock available',
             'It removes the need for records',
+            'It allows members to wait for a better price instead of selling immediately into a weak market',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'Storage converts time into money. It lets a group hold goods that keep until the price improves.',
         },
@@ -564,12 +564,12 @@ export const SOKO_ADVANCED_MODULES = {
           id: 4,
           prompt: 'Which risk most often breaks a group, according to this module?',
           options: [
-            'Members being dishonest from the beginning',
             'Unclear decision-making about who decides and how',
+            'Members being dishonest from the beginning',
             'Groups being too small to matter',
             'Trading in too many products',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'Most groups fail because the rules were never written and decisions were never made explicit, not because members were dishonest.',
         },
@@ -801,11 +801,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'Which plan is most likely to be started?',
           options: [
             'One that begins with a loan application',
-            'One that begins with an action the trader can take alone this week',
             'One that depends on a county allocation',
+            'One that begins with an action the trader can take alone this week',
             'One that changes the whole product line at once',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'Plans that begin inside resources the trader already controls are the ones that survive. Everything requiring money or permission can be added later.',
         },
@@ -814,11 +814,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'Why does this module say a plan should fit on one page?',
           options: [
             'Because officials will not read more',
-            'Because a plan that is short enough to reread is the one that stays in use',
             'Because paper is expensive',
             'Because long plans are inaccurate',
+            'Because a plan that is short enough to reread is the one that stays in use',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'A plan longer than one page tends not to be used. The measure is whether it is reread and revised, not how thorough it looks.',
         },
@@ -826,12 +826,12 @@ export const SOKO_ADVANCED_MODULES = {
           id: 3,
           prompt: 'What should appear beside each named risk in a plan?',
           options: [
-            'The date the risk is expected',
             'The response to that risk',
+            'The date the risk is expected',
             'The cost of the risk',
             'The person to blame if it happens',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'Risk and response belong on the same line, so the plan is usable when the risk arrives rather than only when it is written.',
         },
@@ -853,11 +853,11 @@ export const SOKO_ADVANCED_MODULES = {
           prompt: 'What does leading a market improvement require of a trader?',
           options: [
             'Holding responsibility personally for as long as possible',
-            'Explaining decisions, teaching the practice to others, rotating roles and preparing a successor',
             'Keeping records private so they cannot be questioned',
+            'Explaining decisions, teaching the practice to others, rotating roles and preparing a successor',
             'Waiting for the county to act first',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'Improvement that depends on one person ends with that person. Handover and teaching are what make it last.',
         },

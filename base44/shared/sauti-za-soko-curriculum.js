@@ -237,12 +237,12 @@ export const SOKO_CORE_MODULES = {
           id: 1,
           prompt: 'Which statement best explains why a market can be described as an economy?',
           options: [
-            'Because money changes hands there',
             'Because it produces, moves, prices and distributes goods while depending on rules, credit, trust and risk',
+            'Because money changes hands there',
             'Because it is regulated by a government',
             'Because traders keep written accounts',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'A market is an economy because production, distribution, pricing, institutions, finance and risk all operate within it at once.',
         },
@@ -264,12 +264,12 @@ export const SOKO_CORE_MODULES = {
           id: 3,
           prompt: 'Which statement best distinguishes revenue from margin?',
           options: [
-            'Revenue is what is taken in; margin is what remains after the direct cost of the goods',
             'Revenue is profit; margin is turnover',
             'Margin is what is taken in; revenue is what remains after costs',
+            'Revenue is what is taken in; margin is what remains after the direct cost of the goods',
             'They mean the same thing in a market stall',
           ],
-          correctIndex: 0,
+          correctIndex: 2,
           feedback:
             'Revenue is money taken in; margin is what is left after the direct cost of the goods. Turnover is how often stock is bought and sold.',
         },
@@ -280,10 +280,10 @@ export const SOKO_CORE_MODULES = {
           options: [
             'The wholesaler who supplied the stock',
             'The county government',
-            'The trader holding the perishable goods',
             'The customers who did not buy',
+            'The trader holding the perishable goods',
           ],
-          correctIndex: 2,
+          correctIndex: 3,
           feedback:
             'Risk tends to concentrate on the person holding the goods, which is often the trader with the least capital cushion.',
         },
@@ -291,12 +291,12 @@ export const SOKO_CORE_MODULES = {
           id: 5,
           prompt: 'Why does this course begin with what traders already know?',
           options: [
-            'Because formal economic training is not useful',
             'Because traders already hold detailed working knowledge of how their market functions, and analysis should start from that expertise',
+            'Because formal economic training is not useful',
             'Because traders\u2019 records are more accurate than official statistics',
             'Because informal trade does not need regulation',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'The course treats traders\u2019 working knowledge as expertise. Analysis begins there and asks what constrains it, rather than what should replace it.',
         },
@@ -551,11 +551,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'Why does pricing from habit become a problem over time?',
           options: [
             'Because customers expect prices to change',
-            'Because prices set by habit can drift below cost as costs rise',
             'Because fixed prices are illegal in most markets',
             'Because habits cannot be explained to customers',
+            'Because prices set by habit can drift below cost as costs rise',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'When costs rise and the price is never recalculated, the margin quietly disappears.',
         },
@@ -563,12 +563,12 @@ export const SOKO_CORE_MODULES = {
           id: 4,
           prompt: 'What makes a business record worth keeping?',
           options: [
+            'It is quick to keep and answers a question the trader actually has',
             'It is written in an official format',
             'It is long and detailed',
-            'It is quick to keep and answers a question the trader actually has',
             'It is kept by someone other than the trader',
           ],
-          correctIndex: 2,
+          correctIndex: 0,
           feedback:
             'A record survives only if it is quick to keep and useful to read. A phone note or a single daily line can be enough.',
         },
@@ -806,11 +806,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'Why does separating household and business money matter in a small enterprise?',
           options: [
             'Because it is required by law',
-            'Because without it the business cannot tell whether it is growing or shrinking',
             'Because customers prefer traders who have an account',
+            'Because without it the business cannot tell whether it is growing or shrinking',
             'Because it reduces the price of stock',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'Separation does not require a bank. It requires a rule, so the business can tell whether its capital is growing.',
         },
@@ -819,11 +819,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'A trader pays a fixed daily cost for stall and transport. How should that cost be covered?',
           options: [
             'By the household, separately',
-            'By each unit sold carrying its share of the shared cost before margin begins',
             'By the wholesaler, as a discount',
             'It should not be counted, because it is fixed',
+            'By each unit sold carrying its share of the shared cost before margin begins',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'Shared costs are carried by the units sold. A price works when it covers direct and shared costs and still leaves a margin.',
         },
@@ -831,12 +831,12 @@ export const SOKO_CORE_MODULES = {
           id: 3,
           prompt: 'Which statement best describes giving credit in a small enterprise?',
           options: [
-            'It is a favour and should be generous to everyone who asks',
             'It is a lending decision, with a limit, a repayment point, and acceptance that some will not return',
+            'It is a favour and should be generous to everyone who asks',
             'It should never be given under any circumstances',
             'It is a form of advertising',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'Credit is a business decision. Refusing it is legitimate, and giving it without a limit is an unmanaged loss.',
         },
@@ -1095,11 +1095,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'Which statement best describes weather as a market variable?',
           options: [
             'Weather matters only to farmers',
-            'Weather changes supply, demand, perishability, transport and customer numbers at once',
             'Weather affects price but not demand',
             'Weather matters only during the long rains',
+            'Weather changes supply, demand, perishability, transport and customer numbers at once',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'Rain, heat and wind change supply, demand, spoilage, roads and how many customers come out. Reading weather is part of reading the market.',
         },
@@ -1107,12 +1107,12 @@ export const SOKO_CORE_MODULES = {
           id: 2,
           prompt: 'What does a seasonal calendar show a trader?',
           options: [
-            'The exact weather for each day of the year',
             'When supply, prices, customer spending and transport costs typically change across the year',
+            'The exact weather for each day of the year',
             'Which day the county collects market fees',
             'The best month to take a loan',
           ],
-          correctIndex: 1,
+          correctIndex: 0,
           feedback:
             'A seasonal calendar maps the recurring rise and fall of supply, price and customer spending so the year can be planned around rather than reacted to.',
         },
@@ -1135,11 +1135,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'What does this module mean by spreading risk with others?',
           options: [
             'Asking relatives for money after a loss',
-            'Sharing storage, transport or an emergency fund so risk is held collectively',
             'Selling on credit to more customers',
+            'Sharing storage, transport or an emergency fund so risk is held collectively',
             'Waiting for government compensation',
           ],
-          correctIndex: 1,
+          correctIndex: 2,
           feedback:
             'Sharing storage, transport, buying or an emergency fund is organization rather than charity, and it distributes the shock.',
         },
@@ -1148,11 +1148,11 @@ export const SOKO_CORE_MODULES = {
           prompt: 'Why does a changing climate make written records more valuable?',
           options: [
             'Because records are required by the county',
-            'Because when seasons no longer follow the remembered pattern, memory alone cannot show what has changed',
             'Because records reduce the price of stock',
             'Because insurers require them',
+            'Because when seasons no longer follow the remembered pattern, memory alone cannot show what has changed',
           ],
-          correctIndex: 1,
+          correctIndex: 3,
           feedback:
             'Climate change weakens reliance on memory. Records of what happened, when and at what price let a trader see a shift that memory would conceal.',
         },
