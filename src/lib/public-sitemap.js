@@ -17,6 +17,7 @@ import { WAIYAKI_COURSE } from './waiyaki-tracks.js';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from './building-wealth-together-tracks.js';
 import { SAUTI_ZA_SOKO_COURSE } from './sauti-za-soko-tracks.js';
 import { DIASPORA_REMITTANCE_COURSE } from './diaspora-remittance-tracks.js';
+import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from './government-analytics-tracks.js';
 
 export const SITE_ORIGIN = 'https://tamuacademy.org';
 
@@ -28,6 +29,7 @@ export const PUBLIC_COURSES = [
   WAIYAKI_COURSE,
   SAUTI_ZA_SOKO_COURSE,
   DIASPORA_REMITTANCE_COURSE,
+  ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
 ];
 
 const STATIC_PAGES = [

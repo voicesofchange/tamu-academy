@@ -6,6 +6,7 @@ import PageHero from '@/components/page/PageHero';
 import PageSection from '@/components/page/PageSection';
 import InsightStatCard from '@/components/insights/InsightStatCard';
 import TranslationReviewCard from '@/components/insights/TranslationReviewCard';
+import CapstoneReviewCard from '@/components/insights/CapstoneReviewCard';
 import EnrollmentTrendChart from '@/components/insights/EnrollmentTrendChart';
 import CourseBreakdownChart from '@/components/insights/CourseBreakdownChart';
 import ModuleEngagementTable from '@/components/insights/ModuleEngagementTable';
@@ -88,6 +89,10 @@ export default function CommunityInsights() {
         <>
           <PageSection>
             <TranslationReviewCard />
+          </PageSection>
+
+          <PageSection>
+            <CapstoneReviewCard />
           </PageSection>
 
           <PageSection>

@@ -39,6 +39,8 @@ export function moduleSectionHeadings(content) {
   if (has(m.overview) || has(m.tamuIntroduction) || has(m.lead)) add('Introduction');
   for (const h of headings(m.lessonSections)) add(h);
   for (const h of headings(m.sections)) add(h);
+  // Course-template lessons (lessons: [{ title, blocks }]).
+  for (const h of headings(m.lessons)) add(h);
   if (has(m.explanation)) add('The lesson');
   if (has(m.keyConcepts) || has(m.keyTerms)) add('Key concepts');
   if (m.localCase) add(titleOf(m.localCase) || 'Case study');
@@ -53,6 +55,7 @@ export function moduleSectionHeadings(content) {
   if (m.activity || m.policyActivity || m.tryIt) add(titleOf(m.policyActivity) || titleOf(m.activity) || 'Try it');
   if (has(m.quiz) || has(m.knowledgeCheck)) add('Knowledge check');
   if (has(m.reflection) || has(m.reflectionQuestions) || has(m.privateReflection)) add('Reflection');
+  if (m.capstone) add('Final project');
   return out;
 }
 

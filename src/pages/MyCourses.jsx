@@ -12,6 +12,8 @@ import { SAUTI_ZA_SOKO_COURSE, SAUTI_ZA_SOKO_COURSE_SLUG } from '@/lib/sauti-za-
 import { WAIYAKI_COURSE, WAIYAKI_COURSE_SLUG } from '@/lib/waiyaki-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
+import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { useLocalizedCourses } from '@/lib/i18n/useLocalizedCourse';
@@ -40,6 +42,7 @@ const COURSE_META = {
   [WAIYAKI_COURSE_SLUG]: WAIYAKI_COURSE,
   [DIASPORA_REMITTANCE_COURSE.slug]: DIASPORA_REMITTANCE_COURSE,
   [BUILDING_WEALTH_TOGETHER_COURSE.slug]: BUILDING_WEALTH_TOGETHER_COURSE,
+  ...(GOVERNMENT_ANALYTICS_PUBLISHED ? { [GOVERNMENT_ANALYTICS_COURSE.slug]: GOVERNMENT_ANALYTICS_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -49,6 +52,7 @@ const ALL_COURSES = [
   WAIYAKI_COURSE,
   DIASPORA_REMITTANCE_COURSE,
   BUILDING_WEALTH_TOGETHER_COURSE,
+  ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
 ];
 
 /**
@@ -118,6 +122,16 @@ const COURSE_VISUALS = {
       { icon: 'Layers', label: '9 modules' },
       { icon: 'Clock', label: 'Self-paced' },
       { icon: 'BarChart', label: 'Applied' },
+    ],
+  },
+  'government-analytics': {
+    number: '04',
+    icon: 'Landmark',
+    accent: 'rgba(122,90,56,0.30)',
+    meta: [
+      { icon: 'Layers', label: '8 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner to intermediate' },
     ],
   },
 };
@@ -228,21 +242,22 @@ export default function MyCourses() {
     let cancelled = false;
     (async () => {
       try {
-        const [mhRes, econRes, sokoRes, waiyakiRes, pubRes, diasporaEnrollments, diasporaModuleProgress, wealthRes] = await Promise.all([
+        // Courses built with the shared course template read the learner's own
+        // enrollment and module progress rather than a course-specific
+        // completion endpoint.
+        const templateRecords = Promise.all(TEMPLATE_COURSES.map((course) => (user?.id
+          ? Promise.all([
+            base44.entities.CourseEnrollment.filter({ learner_id: user.id, course_slug: course.slug }),
+            base44.entities.ModuleProgress.filter({ learner_id: user.id, course_slug: course.slug }),
+          ])
+          : Promise.resolve([[], []]))));
+        const [mhRes, econRes, sokoRes, waiyakiRes, pubRes, templateResults, wealthRes] = await Promise.all([
           base44.functions.invoke('getMentalHealthCourseCompletion', { courseSlug: MENTAL_HEALTH_COURSE.slug }),
           base44.functions.invoke('getEconomicsCourseCompletion', { courseSlug: ECONOMICS_COURSE.slug }),
           base44.functions.invoke('getSokoCourseCompletion', { courseSlug: SAUTI_ZA_SOKO_COURSE_SLUG }),
           base44.functions.invoke('getWaiyakiCourseCompletion', { courseSlug: WAIYAKI_COURSE_SLUG }),
           base44.functions.invoke('getPublicationStatus', {}),
-          // The Diaspora course is built with the shared course template, so it
-          // reads from the learner's own enrollment and module progress rather
-          // than a course-specific completion endpoint.
-          user?.id
-            ? base44.entities.CourseEnrollment.filter({ learner_id: user.id, course_slug: DIASPORA_REMITTANCE_COURSE.slug })
-            : [],
-          user?.id
-            ? base44.entities.ModuleProgress.filter({ learner_id: user.id, course_slug: DIASPORA_REMITTANCE_COURSE.slug })
-            : [],
+          templateRecords,
           // A failure here leaves the other courses showing.
           base44.functions
             .invoke('getWealthCourseCompletion', { courseSlug: BUILDING_WEALTH_TOGETHER_COURSE.slug })
@@ -257,23 +272,21 @@ export default function MyCourses() {
         if (waiyakiRes?.data?.hasEnrollment) enrolled.push({ slug: WAIYAKI_COURSE_SLUG, completion: waiyakiRes.data });
         if (wealthRes?.data?.hasEnrollment) enrolled.push({ slug: BUILDING_WEALTH_TOGETHER_COURSE.slug, completion: wealthRes.data });
 
-        const diaspora = buildCourseProgress(
-          DIASPORA_REMITTANCE_COURSE,
-          (diasporaEnrollments || [])[0] || null,
-          diasporaModuleProgress || []
-        );
-        if (diaspora.enrolled) {
+        TEMPLATE_COURSES.forEach((course, index) => {
+          const [enrollments, moduleProgress] = templateResults[index] || [[], []];
+          const progress = buildCourseProgress(course, (enrollments || [])[0] || null, moduleProgress || []);
+          if (!progress.enrolled) return;
           enrolled.push({
-            slug: DIASPORA_REMITTANCE_COURSE.slug,
+            slug: course.slug,
             completion: {
               hasEnrollment: true,
-              completedCount: diaspora.completedCount,
-              totalModules: diaspora.totalModules,
-              incompleteModules: diaspora.nextModule ? [diaspora.nextModule] : [],
-              certificateEligible: diaspora.certificateEligible,
+              completedCount: progress.completedCount,
+              totalModules: progress.totalModules,
+              incompleteModules: progress.nextModule ? [progress.nextModule] : [],
+              certificateEligible: progress.certificateEligible,
             },
           });
-        }
+        });
 
         setCourses(enrolled);
       } catch (err) {
