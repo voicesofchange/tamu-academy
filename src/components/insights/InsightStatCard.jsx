@@ -1,5 +1,7 @@
 import React from 'react';
 
+/** @type {import('react').CSSProperties} */
+
 const cardStyle = {
   padding: '1.5rem 1.25rem',
   border: '1px solid rgba(232,184,91,0.18)',

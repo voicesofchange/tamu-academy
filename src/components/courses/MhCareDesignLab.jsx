@@ -21,6 +21,7 @@ const subHeading = { color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.4vw, 1.35rem)'
 const partHeading = { color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.8vw, 1.5rem)', fontWeight: 400, lineHeight: 1.25, margin: '2.6rem 0 0.85rem' };
 const promptStyle = { color: 'rgba(243,234,216,0.62)', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: '0.95rem', fontStyle: 'italic', fontWeight: 300 };
 const labelStyle = { color: 'rgba(243,234,216,0.85)', fontSize: '0.8rem', letterSpacing: '0.03em', display: 'block', marginBottom: '0.4rem' };
+/** @type {import('react').CSSProperties} */
 const fieldStyle = {
   width: '100%', backgroundColor: 'rgba(243,234,216,0.03)', border: '1px solid rgba(232,184,91,0.22)',
   borderRadius: '4px', padding: '0.7rem 0.9rem', color: '#f8f0df', fontSize: '0.92rem', lineHeight: 1.6,

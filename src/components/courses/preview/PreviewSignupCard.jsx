@@ -8,7 +8,7 @@ import { usePreviewLabels, previewAuthLinks } from '@/components/courses/preview
  * Certificate" prompt, used in the preview banner and in place of anything
  * that would save work. Returns the visitor to the page they are on.
  */
-export default function PreviewSignupCard({ title, body, compact = false, titleAs: TitleTag = 'p' }) {
+export default function PreviewSignupCard({ title, body = undefined, compact = false, titleAs: TitleTag = 'p' }) {
   const L = usePreviewLabels();
   const location = useLocation();
   const links = previewAuthLinks(location.pathname.replace(/\?.*$/, '') + '?enroll=1');

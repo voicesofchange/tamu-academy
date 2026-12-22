@@ -11,6 +11,7 @@ const optionSelected = { ...optionBase, borderColor: 'rgba(232,184,91,0.7)', bac
 const feedbackBoxStyle = { marginTop: '1rem', padding: '1rem 1.25rem', border: '1px solid rgba(232,184,91,0.35)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' };
 const summaryBoxStyle = { marginTop: '2rem', padding: '1.5rem 1.75rem', border: '1px solid rgba(232,184,91,0.5)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.04)' };
 const finalMessageBoxStyle = { marginTop: '1.5rem', padding: '1.25rem 1.5rem', border: '1px solid rgba(232,184,91,0.4)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.03)' };
+/** @type {import('react').CSSProperties} */
 const stepContainerStyle = { display: 'flex', gap: '0.5rem', marginBottom: '1.75rem', flexWrap: 'wrap' };
 const stepButtonBase = { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '2.2rem', height: '2.2rem', borderRadius: '50%', border: '1px solid rgba(232,184,91,0.22)', backgroundColor: 'transparent', color: 'rgba(243,234,216,0.5)', fontSize: '0.85rem', fontWeight: 400, cursor: 'pointer', transition: 'border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease', fontFamily: 'inherit' };
 const stepButtonCurrent = { ...stepButtonBase, borderColor: '#e8b85b', color: '#e8b85b', backgroundColor: 'rgba(232,184,91,0.08)' };

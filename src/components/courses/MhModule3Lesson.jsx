@@ -61,6 +61,8 @@ const externalLinkStyle = {
   borderBottom: '1px dotted rgba(232,184,91,0.5)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const reflectionTextareaStyle = {
   width: '100%',
   maxWidth: '100%',

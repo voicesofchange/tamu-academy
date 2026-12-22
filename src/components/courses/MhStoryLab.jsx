@@ -13,6 +13,7 @@ const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.1
 const sectionBoxStyle = { padding: '1.3rem 1.5rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '4px', marginBottom: '1.5rem' };
 const fieldLabelStyle = { color: '#e8b85b', fontSize: '0.68rem', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.35rem', display: 'block' };
 const fieldPromptStyle = { color: 'rgba(243,234,216,0.55)', fontSize: '0.82rem', fontStyle: 'italic', marginBottom: '0.5rem' };
+/** @type {import('react').CSSProperties} */
 const textareaStyle = { width: '100%', minHeight: '70px', padding: '0.7rem 0.9rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '3px', backgroundColor: 'rgba(243,234,216,0.03)', color: '#f8f0df', fontSize: '0.9rem', fontFamily: 'inherit', resize: 'vertical', outline: 'none' };
 const clearButtonStyle = { color: '#e8955c', backgroundColor: 'transparent', border: '1px solid rgba(232,184,91,0.4)', padding: '0.5rem 1.2rem', fontSize: '0.75rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', borderRadius: '2px', cursor: 'pointer' };
 const completeButtonStyle = { color: '#24150f', backgroundColor: '#e8b85b', border: 'none', padding: '0.6rem 1.5rem', fontSize: '0.78rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', borderRadius: '2px', cursor: 'pointer' };

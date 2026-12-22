@@ -5,6 +5,8 @@ import { useSokoLabels } from '@/components/courses/soko/SokoLabelsProvider';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 300 };
 
+/** @type {import('react').CSSProperties} */
+
 const textareaStyle = {
   width: '100%',
   padding: '0.8rem 0.95rem',

@@ -14,7 +14,7 @@ const BASE_URL = 'https://tamuacademy.org';
  */
 export default function PageMeta({
   title,
-  description,
+  description = undefined,
   path,               // e.g. '/about'  — used for canonical + og:url
   type = 'website',
   noindex = false,
@@ -32,6 +32,13 @@ export default function PageMeta({
 
     const setMeta = (selector, attr, value) => {
       let el = document.querySelector(selector);
+      // A page with no value for this tag (no description, for instance)
+      // removes it, rather than writing "undefined" or keeping the previous
+      // page's text.
+      if (value === undefined || value === null || value === '') {
+        if (el) el.remove();
+        return;
+      }
       if (!el) {
         el = document.createElement('meta');
         const [attrName, attrVal] = selector.match(/\[([^\]]+)="([^"]+)"\]/)?.slice(1) ?? [];

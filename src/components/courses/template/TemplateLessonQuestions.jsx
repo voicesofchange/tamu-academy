@@ -68,7 +68,7 @@ const CONTENT = {
  * wording says that practice does not affect completion. The default mode is
  * the Government Analytics graded lesson behaviour, unchanged.
  */
-export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed, canSave, onResult, mode = 'lesson', submit: submitAnswers }) {
+export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed = undefined, canSave, onResult, mode = 'lesson', submit: submitAnswers = undefined }) {
   const { content: c } = useTranslatedContent('template-lesson-questions', CONTENT);
   const [answers, setAnswers] = useState({});
   const [result, setResult] = useState(null);

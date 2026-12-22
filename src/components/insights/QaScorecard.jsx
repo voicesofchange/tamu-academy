@@ -8,6 +8,8 @@ const STATUS_COLOR = {
   unverified: 'rgba(243,234,216,0.45)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const thStyle = {
   textAlign: 'left',
   padding: '0.75rem 0.9rem',

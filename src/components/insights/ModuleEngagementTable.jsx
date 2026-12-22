@@ -11,6 +11,8 @@ const headCell = {
   borderBottom: '1px solid rgba(232,184,91,0.22)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const moduleCell = {
   padding: '0.7rem 1rem 0.7rem 1.5rem',
   textAlign: 'left',
@@ -21,6 +23,8 @@ const moduleCell = {
   borderBottom: '1px solid rgba(232,184,91,0.1)',
 };
 
+/** @type {import('react').CSSProperties} */
+
 const numberCell = {
   padding: '0.7rem 1rem',
   textAlign: 'right',
@@ -29,6 +33,8 @@ const numberCell = {
   fontFamily: "'DM Sans', sans-serif",
   borderBottom: '1px solid rgba(232,184,91,0.1)',
 };
+
+/** @type {import('react').CSSProperties} */
 
 const courseHead = {
   display: 'flex',

@@ -9,7 +9,7 @@ const CONTENT = {
  * CaptionsNote — the short line that sits under every video player, telling
  * the learner captions are already on and where to change them.
  */
-export default function CaptionsNote({ style }) {
+export default function CaptionsNote({ style = undefined }) {
   const { content: c } = useTranslatedContent('video-captions-note', CONTENT);
 
   return (

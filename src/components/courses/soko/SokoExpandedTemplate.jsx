@@ -78,9 +78,9 @@ export default function SokoExpandedTemplate({
   nextLabel: nextLabelProp,
   canSave = false,
   facilitatorSlot = null,
-  onActivitySaved,
+  onActivitySaved = undefined,
   player = null,
-  onProgressChange,
+  onProgressChange = undefined,
 }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-soko-sokoexpandedtemplate', UI_TEXT);
   const nextLabel = nextLabelProp || uiText.nextModule;

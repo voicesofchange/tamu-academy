@@ -32,7 +32,7 @@ const COURSE_IMAGES = {
 
 const DEFAULT_IMAGE = 'https://media.base44.com/images/public/6a3c91b4c28c3d06e2889307/43088212a_generated_88d7dc5c.jpg';
 
-export default function ModuleHero({ courseSlug, eyebrow, title, subheading, status, metaItems = [], progress }) {
+export default function ModuleHero({ courseSlug, eyebrow, title, subheading, status = undefined, metaItems = [], progress = undefined }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-module-modulehero', UI_TEXT);
   const { language } = useTranslation();
   // The module's status comes from course data in English; its label is

@@ -54,6 +54,7 @@ const labelStyle = {
   fontWeight: 500,
   marginBottom: '0.35rem',
 };
+/** @type {import('react').CSSProperties} */
 const valueStyle = { color: '#f8f0df', fontSize: '1rem', lineHeight: 1.5, margin: 0, overflowWrap: 'anywhere' };
 const bodyStyle = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 300, margin: 0 };
 
@@ -222,7 +223,7 @@ function VerifiedCertificate({ certificate, c, locale }) {
   );
 }
 
-function Notice({ heading, body }) {
+function Notice({ heading = undefined, body }) {
   return (
     <div style={{ padding: '1.25rem 1.5rem', borderLeft: '2px solid rgba(232,184,91,0.45)', backgroundColor: 'rgba(232,184,91,0.03)' }}>
       {heading && (

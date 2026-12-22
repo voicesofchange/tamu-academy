@@ -2,6 +2,7 @@ import React from 'react';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.94rem', lineHeight: 1.75, fontWeight: 300 };
 const claimText = { ...bodyText, color: 'rgba(243,234,216,0.68)', fontStyle: 'italic', margin: '0 0 0.3rem' };
+/** @type {import('react').CSSProperties} */
 const linkStyle = {
   color: '#e8b85b',
   fontSize: '0.86rem',

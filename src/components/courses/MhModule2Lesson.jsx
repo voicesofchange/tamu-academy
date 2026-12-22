@@ -68,6 +68,7 @@ const reflectionStarterStyle = {
   borderLeft: '2px solid rgba(232,184,91,0.4)',
   paddingLeft: '1.25rem',
 };
+/** @type {import('react').CSSProperties} */
 const reflectionTextareaStyle = {
   width: '100%',
   maxWidth: '100%',

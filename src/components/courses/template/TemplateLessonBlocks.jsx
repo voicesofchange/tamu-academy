@@ -306,7 +306,7 @@ export default function TemplateLessonBlocks({ lessons }) {
  * whose answer the learner reveals (lessons written before graded questions).
  * `headingLevel` lets the pager make the lesson title the page's main heading.
  */
-export function LessonArticle({ lesson, index, check, total, headingLevel = 'h3' }) {
+export function LessonArticle({ lesson, index, check = undefined, total = undefined, headingLevel = 'h3' }) {
   const { content: labels } = useTranslatedContent('template-lesson-blocks', LABELS);
   const Heading = headingLevel;
   return (

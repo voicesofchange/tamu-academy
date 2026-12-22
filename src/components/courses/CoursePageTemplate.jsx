@@ -47,14 +47,14 @@ import TamuGuideWidget from '@/components/agent/TamuGuideWidget';
 export default function CoursePageTemplate({
   course,
   progressSlot,
-  progressExtra,
-  moduleFooter,
+  progressExtra = undefined,
+  moduleFooter = undefined,
   syllabusIntro,
-  syllabusGroups,
-  syllabusExtra,
-  credentialExtra,
-  pathIntro,
-  children,
+  syllabusGroups = undefined,
+  syllabusExtra = undefined,
+  credentialExtra = undefined,
+  pathIntro = undefined,
+  children = undefined,
 }) {
   const { t, language } = useTranslation();
   const { isAuthenticated } = useAuth();

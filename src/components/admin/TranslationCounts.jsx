@@ -1,6 +1,8 @@
 import React from 'react';
 import { courseLabel } from '@/lib/translation-review';
 
+/** @type {import('react').CSSProperties} */
+
 const cell = {
   padding: '0.6rem 0.75rem',
   fontSize: '0.82rem',
@@ -9,6 +11,8 @@ const cell = {
   color: 'rgba(243,234,216,0.75)',
   borderTop: '1px solid rgba(232,184,91,0.12)',
 };
+
+/** @type {import('react').CSSProperties} */
 
 const headCell = {
   ...cell,

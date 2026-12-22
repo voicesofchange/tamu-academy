@@ -27,6 +27,8 @@ const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.92rem', lineHei
 const labelStyle = { color: '#f8f0df', fontSize: '0.92rem', fontWeight: 500, margin: '0 0 0.35rem' };
 const helperStyle = { color: 'rgba(243,234,216,0.55)', fontSize: '0.82rem', lineHeight: 1.6, fontWeight: 300, margin: '0 0 0.6rem' };
 
+/** @type {import('react').CSSProperties} */
+
 const inputStyle = {
   width: '100%',
   boxSizing: 'border-box',
@@ -76,7 +78,7 @@ const saveStyle = {
  * sections belonging to the chosen option are accepted, and the submission is
  * recorded the first time every section carries an answer.
  */
-export default function WealthCapstoneForm({ courseSlug, canSave, onSaved }) {
+export default function WealthCapstoneForm({ courseSlug, canSave, onSaved = undefined }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-wealth-wealthcapstoneform', UI_TEXT);
   const { language } = useTranslation();
   const [state, setState] = useState({ status: 'loading', options: [], capstone: null });

@@ -21,6 +21,8 @@ const COLUMNS = [
   { id: 'check', label: 'Check' },
 ];
 
+/** @type {import('react').CSSProperties} */
+
 const thStyle = {
   textAlign: 'left',
   padding: '0.6rem 0.75rem',

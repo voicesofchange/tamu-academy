@@ -12,7 +12,7 @@ const SURFACES = {
  * pages. Parchment ('light') for text-heavy content, espresso ('dark'/
  * 'darker') for interactive components. Gold accent divider under heading.
  */
-export default function CourseOverviewSection({ id, eyebrow, heading, surface = 'dark', children, maxWidth = '760px' }) {
+export default function CourseOverviewSection({ id = undefined, eyebrow, heading, surface = 'dark', children, maxWidth = '760px' }) {
   const s = SURFACES[surface] || SURFACES.dark;
   return (
     <section id={id} style={{ padding: '72px clamp(1.5rem,6vw,88px)', background: s.bg, scrollMarginTop: '90px' }}>

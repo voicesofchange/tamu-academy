@@ -63,6 +63,7 @@ const UI_TEXT = {
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 300 };
 const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
 const card = { padding: '1.25rem 1.4rem', border: '1px solid rgba(243,234,216,0.12)', borderRadius: '4px', background: 'rgba(243,234,216,0.02)', marginBottom: '1.5rem' };
+/** @type {import('react').CSSProperties} */
 const fieldStyle = { width: '100%', boxSizing: 'border-box', background: 'rgba(243,234,216,0.04)', color: '#f8f0df', border: '1px solid rgba(243,234,216,0.2)', borderRadius: '3px', padding: '0.7rem 0.8rem', fontSize: '0.95rem', fontFamily: "'DM Sans', sans-serif", lineHeight: 1.6 };
 const primaryButton = { display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: '0.78rem', letterSpacing: '0.06em', textTransform: 'uppercase', fontWeight: 600, border: 'none', borderRadius: '2px', padding: '0.75rem 1.5rem', cursor: 'pointer', fontFamily: "'DM Sans', sans-serif" };
 const secondaryButton = { ...primaryButton, color: '#e8b85b', backgroundColor: 'transparent', border: '1px solid rgba(232,184,91,0.45)' };

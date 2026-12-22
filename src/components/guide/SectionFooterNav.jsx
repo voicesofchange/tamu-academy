@@ -21,7 +21,7 @@ const navLinkStyle = {
 };
 
 /** Previous / next section links, plus the button that marks a section done. */
-export default function SectionFooterNav({ section, status, onMarkDone, busy, hideMarkDone = false }) {
+export default function SectionFooterNav({ section, status, onMarkDone = undefined, busy = undefined, hideMarkDone = false }) {
   const { previous, next } = getSectionNeighbours(section.id);
   const { ui } = useGuideStrings();
   const summaries = useTranslatedSectionSummaries();

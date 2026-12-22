@@ -12,7 +12,7 @@ import { FREQUENCY_SCALE, KIOO_STATEMENTS, RATING_SCALE } from './sections';
  * payload, so what they wrote stays exactly as they wrote it.
  */
 export const GUIDE_UI = {
-  exercises: 'Exercises',
+  exercisesHeading: 'Exercises',
   writeAnswers: 'Write your answers',
   keyTakeaways: 'Key takeaways',
   closingReflection: 'Closing reflection',

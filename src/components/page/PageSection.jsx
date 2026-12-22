@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
  * tone='tinted': subtle parchment-tinted surface with top/bottom hairline borders,
  *   creating the Drumbeat-style alternating rhythm between sections.
  */
-export default function PageSection({ id, eyebrow, heading, children, tone = 'dark', style = {} }) {
+export default function PageSection({ id = undefined, eyebrow = undefined, heading = undefined, children, tone = 'dark', style = {} }) {
   const isTinted = tone === 'tinted';
   const surfaceStyle = isTinted
     ? {

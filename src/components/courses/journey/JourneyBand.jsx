@@ -37,7 +37,7 @@ const TONES = {
   },
 };
 
-export default function JourneyBand({ id, tone = 'dark', eyebrow, heading, intro, children }) {
+export default function JourneyBand({ id = undefined, tone = 'dark', eyebrow = undefined, heading = undefined, intro = undefined, children }) {
   const t = TONES[tone] || TONES.dark;
 
   return (
