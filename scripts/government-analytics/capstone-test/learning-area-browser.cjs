@@ -3,11 +3,9 @@
 //
 //   node scripts/government-analytics/capstone-test/learning-area-browser.cjs draft
 //
-// Expect: draft → hidden everywhere, Area 04 unchanged. To see the published
-// view, set GOVERNMENT_ANALYTICS_PUBLISHED = true in src/lib/government-analytics-tracks.js
-// locally (never commit it before publication is approved), run with
-// "published", and expect the course in Area 04 on the catalog, the homepage
-// tile and filter, and My Courses (number 04).
+// The course is published: run with "published" and expect it in Area 04 on
+// the catalog, the homepage tile and filter, and My Courses (number 04).
+// (Before publication, "draft" expected it hidden everywhere.)
 const { chromium } = require('playwright');
 const MODE = process.argv[2];
 (async () => {
@@ -48,7 +46,7 @@ const MODE = process.argv[2];
   // Course page breadcrumb / pillar (public visitor; draft = not found).
   await go('/courses/government-analytics');
   const cp = await p.evaluate(() => document.body.innerText.replace(/\s+/g, ' '));
-  out.coursePage = /not found/i.test(cp) ? 'not found' : (/Public Policy and Governance/.test(cp) ? 'shows Public Policy and Governance' : 'page without area label');
+  out.coursePage = /not found/i.test(cp) ? 'not found' : (/Public Policy (and|&) Governance/i.test(cp) ? 'shows its Learning Area 04 badge' : 'page without area label');
   out.errors = errs.length;
   console.log(MODE, JSON.stringify(out, null, 1));
   await b.close();

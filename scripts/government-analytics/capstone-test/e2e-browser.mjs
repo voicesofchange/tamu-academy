@@ -62,30 +62,32 @@ const go = async (p, path) => { await p.goto('http://localhost:5173' + path, { w
 const lctx = await contextFor(learner); const lp = await lctx.newPage();
 const errors = []; lp.on('pageerror', (e) => errors.push(e.message)); lp.on('dialog', (d) => d.accept());
 
-// 1. Draft: hidden everywhere, modules refused.
+// 1. Published: public, in Learning Area 04, open to a regular (non-admin) learner.
 await go(lp, '/courses'); let t = await text(lp);
-check('draft not in course catalog', !/Government Analytics/.test(t));
+const area04 = await lp.$eval('#public-policy-and-governance', (el) => el.innerText.replace(/\s+/g, ' ')).catch(() => '');
+check('in the course catalog under Learning Area 04', /Learning Area 04/i.test(area04) && /Government Analytics/.test(area04));
+check('Area 04 keeps its other content', /Power, Policy and the Public Good/.test(area04) && /Ubuntu and the Public Good/.test(area04));
 await go(lp, '/'); t = await text(lp);
-check('draft not on homepage', !/Government Analytics/.test(t));
+check('on the homepage', /Government Analytics/.test(t));
 await go(lp, '/courses/government-analytics'); t = await text(lp);
-check('draft overview page not found for learner', /not found|404/i.test(t) && !/Mwangaza/.test(t));
-await go(lp, '/courses/government-analytics/module-1'); t = await text(lp);
-const m1Draft = await H.getTemplateCourseModule(new Request('http://x', { method: 'POST', body: JSON.stringify({ courseSlug: SLUG, moduleRoute: 'module-1' }) }));
-check('draft module refused by server', m1Draft.status === 403 || m1Draft.status === 404, String(m1Draft.status));
-check('draft module shows no lesson content', !/Mwangaza County/.test(t));
+check('course page open to a learner, without a draft notice', /Government Analytics: Using Data to Improve Public Services/.test(t) && !/Draft preview/.test(t) && /not affiliated with, sponsored by, or endorsed by the World Bank Group/.test(t));
+await lp.screenshot({ path: `${OUT}/e2e-overview-learner.png` });
+
+// Server-side draft gating still works (simulated in memory, then restored).
+const entry = cfg.TEMPLATE_COURSE_REGISTRY[SLUG];
+for (const m of entry.modules) m.published = false;
+entry.enrollmentOpen = false;
 session.user = learner;
+const m1Draft = await H.getTemplateCourseModule(new Request('http://x', { method: 'POST', body: JSON.stringify({ courseSlug: SLUG, moduleRoute: 'module-1' }) }));
+check('a draft module would be refused by the server', m1Draft.status === 403 || m1Draft.status === 404, String(m1Draft.status));
 const enrolDraft = await H.enrollTemplateCourse(new Request('http://x', { method: 'POST', body: JSON.stringify({ courseSlug: SLUG }) }));
-check('draft enrollment refused', enrolDraft.status >= 400, String(enrolDraft.status));
+check('closed enrollment would be refused', enrolDraft.status >= 400, String(enrolDraft.status));
 
 const actx = await contextFor(admin); const ap = await actx.newPage(); ap.on('pageerror', (e) => errors.push('admin: ' + e.message)); ap.on('dialog', (d) => d.accept());
-await go(ap, '/courses/government-analytics'); t = await text(ap);
-check('admin sees overview with draft notice', /Draft preview for administrators/.test(t) && /independently developed educational course/.test(t) && /not affiliated with, sponsored by, or endorsed by the World Bank Group/.test(t));
-await ap.screenshot({ path: `${OUT}/e2e-overview-admin.png` });
 
-// 2. Release in memory only (what approval would do server-side) and run the learner path.
-const entry = cfg.TEMPLATE_COURSE_REGISTRY[SLUG];
+// 2. Restore the published registry and run the learner path.
 for (const m of entry.modules) m.published = true;
-entry.enrollmentOpen = true; delete entry.internal;
+entry.enrollmentOpen = true;
 
 await go(lp, '/courses/government-analytics/module-1'); t = await text(lp);
 check('not-enrolled gate shown', /Start This Course/i.test(t));

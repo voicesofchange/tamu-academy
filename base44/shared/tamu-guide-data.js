@@ -71,6 +71,17 @@ export const TAMU_GUIDE_COURSES = [
     format: 'Self-paced',
   },
   {
+    slug: 'government-analytics',
+    title: 'Government Analytics: Using Data to Improve Public Services',
+    shortDescription:
+      'An eight-module, text-first course on using government records, staff surveys and careful evaluation to understand and improve public services, through a continuing case set in the fictional Mwangaza County. Learning Area 04: Public Policy and Governance. Independently developed by Tamu Academy; not affiliated with, sponsored by, or endorsed by the World Bank Group.',
+    moduleCount: 8,
+    estimatedTime: 'About 23 hours, plus time to write the final project',
+    overviewRoute: '/courses/government-analytics',
+    level: 'Beginner to Intermediate',
+    format: 'Self-paced, with spreadsheet labs and a reviewed final project',
+  },
+  {
     slug: 'waiyaki-wa-hinga',
     title: 'Waiyaki wa Hinga: Leadership, Resistance and Historical Memory',
     shortDescription:

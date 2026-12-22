@@ -27,6 +27,7 @@ const results = [];
 const check = (name, ok, extra = '') => { results.push(ok); console.log(`${ok ? 'PASS' : 'FAIL'} ${name}${extra ? ' — ' + extra : ''}`); };
 
 // 1. Draft course: learners are refused, admins may read the brief.
+for (const mod of cfg.TEMPLATE_COURSE_REGISTRY[slug].modules) mod.published = false; // simulate the draft
 db.User.push({ ...learner }, { ...other }, { ...admin });
 db.CourseEnrollment.push({ id: 'E1', learner_id: 'L1', course_slug: slug, status: 'active' });
 let r = await call(getCap, { courseSlug: slug }, learner);
