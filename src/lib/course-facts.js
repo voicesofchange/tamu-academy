@@ -1,4 +1,5 @@
 import { COURSE_DIRECTORY } from '@/lib/course-directory';
+import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 
 /**
  * course-facts — the one place the public site reads a live course's
@@ -51,6 +52,9 @@ const COURSE_PRESENTATION = {
   'waiyaki-wa-hinga': {
     area: 'waiyaki-wa-hinga', icon: 'Scroll', accent: 'rgba(197,130,50,0.5)', hours: { min: 4, max: 5 },
   },
+  'government-analytics': {
+    area: 'public-policy-and-governance', icon: 'Landmark', accent: 'rgba(122,90,56,0.55)', hours: { min: 23, max: 23, note: 'plus the final project' },
+  },
 };
 
 /** Live course slugs, in the order the homepage and catalog list them. */
@@ -61,6 +65,8 @@ export const LIVE_COURSE_SLUGS = [
   'sauti-za-soko',
   'diaspora-remittance-economy',
   'waiyaki-wa-hinga',
+  // Listed only once the course is published (see government-analytics-tracks.js).
+  ...(GOVERNMENT_ANALYTICS_PUBLISHED ? ['government-analytics'] : []),
 ];
 
 function buildFacts(slug) {

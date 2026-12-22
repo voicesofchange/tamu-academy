@@ -84,6 +84,7 @@ import {
   TemplateCourseCertificate,
   TemplateCourseCapstone,
   DiasporaRemittanceEconomy,
+  GovernmentAnalytics,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
   WaiyakiModule,
@@ -145,6 +146,8 @@ const AuthenticatedApp = () => {
           template. The overview is public; its modules are served by the single
           template module route inside the protected block below. */}
       <Route path="/courses/diaspora-remittance-economy" element={<DiasporaRemittanceEconomy />} />
+      {/* Draft course: the page itself shows only to administrators until publication. */}
+      <Route path="/courses/government-analytics" element={<GovernmentAnalytics />} />
       <Route path="/courses/sauti-za-soko/peer-facilitator" element={<SokoLabelsProvider><SokoPeerFacilitator /></SokoLabelsProvider>} />
       {/* Public certificate verification — no login. /verify?code=TAMU-… is what
           each certificate's QR code opens; /soko-certificate?id=TAMU-… shows the

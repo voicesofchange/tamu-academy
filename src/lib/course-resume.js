@@ -1,6 +1,6 @@
 import { base44 } from '@/api/base44Client';
 import { buildCourseProgress } from '@/lib/learner-progress';
-import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
+import { TEMPLATE_COURSE_DATA } from '@/lib/template-courses';
 
 /**
  * course-resume — where a signed-in learner stands in one course, for the
@@ -8,7 +8,8 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
  *
  * It reads the same sources My Courses reads: each course's own completion
  * endpoint, and for the template-built Diaspora course the learner's own
- * enrollment and module progress records.
+ * enrollment and module progress records (every course built with the
+ * course template).
  *
  * Returns { enrolled, nextModule: { route, number, title } | null,
  *           completedCount, totalModules, completionPath | null,
@@ -46,12 +47,13 @@ export async function fetchCourseResume(courseSlug, userId) {
         certificatePath: null,
       };
     }
-    if (courseSlug === DIASPORA_REMITTANCE_COURSE.slug) {
+    const templateCourse = TEMPLATE_COURSE_DATA[courseSlug];
+    if (templateCourse) {
       const [enrollments, progress] = await Promise.all([
         base44.entities.CourseEnrollment.filter({ learner_id: userId, course_slug: courseSlug }),
         base44.entities.ModuleProgress.filter({ learner_id: userId, course_slug: courseSlug }),
       ]);
-      const p = buildCourseProgress(DIASPORA_REMITTANCE_COURSE, (enrollments || [])[0] || null, progress || []);
+      const p = buildCourseProgress(templateCourse, (enrollments || [])[0] || null, progress || []);
       if (!p.enrolled) return NOT_ENROLLED;
       return {
         enrolled: true,

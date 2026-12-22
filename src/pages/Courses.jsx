@@ -12,6 +12,7 @@ import CourseCard from '@/components/courses/shared/CourseCard';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { HOME_STATS } from '@/lib/home-course-catalog';
+import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { Check } from 'lucide-react';
 import { ECONOMICS_DEVELOPMENT_TRACKS } from '@/lib/economics-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -290,7 +291,8 @@ export default function Courses() {
             <p className="font-body cat-stats">{fillTemplate(c.heroStats, { courses: HOME_STATS.liveCourses, areas: HOME_STATS.learningAreas, modules: HOME_STATS.certificateModules })}</p>
             <nav aria-label={c.jumpLabel} className="cat-jump">
               {c.courseAreas.map((area) => {
-                const live = area.courses.filter((course) => course.slug).length;
+                const live = area.courses.filter((course) => course.slug).length
+                  + (area.id === 'public-policy-and-governance' && GOVERNMENT_ANALYTICS_PUBLISHED ? 1 : 0);
                 return (
                   <a key={area.id} href={`#${area.id}`} className="font-body cat-jump-link">
                     {facts.area(area.id) || area.area}
@@ -331,6 +333,10 @@ export default function Courses() {
                     )}
                   </li>
                 ))}
+                {/* Government Analytics is listed here once it is published. */}
+                {area.id === 'public-policy-and-governance' && GOVERNMENT_ANALYTICS_PUBLISHED && (
+                  <li key="government-analytics"><CourseCard slug="government-analytics" /></li>
+                )}
               </ul>
               {area.id === 'economics-and-development' && (
                 <div style={{ marginTop: '2rem' }}>

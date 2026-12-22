@@ -45,6 +45,12 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
         ],
         blocks: [
           {
+            callout: {
+              label: 'About this course',
+              text: 'Government Analytics: Using Data to Improve Public Services is an independently developed educational course offered by Tamu Academy. It is not affiliated with, sponsored by, or endorsed by the World Bank Group.',
+            },
+          },
+          {
             paragraphs: [
               'Every day a government receives applications, pays staff, buys goods, collects fees, treats patients and answers complaints. Each of these activities leaves a record: a form, a payment, a contract, a register entry. Government analytics is the practice of using those records, and other evidence about how government works, to understand and improve public administration.',
               'The word "analytics" can sound technical, but the core of it is ordinary and practical. A county officer who counts how many permit applications are waiting, notices that most of the waiting ones came from one office, and asks why, is doing government analytics. The tools may be a spreadsheet, a survey or a statistical model; the purpose is always the same: to make better decisions about how public services are run.',

@@ -3,6 +3,7 @@ import { ECONOMICS_COURSE } from '@/lib/economics-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { SAUTI_ZA_SOKO_COURSE } from '@/lib/sauti-za-soko-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
+import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { LEARNING_AREAS, getCourseFacts } from '@/lib/course-facts';
 
@@ -43,6 +44,8 @@ export const HOME_COURSES = [
   live(SAUTI_ZA_SOKO_COURSE),
   live(DIASPORA_REMITTANCE_COURSE),
   live(WAIYAKI_COURSE),
+  // Listed only once the course is published.
+  ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [live(GOVERNMENT_ANALYTICS_COURSE)] : []),
   {
     slug: 'ai-literacy-for-african-and-diaspora-leaders',
     title: 'AI Literacy for African and Diaspora Leaders',

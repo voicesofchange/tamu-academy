@@ -10,6 +10,7 @@ import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-
 import { SAUTI_ZA_SOKO_COURSE } from '@/lib/sauti-za-soko-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
+import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 
 /**
  * Course data in the learner's language, for every screen that shows a
@@ -40,9 +41,11 @@ export function useLocalizedCourses() {
   const soko = useLocalizedCourse(SAUTI_ZA_SOKO_COURSE);
   const diaspora = useLocalizedCourse(DIASPORA_REMITTANCE_COURSE);
   const waiyaki = useLocalizedCourse(WAIYAKI_COURSE);
+  // A draft course is not translated for learners' dashboards (null skips it).
+  const governmentAnalytics = useLocalizedCourse(GOVERNMENT_ANALYTICS_PUBLISHED ? GOVERNMENT_ANALYTICS_COURSE : null);
   return useMemo(
-    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki].map((c) => [c.slug, c])),
-    [mentalHealth, economics, wealth, soko, diaspora, waiyaki],
+    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics].filter(Boolean).map((c) => [c.slug, c])),
+    [mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics],
   );
 }
 
