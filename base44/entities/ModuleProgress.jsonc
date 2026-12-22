@@ -79,6 +79,12 @@
       "format": "date-time",
       "title": "Interactive Scenario Completed At"
     },
+    "capstone_submitted_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Capstone Submitted At",
+      "description": "Set by saveTemplateCapstone when the learner submits the course's capstone project. Never self-attested."
+    },
     "completed_at": {
       "type": "string",
       "format": "date-time",

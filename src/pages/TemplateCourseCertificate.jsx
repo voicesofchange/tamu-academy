@@ -31,6 +31,13 @@ const UI_TEXT = {
   certificateUnavailable: 'Certificate Unavailable',
   errorBody: 'We could not load your certificate at this time. Please try again later.',
   tryAgain: 'Try again',
+  projectNotSubmittedHeading: 'Submit Your Project',
+  projectNotSubmittedBody: 'Your certificate is issued once your final project has been submitted, reviewed and approved.',
+  projectUnderReviewHeading: 'Your Project Is Being Reviewed',
+  projectUnderReviewBody: 'Your final project has been submitted and is awaiting review. Your certificate will be available here once it is approved.',
+  projectRevisionHeading: 'Your Project Needs Revision',
+  projectRevisionBody: 'A reviewer has returned your final project with feedback. Revise and resubmit it; your certificate will be available once it is approved.',
+  openProject: 'Open your project →',
 };
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
@@ -90,6 +97,12 @@ export default function TemplateCourseCertificate() {
         if (status === 404) setState({ status: 'notfound' });
         else if (status === 403 && errData.error === 'Course not completed') {
           setState({ status: 'notEligible', incomplete: Array.isArray(errData.incompleteModules) ? errData.incompleteModules : [] });
+        } else if (status === 403 && errData.error === 'Course requirements outstanding' && Array.isArray(errData.missing)) {
+          const missing = errData.missing;
+          if (missing.includes('capstone_under_review')) setState({ status: 'projectUnderReview' });
+          else if (missing.includes('capstone_revision_requested')) setState({ status: 'projectRevision' });
+          else if (missing.includes('capstone_not_submitted')) setState({ status: 'projectNotSubmitted' });
+          else setState({ status: 'outstanding' });
         } else if (status === 409 && errData.error === 'Profile name required') setState({ status: 'needsProfile' });
         else if (status === 409 || status === 403) setState({ status: 'outstanding' });
         else setState({ status: 'error' });
@@ -120,6 +133,9 @@ export default function TemplateCourseCertificate() {
       notEligible: { heading: uiText.certificateNotYetAvailable, body: fillTemplate(uiText.notYetBody, { course: courseTitle }) },
       needsProfile: { heading: uiText.profileNameRequired, body: uiText.profileNameBody },
       outstanding: { heading: uiText.requirementsOutstanding, body: uiText.requirementsBody },
+      projectNotSubmitted: { heading: uiText.projectNotSubmittedHeading, body: uiText.projectNotSubmittedBody },
+      projectUnderReview: { heading: uiText.projectUnderReviewHeading, body: uiText.projectUnderReviewBody },
+      projectRevision: { heading: uiText.projectRevisionHeading, body: uiText.projectRevisionBody },
       error: { heading: uiText.certificateUnavailable, body: uiText.errorBody },
     }[state.status] || { heading: uiText.certificateUnavailable, body: uiText.errorBody };
     const modules = course ? course.modules : [];
@@ -150,6 +166,9 @@ export default function TemplateCourseCertificate() {
             </div>
           )}
           <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '0.75rem' }}>
+            {['projectNotSubmitted', 'projectUnderReview', 'projectRevision'].includes(state.status) && (
+              <Link to={`${coursePath}/capstone`} className="font-body tamu-nav-link" style={actionButtonStyle}>{uiText.openProject}</Link>
+            )}
             {state.status === 'needsProfile' && (
               <Link to="/profile" className="font-body tamu-nav-link" style={actionButtonStyle}>{uiText.goToProfile}</Link>
             )}

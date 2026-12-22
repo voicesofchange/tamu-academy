@@ -79,8 +79,10 @@ import {
   UnderstandingAfricanEconomies,
   VerifyCertificate,
   TranslationReview,
+  AdminCapstoneReview,
   TemplateCourseModule,
   TemplateCourseCertificate,
+  TemplateCourseCapstone,
   DiasporaRemittanceEconomy,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
@@ -207,6 +209,8 @@ const AuthenticatedApp = () => {
             (the Diaspora Remittance Economy first). The courses above keep
             their own certificate routes, which are more specific. */}
         <Route path="/courses/:courseSlug/certificate" element={<TemplateCourseCertificate />} />
+        {/* The final project of a template course that has one (Government Analytics). */}
+        <Route path="/courses/:courseSlug/capstone" element={<TemplateCourseCapstone />} />
         {/* Safari ya Utu Learner's Guide — private to the signed-in learner */}
         <Route path="/learners-guide" element={<LearnersGuide />} />
         <Route path="/learners-guide/insights" element={<GuideInsights />} />
@@ -220,6 +224,7 @@ const AuthenticatedApp = () => {
         <Route path="/admin/course-access-deck" element={<CourseAccessDeck />} />
         {/* Administrator-only review of the cached course translations */}
         <Route path="/admin/translation-review" element={<TranslationReview />} />
+        <Route path="/admin/capstone-review" element={<AdminCapstoneReview />} />
       </Route>
       {/* Retired mental health course slug — redirect to corrected course identity */}
       <Route path="/courses/ubuntu-and-mental-health" element={<Navigate to="/courses/mental-health-community-and-culture" replace />} />

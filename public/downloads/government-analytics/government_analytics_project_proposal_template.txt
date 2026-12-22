@@ -1,0 +1,55 @@
+Government Analytics Project Proposal: template
+===============================================
+
+Tamu Academy, Government Analytics: Using Data to Improve Public Services (Module 8).
+Draft your proposal here if you like, then copy each section into the project page on Tamu Academy to submit it.
+Pathways: A, county procurement efficiency; B, administrative case management and service delivery;
+C, public expenditure monitoring; or an independent project.
+
+1. Project title
+
+
+
+2. Administrative context: the institution, the service and who it serves.
+
+
+
+3. Problem definition: what is wrong, for whom, and the evidence that it matters.
+
+
+
+4. Analytical question: one precise question your analysis will answer.
+
+
+
+5. Data sources: the records you use or would use, what they cover, and their quality.
+
+
+
+6. Performance indicators: each indicator with its numerator, denominator and valid observations.
+
+
+
+7. Analytical methods: how you calculate and compare, and why.
+
+
+
+8. Findings or proposed analysis: what the data shows, or exactly what you would calculate.
+
+
+
+9. Recommended intervention: what should change and why it addresses the cause.
+
+
+
+10. Implementation plan: stakeholders, approvals, capacity, milestones and risks.
+
+
+
+11. Monitoring and evaluation approach: indicators to track and how impact would be estimated.
+
+
+
+12. Limitations and conclusion: data limits, ethical considerations and your main conclusion.
+
+

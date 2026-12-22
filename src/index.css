@@ -745,3 +745,6 @@ select option {
 .tamu-cert-page { padding: 124px clamp(1rem, 5vw, 3rem) 3rem; max-width: 1180px; margin: 0 auto; }
 @media (max-width: 860px) { .tamu-cert-page { padding-top: 84px; } }
 @media print { .tamu-cert-page { padding: 0; max-width: none; } }
+/* Course and admin tool pages: clear the fixed header, keep a side gutter. */
+.tamu-app-page { padding: 124px clamp(1rem, 5vw, 3rem) 3rem; max-width: 1180px; margin: 0 auto; }
+@media (max-width: 860px) { .tamu-app-page { padding-top: 84px; } }

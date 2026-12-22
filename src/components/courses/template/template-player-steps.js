@@ -16,6 +16,7 @@ export const REQUIREMENT_LABEL_KEYS = {
   activity: 'stepActivity',
   scenario: 'stepRequirements',
   knowledge_check: 'stepKnowledgeCheck',
+  capstone: 'stepCapstone',
   reflection: 'stepReflection',
 };
 
@@ -35,6 +36,7 @@ export function moduleSteps(module) {
   if (Array.isArray(module.keyTerms) && module.keyTerms.length > 0) steps.push({ id: 'key-terms', labelKey: 'stepKeyTerms' });
   if (module.quiz) steps.push({ id: 'knowledge-check', labelKey: 'stepKnowledgeCheck', requirement: 'knowledge_check' });
   if (module.reflection) steps.push({ id: 'reflection', labelKey: 'stepReflection', requirement: 'reflection' });
+  if (module.capstone) steps.push({ id: 'capstone', labelKey: 'stepCapstone', requirement: 'capstone' });
   steps.push({ id: 'requirements', labelKey: 'stepRequirements', requirement: '__module__' });
 
   const requirements = new Set(module.requirements || []);

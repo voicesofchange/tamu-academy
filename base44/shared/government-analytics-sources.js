@@ -106,6 +106,19 @@ const JPAL_RANDOMIZED = {
   url: 'https://www.povertyactionlab.org/resource/introduction-randomized-evaluations',
 };
 
+const BUILDING_STATE_CAPABILITY = {
+  title: 'Building State Capability: Evidence, Analysis, Action (Andrews, Pritchett and Woolcock)',
+  publisher: 'Oxford University Press',
+  year: '2017',
+  url: 'https://doi.org/10.1093/acprof:oso/9780198747482.001.0001',
+};
+const LOOKING_LIKE_A_STATE = {
+  title: 'Looking Like a State: Techniques of Persistent Failure in State Capability for Implementation (Pritchett, Woolcock and Andrews), Journal of Development Studies 49(1)',
+  publisher: 'Taylor & Francis',
+  year: '2013',
+  url: 'https://doi.org/10.1080/00220388.2012.709614',
+};
+
 const SOURCES = {
   'module-1': {
     sources: [
@@ -155,6 +168,13 @@ const SOURCES = {
     sources: [
       { claim: 'A school-based deworming programme in Busia District, Kenya, was phased in across 75 primary schools in randomly assigned groups, and the evaluation found that deworming reduced pupil absence.', ...MIGUEL_KREMER },
       { claim: 'Random assignment creates comparison groups that are similar on average, and phased roll-outs are a common way to randomise fairly.', ...JPAL_RANDOMIZED },
+    ],
+    unsourced: [],
+  },
+  'module-7': {
+    sources: [
+      { claim: 'Reforms need authority, acceptance and ability to move (the "triple-A" test).', ...BUILDING_STATE_CAPABILITY },
+      { claim: 'Organisations can adopt the form of a reform without improving its function ("isomorphic mimicry").', ...LOOKING_LIKE_A_STATE },
     ],
     unsourced: [],
   },

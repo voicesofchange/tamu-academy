@@ -1,0 +1,41 @@
+Mwangaza County service requests, January to June 2025
+======================================================
+
+FICTIONAL DATA. Mwangaza County is a fictional county created for the Tamu Academy course Government Analytics: Using Data to Improve Public Services. Every record in this file is simulated for teaching. It does not describe any real county, office, business or person.
+
+File: mwangaza_service_requests_jan_jun_2025.csv
+Description: Requests from residents to the county service desk about water supply, roads and drainage, solid waste and street lighting, with how each case was handled. For Capstone Pathway B.
+Unit of observation: One service request (case).
+Period covered: Requests logged 6 January to 24 June 2025; status at 30 June 2025.
+
+DATA DICTIONARY
+---------------
+case_id
+    Unique case reference, SR-2025-NNNN.
+date_logged
+    Date the request was logged (YYYY-MM-DD).
+ward
+    Ward the request concerns.
+category
+    Water supply, Roads and drainage, Solid waste or Street lighting.
+channel
+    How the request arrived: Walk-in, Phone, SMS or Online.
+status
+    Resolved or Open at 30 June 2025.
+date_resolved
+    Date the case was closed as resolved. Blank when open.
+days_to_resolve
+    Calendar days from date_logged to date_resolved. Blank when open.
+escalated
+    Yes if the case was escalated to a senior officer.
+reopened
+    Yes if a resolved case was reopened because the problem returned.
+
+EXERCISE INSTRUCTIONS
+---------------------
+1. Choose a question about how service requests are handled (for example, why some wards wait longer).
+2. Calculate resolution time, open cases and reopened cases overall and by ward, category or channel.
+3. Remember that open cases have no resolution time: report them separately.
+4. Use the findings in your Government Analytics Project Proposal.
+
+The worked answers are in the module’s answer guidance on Tamu Academy.

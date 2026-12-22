@@ -26,6 +26,8 @@
  * any further wiring.
  */
 
+import { GOVERNMENT_ANALYTICS_CAPSTONE } from './government-analytics-capstone.js';
+
 /**
  * The steps a module can require, and the ModuleProgress field each one
  * writes. `knowledge_check` is deliberately absent: quiz_passed is set only by
@@ -37,7 +39,16 @@ export const COMPLETION_STEP_FIELDS = {
   activity: 'activity_acknowledged_at',
   scenario: 'interactive_scenario_completed_at',
   reflection: 'reflection_acknowledged_at',
+  // Set only by saveTemplateCapstone when the learner submits the project.
+  capstone: 'capstone_submitted_at',
 };
+
+/**
+ * Steps the server records itself; a learner can never tick them through
+ * updateTemplateCourseProgress. The knowledge check is graded; the capstone
+ * is recorded when the project is submitted.
+ */
+export const SERVER_RECORDED_STEPS = new Set(['knowledge_check', 'capstone']);
 
 export const COMPLETION_STEP_LABELS = {
   media: 'Watch or listen to the module\u2019s recorded material.',
@@ -46,6 +57,7 @@ export const COMPLETION_STEP_LABELS = {
   scenario: 'Work through the scenario and write your position.',
   knowledge_check: 'Pass the knowledge check.',
   reflection: 'Write your reflection.',
+  capstone: 'Submit your project for review.',
 };
 
 export const KNOWLEDGE_CHECK_STEP = 'knowledge_check';
@@ -168,9 +180,12 @@ export const TEMPLATE_COURSE_REGISTRY = {
       includeEnrollmentId: true,
       verificationCode: true,
       requiresCompletedEnrollment: false,
-      extraRequirements: 'none',
+      // Issued only once the capstone is reviewed and approved at or above
+      // capstone.passingScore (see templateCapstoneStatus).
+      extraRequirements: 'template-capstone',
       finalizesEnrollment: true,
     },
+    capstone: GOVERNMENT_ANALYTICS_CAPSTONE,
     modules: [
       { route: 'module-1', number: 'Module 1', title: 'Understanding Government Analytics', published: false, prerequisite: null },
       { route: 'module-2', number: 'Module 2', title: 'Understanding Government Performance', published: false, prerequisite: 'module-1' },
@@ -265,3 +280,8 @@ export const TEMPLATE_COURSE_CONFIGS = Object.fromEntries(
     toTemplateRegistryConfig(course),
   ]),
 );
+/** A template course's capstone configuration, or null when it has none. */
+export function getTemplateCapstoneConfig(courseSlug) {
+  const course = getTemplateCourse(courseSlug);
+  return course && course.capstone ? course.capstone : null;
+}

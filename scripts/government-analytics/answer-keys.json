@@ -514,5 +514,75 @@
     "difference_in_differences": -3.5,
     "after_gap_ziwani_minus_kati": 3.38,
     "before_gap_ziwani_minus_kati": 6.88
+  },
+  "module8_pathway_b": {
+    "file": "mwangaza_service_requests_jan_jun_2025.csv",
+    "cases": 150,
+    "open": 14,
+    "resolved": 136,
+    "mean_days_resolved": 16.8,
+    "median_days_resolved": 14,
+    "reopened_pct_of_resolved": 11.8,
+    "by_ward_mean_days": {
+      "Kati": 13,
+      "Ziwani": 15.8,
+      "Milimani": 16.5,
+      "Mto Safi": 27.5,
+      "Barabara": 14.2
+    },
+    "by_category_mean_days": {
+      "Water supply": 12.2,
+      "Roads and drainage": 29,
+      "Solid waste": 6.4,
+      "Street lighting": 17.6
+    }
+  },
+  "module8_pathway_c": {
+    "file": "mwangaza_budget_execution_fy2024_25.csv",
+    "rows": 24,
+    "by_department": {
+      "Health Services": {
+        "approved": 1450000000,
+        "released": 1368205000,
+        "spent": 1223802000,
+        "absorption_of_approved_pct": 84.4,
+        "absorption_of_released_pct": 89.4
+      },
+      "Roads and Public Works": {
+        "approved": 980000000,
+        "released": 858051000,
+        "spent": 526247000,
+        "absorption_of_approved_pct": 53.7,
+        "absorption_of_released_pct": 61.3
+      },
+      "Water and Environment": {
+        "approved": 520000000,
+        "released": 483321000,
+        "spent": 356563000,
+        "absorption_of_approved_pct": 68.6,
+        "absorption_of_released_pct": 73.8
+      },
+      "Agriculture and Livestock": {
+        "approved": 410000000,
+        "released": 382018000,
+        "spent": 305702000,
+        "absorption_of_approved_pct": 74.6,
+        "absorption_of_released_pct": 80
+      },
+      "Education and Youth": {
+        "approved": 640000000,
+        "released": 525623000,
+        "spent": 431181000,
+        "absorption_of_approved_pct": 67.4,
+        "absorption_of_released_pct": 82
+      },
+      "Trade and Enterprise": {
+        "approved": 230000000,
+        "released": 201120000,
+        "spent": 180389000,
+        "absorption_of_approved_pct": 78.4,
+        "absorption_of_released_pct": 89.7
+      }
+    }
   }
 }
