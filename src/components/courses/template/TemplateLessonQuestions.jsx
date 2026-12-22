@@ -42,6 +42,9 @@ const CONTENT = {
   completedBefore: 'You have completed this lesson. You can answer the questions again to practise.',
   error: 'We could not check your answers just now. Please try again.',
   previewNote: 'Preview: answers are checked, but nothing is saved.',
+  practiceIntro: 'Choose an answer for each question, then check your answers. Every question has an explanation, and you can try again as often as you like. Practice does not affect your course completion.',
+  practiceAllCorrect: 'All correct. Well done.',
+  practiceNotYet: 'Read the explanations, then try again whenever you like.',
 };
 
 /**
@@ -59,8 +62,13 @@ const CONTENT = {
  *
  * Props: courseSlug, moduleRoute, lessonId, questions (without keys),
  * completed (from saved progress), canSave, onResult(result).
+ *
+ * mode="practice" reuses the same component for practice checks in any
+ * course: `submit(answers)` grades the set (checkPracticeQuestions), and the
+ * wording says that practice does not affect completion. The default mode is
+ * the Government Analytics graded lesson behaviour, unchanged.
  */
-export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed, canSave, onResult }) {
+export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed, canSave, onResult, mode = 'lesson', submit: submitAnswers }) {
   const { content: c } = useTranslatedContent('template-lesson-questions', CONTENT);
   const [answers, setAnswers] = useState({});
   const [result, setResult] = useState(null);
@@ -88,12 +96,10 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
     if (!allAnswered || state === 'checking') return;
     setState('checking');
     try {
-      const res = await base44.functions.invoke('checkTemplateLessonQuestions', {
-        courseSlug,
-        moduleRoute,
-        lessonId,
-        answers: questions.map((question) => ({ questionId: question.id, selectedIndex: answers[question.id] })),
-      });
+      const payload = questions.map((question) => ({ questionId: question.id, selectedIndex: answers[question.id] }));
+      const res = submitAnswers
+        ? await submitAnswers(payload)
+        : await base44.functions.invoke('checkTemplateLessonQuestions', { courseSlug, moduleRoute, lessonId, answers: payload });
       const data = res && res.data ? res.data : null;
       if (!data || !Array.isArray(data.feedback)) throw new Error('No result');
       setResult(data);
@@ -114,7 +120,7 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
     <section aria-labelledby={`lq-${lessonId}`} style={{ marginTop: '1.5rem', padding: '1.25rem 1.35rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', background: 'rgba(232,184,91,0.04)' }}>
       <span id={`lq-${lessonId}`} className="font-body" style={eyebrow}>{c.eyebrow}</span>
       <p className="font-body" style={{ ...bodyText, fontSize: '0.88rem', margin: '0 0 1rem' }}>
-        {completed && !result ? c.completedBefore : c.intro}
+        {mode === 'practice' ? c.practiceIntro : completed && !result ? c.completedBefore : c.intro}
       </p>
       {!canSave && <p className="font-body" style={{ ...bodyText, fontSize: '0.84rem', color: 'rgba(243,234,216,0.62)', margin: '0 0 1rem' }}>{c.previewNote}</p>}
 
@@ -173,7 +179,9 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
             {fillTemplate(c.scoreLine, { score: result.score, total: result.total })}
           </p>
           <p className="font-body" style={{ ...bodyText, fontSize: '0.88rem', margin: '0 0 0.9rem' }}>
-            {result.allCorrect ? (result.progressSaved ? c.allCorrect : c.allCorrectPreview) : c.notYet}
+            {mode === 'practice'
+              ? (result.allCorrect ? c.practiceAllCorrect : c.practiceNotYet)
+              : result.allCorrect ? (result.progressSaved ? c.allCorrect : c.allCorrectPreview) : c.notYet}
           </p>
           <button type="button" onClick={retry} style={{ ...button, background: 'transparent', color: '#e8b85b', border: '1px solid rgba(232,184,91,0.5)' }}>{c.tryAgain}</button>
         </div>

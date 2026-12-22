@@ -12,6 +12,8 @@ const CONTENT = {
   moduleQuiz: 'Module knowledge check',
   lessonCheck: 'Lesson {n} questions',
   lessonCheckUnknown: 'Lesson questions',
+  practiceCheck: 'Practice: {title}',
+  practiceUnknown: 'Practice exercise',
   score: '{score} of {total} correct',
   passed: 'Passed',
   allCorrect: 'All correct',
@@ -58,10 +60,13 @@ export default function TemplateAttemptHistory({ module }) {
           <tbody>
             {attempts.map((attempt, index) => {
               const n = attempt.kind === 'lesson_check' ? lessonNumber(attempt.lessonId) : null;
-              const what = attempt.kind === 'lesson_check'
-                ? (n ? fillTemplate(c.lessonCheck, { n }) : c.lessonCheckUnknown)
-                : c.moduleQuiz;
-              const verdict = attempt.passed ? (attempt.kind === 'lesson_check' ? c.allCorrect : c.passed) : c.notYet;
+              const practiceTitle = attempt.kind === 'practice_check' ? (module.practiceTitles || {})[attempt.lessonId] : null;
+              const what = attempt.kind === 'practice_check'
+                ? (practiceTitle ? fillTemplate(c.practiceCheck, { title: practiceTitle }) : c.practiceUnknown)
+                : attempt.kind === 'lesson_check'
+                  ? (n ? fillTemplate(c.lessonCheck, { n }) : c.lessonCheckUnknown)
+                  : c.moduleQuiz;
+              const verdict = attempt.passed ? (attempt.kind === 'module_quiz' ? c.passed : c.allCorrect) : c.notYet;
               return (
                 <tr key={index} style={{ borderTop: '1px solid rgba(243,234,216,0.08)' }}>
                   <td style={{ padding: '0.45rem 0.7rem', color: 'rgba(243,234,216,0.78)', whiteSpace: 'nowrap' }}>{formatDate(attempt.submittedAt)}</td>

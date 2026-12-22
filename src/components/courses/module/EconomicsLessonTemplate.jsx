@@ -17,6 +17,7 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
 import PreviewSectionGate from '@/components/courses/preview/PreviewSectionGate';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
 
@@ -228,6 +229,8 @@ export default function EconomicsLessonTemplate({ course, module, player = null,
           purposePrefix={c.purposePrefix}
         />
       </Step>
+
+      <CoursePractice courseSlug={course.slug} moduleRoute={module.route} />
 
       {module.quiz && (
         <ModuleLessonSection id={stepAnchorId('knowledge-check')} eyebrow={c.checkEyebrow} heading={c.checkHeading}>

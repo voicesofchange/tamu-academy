@@ -14,6 +14,7 @@ import WealthModuleProgress from '@/components/courses/wealth/WealthModuleProgre
 import ModuleSources from '@/components/courses/module/ModuleSources';
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import PreviewSectionGate from '@/components/courses/preview/PreviewSectionGate';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
@@ -249,6 +250,8 @@ export default function BuildingWealthLessonTemplate({ course, module, player = 
           </div>
         </ModuleLessonSection>
       )}
+
+      <CoursePractice courseSlug={course.slug} moduleRoute={module.route} />
 
       {module.quiz && (
         <ModuleLessonSection id={stepAnchorId('concept-check')} eyebrow={uiText.conceptCheck} heading={uiText.conceptCheck2}>

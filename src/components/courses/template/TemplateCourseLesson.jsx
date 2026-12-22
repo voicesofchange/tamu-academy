@@ -15,6 +15,7 @@ import { moduleSteps, stepAnchorId, REQUIREMENT_LABEL_KEYS, gradedLessons } from
 import TemplateLessonPager from '@/components/courses/template/TemplateLessonPager';
 import TemplateLab from '@/components/courses/template/TemplateLab';
 import TemplateAttemptHistory from '@/components/courses/template/TemplateAttemptHistory';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import ModuleSources from '@/components/courses/module/ModuleSources';
 import { AnswerGuidance, ModuleDownloads } from '@/components/courses/template/TemplateLessonBlocks';
 import { base44 } from '@/api/base44Client';
@@ -259,6 +260,10 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
           </dl>
         </ModuleLessonSection>
       )}
+
+      {/* Practice checks for template courses without graded lessons (Government
+          Analytics has its own graded lesson questions and attempt history). */}
+      {!gradedLessons(module) && <CoursePractice courseSlug={course.slug} moduleRoute={module.route} />}
 
       {module.quiz && (
         <ModuleLessonSection id={stepAnchorId('knowledge-check')} eyebrow={c.knowledgeCheck} heading={c.knowledgeCheckHeading}>

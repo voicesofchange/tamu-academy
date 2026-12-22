@@ -15,6 +15,7 @@ import WaiyakiModuleProgress from '@/components/courses/waiyaki/WaiyakiModulePro
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { useModuleFrame } from '@/components/courses/player/ModuleFrameContext';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import PreviewSectionGate from '@/components/courses/preview/PreviewSectionGate';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
@@ -178,6 +179,8 @@ export default function WaiyakiModuleTemplate({
           />
         </ModuleLessonSection>
       )}
+
+      <CoursePractice courseSlug={WAIYAKI_COURSE.slug} moduleRoute={moduleRoute} />
 
       <ModuleLessonSection id={stepAnchorId('requirements')} eyebrow={labels.requirementsEyebrow} heading={labels.requirementsHeading}>
         <WaiyakiModuleProgress

@@ -35,6 +35,11 @@ const LABELS = {
   duration: 'Length: {time}',
 };
 
+/** The block labels, translated: for components outside this file that render LessonBlock. */
+export function useLessonBlockLabels() {
+  return useTranslatedContent('template-lesson-blocks', LABELS).content;
+}
+
 /** The anchor id of one lesson, shared with the course player's outline. */
 export function lessonAnchorId(index) {
   return stepAnchorId(`lesson-${index + 1}`);

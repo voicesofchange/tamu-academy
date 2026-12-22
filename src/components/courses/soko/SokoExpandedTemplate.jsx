@@ -14,6 +14,7 @@ import SokoModuleNav from '@/components/courses/soko/SokoModuleNav';
 import ModuleHero from '@/components/courses/module/ModuleHero';
 import CoursePlayer from '@/components/courses/player/CoursePlayer';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import { useSokoLabels } from '@/components/courses/soko/SokoLabelsProvider';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
@@ -238,6 +239,8 @@ export default function SokoExpandedTemplate({
           />
         </ModuleLessonSection>
       )}
+
+      <CoursePractice courseSlug={courseSlug} moduleRoute={moduleRoute} />
 
       {/* 10. Knowledge check */}
       {module.quiz && (
