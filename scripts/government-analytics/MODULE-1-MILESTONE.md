@@ -174,3 +174,16 @@ checks pass, against the real handlers.
 The authoring check catches malformed questions, and the two test scripts take
 the same shape for each module. Modules that have not been converted keep
 working as they do now, so they can be converted one at a time.
+
+## Update: Modules 2–8 converted (December 2026)
+
+The same architecture now runs every module, with content changes only, in three
+pull requests: Modules 2–3, Modules 4–5 and Modules 6–8.
+- **47 lessons**, all graded: 141 questions with explanations.
+- **Visuals:** 12 charts and 10 diagrams.
+- **Labs:** 7 in total. Module 8 uses the reviewed project instead of a lab.
+- **Tests:**
+  - `graded-module-browser.mjs` passes for all eight modules;
+  - `lessons.mjs` validates every module's questions and key stripping;
+  - the full-course run-through passes with graded lessons throughout.
+

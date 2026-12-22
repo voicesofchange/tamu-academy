@@ -57,26 +57,42 @@ The course is **not published**. It is held back at three levels:
    set `enrollmentOpen: true`.
 3. Publish on Base44, then do a live test as one learner and one admin.
 
+**Learning area.** The course belongs to **Learning Area 04, Public Policy and
+Governance** (id `public-policy-and-governance`), through the existing learning-area
+list in `src/lib/course-facts.js` and the catalog's Area 04. Base44 has no
+learning-area entity, and no new category was created. While the course is a draft
+it is hidden from Area 04; once published it appears there on the catalog, on the
+homepage tile and filter, and in My Courses (`capstone-test/learning-area-browser.cjs`).
+
 ## 3. Modules
 
-| # | Module | Lessons | Est. time | Exercise and data | Assessment (pass mark) |
-|---|---|---|---|---|---|
-| 1 | Understanding Government Analytics | 5 | 2 h 15 min | Permit applications, Q1 2025 (40 rows) | 6 questions (5) |
-| 2 | Understanding Government Performance | 5 | 2 h 30 min | Service offices, Jan–Jun 2025 (12 rows) | 10 questions (7) |
-| 3 | Working with Administrative Data | 5 | 2 h 45 min | Procurement register, raw (123 rows) and clean (120 rows) | 7 questions (5) |
-| 4 | Measuring Public Service Delivery | 6 | 3 h | Procurement indicators from the clean register | 8 questions (6) |
-| 5 | Understanding Public Servants | 6 | 2 h 45 min | Procurement staff survey (48 responses) | 8 questions (6) |
-| 6 | Evaluating Government Programs | 6 | 3 h | Permit pilot, difference-in-differences (24 rows) | 7 questions (5) |
-| 7 | From Evidence to Reform | 6 | 2 h 30 min | Implementation plan worksheet | 5 questions (4) |
-| 8 | Applied Government Analytics Project | 8 | 4 h + writing | Three pathway datasets, proposal template, rubric | Capstone, reviewed (70/100) |
+| # | Module | Lessons | Lesson questions | Charts / diagrams | Est. time | Lab and data | Module assessment (pass mark) |
+|---|---|---|---|---|---|---|---|
+| 1 | Understanding Government Analytics | 5 | 15 | 2 / 2 | 2 h 15 min | Permit applications, Q1 2025 (40 rows) | 6 questions (5) |
+| 2 | Understanding Government Performance | 5 | 15 | 1 / 1 | 2 h 30 min | Service offices, Jan–Jun 2025 (12 rows) | 10 questions (7) |
+| 3 | Working with Administrative Data | 5 | 15 | 1 / 1 | 2 h 45 min | Procurement register, raw (123 rows) | 7 questions (5) |
+| 4 | Measuring Public Service Delivery | 6 | 18 | 2 / 1 | 3 h | Procurement register, cleaned (120 rows) | 8 questions (6) |
+| 5 | Understanding Public Servants | 6 | 18 | 2 / 1 | 2 h 45 min | Procurement staff survey (48 responses) | 8 questions (6) |
+| 6 | Evaluating Government Programs | 6 | 18 | 2 / 1 | 3 h | Permit pilot, difference-in-differences (24 rows) | 7 questions (5) |
+| 7 | From Evidence to Reform | 6 | 18 | 1 / 2 | 2 h 30 min | Implementation plan worksheet (planning lab) | 5 questions (4) |
+| 8 | Applied Government Analytics Project | 8 | 24 | 1 / 1 | 4 h + writing | Three pathway datasets, proposal template, rubric | Capstone, reviewed (70/100) |
 
 **Totals:**
-- 47 lessons and 51 graded questions.
+- 47 lessons, each shown one at a time with previous and next buttons.
+- 141 graded lesson questions (94 multiple-choice, 47 true/false), each with an
+  explanation, checked on the server.
+- 51 module knowledge-check questions.
+- 12 charts and 10 diagrams, drawn from verified figures.
+- 7 labs, each with a scenario, steps and an answer guide; the six spreadsheet labs
+  also give formulas checked against their CSV files.
 - Every pass mark is at least 70%.
 - Each module also has key terms, a reflection and its recorded sources.
 
 **Completion rules:**
-- Modules 1–7 need the lesson, the exercise, a passed knowledge check and the
+- A lesson is complete only when every one of its questions is answered correctly.
+  The module's lesson step is then recorded by the server once all its lessons are
+  complete; learners cannot tick it.
+- Modules 1–7 need every lesson, the exercise, a passed knowledge check and the
   reflection.
 - Module 8 needs the lessons and a submitted project.
 - The certificate needs all eight modules and a project **approved** at 70 or more.
@@ -92,6 +108,9 @@ The course is **not published**. It is held back at three levels:
 | Enrollment and module order (each module opens after the previous one) | Working | Browser run-through |
 | Lessons, worked examples, tables, downloads, answer guidance | Working | Browser on desktop and phone, all 8 modules |
 | Quizzes: server grading, explanations after submit, retake | Working | Run-through: failed attempt (0/6), retake passed (6/6) |
+| Graded lesson questions, one lesson at a time, resume, lesson ticks, attempt history | Working | `graded-module-browser.mjs` for all 8 modules (34 to 37 checks each); `lessons.mjs` (45 checks) |
+| Charts, diagrams and spreadsheet labs | Working | `graded-module-browser.mjs`: every chart value, diagram and lab formula, on desktop and phone |
+| Course in Learning Area 04 | Working | `learning-area-browser.cjs`, draft and local published view |
 | Progress and module completion | Working | Run-through: all 8 modules completed |
 | Capstone: pathways, 11 sections, drafts, submit, word minimums | Working | Server test (30 checks) and run-through |
 | Admin review: rubric scoring, feedback, approve or return for revision | Working | Server test and run-through, through the admin page |
@@ -201,8 +220,9 @@ has a data guide (TXT) with a data dictionary and a fictional-data notice.
    versions are machine-translated on first view (this uses Base44 integration
    credits) and have not been reviewed by people. The admin Translation Review page
    can be used to check them before release.
-5. **Progress is tracked per module, not per lesson.** Learners see each lesson in
-   the outline, but completion is recorded per module step.
+5. **Lesson progress shows inside the course.** Each lesson is tracked and shown
+   in the module's lesson list and the outline. My Courses and My Progress still
+   show progress per module.
 6. **Review workflow.**
    - Learners are not emailed when their project is reviewed; they see the result on
      the project page and the certificate page.
