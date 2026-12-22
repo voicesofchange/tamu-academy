@@ -39,7 +39,8 @@ const answersFor = (lesson, wrong = false) => lesson.questions.map((q) => ({
 const lessonBody = (lesson, answers) => ({ courseSlug: SLUG, moduleRoute: 'module-1', lessonId: lesson.id, answers });
 const progressRow = (id) => db.ModuleProgress.find((p) => p.learner_id === id && p.module_slug === 'module-1');
 
-// Draft: refused to learners.
+// Draft (simulated in memory: the course itself is published): refused to learners.
+for (const mod of cfg.TEMPLATE_COURSE_REGISTRY[SLUG].modules) mod.published = false;
 db.CourseEnrollment.push({ id: 'E1', learner_id: 'L1', course_slug: SLUG, status: 'active' });
 db.CourseEnrollment.push({ id: 'E2', learner_id: 'L2', course_slug: SLUG, status: 'active' });
 let r = await call(checkLesson, lessonBody(M1.lessons[0], answersFor(M1.lessons[0])), learner);
@@ -47,7 +48,7 @@ check('draft course: lesson check refused', r.status === 403);
 r = await call(checkLesson, lessonBody(M1.lessons[0], answersFor(M1.lessons[0])), admin);
 check('admin preview of draft: graded, nothing saved', r.status === 200 && r.body.progressSaved === false && db.QuizAttempt.length === 0 && !progressRow('A1'));
 
-// Release in memory only.
+// Published, as the registry now has it.
 const entry = cfg.TEMPLATE_COURSE_REGISTRY[SLUG];
 for (const m of entry.modules) m.published = true;
 

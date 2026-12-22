@@ -21,7 +21,8 @@
  * implementation report.
  */
 
-export const GOVERNMENT_ANALYTICS_PUBLISHED = false;
+// Publication approved by the course owner (December 2026).
+export const GOVERNMENT_ANALYTICS_PUBLISHED = true;
 
 export const GOVERNMENT_ANALYTICS_COURSE = {
   slug: 'government-analytics',

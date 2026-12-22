@@ -163,10 +163,10 @@ export const TEMPLATE_COURSE_REGISTRY = {
 
   // ── Government Analytics: Using Data to Improve Public Services ─────────
   // An original Tamu Academy course, not affiliated with, sponsored by or
-  // endorsed by the World Bank Group. DRAFT: every module is unpublished, the
-  // course is internal (left out of public course lists) and closed to
-  // learner enrollment until its publication is approved. Administrators can
-  // enroll and preview every module. Content: government-analytics-curriculum.js.
+  // endorsed by the World Bank Group. PUBLISHED (publication approved by the
+  // course owner, December 2026): listed publicly in Learning Area 04, open
+  // for enrollment, all eight modules published. Content:
+  // government-analytics-curriculum.js.
   'government-analytics': {
     slug: 'government-analytics',
     title: 'Government Analytics: Using Data to Improve Public Services',
@@ -174,8 +174,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     track: 'Government Analytics and Public Sector Performance',
     completionStatement:
       'This certifies that the learner named below has completed every module of Government Analytics: Using Data to Improve Public Services, an independently developed Tamu Academy course, including its lessons, practical exercises, knowledge checks and applied project. This certificate confirms completion of an educational course. It is not issued, accredited or endorsed by any government or by the World Bank Group.',
-    internal: true,
-    enrollmentOpen: false,
+    enrollmentOpen: true,
     certificate: {
       includeEnrollmentId: true,
       verificationCode: true,
@@ -187,14 +186,14 @@ export const TEMPLATE_COURSE_REGISTRY = {
     },
     capstone: GOVERNMENT_ANALYTICS_CAPSTONE,
     modules: [
-      { route: 'module-1', number: 'Module 1', title: 'Understanding Government Analytics', published: false, prerequisite: null },
-      { route: 'module-2', number: 'Module 2', title: 'Understanding Government Performance', published: false, prerequisite: 'module-1' },
-      { route: 'module-3', number: 'Module 3', title: 'Working with Administrative Data', published: false, prerequisite: 'module-2' },
-      { route: 'module-4', number: 'Module 4', title: 'Measuring Public Service Delivery', published: false, prerequisite: 'module-3' },
-      { route: 'module-5', number: 'Module 5', title: 'Understanding Public Servants', published: false, prerequisite: 'module-4' },
-      { route: 'module-6', number: 'Module 6', title: 'Evaluating Government Programs', published: false, prerequisite: 'module-5' },
-      { route: 'module-7', number: 'Module 7', title: 'From Evidence to Reform', published: false, prerequisite: 'module-6' },
-      { route: 'module-8', number: 'Module 8', title: 'Applied Government Analytics Project', published: false, prerequisite: 'module-7' },
+      { route: 'module-1', number: 'Module 1', title: 'Understanding Government Analytics', published: true, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Understanding Government Performance', published: true, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Working with Administrative Data', published: true, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Measuring Public Service Delivery', published: true, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Understanding Public Servants', published: true, prerequisite: 'module-4' },
+      { route: 'module-6', number: 'Module 6', title: 'Evaluating Government Programs', published: true, prerequisite: 'module-5' },
+      { route: 'module-7', number: 'Module 7', title: 'From Evidence to Reform', published: true, prerequisite: 'module-6' },
+      { route: 'module-8', number: 'Module 8', title: 'Applied Government Analytics Project', published: true, prerequisite: 'module-7' },
     ],
   },
 };

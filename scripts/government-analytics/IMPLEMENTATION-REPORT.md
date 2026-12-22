@@ -41,21 +41,20 @@ that adds this report.
 
   They are unchanged (compared against `main`).
 
-## 2. Status: draft, unpublished
+## 2. Status: published
 
-The course is **not published**. It is held back at three levels:
+Publication was approved by the course owner in December 2026. The course is
+published in three places:
 
 | Level | Setting | Effect |
 |---|---|---|
-| Server registry (`base44/shared/course-template-config.js`) | `internal: true`, `enrollmentOpen: false`, every module `published: false` | Learners cannot enroll; module, capstone and syllabus requests are refused (403). Admins can preview. |
-| Site listing (`src/lib/government-analytics-tracks.js`) | `GOVERNMENT_ANALYTICS_PUBLISHED = false` | Not in the catalog, homepage, My Courses, progress lists or sitemap. |
-| Overview page (`/courses/government-analytics`) | Admin check | Admins see the page with a "Draft preview" notice; everyone else gets "Page not found". |
+| Server registry (`base44/shared/course-template-config.js`) | `enrollmentOpen: true`, every module `published: true`, not `internal` | Learners can enroll; modules open in order; the syllabus and publication status include the course. |
+| Site listing (`src/lib/government-analytics-tracks.js`) | `GOVERNMENT_ANALYTICS_PUBLISHED = true` | Listed in the catalog (Learning Area 04), on the homepage, in search, My Courses, progress pages and the sitemap. |
+| Course page (`/courses/government-analytics`) | Public | Open to everyone, with no draft notice. |
 
-**To release it (only after your approval):**
-1. Set `GOVERNMENT_ANALYTICS_PUBLISHED = true`.
-2. In the registry, set every module to `published: true`, remove `internal`, and
-   set `enrollmentOpen: true`.
-3. Publish on Base44, then do a live test as one learner and one admin.
+The Tamu Learning Guide's course list (`base44/shared/tamu-guide-data.js`) also
+includes the course. Draft gating still works on the server; the tests simulate a
+draft to check it.
 
 **Learning area.** The course belongs to **Learning Area 04, Public Policy and
 Governance** (id `public-policy-and-governance`), through the existing learning-area
@@ -236,10 +235,7 @@ has a data guide (TXT) with a data dictionary and a fictional-data notice.
 
 ## 8. Readiness
 
-- **Ready for:** editorial and content review in the admin preview.
-- **Not ready for release until:**
-  1. the content and reference review in section 7 is done;
-  2. the study-time decision is made;
-  3. a live admin test runs after publishing.
-- Release is a small change, listed in section 2. It will be made only when you
-  authorize it.
+- **Published** at the course owner's request (section 2).
+- **Still recommended after publication:** the reference checks, the study-time
+  decision and a human review of the translations (section 7), and a live check as
+  a regular learner.
