@@ -23,12 +23,13 @@ import {
  *   - Returns per-question feedback (isCorrect + the approved
  *     feedback string) plus score, passing score, and pass status,
  *     ONLY after a valid submission.
- *   - Creates NO QuizAttempt, ModuleProgress, or CourseEnrollment
- *     record. This is the deliberate Stage 7 distinction from the
- *     Module 1 `submitMentalHealthQuiz` grader, which records a
- *     QuizAttempt. Module 2's knowledge check is ungraded for
- *     completion: it triggers no module completion, certificate,
- *     payment, enrollment, or analytics event.
+ *   - For an eligible learner, records one QuizAttempt (score, total,
+ *     passed; attempt_kind 'module_quiz') for the learner's attempt
+ *     history, as the Module 1 grader and every other course do, and
+ *     updates ModuleProgress as described below (added 2026-12; earlier
+ *     submissions were not recorded as attempts). It creates no
+ *     CourseEnrollment record and triggers no module completion,
+ *     certificate, payment, enrollment, or analytics event.
  *
  * TRUST BOUNDARY (mirrors getMentalHealthModule /
  * checkMentalHealthScenario — do not relax):
@@ -257,14 +258,30 @@ export default async function(req: Request): Promise<Response> {
     // after every valid submission. Set quiz_passed to true only when
     // the learner passes (score >= passingScore); a prior pass is
     // never downgraded to false by a later failed attempt. No
-    // selections, answers, feedback, scores, or attempt details are
-    // stored. No QuizAttempt or CourseEnrollment record is created.
+    // selections, answers or feedback are stored. One QuizAttempt holds the
+    // score for the attempt history; no CourseEnrollment record is created.
     // For admins previewing without eligibility (unpublished module
     // or no active enrollment): no ModuleProgress record is created
     // or updated; progressSaved is false. For admins with both
     // conditions met, progress is saved.
     if (canRecordProgress) {
       const now = new Date().toISOString();
+      // The learner's attempt history, as for Module 1 and every other course.
+      // A failure here never blocks grading or the progress update.
+      try {
+        await base44.asServiceRole.entities.QuizAttempt.create({
+          learner_id: user.id,
+          course_slug: courseSlug,
+          module_slug: moduleSlug,
+          score,
+          total_questions: totalQuestions,
+          passed,
+          submitted_at: now,
+          attempt_kind: 'module_quiz',
+        });
+      } catch (err) {
+        console.error('[checkMentalHealthKnowledgeCheck] Failed to record attempt:', err && err.message);
+      }
       const progressRows = await base44.asServiceRole.entities.ModuleProgress.filter({
         learner_id: user.id,
         course_slug: courseSlug,
