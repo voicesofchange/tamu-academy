@@ -114,7 +114,7 @@ export default async function (req: Request): Promise<Response> {
           .sort((a, b) => String(b.submitted_at || '').localeCompare(String(a.submitted_at || '')))
           .slice(0, 30)
           .map((attempt) => ({
-            kind: attempt.attempt_kind === 'lesson_check' ? 'lesson_check' : 'module_quiz',
+            kind: attempt.attempt_kind === 'lesson_check' || attempt.attempt_kind === 'practice_check' ? attempt.attempt_kind : 'module_quiz',
             lessonId: attempt.lesson_id || null,
             score: attempt.score,
             total: attempt.total_questions,

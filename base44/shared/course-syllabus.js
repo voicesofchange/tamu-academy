@@ -111,3 +111,14 @@ export function courseSyllabus(courseSlug) {
     }),
   };
 }
+
+/**
+ * True when the course is listed here (published courses, plus every template
+ * course that is not internal) and the module is published. Used by the
+ * practice-check service, which serves every course through one access rule.
+ */
+export function isCourseModulePublished(courseSlug, moduleRoute) {
+  const source = courseSources()[courseSlug];
+  if (!source || !source.routes.includes(moduleRoute)) return false;
+  return !!source.published(moduleRoute);
+}

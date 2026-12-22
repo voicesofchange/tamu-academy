@@ -181,6 +181,24 @@ export default async function(req: Request): Promise<Response> {
 
     if (canRecordProgress) {
       const now = new Date().toISOString();
+
+      // One attempt record per accepted submission, so the learner's
+      // assessment history is kept (added December 2026; earlier attempts were
+      // not recorded). A failure here never costs the learner their result.
+      try {
+        await base44.asServiceRole.entities.QuizAttempt.create({
+          learner_id: user.id,
+          course_slug: courseSlug,
+          module_slug: moduleSlug,
+          score,
+          total_questions: totalQuestions,
+          passed,
+          submitted_at: now,
+          attempt_kind: 'module_quiz',
+        });
+      } catch (err) {
+        console.error('[checkSokoKnowledgeCheck] Failed to record attempt:', err && err.message);
+      }
       const progressRows = await base44.asServiceRole.entities.ModuleProgress.filter({
         learner_id: user.id,
         course_slug: courseSlug,

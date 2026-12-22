@@ -35,12 +35,12 @@
     "attempt_kind": {
       "type": "string",
       "title": "Attempt Kind",
-      "description": "Empty or 'module_quiz' for a module knowledge check; 'lesson_check' for a course-template lesson's graded questions."
+      "description": "Empty or 'module_quiz' for a module knowledge check; 'lesson_check' for a course-template lesson's graded questions; 'practice_check' for a practice set (checkPracticeQuestions), which never affects completion."
     },
     "lesson_id": {
       "type": "string",
       "title": "Lesson ID",
-      "description": "For a lesson_check attempt, the lesson it answered."
+      "description": "For a lesson_check attempt, the lesson it answered; for a practice_check attempt, the practice set id."
     }
   },
   "required": [
