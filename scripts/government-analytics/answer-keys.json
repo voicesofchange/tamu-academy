@@ -59,5 +59,307 @@
         "total_training_hours": 10
       }
     }
+  },
+  "module3": {
+    "raw_file": "mwangaza_procurement_register_fy2024_25_raw.csv",
+    "clean_file": "mwangaza_procurement_register_fy2024_25_clean.csv",
+    "raw_rows": 123,
+    "unique_tenders": 120,
+    "duplicate_rows": 3,
+    "duplicate_tender_ids": [
+      "MCG/SCM/2024-25/017",
+      "MCG/SCM/2024-25/058",
+      "MCG/SCM/2024-25/093"
+    ],
+    "department_labels_in_raw": {
+      "Roads and Public Works": 16,
+      "Agriculture and Livestock": 26,
+      "Trade and Enterprise": 19,
+      "Education and Youth": 25,
+      "Health Services": 15,
+      "Health": 3,
+      "Water and Environment": 17,
+      "Roads": 2
+    },
+    "nonstandard_department_rows": {
+      "Health": 3,
+      "Roads": 2
+    },
+    "missing_number_of_bids_raw": 8,
+    "missing_bids_on_competitive_noncancelled": [
+      "MCG/SCM/2024-25/060",
+      "MCG/SCM/2024-25/077",
+      "MCG/SCM/2024-25/094",
+      "MCG/SCM/2024-25/111"
+    ],
+    "missing_award_date_raw": 8,
+    "missing_contract_value_raw": 8,
+    "missing_final_payment_raw": 51,
+    "missing_by_status_raw": {
+      "number_of_bids": {
+        "Completed": 2,
+        "Ongoing": 2,
+        "Cancelled": 4
+      },
+      "award_date": {
+        "Completed": 0,
+        "Ongoing": 0,
+        "Cancelled": 8
+      },
+      "contract_value_ksh": {
+        "Completed": 0,
+        "Ongoing": 0,
+        "Cancelled": 8
+      },
+      "final_payment_ksh": {
+        "Completed": 0,
+        "Ongoing": 43,
+        "Cancelled": 8
+      },
+      "supplier_id": {
+        "Completed": 0,
+        "Ongoing": 0,
+        "Cancelled": 8
+      }
+    },
+    "duplicate_row_statuses": [
+      "Completed",
+      "Completed",
+      "Ongoing"
+    ],
+    "missing_supplier_raw": 8,
+    "award_before_requisition": [
+      "MCG/SCM/2024-25/030",
+      "MCG/SCM/2024-25/072"
+    ],
+    "suspect_units": [
+      {
+        "tender_id": "MCG/SCM/2024-25/052",
+        "raw_value": 595,
+        "likely_value": 595000
+      }
+    ],
+    "status_counts_unique": {
+      "Completed": 70,
+      "Ongoing": 42,
+      "Cancelled": 8
+    },
+    "method_counts_unique": {
+      "Open tender": 64,
+      "Request for quotations": 26,
+      "Restricted tender": 10,
+      "Direct procurement": 20
+    },
+    "department_counts_unique": {
+      "Health Services": 16,
+      "Roads and Public Works": 18,
+      "Water and Environment": 16,
+      "Agriculture and Livestock": 26,
+      "Education and Youth": 25,
+      "Trade and Enterprise": 19
+    },
+    "last_requisition_date": "2025-04-22",
+    "latest_award_date": "2025-06-28",
+    "mean_estimated_value_unique_ksh": 10104942
+  },
+  "module4": {
+    "file": "mwangaza_procurement_register_fy2024_25_clean.csv",
+    "all": {
+      "tenders": 120,
+      "processing_days_n": 110,
+      "mean_processing_days": 63.2,
+      "median_processing_days": 69,
+      "competitive_with_bids_n": 90,
+      "single_bidder_n": 9,
+      "single_bidder_rate_pct": 10,
+      "completed_valid_n": 69,
+      "overrun_n": 12,
+      "cost_overrun_rate_pct": 17.4,
+      "value_n": 111,
+      "mean_contract_value_ksh": 9936748,
+      "awarded_n": 112,
+      "excluded_from_time": 2,
+      "competitive_n": 94,
+      "competitive_missing_bids": 4,
+      "mean_overrun_pct_among_overruns": 12.1,
+      "total_contract_value_ksh": 1102979000
+    },
+    "by_department": {
+      "Health Services": {
+        "tenders": 16,
+        "processing_days_n": 16,
+        "mean_processing_days": 64.8,
+        "median_processing_days": 69,
+        "competitive_with_bids_n": 14,
+        "single_bidder_n": 1,
+        "single_bidder_rate_pct": 7.1,
+        "completed_valid_n": 9,
+        "overrun_n": 1,
+        "cost_overrun_rate_pct": 11.1,
+        "value_n": 15,
+        "mean_contract_value_ksh": 6804600
+      },
+      "Roads and Public Works": {
+        "tenders": 18,
+        "processing_days_n": 16,
+        "mean_processing_days": 85.5,
+        "median_processing_days": 92.5,
+        "competitive_with_bids_n": 13,
+        "single_bidder_n": 4,
+        "single_bidder_rate_pct": 30.8,
+        "completed_valid_n": 11,
+        "overrun_n": 4,
+        "cost_overrun_rate_pct": 36.4,
+        "value_n": 16,
+        "mean_contract_value_ksh": 19315000
+      },
+      "Water and Environment": {
+        "tenders": 16,
+        "processing_days_n": 14,
+        "mean_processing_days": 59.2,
+        "median_processing_days": 62,
+        "competitive_with_bids_n": 12,
+        "single_bidder_n": 0,
+        "single_bidder_rate_pct": 0,
+        "completed_valid_n": 10,
+        "overrun_n": 2,
+        "cost_overrun_rate_pct": 20,
+        "value_n": 15,
+        "mean_contract_value_ksh": 12304133
+      },
+      "Agriculture and Livestock": {
+        "tenders": 26,
+        "processing_days_n": 23,
+        "mean_processing_days": 51.7,
+        "median_processing_days": 56,
+        "competitive_with_bids_n": 17,
+        "single_bidder_n": 1,
+        "single_bidder_rate_pct": 5.9,
+        "completed_valid_n": 13,
+        "overrun_n": 1,
+        "cost_overrun_rate_pct": 7.7,
+        "value_n": 23,
+        "mean_contract_value_ksh": 4229739
+      },
+      "Education and Youth": {
+        "tenders": 25,
+        "processing_days_n": 24,
+        "mean_processing_days": 70.2,
+        "median_processing_days": 73.5,
+        "competitive_with_bids_n": 20,
+        "single_bidder_n": 3,
+        "single_bidder_rate_pct": 15,
+        "completed_valid_n": 17,
+        "overrun_n": 4,
+        "cost_overrun_rate_pct": 23.5,
+        "value_n": 25,
+        "mean_contract_value_ksh": 14014600
+      },
+      "Trade and Enterprise": {
+        "tenders": 19,
+        "processing_days_n": 17,
+        "mean_processing_days": 49.6,
+        "median_processing_days": 44,
+        "competitive_with_bids_n": 14,
+        "single_bidder_n": 0,
+        "single_bidder_rate_pct": 0,
+        "completed_valid_n": 9,
+        "overrun_n": 0,
+        "cost_overrun_rate_pct": 0,
+        "value_n": 17,
+        "mean_contract_value_ksh": 3509353
+      }
+    },
+    "by_method": {
+      "Open tender": {
+        "tenders": 64,
+        "processing_days_n": 59,
+        "mean_processing_days": 91.5,
+        "median_processing_days": 92,
+        "competitive_with_bids_n": 57,
+        "single_bidder_n": 5,
+        "single_bidder_rate_pct": 8.8,
+        "completed_valid_n": 32,
+        "overrun_n": 8,
+        "cost_overrun_rate_pct": 25,
+        "value_n": 59,
+        "mean_contract_value_ksh": 13687237
+      },
+      "Request for quotations": {
+        "tenders": 26,
+        "processing_days_n": 24,
+        "mean_processing_days": 27.9,
+        "median_processing_days": 25,
+        "competitive_with_bids_n": 24,
+        "single_bidder_n": 1,
+        "single_bidder_rate_pct": 4.2,
+        "completed_valid_n": 18,
+        "overrun_n": 0,
+        "cost_overrun_rate_pct": 0,
+        "value_n": 24,
+        "mean_contract_value_ksh": 1524375
+      },
+      "Restricted tender": {
+        "tenders": 10,
+        "processing_days_n": 10,
+        "mean_processing_days": 66.4,
+        "median_processing_days": 73.5,
+        "competitive_with_bids_n": 9,
+        "single_bidder_n": 3,
+        "single_bidder_rate_pct": 33.3,
+        "completed_valid_n": 7,
+        "overrun_n": 1,
+        "cost_overrun_rate_pct": 14.3,
+        "value_n": 10,
+        "mean_contract_value_ksh": 14587800
+      },
+      "Direct procurement": {
+        "tenders": 20,
+        "processing_days_n": 17,
+        "mean_processing_days": 12.8,
+        "median_processing_days": 14,
+        "competitive_with_bids_n": 0,
+        "single_bidder_n": 0,
+        "single_bidder_rate_pct": null,
+        "completed_valid_n": 12,
+        "overrun_n": 3,
+        "cost_overrun_rate_pct": 25,
+        "value_n": 18,
+        "mean_contract_value_ksh": 6276056
+      }
+    },
+    "open_tender_processing_by_department": {
+      "Health Services": {
+        "open_n": 8,
+        "open_mean_days": 98.4,
+        "open_share_of_timed_pct": 50
+      },
+      "Roads and Public Works": {
+        "open_n": 10,
+        "open_mean_days": 110.7,
+        "open_share_of_timed_pct": 63
+      },
+      "Water and Environment": {
+        "open_n": 8,
+        "open_mean_days": 86.3,
+        "open_share_of_timed_pct": 57
+      },
+      "Agriculture and Livestock": {
+        "open_n": 10,
+        "open_mean_days": 84.6,
+        "open_share_of_timed_pct": 43
+      },
+      "Education and Youth": {
+        "open_n": 15,
+        "open_mean_days": 88,
+        "open_share_of_timed_pct": 63
+      },
+      "Trade and Enterprise": {
+        "open_n": 8,
+        "open_mean_days": 81.3,
+        "open_share_of_timed_pct": 47
+      }
+    },
+    "open_tender_mean_days_excluding_roads": 87.6
   }
 }

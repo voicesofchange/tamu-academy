@@ -299,7 +299,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
       {
         title: 'Data guide for the permit applications file (TXT)',
         description: 'Description, unit of observation, data dictionary, fictional-data notice and exercise instructions.',
-        format: 'Text, 3 KB',
+        format: 'Text, 2 KB',
         href: `${DOWNLOADS}/mwangaza_permit_applications_q1_2025_data_guide.txt`,
       },
     ],
@@ -690,7 +690,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
       {
         title: 'Data guide for the service offices file (TXT)',
         description: 'Description, unit of observation, data dictionary, fictional-data notice and exercise instructions.',
-        format: 'Text, 3 KB',
+        format: 'Text, 2 KB',
         href: `${DOWNLOADS}/mwangaza_service_offices_jan_jun_2025_data_guide.txt`,
       },
     ],
@@ -860,6 +860,917 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     },
     reflection:
       'Analytical reflection: you are advising Mwangaza County\u2019s Chief Officer for Trade. In about 150 words, explain what the comparison of Kati and Ziwani shows, what it does not show, and the first two steps you would take before recommending any change at Ziwani.',
+    requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
+  },
+
+  // ── Module 3 ────────────────────────────────────────────────────────────
+  'module-3': {
+    title: 'Working with Administrative Data',
+    estimatedTime: '2 hours 45 minutes',
+    goals: [
+      'Describe the main administrative data sources a county holds: payroll, procurement, budget and service records.',
+      'Identify the unit of observation, observations and variables in a dataset.',
+      'Find missing values, duplicates and inconsistencies, and decide which are problems.',
+      'Sort, filter, count and average records in a spreadsheet.',
+      'Handle administrative data with respect for privacy, confidentiality and the law.',
+    ],
+    lessons: [
+      {
+        title: 'Common administrative data sources',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Describe what payroll, procurement, budget and service records contain.',
+          'Explain who in a county typically holds each source.',
+          'Introduce the Mwangaza County procurement register.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Module 1 showed that governments generate records as a by-product of their work. This module looks more closely at four sources an analyst in a county government is most likely to use, and at the practical work of turning one of them into something reliable enough to analyse.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Four core sources in a county government',
+              columns: ['Source', 'Typical contents', 'Usually held by', 'Common uses'],
+              cells: [
+                ['Payroll and personnel', 'Employee codes, posts, grades, salaries, allowances, start dates', 'Human resources and payroll office', 'Staffing gaps, wage bill, ghost-worker checks'],
+                ['Procurement', 'Tender references, methods, bids, awards, contract values, payments', 'Supply chain management unit', 'Speed, competition, value for money, contract delivery'],
+                ['Budget and expenditure', 'Approved budget lines, releases, actual spending by programme', 'Finance and economic planning', 'Absorption, reallocations, programme spending'],
+                ['Service and case records', 'Applications, visits, permits, complaints, case outcomes', 'Service departments', 'Waiting times, coverage, quality of service'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'In Kenya, public procurement by counties is governed by the Public Procurement and Asset Disposal Act, 2015, which sets out procurement methods and the records procuring entities must keep. For an analyst the practical point is that procurement leaves a trail of dated, numbered documents, which makes it one of the richest administrative sources for studying how government works.',
+            ],
+          },
+          {
+            heading: 'The case: the Mwangaza County procurement register',
+            paragraphs: [
+              'Mwangaza County\u2019s supply chain management unit keeps a register of every purchase it handles. For the 2024/25 financial year (July 2024 to June 2025) the register covers 120 tenders requested by six departments: Health Services, Roads and Public Works, Water and Environment, Agriculture and Livestock, Education and Youth, and Trade and Enterprise. In this module you will receive the register exactly as it was extracted from the system, with the problems such extracts usually carry. In Module 4 you will use a cleaned version to measure procurement performance.',
+            ],
+          },
+          { callout: { label: 'About the case', text: FICTION_NOTE } },
+        ],
+        check: {
+          question: 'A county wants to know whether hospitals have enough nurses on duty. Which of the four sources would it start with, and what might it lack?',
+          answer: 'Payroll and personnel records, which show nurses in post by facility. They may not show who was actually on duty, absences or overtime, which would need rosters or attendance records.',
+        },
+        takeaway: 'Payroll, procurement, budget and service records each answer different questions; procurement leaves an especially detailed, dated trail.',
+      },
+      {
+        title: 'Understanding datasets, observations and variables',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Define a dataset, an observation, a variable and the unit of observation.',
+          'Distinguish categorical, numerical and date variables.',
+          'Read a data dictionary.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Dataset', meaning: 'A structured collection of records, usually arranged as a table.' },
+              { term: 'Unit of observation', meaning: 'What one row describes: one application, one tender, one office in one month.' },
+              { term: 'Observation', meaning: 'One row of the dataset: one instance of the unit of observation.' },
+              { term: 'Variable', meaning: 'One column: a characteristic recorded for every observation, such as department or contract value.' },
+              { term: 'Data dictionary', meaning: 'A document that defines every variable, its format and its allowed values.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Before calculating anything, be clear about what one row is. In the Module 1 permit file, one row is one application. In the Module 2 offices file, one row is one office in one month, so the same office appears six times. In the procurement register, one row should be one tender. If a tender appears twice, any count or average will be wrong. Knowing the unit of observation is what lets you notice that.',
+            ],
+          },
+          {
+            heading: 'Types of variable',
+            table: {
+              caption: 'Variables in the procurement register, by type',
+              columns: ['Type', 'Examples from the register', 'What you can do with it'],
+              cells: [
+                ['Identifier', 'tender_id, supplier_id', 'Find and count unique records; never average'],
+                ['Categorical', 'department, category, procurement_method, contract_status', 'Count, group and compare'],
+                ['Numerical', 'number_of_bids, estimated_value_ksh, contract_value_ksh, final_payment_ksh', 'Sum, average, compare'],
+                ['Date', 'requisition_date, award_date', 'Order events and calculate durations'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'A data dictionary tells you what each variable means and when it may legitimately be blank. In the Mwangaza register, final_payment_ksh is blank until a contract is completed, so a blank there is expected for ongoing work. A blank number_of_bids on an awarded open tender is not expected: something was not recorded. The dictionary is how you tell the difference.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why would it be a mistake to average the supplier_id column, even if the codes were stored as numbers?',
+          answer: 'Because supplier_id is an identifier. Its numbers are labels, not quantities, so their average has no meaning. Identifiers are used to count and match records.',
+        },
+        takeaway: 'Know what one row represents, what type each variable is, and when a blank is expected; the data dictionary tells you all three.',
+      },
+      {
+        title: 'Data quality, missing records and inconsistencies',
+        estimatedTime: '35 minutes',
+        objectives: [
+          'Name the common data-quality problems in administrative extracts.',
+          'Separate expected blanks from genuine missing data.',
+          'Show how unchecked problems change summary figures.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Administrative data is entered by busy people, often in more than one system, and extracted by someone who was not there when it was entered. Problems are normal. The analyst\u2019s job is not to pretend the data is perfect but to find the problems, judge how much they matter, fix what can be fixed with a clear rule, and report what remains.',
+            ],
+          },
+          {
+            heading: 'Six common problems',
+            list: [
+              'Duplicates: the same record entered or extracted twice.',
+              'Missing values: blanks where a value should exist.',
+              'Inconsistent categories: the same thing spelt or labelled differently ("Health" and "Health Services").',
+              'Impossible values: an award date before the request, a negative amount.',
+              'Unit errors: a value entered in thousands instead of shillings.',
+              'Outdated records: a status that was never updated after the work finished.',
+            ],
+          },
+          {
+            heading: 'What the Mwangaza raw register contains',
+            table: {
+              caption: 'Problems found in mwangaza_procurement_register_fy2024_25_raw.csv (fictional)',
+              columns: ['Problem', 'Rows affected', 'Details'],
+              cells: [
+                ['Duplicate rows', '3', 'Tenders 017, 058 and 093 each appear twice, so the file has 123 rows for 120 tenders.'],
+                ['Inconsistent department names', '5', '"Health" (3 rows) and "Roads" (2 rows) instead of the full department names.'],
+                ['Missing bid counts on awarded competitive tenders', '4', 'Tenders 060, 077, 094 and 111 have no number_of_bids.'],
+                ['Award date before requisition date', '2', 'Tenders 030 and 072. Durations calculated from these would be negative.'],
+                ['Value in the wrong units', '1', 'Tender 052 shows a contract value of 595 against an estimate of 556,000; it was almost certainly entered in thousands.'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Expected blanks are not problems',
+            paragraphs: [
+              'The raw file also has many blank cells that are correct. All 8 cancelled tenders have no award date, contract value or supplier, because no contract was signed. Final payment is blank for every ongoing contract, because it has not been paid yet. Four cancelled tenders also have no bid count, which is reasonable if the tender was withdrawn before bids were opened. Counting every blank as a problem would greatly overstate the data-quality issues.',
+            ],
+          },
+          {
+            heading: 'Why it matters',
+            example: {
+              title: 'The average contract value, before and after checking',
+              steps: [
+                'Averaging every contract value in the raw file gives KSh 9,748,301 over 115 values. That includes the three duplicate rows and the value entered in thousands.',
+                'Removing the duplicates gives KSh 9,848,032 over 112 contracts.',
+                'Also setting aside tender 052\u2019s suspect value gives KSh 9,936,748 over 111 contracts.',
+              ],
+              result: 'Two small problems moved the average by almost KSh 190,000. With fewer records, or one larger error, the distortion could be far bigger.',
+            },
+          },
+          {
+            heading: 'Rules, not guesses',
+            paragraphs: [
+              'Fix data with written rules that someone else could apply and check. The cleaned Mwangaza register applies five: remove exact duplicate rows; standardise department names; keep impossible dates but flag them and leave them out of durations; keep the suspect value but flag it and leave it out of value calculations; and leave unrecorded bid counts blank rather than guessing them. Note that the suspect value was flagged, not corrected to 595,000, because the analyst cannot be certain of the true figure without checking the contract.',
+            ],
+          },
+        ],
+        check: {
+          question: 'The raw register has 51 blank final_payment_ksh cells. Is that 51 data-quality problems?',
+          answer: 'No. Final payment is blank by definition for ongoing contracts (43 rows in the raw file, including one duplicate) and for cancelled tenders (8). None of the 51 is a problem; what matters is whether any completed contract lacks a final payment, and none does.',
+        },
+        takeaway: 'Find duplicates, inconsistencies, impossible values and unit errors; separate them from expected blanks; and fix them with written rules that can be checked.',
+      },
+      {
+        title: 'Introductory spreadsheet analysis',
+        estimatedTime: '40 minutes',
+        objectives: [
+          'Sort and filter records.',
+          'Count, sum and average with and without conditions.',
+          'Find duplicates and blanks with formulas.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Everything in this course can be done in a free spreadsheet program such as LibreOffice Calc or Google Sheets, or in Microsoft Excel. The functions below have the same names in all three. Before you start, keep an untouched copy of the original file, and work on a copy.',
+            ],
+          },
+          {
+            heading: 'Sorting and filtering',
+            list: [
+              'Freeze the header row so the variable names stay visible.',
+              'Turn on filters (Data > Filter, or Data > Create a filter) to show only the rows you want, for example one department.',
+              'Sort by a column to bring similar values together, for example sort by tender_id to put duplicates next to each other.',
+            ],
+          },
+          {
+            heading: 'Functions you will use',
+            table: {
+              caption: 'Core spreadsheet functions (raw register columns: A tender_id, B department, K contract_status, I contract_value_ksh)',
+              columns: ['Task', 'Formula', 'Result in the raw file'],
+              cells: [
+                ['Count rows with a tender_id', '=COUNTA(A2:A124)', '123'],
+                ['Count rows for one department label', '=COUNTIF(B2:B124,"Health")', '3'],
+                ['Count blank contract values', '=COUNTBLANK(I2:I124)', '8'],
+                ['Count cancelled rows', '=COUNTIF(K2:K124,"Cancelled")', '8'],
+                ['Flag a repeated tender_id (in a new column)', '=COUNTIF($A$2:$A$124,A2)>1', 'TRUE on 6 rows (3 tenders twice)'],
+                ['Average of a column, ignoring blanks', '=AVERAGE(I2:I124)', '9,748,301 (before cleaning)'],
+              ],
+              note: 'In the raw file the data runs from row 2 to row 124 (123 records). Each tool can also remove duplicates for you (Data > Remove duplicates), but count them first so you can report how many you removed.',
+            },
+          },
+          {
+            heading: 'Conditional summaries',
+            example: {
+              title: 'Average estimated value of open tenders (cleaned file)',
+              steps: [
+                'Use AVERAGEIF(range to test, condition, range to average).',
+                'In the cleaned file, procurement_method is column D and estimated_value_ksh is column H.',
+                'Type =AVERAGEIF(D2:D121,"Open tender",H2:H121).',
+              ],
+              result: 'Use COUNTIF with the same condition to report the base: =COUNTIF(D2:D121,"Open tender") returns 64.',
+            },
+          },
+          {
+            callout: { label: 'Good habit', text: 'Write every figure with its base and its definition: "Average contract value KSh 9,936,748 across 111 awarded contracts, excluding one flagged value." A figure without a base cannot be checked.' },
+          },
+        ],
+        check: {
+          question: 'You need the number of awarded tenders in the cleaned file, where awarded means any status other than Cancelled. Which formula works, given that contract_status is in column K and there are 120 rows of data?',
+          answer: '=COUNTA(K2:K121)-COUNTIF(K2:K121,"Cancelled"), which gives 120 \u2212 8 = 112. Alternatively, =COUNTIF(K2:K121,"<>Cancelled").',
+        },
+        takeaway: 'Sorting, filtering, COUNTIF, COUNTBLANK and AVERAGEIF cover most of what an introductory analysis needs; always report the base.',
+      },
+      {
+        title: 'Privacy, confidentiality and responsible data use',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Explain why administrative data needs protection.',
+          'Describe basic safeguards: minimisation, de-identification, access control and secure sharing.',
+          'Recognise the main Kenyan legal frameworks an analyst should know about.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Administrative records are about real people and businesses: an employee\u2019s salary, a trader\u2019s permit, a patient\u2019s visit, a supplier\u2019s bid. Analysts handle this data on trust. A leaked payroll or a carelessly shared complaint can cause real harm, and in many countries it can break the law.',
+              'Kenya\u2019s Data Protection Act, 2019 sets out principles for processing personal data, including that it should be collected for a specific purpose, limited to what is necessary and kept secure, and it established the Office of the Data Protection Commissioner. The Access to Information Act, 2016 gives citizens a right to information held by public bodies, with exceptions that include the protection of personal privacy. An analyst needs to respect both: openness about how public money is spent, and protection of individuals\u2019 personal information.',
+            ],
+          },
+          {
+            heading: 'Practical safeguards',
+            list: [
+              'Collect and keep only what you need. If the analysis is about processing time, you do not need applicants\u2019 phone numbers.',
+              'De-identify: replace names with codes, as the Mwangaza register does with supplier_id. Remember that rare combinations (a small ward, an unusual business) can still identify someone.',
+              'Aggregate before publishing: report averages and counts, and avoid tables where a cell describes one or two people.',
+              'Control access: store files in protected locations, share them with named people, and never by public links.',
+              'Keep a record of where the data came from, what you changed and who has seen it.',
+            ],
+          },
+          {
+            heading: 'Responsible interpretation',
+            paragraphs: [
+              'Responsible use also means not over-claiming. A high single-bidder rate in one department is a reason to review its tenders, not evidence that anyone acted corruptly. Naming individuals or suppliers on the strength of an indicator can damage reputations unfairly. Indicators point to where to look; investigation, with due process, decides what happened.',
+            ],
+          },
+          {
+            callout: { label: 'Comparison', text: 'Many governments publish contract-level procurement data while protecting personal data. In the United States, federal spending data is published on USAspending.gov. The Open Contracting Data Standard, used by governments in several countries, offers a common format for publishing procurement records.' },
+          },
+        ],
+        check: {
+          question: 'A colleague wants to email the full payroll file to a consultant analysing staffing gaps. What would you suggest instead?',
+          answer: 'Share only the fields needed for the analysis (for example post, grade, department and vacancy status), with names and identity numbers removed or replaced by codes, through a controlled channel, and with an agreement on how the data will be used and deleted.',
+        },
+        takeaway: 'Use only the data you need, de-identify and aggregate it, control who can see it, and never treat an indicator as proof of wrongdoing.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Mwangaza County procurement register 2024/25, raw extract (CSV)',
+        description: '123 rows for 120 fictional tenders, with the data-quality problems typical of a raw extract.',
+        format: 'CSV, 16 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_raw.csv`,
+      },
+      {
+        title: 'Data guide for the raw procurement register (TXT)',
+        description: 'Description, unit of observation, data dictionary, fictional-data notice and step-by-step instructions.',
+        format: 'Text, 3 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_raw_data_guide.txt`,
+      },
+      {
+        title: 'Mwangaza County procurement register 2024/25, cleaned (CSV)',
+        description: 'The same register after the documented cleaning rules. Open it after you finish the exercise to compare your work.',
+        format: 'CSV, 16 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_clean.csv`,
+      },
+    ],
+    activity: {
+      intro:
+        'You are the analyst asked to prepare the procurement register for a performance review. Download the raw register and its data guide, keep an untouched copy, and work on a second copy.',
+      steps: [
+        'Count the rows. Use COUNTIF on tender_id to find any tender that appears more than once.',
+        'Filter the department column and list every label you find. Which labels refer to the same department?',
+        'Count blanks with COUNTBLANK in number_of_bids, award_date, contract_value_ksh, final_payment_ksh and supplier_id. For each, decide how many blanks are expected (cancelled or ongoing work) and how many are problems.',
+        'Add a column that subtracts requisition_date from award_date. Find any negative results.',
+        'Sort contract_value_ksh from smallest to largest and compare the smallest values with their estimates.',
+        'After removing duplicates, count tenders by contract_status and by procurement_method, and calculate the average estimated value.',
+        'Write a data quality summary of five to eight sentences: each problem, how many rows it affects, how you would handle it, and what remains uncertain.',
+      ],
+      solution: {
+        blocks: [
+          {
+            table: {
+              caption: 'Verified answers for the raw register',
+              columns: ['Check', 'Result'],
+              cells: [
+                ['Rows / unique tenders', '123 rows; 120 unique tenders'],
+                ['Duplicated tender_ids', '017, 058, 093 (each appears twice)'],
+                ['Department labels', '"Health" on 3 rows and "Roads" on 2 rows, besides the six full department names'],
+                ['number_of_bids blanks', '8: 4 on cancelled tenders (expected) and 4 on awarded competitive tenders, 060, 077, 094 and 111 (problems)'],
+                ['award_date, contract_value_ksh and supplier_id blanks', '8 each, all on cancelled tenders (expected)'],
+                ['final_payment_ksh blanks', '51: 43 ongoing rows (including one duplicate) and 8 cancelled (all expected)'],
+                ['Award before requisition', 'Tenders 030 and 072'],
+                ['Implausible value', 'Tender 052: 595 against an estimate of 556,000; probably entered in thousands'],
+                ['Status (unique tenders)', 'Completed 70, Ongoing 42, Cancelled 8'],
+                ['Method (unique tenders)', 'Open tender 64, Request for quotations 26, Direct procurement 20, Restricted tender 10'],
+                ['Average estimated value (unique tenders)', 'KSh 10,104,942'],
+              ],
+              rowHeaders: true,
+              note: 'Including the duplicate rows, the average estimated value would be KSh 9,998,878: duplicates distort averages as well as counts.',
+            },
+          },
+          {
+            heading: 'A model data quality summary',
+            paragraphs: [
+              'The raw extract has 123 rows for 120 tenders: three tenders were entered twice and should be removed before any count. Five rows use short department names ("Health", "Roads") and should be standardised. Four awarded competitive tenders have no bid count; they should stay blank and be excluded from competition indicators, and the supply chain unit should be asked for the figures. Two tenders show an award date before the requisition; the dates should be checked against the files and excluded from processing times meanwhile. One contract value (tender 052) appears to be in thousands and should be confirmed before use. Other blanks are expected: cancelled tenders have no award, and ongoing contracts have no final payment.',
+            ],
+          },
+        ],
+      },
+    },
+    keyTerms: [
+      { term: 'Unit of observation', meaning: 'What one row of a dataset describes.' },
+      { term: 'Duplicate', meaning: 'A record that appears more than once.' },
+      { term: 'Expected blank', meaning: 'A blank that is correct by definition, such as no final payment for an ongoing contract.' },
+      { term: 'Data cleaning rule', meaning: 'A written, repeatable instruction for handling a data problem.' },
+      { term: 'De-identification', meaning: 'Removing or replacing information that identifies a person or business.' },
+    ],
+    quiz: {
+      passingScore: 5,
+      questions: [
+        {
+          id: 'q1',
+          question: 'What is the unit of observation in the Mwangaza procurement register?',
+          options: ['One department', 'One supplier', 'One tender', 'One month'],
+          correctIndex: 2,
+          feedback: 'Each row should describe one tender. Knowing that is what lets you see that a repeated tender_id is a duplicate.',
+        },
+        {
+          id: 'q2',
+          question: 'Which of these blanks in the register is a data-quality problem rather than an expected blank?',
+          options: [
+            'No final payment for an ongoing contract.',
+            'No award date for a cancelled tender.',
+            'No number of bids for an awarded open tender.',
+            'No supplier for a cancelled tender.',
+          ],
+          correctIndex: 2,
+          feedback: 'An awarded open tender must have received bids, so a blank bid count means something was not recorded. The other blanks are correct by definition.',
+        },
+        {
+          id: 'q3',
+          question: 'The raw file has 123 rows. Why is "123 tenders" the wrong figure to report?',
+          options: [
+            'Because three tenders appear twice, so there are 120 tenders.',
+            'Because cancelled tenders should never be counted.',
+            'Because the header row is counted.',
+            'Because 123 is not divisible by six departments.',
+          ],
+          correctIndex: 0,
+          feedback: 'Tenders 017, 058 and 093 are each entered twice. Counting rows rather than unique tender_ids overstates the number of tenders.',
+        },
+        {
+          id: 'q4',
+          question: 'Tender 052 shows a contract value of 595 against an estimate of 556,000. What is the most responsible way to handle it?',
+          options: [
+            'Change it to 595,000 without telling anyone.',
+            'Delete the tender from the register.',
+            'Flag it, leave it out of value calculations, and ask the supply chain unit to confirm the correct figure.',
+            'Use it as recorded, because the data should not be changed.',
+          ],
+          correctIndex: 2,
+          feedback: 'The value is probably in thousands, but you cannot be certain without the contract. Flagging and excluding it keeps the analysis honest and transparent.',
+        },
+        {
+          id: 'q5',
+          question: 'Which formula counts the rows whose department is exactly "Roads" in column B, rows 2 to 124?',
+          options: ['=COUNT(B2:B124,"Roads")', '=COUNTIF(B2:B124,"Roads")', '=SUM(B2:B124,"Roads")', '=AVERAGEIF(B2:B124,"Roads")'],
+          correctIndex: 1,
+          feedback: 'COUNTIF(range, condition) counts the cells that meet the condition.',
+        },
+        {
+          id: 'q6',
+          question: 'Interpretation: removing the duplicates and setting aside the suspect value raised the average contract value from KSh 9,748,301 to KSh 9,936,748. What does this show?',
+          options: [
+            'Cleaning always increases averages.',
+            'Unchecked data problems can shift summary figures, so figures should be reported after cleaning and with their base.',
+            'The duplicates were the most expensive contracts.',
+            'The raw average was correct and the cleaned one is wrong.',
+          ],
+          correctIndex: 1,
+          feedback: 'The direction depends on which records are affected. The lesson is that problems move results, so clean with rules and report the base.',
+        },
+        {
+          id: 'q7',
+          question: 'One department has a much higher single-bidder rate than the others. Which conclusion is responsible?',
+          options: [
+            'Officials in that department are corrupt.',
+            'The suppliers involved should be named publicly.',
+            'It is a signal worth reviewing, for example by checking how tenders were advertised and specified.',
+            'Single-bidder tenders should be cancelled.',
+          ],
+          correctIndex: 2,
+          feedback: 'An indicator points to where to look. Many things can reduce competition, such as short advertising periods, specialised works or few local suppliers. Investigation decides what happened.',
+        },
+      ],
+    },
+    reflection:
+      'Write the data quality note you would attach to the cleaned register before sharing it with the county executive: what was wrong with the raw extract, what you did about each problem, what you could not resolve, and who should confirm the remaining questions. Aim for about 150 words.',
+    requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
+  },
+
+  // ── Module 4 ────────────────────────────────────────────────────────────
+  'module-4': {
+    title: 'Measuring Public Service Delivery',
+    estimatedTime: '3 hours',
+    goals: [
+      'Explain why well-defined performance indicators matter for management and accountability.',
+      'Distinguish counts, rates and percentages, and state a numerator, denominator and valid observations.',
+      'Calculate efficiency and procurement indicators from administrative records.',
+      'Interpret indicators across departments and procurement methods.',
+      'Recognise misleading comparisons, small numbers and the side effects of targets.',
+    ],
+    lessons: [
+      {
+        title: 'Why government performance indicators matter',
+        estimatedTime: '25 minutes',
+        objectives: [
+          'Define a performance indicator.',
+          'Explain what makes an indicator useful for managers and for accountability.',
+          'Describe the procurement-delay problem in Mwangaza County.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Performance indicator', meaning: 'A precisely defined measure, tracked over time or across units, that shows how well part of government is working.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Managers cannot watch every application or tender. A few well-chosen indicators let them see where work is slow, where it is unusually expensive and where quality is slipping. Councils, auditors and citizens use the same indicators to ask informed questions. Without them, discussion of performance tends to rest on anecdote, and the loudest complaint wins.',
+              'A good indicator is relevant to a decision, precisely defined so that two analysts would calculate the same number, measurable from records that already exist or can be collected, and hard to improve without improving the underlying service.',
+            ],
+          },
+          {
+            heading: 'The case: procurement delays',
+            paragraphs: [
+              'Departments in Mwangaza County complain that purchases take too long: medicines arrive late, road repairs miss the dry season. The County Executive Committee Member for Finance has asked the supply chain management unit for an evidence-based picture. In this module you will use the cleaned procurement register to measure four things: how long procurement takes, how competitive it is, how often contracts cost more than agreed, and how large contracts typically are. Then you will compare departments.',
+            ],
+          },
+          { callout: { label: 'About the case', text: FICTION_NOTE } },
+        ],
+        check: {
+          question: 'Why is "procurement is slow" not a performance indicator, while "average days from requisition to award" is?',
+          answer: 'Because the second is precisely defined and measurable: two analysts given the same register would calculate the same number, and it can be tracked over time and compared across departments. The first is a judgement.',
+        },
+        takeaway: 'Indicators turn anecdote into comparable evidence, provided they are relevant, precisely defined, measurable and hard to game.',
+      },
+      {
+        title: 'Distinguishing counts, rates and percentages',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Distinguish a count, a rate and a percentage.',
+          'Identify the numerator, denominator and valid observations for an indicator.',
+          'Explain why the denominator must match the question.',
+        ],
+        blocks: [
+          {
+            definitions: [
+              { term: 'Count', meaning: 'A number of things: 9 single-bidder tenders.' },
+              { term: 'Rate', meaning: 'A count divided by a relevant base: 9 single-bidder tenders out of 90 competitive tenders with a recorded bid count.' },
+              { term: 'Percentage', meaning: 'A rate multiplied by 100: 10.0%.' },
+              { term: 'Numerator', meaning: 'The top of the fraction: the cases with the characteristic you are measuring.' },
+              { term: 'Denominator', meaning: 'The bottom of the fraction: all the cases that could have had it.' },
+              { term: 'Valid observations', meaning: 'The records that meet the indicator\u2019s definition and have the data needed to calculate it.' },
+            ],
+          },
+          {
+            paragraphs: [
+              'Counts are useful for workload, but they mislead when units differ in size. Trade and Enterprise had 19 tenders and Agriculture and Livestock 26; a department with more tenders will usually have more single-bidder tenders simply because it buys more. Rates divide by the right base so that units can be compared.',
+              'The denominator must match the question. The single-bidder rate asks how often competition failed where competition was expected. Direct procurement has one supplier by design, so including it would inflate the rate for reasons that have nothing to do with failed competition. Cancelled tenders awarded nothing. Tenders with no recorded bid count cannot be classified either way.',
+            ],
+          },
+          {
+            heading: 'Building the single-bidder rate',
+            example: {
+              title: 'From 120 tenders to 90 valid observations',
+              table: {
+                columns: ['Step', 'Tenders remaining'],
+                cells: [
+                  ['All tenders in the cleaned register', '120'],
+                  ['Remove 8 cancelled tenders', '112'],
+                  ['Remove 18 awarded direct procurements (single source by design)', '94'],
+                  ['Remove 4 awarded competitive tenders with no recorded bid count', '90'],
+                  ['Of these, tenders with exactly one bid', '9'],
+                ],
+                rowHeaders: true,
+              },
+              result: 'Single-bidder rate = 9 \u00f7 90 \u00d7 100 = 10.0%. Report it as "10.0% of 90 competitive tenders with a recorded bid count".',
+            },
+          },
+        ],
+        check: {
+          question: 'If direct procurements were wrongly included in the denominator and numerator, would the single-bidder rate go up or down? Why?',
+          answer: 'Up. Every direct procurement has exactly one supplier, so adding them adds to both the numerator and the denominator, pushing the rate towards 100% for reasons unrelated to competition.',
+        },
+        takeaway: 'Every rate needs a stated numerator, denominator and set of valid observations; choose the denominator that matches the question.',
+      },
+      {
+        title: 'Measuring administrative efficiency',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Define processing time and explain how to calculate it.',
+          'Choose between mean and median.',
+          'Calculate the average procurement processing time in Mwangaza.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Processing time is the most common efficiency indicator in public administration: days from application to decision, from requisition to award, from invoice to payment. It is easy to understand and matters to citizens and suppliers. Its definition still needs care: which start and end dates, which records count, and what to do with records that have not finished.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Definition: procurement processing time (cleaned register)',
+              columns: ['Element', 'Definition'],
+              cells: [
+                ['Measure', 'Calendar days from requisition_date to award_date (column processing_days)'],
+                ['Valid observations', 'Awarded tenders with a valid processing time: 112 awarded, less 2 flagged for impossible dates = 110'],
+                ['Excluded', '8 cancelled tenders (no award); tenders 030 and 072 (award date before requisition)'],
+                ['Spreadsheet formula', '=AVERAGE(M2:M121) (blank cells are skipped); =COUNT(M2:M121) returns 110'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Mean and median',
+            paragraphs: [
+              'The mean processing time across the 110 valid tenders is 63.2 days; the median is 69 days. The mean adds all values and divides by their number; the median is the middle value when they are sorted. Here the median is higher than the mean because many quick direct procurements and quotations pull the mean down. When a few very long or very short cases dominate, report both, and look at the distribution rather than relying on a single number.',
+            ],
+          },
+          {
+            heading: 'Processing time depends on the method',
+            table: {
+              caption: 'Mean days from requisition to award, by procurement method (fictional)',
+              columns: ['Method', 'Tenders', 'Mean processing days'],
+              cells: [
+                ['Open tender', '64', '91.5'],
+                ['Restricted tender', '10', '66.4'],
+                ['Request for quotations', '26', '27.9'],
+                ['Direct procurement', '20', '12.8'],
+              ],
+              rowHeaders: true,
+              note: 'Tender counts include cancelled tenders; means use only valid processing times.',
+            },
+          },
+          {
+            paragraphs: [
+              'Open tenders take longest because they are advertised, evaluated and awarded through more formal steps. That is not a failure: those steps exist to secure competition and fairness. Speed is one value among several, and the right question is often whether each step takes longer than it should, not whether the whole process could be skipped.',
+            ],
+          },
+        ],
+        check: {
+          question: 'Why are tenders 030 and 072 excluded from processing time, even though they were awarded?',
+          answer: 'Because their recorded award date is earlier than their requisition date, which is impossible. Including them would add negative durations. They are kept in the register, flagged, and excluded from this indicator until the dates are corrected.',
+        },
+        takeaway: 'Define processing time precisely, report its base, give the median alongside the mean, and compare like with like across methods.',
+      },
+      {
+        title: 'Measuring procurement performance',
+        estimatedTime: '35 minutes',
+        objectives: [
+          'Calculate the single-bidder rate, the cost overrun rate and the average contract value.',
+          'Explain what each indicator does and does not reveal.',
+        ],
+        blocks: [
+          {
+            paragraphs: [
+              'Procurement performance has several dimensions: speed, competition, cost control and value. No single indicator captures them all, which is why analysts use a small set. The Open Contracting Partnership and others have described indicators such as single bidding as possible "red flags": patterns that justify a closer look, not proof of a problem.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Four procurement indicators for Mwangaza County, 2024/25 (fictional, cleaned register)',
+              columns: ['Indicator', 'Numerator', 'Denominator (valid observations)', 'Result'],
+              cells: [
+                ['Average processing time', 'Sum of processing days', '110 awarded tenders with valid dates', '63.2 days (median 69)'],
+                ['Single-bidder rate', '9 tenders with one bid', '90 competitive tenders with a recorded bid count', '10.0%'],
+                ['Cost overrun rate', '12 contracts paid more than their value', '69 completed contracts with a final payment and no value flag', '17.4%'],
+                ['Average contract value', 'Sum of contract values', '111 awarded tenders with no value flag', 'KSh 9,936,748'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            heading: 'Calculating the cost overrun rate',
+            example: {
+              title: 'A helper column makes the rule visible',
+              steps: [
+                'In the cleaned file, final_payment_ksh is column J, contract_value_ksh column I, contract_status column K and data_quality_flag column N.',
+                'In a new column O, row 2, type: =IF(AND(K2="Completed",J2<>"",N2<>"contract_value_suspect_units"),IF(J2>I2,1,0),"") and copy it down to row 121.',
+                'The column now shows 1 for an overrun, 0 for none, and blank for contracts that do not count.',
+                '=SUM(O2:O121) returns 12; =COUNT(O2:O121) returns 69; =AVERAGE(O2:O121) returns 0.174, or 17.4%.',
+              ],
+              result: 'Among the 12 contracts that overran, the final payment exceeded the contract value by 12.1% on average.',
+            },
+          },
+          {
+            heading: 'Other formulas',
+            list: [
+              'Single bidders: =COUNTIFS(D2:D121,"<>Direct procurement",K2:K121,"<>Cancelled",G2:G121,1) returns 9.',
+              'Its denominator: =COUNTIFS(D2:D121,"<>Direct procurement",K2:K121,"<>Cancelled",G2:G121,"<>") returns 90.',
+              'Average contract value: =AVERAGEIFS(I2:I121,K2:K121,"<>Cancelled",N2:N121,"<>contract_value_suspect_units") returns 9,936,748.',
+            ],
+          },
+          {
+            callout: { label: 'What these indicators cannot tell you', text: 'A single bid may reflect a specialised contract or few local suppliers, not a closed process. An overrun may reflect a justified variation, such as extra road works after floods, or weak planning. The average contract value mostly reflects what was bought. Each indicator tells you where to look; documents and conversations tell you why.' },
+          },
+        ],
+        check: {
+          question: 'Ongoing contracts have no final payment. Why are they left out of the cost overrun rate rather than counted as "no overrun"?',
+          answer: 'Because we do not yet know whether they will overrun. Counting them as zero would make the rate look better than the evidence supports. The valid observations are completed contracts with a final payment.',
+        },
+        takeaway: 'Speed, competition, cost control and value need separate indicators, each with a clear definition; together they show where to look.',
+      },
+      {
+        title: 'Interpreting government performance indicators',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Compare indicators across departments.',
+          'Read several indicators together to form a picture.',
+          'Write a short, careful management interpretation.',
+        ],
+        blocks: [
+          {
+            table: {
+              caption: 'Procurement indicators by department, 2024/25 (fictional, cleaned register)',
+              columns: ['Department', 'Tenders', 'Mean processing days', 'Single-bidder rate', 'Cost overrun rate', 'Average contract value (KSh)'],
+              cells: [
+                ['Roads and Public Works', '18', '85.5', '30.8% (4 of 13)', '36.4% (4 of 11)', '19,315,000'],
+                ['Education and Youth', '25', '70.2', '15.0% (3 of 20)', '23.5% (4 of 17)', '14,014,600'],
+                ['Health Services', '16', '64.8', '7.1% (1 of 14)', '11.1% (1 of 9)', '6,804,600'],
+                ['Water and Environment', '16', '59.2', '0.0% (0 of 12)', '20.0% (2 of 10)', '12,304,133'],
+                ['Agriculture and Livestock', '26', '51.7', '5.9% (1 of 17)', '7.7% (1 of 13)', '4,229,739'],
+                ['Trade and Enterprise', '19', '49.6', '0.0% (0 of 14)', '0.0% (0 of 9)', '3,509,353'],
+                ['All departments', '120', '63.2', '10.0% (9 of 90)', '17.4% (12 of 69)', '9,936,748'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            paragraphs: [
+              'Read the indicators together. Roads and Public Works stands out on all three performance measures: the longest processing time, the highest single-bidder rate and the highest overrun rate. Its contracts are also the largest, mostly construction works, which tend to be more complex to specify, attract fewer qualified bidders and face more unforeseen conditions. That does not excuse the pattern, but it shapes the next questions: Are Roads tenders advertised for long enough? Are specifications so narrow that few firms qualify? Are variations approved through proper procedures?',
+              'Education and Youth is second on each measure, which deserves a look too. Trade and Enterprise and Agriculture and Livestock perform well on every measure, but they buy smaller, simpler items.',
+            ],
+          },
+          {
+            heading: 'Writing it up for managers',
+            example: {
+              title: 'A model management note (about 120 words)',
+              paragraphs: [
+                'In 2024/25 the county awarded 112 of 120 tenders, taking 63.2 days on average from requisition to award. One in ten competitive tenders with a recorded bid count attracted a single bid, and 17.4% of completed contracts cost more than agreed. Roads and Public Works had the longest times (85.5 days), the most single-bid tenders (4 of 13) and the most overruns (4 of 11). These figures show where to look, not why: Roads buys larger, more complex works. We recommend a review of a sample of Roads tenders, covering advertising periods, specifications and approved variations, before any changes are made. Four tenders lack bid counts and two have date errors; the unit should correct these.',
+              ],
+            },
+          },
+        ],
+        check: {
+          question: 'Water and Environment has a 20.0% overrun rate. How many contracts is that, and why should you be careful with it?',
+          answer: 'It is 2 of 10 completed contracts. With so few contracts, one more or one fewer overrun changes the rate by 10 percentage points, so the figure is fragile and should be reported with its counts.',
+        },
+        takeaway: 'Read indicators together, alongside what each unit does, and write interpretations that say where to look and what is not yet known.',
+      },
+      {
+        title: 'Understanding limitations and misleading comparisons',
+        estimatedTime: '30 minutes',
+        objectives: [
+          'Recognise composition effects when comparing averages.',
+          'Treat rates from small numbers with caution.',
+          'Anticipate how targets can distort behaviour.',
+        ],
+        blocks: [
+          {
+            heading: 'Composition: comparing unlike mixes',
+            paragraphs: [
+              'Departments buy different things through different methods. A department that buys mostly through quick quotations will look fast even if its open tenders are slow. In Mwangaza, Health Services\u2019 overall average (64.8 days) is close to the county average. But on open tenders alone, Health Services averages 98.4 days, the second slowest after Roads and Public Works (110.7 days). Health simply uses more quick methods, which hides slow open tenders.',
+            ],
+          },
+          {
+            table: {
+              caption: 'Mean days on open tenders only, by department (fictional)',
+              columns: ['Department', 'Open tenders with valid dates', 'Mean days, open tenders only', 'Mean days, all methods'],
+              cells: [
+                ['Roads and Public Works', '10', '110.7', '85.5'],
+                ['Health Services', '8', '98.4', '64.8'],
+                ['Education and Youth', '15', '88.0', '70.2'],
+                ['Water and Environment', '8', '86.3', '59.2'],
+                ['Agriculture and Livestock', '10', '84.6', '51.7'],
+                ['Trade and Enterprise', '8', '81.3', '49.6'],
+              ],
+              rowHeaders: true,
+              note: 'Roads stays slowest when like is compared with like: 110.7 days against 87.6 for open tenders in all other departments.',
+            },
+          },
+          {
+            heading: 'Small numbers',
+            paragraphs: [
+              'Rates based on a handful of cases swing widely. Trade and Enterprise\u2019s 0.0% overrun rate rests on 9 contracts. Report counts with rates, avoid ranking units on tiny bases, and look at several periods before calling something a trend.',
+            ],
+          },
+          {
+            heading: 'When indicators become targets',
+            paragraphs: [
+              'An indicator that people are rewarded or punished for can change behaviour in unintended ways, a pattern often summarised as Goodhart\u2019s law. If departments are judged only on processing speed, they may split purchases to fall under quotation limits, shorten advertising periods, or use direct procurement more. Protect against this by tracking a balanced set (speed with competition, cost with quality), by checking for unusual shifts in method, and by using indicators to start conversations rather than to rank people mechanically.',
+            ],
+          },
+          {
+            callout: { label: 'Comparison', text: 'Comparing performance across very different countries raises the same issues at a larger scale. A national average procurement time says little unless the mix of purchases, legal steps and market conditions is comparable.' },
+          },
+        ],
+        check: {
+          question: 'A report ranks Health Services as "average" on procurement speed. Using the open-tender table, what would you add?',
+          answer: 'That Health Services\u2019 open tenders are among the slowest (98.4 days, second only to Roads); its overall average looks moderate because it also uses many quick methods. The comparison should be made within procurement method.',
+        },
+        takeaway: 'Compare like with like, show counts beside rates, and track a balanced set of indicators so that targets do not distort the service.',
+      },
+    ],
+    resources: [
+      {
+        title: 'Mwangaza County procurement register 2024/25, cleaned (CSV)',
+        description: '120 fictional tenders with processing_days and data-quality flags. Use this file for the Module 4 calculations.',
+        format: 'CSV, 16 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_clean.csv`,
+      },
+      {
+        title: 'Data guide for the cleaned procurement register (TXT)',
+        description: 'Data dictionary, cleaning rules applied, and the definition of each Module 4 indicator.',
+        format: 'Text, 3 KB',
+        href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_clean_data_guide.txt`,
+      },
+    ],
+    activity: {
+      intro:
+        'The Finance CECM wants a one-page note on procurement performance. Download the cleaned register and its data guide, and calculate the four indicators for the whole county and for each department.',
+      steps: [
+        'Average processing time: =AVERAGE over processing_days, with =COUNT to report the base. Also find the median with =MEDIAN.',
+        'Single-bidder rate: count competitive (not Direct procurement), non-cancelled tenders with exactly one bid, and divide by those with a recorded bid count.',
+        'Cost overrun rate: build the helper column from the lesson and average it.',
+        'Average contract value: average contract_value_ksh for awarded tenders with no value flag.',
+        'Repeat the four indicators for each department, using filters or COUNTIFS and AVERAGEIFS with a department condition.',
+        'Write a management note of about 120 words: the overall picture, the department that most needs review, one caution about interpretation, and one data issue to fix.',
+      ],
+      solution: {
+        blocks: [
+          {
+            table: {
+              caption: 'Verified county-wide results',
+              columns: ['Indicator', 'Result', 'Valid observations'],
+              cells: [
+                ['Average processing time', '63.2 days (median 69)', '110'],
+                ['Single-bidder rate', '10.0% (9 tenders)', '90'],
+                ['Cost overrun rate', '17.4% (12 contracts); average overrun 12.1%', '69'],
+                ['Average contract value', 'KSh 9,936,748', '111'],
+              ],
+              rowHeaders: true,
+            },
+          },
+          {
+            intro: 'Department results are in the lesson table "Procurement indicators by department". A department-level formula, for example the Roads average processing time:',
+            list: [
+              '=AVERAGEIFS(M2:M121,B2:B121,"Roads and Public Works") returns 85.5.',
+              '=COUNTIFS(B2:B121,"Roads and Public Works",M2:M121,"<>") returns 16 valid observations.',
+            ],
+          },
+          {
+            heading: 'What a strong note contains',
+            list: [
+              'The four county figures, each with its base.',
+              'Roads and Public Works identified as the priority for review, on all three performance measures, with the counts behind its rates.',
+              'A caution: differences may reflect the type of purchases (large works) and small numbers, and Health Services is slow on open tenders despite a moderate overall average.',
+              'A data issue: four missing bid counts and two impossible dates to be corrected by the supply chain unit.',
+            ],
+          },
+        ],
+      },
+    },
+    keyTerms: [
+      { term: 'Numerator and denominator', meaning: 'The cases with the characteristic measured, and all the cases that could have had it.' },
+      { term: 'Single-bidder rate', meaning: 'The share of competitive tenders that attracted only one bid.' },
+      { term: 'Cost overrun rate', meaning: 'The share of completed contracts whose final payment exceeded the contract value.' },
+      { term: 'Composition effect', meaning: 'A difference in averages caused by a different mix of cases rather than different performance on comparable cases.' },
+      { term: 'Goodhart\u2019s law', meaning: 'The observation that a measure used as a target tends to lose its value as a measure.' },
+    ],
+    quiz: {
+      passingScore: 6,
+      questions: [
+        {
+          id: 'q1',
+          question: 'Which of these is a rate rather than a count?',
+          options: [
+            '12 contracts overran their value.',
+            '9 tenders received a single bid.',
+            '12 of 69 completed contracts overran their value.',
+            '120 tenders were recorded.',
+          ],
+          correctIndex: 2,
+          feedback: 'A rate relates a count to a relevant base. "12 of 69" does; the others are counts.',
+        },
+        {
+          id: 'q2',
+          question: 'Why are direct procurements excluded from the single-bidder rate?',
+          options: [
+            'Because they are always corrupt.',
+            'Because they have one supplier by design, so they say nothing about whether competition failed.',
+            'Because their values are too small.',
+            'Because they are never recorded properly.',
+          ],
+          correctIndex: 1,
+          feedback: 'The rate asks how often competition failed where it was expected. Direct procurement is not competitive by design.',
+        },
+        {
+          id: 'q3',
+          question: 'Calculation: 9 of 90 competitive tenders with a recorded bid count received a single bid. What is the single-bidder rate?',
+          options: ['9.0%', '10.0%', '7.5%', '90.0%'],
+          correctIndex: 1,
+          feedback: '9 \u00f7 90 \u00d7 100 = 10.0%.',
+        },
+        {
+          id: 'q4',
+          question: 'Calculation: 12 of 69 valid completed contracts had a final payment above the contract value. What is the cost overrun rate, to one decimal place?',
+          options: ['12.0%', '17.4%', '14.8%', '57.5%'],
+          correctIndex: 1,
+          feedback: '12 \u00f7 69 \u00d7 100 = 17.4%.',
+        },
+        {
+          id: 'q5',
+          question: 'The mean processing time is 63.2 days and the median is 69 days. What does that suggest?',
+          options: [
+            'There is an error, because the median must be lower than the mean.',
+            'A group of quick tenders pulls the mean below the middle value.',
+            'Most tenders take more than 100 days.',
+            'The mean should be ignored.',
+          ],
+          correctIndex: 1,
+          feedback: 'Many quick direct procurements and quotations lower the mean. Reporting both, and looking at the distribution, gives a fuller picture.',
+        },
+        {
+          id: 'q6',
+          question: 'Health Services averages 64.8 days overall but 98.4 days on open tenders alone. What explains the difference?',
+          options: [
+            'A data error in Health Services\u2019 records.',
+            'A composition effect: Health uses many quick methods, which lowers its overall average.',
+            'Open tenders are always faster than quotations.',
+            'Health Services has the most tenders.',
+          ],
+          correctIndex: 1,
+          feedback: 'Comparing averages across different mixes of methods can hide slow open tenders. Compare within method.',
+        },
+        {
+          id: 'q7',
+          question: 'Trade and Enterprise has a 0.0% cost overrun rate. What is the main caution?',
+          options: [
+            'It proves Trade and Enterprise has the best planning.',
+            'It rests on only 9 completed contracts, so it may not hold in another year.',
+            'Overruns cannot be measured for Trade and Enterprise.',
+            'A rate of zero is always a data error.',
+          ],
+          correctIndex: 1,
+          feedback: 'Small bases produce fragile rates. Report the counts and look at more than one period.',
+        },
+        {
+          id: 'q8',
+          question: 'If departments were rewarded only for short processing times, which unintended response is most likely?',
+          options: [
+            'More competitive open tenders.',
+            'Splitting purchases or using faster, less competitive methods.',
+            'Longer advertising periods.',
+            'Higher-quality specifications.',
+          ],
+          correctIndex: 1,
+          feedback: 'Targets on a single indicator invite behaviour that improves the number but not the service. Track speed alongside competition and cost.',
+        },
+      ],
+    },
+    reflection:
+      'Management note: in about 150 words, write to the Finance CECM summarising Mwangaza County\u2019s procurement performance in 2024/25. Include the four county indicators with their bases, the department you would review first and why, one caution about interpretation, and one data issue to fix.',
     requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
   },
 };

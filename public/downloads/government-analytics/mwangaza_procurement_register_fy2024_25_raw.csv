@@ -1,0 +1,124 @@
+tender_id,department,category,procurement_method,requisition_date,award_date,number_of_bids,estimated_value_ksh,contract_value_ksh,final_payment_ksh,contract_status,supplier_id
+MCG/SCM/2024-25/001,Roads and Public Works,Works,Open tender,2024-12-20,2025-03-22,5,20263000,19815000,19815000,Completed,SUP-012
+MCG/SCM/2024-25/002,Agriculture and Livestock,Services,Restricted tender,2025-03-27,2025-06-13,1,7168000,6371000,,Ongoing,SUP-034
+MCG/SCM/2024-25/003,Trade and Enterprise,Goods,Request for quotations,2024-07-19,2024-08-04,2,2006000,1908000,1908000,Completed,SUP-026
+MCG/SCM/2024-25/004,Education and Youth,Works,Open tender,2024-12-31,2025-04-02,8,44139000,46965000,,Ongoing,SUP-015
+MCG/SCM/2024-25/005,Roads and Public Works,Works,Open tender,2024-07-24,2024-10-31,8,26719000,27299000,27299000,Completed,SUP-028
+MCG/SCM/2024-25/006,Trade and Enterprise,Goods,Open tender,2025-01-12,2025-04-20,8,3175000,3037000,,Ongoing,SUP-055
+MCG/SCM/2024-25/007,Health Services,Services,Open tender,2025-03-12,2025-06-04,8,3707000,3454000,,Ongoing,SUP-061
+MCG/SCM/2024-25/008,Health,Goods,Request for quotations,2024-07-30,2024-08-21,3,258000,247000,247000,Completed,SUP-049
+MCG/SCM/2024-25/009,Agriculture and Livestock,Goods,Direct procurement,2024-07-12,2024-07-23,1,1015000,928000,928000,Completed,SUP-027
+MCG/SCM/2024-25/010,Agriculture and Livestock,Services,Request for quotations,2024-12-17,2025-01-15,4,1772000,1889000,,Ongoing,SUP-033
+MCG/SCM/2024-25/011,Health Services,Goods,Open tender,2025-02-23,2025-05-05,3,4333000,4089000,4089000,Completed,SUP-056
+MCG/SCM/2024-25/012,Trade and Enterprise,Services,Restricted tender,2024-08-30,2024-10-13,5,6214000,6466000,6466000,Completed,SUP-028
+MCG/SCM/2024-25/013,Education and Youth,Works,Open tender,2025-03-17,2025-05-26,3,42312000,38540000,,Ongoing,SUP-032
+MCG/SCM/2024-25/014,Agriculture and Livestock,Services,Open tender,2024-10-14,2025-01-08,8,3779000,3829000,,Ongoing,SUP-058
+MCG/SCM/2024-25/015,Water and Environment,Services,Direct procurement,2024-10-18,2024-10-30,1,2789000,2572000,,Ongoing,SUP-041
+MCG/SCM/2024-25/016,Roads,Goods,Open tender,2024-11-11,2025-03-02,3,3611000,3209000,,Ongoing,SUP-052
+MCG/SCM/2024-25/017,Health Services,Works,Open tender,2024-07-28,2024-11-22,8,9158000,9769000,9769000,Completed,SUP-015
+MCG/SCM/2024-25/018,Agriculture and Livestock,Services,Request for quotations,2025-04-09,2025-05-05,3,644000,638000,,Ongoing,SUP-031
+MCG/SCM/2024-25/019,Roads and Public Works,Works,Open tender,2024-08-16,2024-12-22,1,43294000,42066000,47294000,Completed,SUP-036
+MCG/SCM/2024-25/020,Trade and Enterprise,Goods,Open tender,2024-08-12,2024-11-09,9,2811000,2589000,2589000,Completed,SUP-011
+MCG/SCM/2024-25/021,Agriculture and Livestock,Services,Open tender,2025-01-30,2025-04-28,2,5654000,6057000,,Ongoing,SUP-018
+MCG/SCM/2024-25/022,Water and Environment,Goods,Direct procurement,2025-03-01,2025-03-16,1,3823000,3719000,,Ongoing,SUP-049
+MCG/SCM/2024-25/023,Agriculture and Livestock,Goods,Restricted tender,2024-08-21,2024-10-16,2,3743000,3781000,3781000,Completed,SUP-053
+MCG/SCM/2024-25/024,Agriculture and Livestock,Goods,Request for quotations,2024-11-12,2024-12-10,5,2211000,2227000,2227000,Completed,SUP-011
+MCG/SCM/2024-25/025,Agriculture and Livestock,Works,Open tender,2024-10-28,2025-01-30,8,8070000,7105000,7575000,Completed,SUP-037
+MCG/SCM/2024-25/026,Trade and Enterprise,Services,Direct procurement,2025-02-24,2025-03-10,1,3312000,3098000,3098000,Completed,SUP-001
+MCG/SCM/2024-25/027,Water and Environment,Works,Open tender,2024-08-31,2024-12-18,2,33973000,33617000,33617000,Completed,SUP-021
+MCG/SCM/2024-25/028,Education and Youth,Works,Open tender,2025-02-07,2025-04-19,8,29467000,28081000,28081000,Completed,SUP-048
+MCG/SCM/2024-25/029,Health Services,Goods,Open tender,2024-10-23,2025-02-09,4,5619000,5720000,5720000,Completed,SUP-015
+MCG/SCM/2024-25/030,Education and Youth,Works,Direct procurement,2025-02-12,2025-01-23,1,6541000,6379000,7033000,Completed,SUP-023
+MCG/SCM/2024-25/017,Health Services,Works,Open tender,2024-07-28,2024-11-22,8,9158000,9769000,9769000,Completed,SUP-015
+MCG/SCM/2024-25/031,Water and Environment,Works,Open tender,2025-02-17,2025-05-23,2,32250000,33745000,,Ongoing,SUP-059
+MCG/SCM/2024-25/032,Agriculture and Livestock,Services,Request for quotations,2024-11-28,2024-12-14,3,2161000,1995000,1995000,Completed,SUP-007
+MCG/SCM/2024-25/033,Water and Environment,Works,Open tender,2025-03-27,2025-06-20,4,42049000,42128000,,Ongoing,SUP-050
+MCG/SCM/2024-25/034,Education and Youth,Services,Open tender,2024-11-12,2025-01-26,7,4830000,4613000,4613000,Completed,SUP-042
+MCG/SCM/2024-25/035,Agriculture and Livestock,Goods,Request for quotations,2025-01-02,,3,1187000,,,Cancelled,
+MCG/SCM/2024-25/036,Roads,Works,Open tender,2024-11-28,,,35538000,,,Cancelled,
+MCG/SCM/2024-25/037,Trade and Enterprise,Goods,Open tender,2025-01-15,,7,4259000,,,Cancelled,
+MCG/SCM/2024-25/038,Health,Works,Open tender,2024-08-26,2024-11-15,5,8564000,8036000,,Ongoing,SUP-038
+MCG/SCM/2024-25/039,Roads and Public Works,Goods,Request for quotations,2024-09-15,2024-11-03,1,2414000,2356000,2356000,Completed,SUP-031
+MCG/SCM/2024-25/040,Health,Services,Request for quotations,2024-10-12,2024-11-02,3,588000,611000,,Ongoing,SUP-026
+MCG/SCM/2024-25/041,Agriculture and Livestock,Goods,Direct procurement,2025-01-23,,1,4296000,,,Cancelled,
+MCG/SCM/2024-25/042,Roads and Public Works,Works,Open tender,2025-03-27,2025-06-28,3,13395000,13334000,,Ongoing,SUP-030
+MCG/SCM/2024-25/043,Education and Youth,Goods,Direct procurement,2025-03-27,2025-04-10,1,405000,393000,393000,Completed,SUP-020
+MCG/SCM/2024-25/044,Trade and Enterprise,Services,Direct procurement,2025-04-11,2025-04-16,1,5844000,6103000,,Ongoing,SUP-051
+MCG/SCM/2024-25/045,Education and Youth,Goods,Request for quotations,2024-09-27,2024-10-13,4,2211000,2119000,2119000,Completed,SUP-044
+MCG/SCM/2024-25/046,Water and Environment,Works,Direct procurement,2024-11-30,2024-12-20,1,5261000,5462000,6544000,Completed,SUP-025
+MCG/SCM/2024-25/047,Water and Environment,Services,Open tender,2024-08-09,2024-10-12,2,4334000,4050000,,Ongoing,SUP-019
+MCG/SCM/2024-25/048,Roads and Public Works,Works,Direct procurement,2024-07-07,2024-07-18,1,31020000,30923000,30923000,Completed,SUP-021
+MCG/SCM/2024-25/049,Education and Youth,Services,Open tender,2024-12-15,2025-03-27,1,6930000,6684000,,Ongoing,SUP-009
+MCG/SCM/2024-25/050,Education and Youth,Works,Open tender,2024-12-04,2025-02-26,7,11932000,11004000,11874000,Completed,SUP-050
+MCG/SCM/2024-25/051,Roads and Public Works,Goods,Request for quotations,2024-11-20,2025-01-12,5,1571000,1498000,1498000,Completed,SUP-060
+MCG/SCM/2024-25/052,Health Services,Goods,Request for quotations,2025-03-07,2025-04-14,2,556000,595,595000,Completed,SUP-010
+MCG/SCM/2024-25/053,Agriculture and Livestock,Goods,Request for quotations,2024-08-20,2024-09-04,3,1654000,1748000,1748000,Completed,SUP-041
+MCG/SCM/2024-25/054,Trade and Enterprise,Works,Open tender,2025-01-07,2025-04-01,2,10643000,9576000,,Ongoing,SUP-032
+MCG/SCM/2024-25/055,Agriculture and Livestock,Services,Open tender,2025-01-21,2025-03-20,2,4396000,4465000,,Ongoing,SUP-010
+MCG/SCM/2024-25/056,Agriculture and Livestock,Goods,Direct procurement,2025-04-09,2025-04-15,1,449000,425000,425000,Completed,SUP-012
+MCG/SCM/2024-25/057,Education and Youth,Goods,Restricted tender,2025-01-28,2025-04-11,3,4226000,4555000,4555000,Completed,SUP-052
+MCG/SCM/2024-25/058,Water and Environment,Goods,Request for quotations,2025-01-03,2025-02-16,4,1575000,1637000,1637000,Completed,SUP-019
+MCG/SCM/2024-25/059,Education and Youth,Goods,Open tender,2025-02-24,2025-05-27,6,2716000,2869000,2869000,Completed,SUP-020
+MCG/SCM/2024-25/060,Roads and Public Works,Works,Open tender,2025-03-07,2025-06-18,,13544000,13576000,,Ongoing,SUP-003
+MCG/SCM/2024-25/061,Education and Youth,Goods,Open tender,2025-01-16,2025-05-15,1,5084000,5447000,,Ongoing,SUP-023
+MCG/SCM/2024-25/062,Education and Youth,Goods,Open tender,2024-11-18,2025-01-18,6,5476000,4880000,4880000,Completed,SUP-035
+MCG/SCM/2024-25/063,Roads and Public Works,Works,Direct procurement,2024-08-10,2024-08-28,1,22874000,22382000,23619000,Completed,SUP-014
+MCG/SCM/2024-25/064,Education and Youth,Goods,Restricted tender,2024-09-05,2024-11-18,5,4277000,4417000,4417000,Completed,SUP-027
+MCG/SCM/2024-25/065,Roads and Public Works,Works,Open tender,2024-08-29,,8,38796000,,,Cancelled,
+MCG/SCM/2024-25/066,Agriculture and Livestock,Services,Open tender,2025-01-26,2025-05-01,4,6750000,6424000,,Ongoing,SUP-040
+MCG/SCM/2024-25/067,Agriculture and Livestock,Works,Open tender,2024-12-20,2025-03-11,4,14664000,14439000,,Ongoing,SUP-022
+MCG/SCM/2024-25/068,Agriculture and Livestock,Goods,Open tender,2024-07-24,2024-10-27,5,5387000,5775000,5775000,Completed,SUP-032
+MCG/SCM/2024-25/069,Agriculture and Livestock,Services,Direct procurement,2025-01-17,2025-02-02,1,7014000,7190000,7190000,Completed,SUP-024
+MCG/SCM/2024-25/058,Water and Environment,Goods,Request for quotations,2025-01-03,2025-02-16,4,1575000,1637000,1637000,Completed,SUP-019
+MCG/SCM/2024-25/070,Water and Environment,Works,Open tender,2024-11-03,2025-02-18,5,20390000,17967000,20083000,Completed,SUP-061
+MCG/SCM/2024-25/071,Trade and Enterprise,Goods,Request for quotations,2024-12-18,2025-01-14,4,1532000,1459000,1459000,Completed,SUP-005
+MCG/SCM/2024-25/072,Water and Environment,Goods,Request for quotations,2024-11-08,2024-10-29,4,591000,547000,547000,Completed,SUP-004
+MCG/SCM/2024-25/073,Health Services,Goods,Open tender,2024-10-31,2025-01-06,4,2997000,3142000,3142000,Completed,SUP-040
+MCG/SCM/2024-25/074,Education and Youth,Works,Restricted tender,2025-02-13,2025-05-04,3,37690000,33641000,33641000,Completed,SUP-049
+MCG/SCM/2024-25/075,Trade and Enterprise,Services,Direct procurement,2024-12-23,2025-01-08,1,1658000,1641000,,Ongoing,SUP-005
+MCG/SCM/2024-25/076,Agriculture and Livestock,Goods,Direct procurement,2025-03-31,2025-04-17,1,1768000,1567000,,Ongoing,SUP-062
+MCG/SCM/2024-25/077,Agriculture and Livestock,Services,Request for quotations,2024-12-16,2025-01-08,,637000,686000,686000,Completed,SUP-027
+MCG/SCM/2024-25/078,Roads and Public Works,Works,Restricted tender,2025-03-21,2025-06-13,1,26782000,27980000,,Ongoing,SUP-038
+MCG/SCM/2024-25/079,Education and Youth,Works,Open tender,2024-09-24,2025-01-19,7,20367000,20783000,,Ongoing,SUP-042
+MCG/SCM/2024-25/080,Trade and Enterprise,Goods,Open tender,2024-09-09,2024-12-13,3,4097000,4050000,4050000,Completed,SUP-041
+MCG/SCM/2024-25/081,Health Services,Goods,Direct procurement,2025-01-07,2025-01-20,1,2604000,2795000,2795000,Completed,SUP-044
+MCG/SCM/2024-25/082,Trade and Enterprise,Goods,Open tender,2024-12-03,2025-01-31,3,3595000,3649000,3649000,Completed,SUP-013
+MCG/SCM/2024-25/083,Roads and Public Works,Works,Open tender,2024-09-09,2025-02-03,3,10604000,10396000,12355000,Completed,SUP-059
+MCG/SCM/2024-25/084,Trade and Enterprise,Goods,Request for quotations,2024-11-16,2024-12-10,3,1501000,1423000,,Ongoing,SUP-030
+MCG/SCM/2024-25/085,Roads and Public Works,Works,Open tender,2024-12-27,2025-05-30,1,41784000,44981000,,Ongoing,SUP-058
+MCG/SCM/2024-25/086,Trade and Enterprise,Goods,Open tender,2024-11-23,2025-01-15,3,4817000,4359000,4359000,Completed,SUP-012
+MCG/SCM/2024-25/087,Agriculture and Livestock,Services,Open tender,2024-07-12,2024-10-21,2,7490000,7282000,7282000,Completed,SUP-011
+MCG/SCM/2024-25/088,Roads and Public Works,Works,Open tender,2024-12-09,2025-03-04,6,25681000,23919000,23919000,Completed,SUP-039
+MCG/SCM/2024-25/089,Agriculture and Livestock,Goods,Request for quotations,2025-04-01,2025-04-24,5,2000000,2046000,2046000,Completed,SUP-025
+MCG/SCM/2024-25/090,Roads and Public Works,Works,Open tender,2024-12-07,2025-03-12,2,22338000,23138000,24279000,Completed,SUP-016
+MCG/SCM/2024-25/091,Water and Environment,Works,Open tender,2025-04-22,2025-06-24,5,15816000,16660000,16660000,Completed,SUP-038
+MCG/SCM/2024-25/092,Trade and Enterprise,Services,Request for quotations,2024-08-16,2024-09-20,5,1386000,1483000,,Ongoing,SUP-035
+MCG/SCM/2024-25/093,Health Services,Services,Open tender,2025-01-08,2025-05-18,8,6536000,6669000,,Ongoing,SUP-038
+MCG/SCM/2024-25/094,Agriculture and Livestock,Goods,Open tender,2025-01-13,2025-04-15,,4801000,4298000,,Ongoing,SUP-006
+MCG/SCM/2024-25/095,Education and Youth,Goods,Open tender,2024-07-20,2024-10-18,7,5970000,6120000,,Ongoing,SUP-018
+MCG/SCM/2024-25/096,Trade and Enterprise,Goods,Open tender,2024-12-02,,,3046000,,,Cancelled,
+MCG/SCM/2024-25/097,Health Services,Services,Direct procurement,2024-08-15,2024-08-30,1,6804000,6207000,6207000,Completed,SUP-034
+MCG/SCM/2024-25/098,Trade and Enterprise,Goods,Request for quotations,2024-11-20,2024-12-03,5,297000,312000,312000,Completed,SUP-013
+MCG/SCM/2024-25/099,Water and Environment,Services,Request for quotations,2024-10-14,2024-11-03,5,2479000,2565000,2565000,Completed,SUP-042
+MCG/SCM/2024-25/100,Health Services,Goods,Restricted tender,2025-03-19,2025-06-10,1,3674000,3697000,,Ongoing,SUP-008
+MCG/SCM/2024-25/101,Trade and Enterprise,Services,Open tender,2025-01-26,2025-04-04,7,6040000,6040000,,Ongoing,SUP-062
+MCG/SCM/2024-25/102,Trade and Enterprise,Goods,Open tender,2024-12-13,2025-03-27,6,2598000,2466000,,Ongoing,SUP-023
+MCG/SCM/2024-25/103,Education and Youth,Services,Open tender,2025-01-26,2025-05-18,7,6888000,6298000,6298000,Completed,SUP-045
+MCG/SCM/2024-25/104,Water and Environment,Works,Open tender,2024-10-20,,,6380000,,,Cancelled,
+MCG/SCM/2024-25/105,Roads and Public Works,Works,Request for quotations,2024-12-01,2025-01-16,3,2180000,2168000,2168000,Completed,SUP-048
+MCG/SCM/2024-25/106,Education and Youth,Works,Open tender,2024-08-10,2024-11-07,2,28931000,25973000,,Ongoing,SUP-059
+MCG/SCM/2024-25/107,Water and Environment,Goods,Request for quotations,2024-12-23,2025-01-20,5,1287000,1281000,1281000,Completed,SUP-021
+MCG/SCM/2024-25/108,Education and Youth,Works,Open tender,2024-08-14,2024-10-26,1,15819000,16409000,19637000,Completed,SUP-041
+MCG/SCM/2024-25/093,Health Services,Services,Open tender,2025-01-08,2025-05-18,8,6536000,6669000,,Ongoing,SUP-038
+MCG/SCM/2024-25/109,Health Services,Goods,Request for quotations,2025-02-17,2025-03-07,3,1959000,1798000,1798000,Completed,SUP-010
+MCG/SCM/2024-25/110,Education and Youth,Goods,Direct procurement,2025-03-23,2025-04-02,1,4085000,3955000,3955000,Completed,SUP-026
+MCG/SCM/2024-25/111,Education and Youth,Works,Restricted tender,2024-09-01,2024-10-23,,14167000,13143000,13143000,Completed,SUP-049
+MCG/SCM/2024-25/112,Education and Youth,Services,Direct procurement,2025-04-20,2025-04-25,1,7386000,7230000,,Ongoing,SUP-041
+MCG/SCM/2024-25/113,Water and Environment,Works,Open tender,2024-11-01,2025-02-15,6,13270000,13875000,13875000,Completed,SUP-013
+MCG/SCM/2024-25/114,Agriculture and Livestock,Goods,Open tender,2024-11-09,2025-01-04,6,5745000,6119000,6119000,Completed,SUP-049
+MCG/SCM/2024-25/115,Education and Youth,Works,Restricted tender,2025-04-05,2025-05-15,4,41207000,41827000,51147000,Completed,SUP-061
+MCG/SCM/2024-25/116,Health Services,Works,Open tender,2024-08-01,2024-12-07,5,41756000,43891000,46244000,Completed,SUP-017
+MCG/SCM/2024-25/117,Agriculture and Livestock,Goods,Direct procurement,2025-01-30,,,4059000,,,Cancelled,
+MCG/SCM/2024-25/118,Education and Youth,Services,Open tender,2024-08-31,2024-11-12,7,7878000,8040000,8040000,Completed,SUP-003
+MCG/SCM/2024-25/119,Health Services,Services,Request for quotations,2025-02-18,2025-03-30,5,1874000,1944000,,Ongoing,SUP-006
+MCG/SCM/2024-25/120,Water and Environment,Goods,Open tender,2024-12-29,2025-02-28,7,4652000,4737000,4737000,Completed,SUP-020

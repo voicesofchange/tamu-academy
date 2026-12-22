@@ -1,0 +1,54 @@
+Mwangaza County procurement register, 2024/25 (cleaned)
+=======================================================
+
+FICTIONAL DATA. Mwangaza County is a fictional county created for the Tamu Academy course Government Analytics: Using Data to Improve Public Services. Every record in this file is simulated for teaching. It does not describe any real county, office, business or person.
+
+File: mwangaza_procurement_register_fy2024_25_clean.csv
+Description: The same register after the documented cleaning rules were applied. Use it for Module 4 indicators and later modules.
+Unit of observation: One procurement (tender) per row.
+Period covered: Requisitions submitted 1 July 2024 to 2025-04-22; awards and status as at 30 June 2025.
+
+DATA DICTIONARY
+---------------
+tender_id
+    Unique procurement reference, MCG/SCM/2024-25/NNN.
+department
+    County department that requested the purchase.
+category
+    Goods, Works (construction and repair) or Services.
+procurement_method
+    Open tender, Request for quotations, Restricted tender or Direct procurement.
+requisition_date
+    Date the department submitted its purchase requisition (YYYY-MM-DD).
+award_date
+    Date the contract was awarded. Blank for cancelled tenders.
+number_of_bids
+    Number of bids or quotations received. Direct procurement always has 1. Blank when not recorded.
+estimated_value_ksh
+    The department’s cost estimate before tendering, in Kenya shillings.
+contract_value_ksh
+    Value of the awarded contract, in Kenya shillings. Blank for cancelled tenders.
+final_payment_ksh
+    Total paid to the supplier on completion. Blank until the contract is completed.
+contract_status
+    Completed, Ongoing or Cancelled at 30 June 2025.
+supplier_id
+    Anonymised supplier code, SUP-NNN. Blank for cancelled tenders.
+processing_days
+    Calendar days from requisition_date to award_date. Blank when cancelled or when the dates are flagged as impossible.
+data_quality_flag
+    award_before_requisition: dates kept but excluded from processing time. contract_value_suspect_units: value kept but excluded from value-based indicators. Blank when no problem was found.
+
+EXERCISE INSTRUCTIONS
+---------------------
+1. Average processing time: average processing_days over awarded tenders with a valid processing_days value.
+2. Single-bidder rate: among competitive tenders (not Direct procurement, not Cancelled) with a recorded number_of_bids, the share with exactly 1 bid.
+3. Cost overrun rate: among Completed contracts with a final payment and no value flag, the share where final_payment_ksh is greater than contract_value_ksh.
+4. Average contract value: average contract_value_ksh over awarded tenders with no value flag.
+5. Repeat the four indicators for each department and compare them.
+
+NOTES
+-----
+Cleaning rules applied: (1) exact duplicate rows removed; (2) department names standardised; (3) impossible dates kept but flagged; (4) a suspect contract value kept but flagged; (5) missing bid counts left blank.
+
+The worked answers are in the module’s answer guidance on Tamu Academy.

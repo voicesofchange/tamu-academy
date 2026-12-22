@@ -1,0 +1,53 @@
+Mwangaza County procurement register, 2024/25 (raw extract)
+===========================================================
+
+FICTIONAL DATA. Mwangaza County is a fictional county created for the Tamu Academy course Government Analytics: Using Data to Improve Public Services. Every record in this file is simulated for teaching. It does not describe any real county, office, business or person.
+
+File: mwangaza_procurement_register_fy2024_25_raw.csv
+Description: The procurement register as extracted from the county’s system, before any checking. It contains data-quality problems for you to find.
+Unit of observation: One procurement (tender) per row. Some rows may be repeated.
+Period covered: Requisitions submitted 1 July 2024 to 2025-04-22; awards and status as at 30 June 2025.
+
+DATA DICTIONARY
+---------------
+tender_id
+    Unique procurement reference, MCG/SCM/2024-25/NNN.
+department
+    County department that requested the purchase.
+category
+    Goods, Works (construction and repair) or Services.
+procurement_method
+    Open tender, Request for quotations, Restricted tender or Direct procurement.
+requisition_date
+    Date the department submitted its purchase requisition (YYYY-MM-DD).
+award_date
+    Date the contract was awarded. Blank for cancelled tenders.
+number_of_bids
+    Number of bids or quotations received. Direct procurement always has 1. Blank when not recorded.
+estimated_value_ksh
+    The department’s cost estimate before tendering, in Kenya shillings.
+contract_value_ksh
+    Value of the awarded contract, in Kenya shillings. Blank for cancelled tenders.
+final_payment_ksh
+    Total paid to the supplier on completion. Blank until the contract is completed.
+contract_status
+    Completed, Ongoing or Cancelled at 30 June 2025.
+supplier_id
+    Anonymised supplier code, SUP-NNN. Blank for cancelled tenders.
+
+EXERCISE INSTRUCTIONS
+---------------------
+1. Open the file and freeze the header row. Count the rows.
+2. Sort by tender_id and look for tender_ids that appear more than once (or use COUNTIF on the tender_id column).
+3. Filter the department column and list every spelling you find.
+4. Count blank cells in number_of_bids, award_date, contract_value_ksh, final_payment_ksh and supplier_id (=COUNTBLANK). Decide which blanks are expected and which are problems.
+5. Check that no award_date is earlier than its requisition_date.
+6. Sort contract_value_ksh from smallest to largest and look for values that seem implausible.
+7. Count tenders by contract_status and by procurement_method, and calculate the average estimated value.
+8. Write a short data quality summary: what you found, how many rows each problem affects, and what you would do about each.
+
+NOTES
+-----
+Supplier codes are anonymised. The register holds no names of people.
+
+The worked answers are in the module’s answer guidance on Tamu Academy.

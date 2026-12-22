@@ -260,6 +260,299 @@ const keys = {};
   });
 }
 
+// ── Modules 3 and 4: procurement register ───────────────────────────────
+// 120 tenders handled by the county supply chain management unit in the
+// 2024/25 financial year (July 2024 to June 2025). The raw file (Module 3)
+// carries deliberate, documented data-quality problems; the clean file
+// (Module 4) applies the documented cleaning rules so indicators have one
+// verified answer. Later modules reuse the clean file.
+{
+  const rand = mulberry32(20240701);
+  const departments = [
+    { name: 'Health Services', delay: 1.15, works: 0.15, single: 0.14 },
+    { name: 'Roads and Public Works', delay: 1.35, works: 0.8, single: 0.32 },
+    { name: 'Water and Environment', delay: 1.1, works: 0.5, single: 0.2 },
+    { name: 'Agriculture and Livestock', delay: 1.0, works: 0.1, single: 0.12 },
+    { name: 'Education and Youth', delay: 1.0, works: 0.3, single: 0.12 },
+    { name: 'Trade and Enterprise', delay: 0.9, works: 0.05, single: 0.1 },
+  ];
+  const methods = [
+    { name: 'Open tender', days: [55, 120] },
+    { name: 'Request for quotations', days: [14, 40] },
+    { name: 'Restricted tender', days: [35, 80] },
+    { name: 'Direct procurement', days: [5, 18] },
+  ];
+  // In this fictional county the method follows the size of the purchase:
+  // quotations for smaller purchases, open tenders for larger ones, with some
+  // restricted tenders and direct procurement at every size.
+  const methodFor = (estimate) => {
+    const x = rand();
+    const shares = estimate <= 2500000
+      ? [['Request for quotations', 0.74], ['Direct procurement', 0.16], ['Open tender', 0.1]]
+      : estimate <= 10000000
+        ? [['Open tender', 0.7], ['Restricted tender', 0.14], ['Direct procurement', 0.16]]
+        : [['Open tender', 0.84], ['Restricted tender', 0.1], ['Direct procurement', 0.06]];
+    let acc = 0;
+    for (const [name, share] of shares) { acc += share; if (x < acc) return methods.find((m) => m.name === name); }
+    return methods.find((m) => m.name === shares[0][0]);
+  };
+  const fyStart = new Date('2024-07-01T00:00:00Z');
+  const clean = [];
+  for (let i = 1; i <= 120; i += 1) {
+    const dept = departments[(i * 7 + intBetween(rand, 0, 5)) % departments.length];
+    const category = rand() < dept.works ? 'Works' : (rand() < 0.65 ? 'Goods' : 'Services');
+    const range = category === 'Works' ? [2000, 45000] : category === 'Goods' ? [250, 6000] : [300, 8000];
+    const estimate = intBetween(rand, ...range) * 1000;
+    const method = methodFor(estimate);
+    const days = Math.round(intBetween(rand, ...method.days) * dept.delay);
+    // Every award falls within the financial year (by 30 June 2025).
+    const requisition = addDays(fyStart, intBetween(rand, 0, Math.min(300, 363 - days)));
+    const cancelled = rand() < 0.05;
+    const award = cancelled ? null : addDays(requisition, days);
+    let bids;
+    if (method.name === 'Direct procurement') bids = 1;
+    else if (rand() < dept.single) bids = 1;
+    else bids = intBetween(rand, 2, method.name === 'Open tender' ? 9 : 5);
+    const contract = cancelled ? null : Math.round((estimate * (0.88 + rand() * 0.2)) / 1000) * 1000;
+    let status = 'Cancelled';
+    let finalPayment = null;
+    if (!cancelled) {
+      const done = award && award < new Date('2025-03-01T00:00:00Z') ? rand() < 0.85 : rand() < 0.35;
+      status = done ? 'Completed' : 'Ongoing';
+      if (done) {
+        const overrunChance = category === 'Works' ? 0.45 : 0.12;
+        const overrun = rand() < overrunChance ? 0.03 + rand() * (category === 'Works' ? 0.25 : 0.1) : 0;
+        finalPayment = Math.round((contract * (1 + overrun)) / 1000) * 1000;
+      }
+    }
+    clean.push({
+      tender_id: `MCG/SCM/2024-25/${String(i).padStart(3, '0')}`,
+      department: dept.name,
+      category,
+      procurement_method: method.name,
+      requisition_date: isoDate(requisition),
+      award_date: award ? isoDate(award) : '',
+      number_of_bids: cancelled && rand() < 0.5 ? '' : bids,
+      estimated_value_ksh: estimate,
+      contract_value_ksh: contract === null ? '' : contract,
+      final_payment_ksh: finalPayment === null ? '' : finalPayment,
+      contract_status: status,
+      supplier_id: cancelled ? '' : `SUP-${String(intBetween(rand, 1, 64)).padStart(3, '0')}`,
+    });
+  }
+
+  // The raw extract: the same tenders with documented data-quality problems.
+  const raw = clean.map((row) => ({ ...row }));
+  const rawById = (n) => raw[n - 1];
+  // 1. Inconsistent department names: three Health Services rows typed as
+  //    "Health" and two Roads and Public Works rows typed as "Roads".
+  const rowsOf = (name, count) => raw.map((row, index) => (row.department === name ? index + 1 : null)).filter(Boolean).filter((n) => n % 2 === 0).slice(0, count);
+  const healthShort = rowsOf('Health Services', 3);
+  const roadsShort = rowsOf('Roads and Public Works', 2);
+  for (const n of healthShort) rawById(n).department = 'Health';
+  for (const n of roadsShort) rawById(n).department = 'Roads';
+  // 2. Missing bid counts on competitive tenders.
+  const missingBids = [];
+  for (let n = 9; n <= 120 && missingBids.length < 6; n += 17) {
+    const row = rawById(n);
+    if (row.procurement_method !== 'Direct procurement' && row.contract_status !== 'Cancelled') { row.number_of_bids = ''; missingBids.push(n); }
+  }
+  // 3. Award dates entered before the requisition date (impossible).
+  const dateErrors = [];
+  for (const n of [30, 72, 96, 110]) {
+    const row = rawById(n);
+    if (row.award_date && dateErrors.length < 2) {
+      const req = new Date(`${row.requisition_date}T00:00:00Z`);
+      row.award_date = isoDate(addDays(req, -intBetween(rand, 3, 20)));
+      dateErrors.push(n);
+    }
+  }
+  // 4. One contract value entered in thousands instead of shillings.
+  const unitsError = [];
+  for (const n of [52, 53, 54]) {
+    const row = rawById(n);
+    if (row.contract_value_ksh !== '' && unitsError.length < 1) {
+      row.contract_value_ksh = Math.round(Number(row.contract_value_ksh) / 1000);
+      unitsError.push(n);
+    }
+  }
+  // 5. Three exact duplicate rows, entered twice in the extract.
+  const duplicateOf = [17, 58, 93];
+  const rawRows = [...raw];
+  for (const [index, n] of duplicateOf.entries()) rawRows.splice(30 + index * 40, 0, { ...rawById(n) });
+
+  // The clean file: the documented cleaning rules applied to the raw extract.
+  //   Rule 1: drop exact duplicate rows.
+  //   Rule 2: standardise department names (Health -> Health Services, Roads -> Roads and Public Works).
+  //   Rule 3: keep impossible dates but flag them, and exclude them from processing time.
+  //   Rule 4: keep the suspect value but flag it, and exclude it from value-based indicators.
+  //   Rule 5: leave missing bid counts blank; exclude them from the single-bidder rate.
+  const seen = new Set();
+  const cleaned = [];
+  for (const row of rawRows) {
+    const keyStr = JSON.stringify(row);
+    if (seen.has(keyStr)) continue;
+    seen.add(keyStr);
+    const next = { ...row };
+    if (next.department === 'Health') next.department = 'Health Services';
+    if (next.department === 'Roads') next.department = 'Roads and Public Works';
+    const n = Number(next.tender_id.slice(-3));
+    let flag = '';
+    let days = '';
+    if (dateErrors.includes(n)) flag = 'award_before_requisition';
+    else if (unitsError.includes(n)) flag = 'contract_value_suspect_units';
+    if (next.award_date && !dateErrors.includes(n)) {
+      days = Math.round((new Date(`${next.award_date}T00:00:00Z`) - new Date(`${next.requisition_date}T00:00:00Z`)) / 86400000);
+    }
+    cleaned.push({ ...next, processing_days: days, data_quality_flag: flag });
+  }
+  cleaned.sort((a, b) => a.tender_id.localeCompare(b.tender_id));
+  const lastRequisition = cleaned.map((r) => r.requisition_date).sort().slice(-1)[0];
+  const periodText = `Requisitions submitted 1 July 2024 to ${lastRequisition}; awards and status as at 30 June 2025.`;
+
+  const rawColumns = ['tender_id', 'department', 'category', 'procurement_method', 'requisition_date', 'award_date', 'number_of_bids', 'estimated_value_ksh', 'contract_value_ksh', 'final_payment_ksh', 'contract_status', 'supplier_id'];
+  const rawFile = 'mwangaza_procurement_register_fy2024_25_raw.csv';
+  const cleanFile = 'mwangaza_procurement_register_fy2024_25_clean.csv';
+  files[rawFile] = toCsv(rawColumns, rawRows);
+  files[cleanFile] = toCsv([...rawColumns, 'processing_days', 'data_quality_flag'], cleaned);
+
+  // Module 3 answer key: what the raw file shows.
+  const missing = (field) => rawRows.filter((r) => r[field] === '').length;
+  const deptLabels = {};
+  for (const r of rawRows) deptLabels[r.department] = (deptLabels[r.department] || 0) + 1;
+  keys.module3 = {
+    raw_file: rawFile,
+    clean_file: cleanFile,
+    raw_rows: rawRows.length,
+    unique_tenders: cleaned.length,
+    duplicate_rows: rawRows.length - cleaned.length,
+    duplicate_tender_ids: duplicateOf.map((n) => clean[n - 1].tender_id),
+    department_labels_in_raw: deptLabels,
+    nonstandard_department_rows: { Health: healthShort.length, Roads: roadsShort.length },
+    missing_number_of_bids_raw: missing('number_of_bids'),
+    missing_bids_on_competitive_noncancelled: missingBids.map((n) => clean[n - 1].tender_id),
+    missing_award_date_raw: missing('award_date'),
+    missing_contract_value_raw: missing('contract_value_ksh'),
+    missing_final_payment_raw: missing('final_payment_ksh'),
+    missing_by_status_raw: Object.fromEntries(['number_of_bids', 'award_date', 'contract_value_ksh', 'final_payment_ksh', 'supplier_id'].map((field) => [field, Object.fromEntries(['Completed', 'Ongoing', 'Cancelled'].map((status) => [status, rawRows.filter((r) => r[field] === '' && r.contract_status === status).length]))])),
+    duplicate_row_statuses: duplicateOf.map((n) => clean[n - 1].contract_status),
+    missing_supplier_raw: missing('supplier_id'),
+    award_before_requisition: dateErrors.map((n) => clean[n - 1].tender_id),
+    suspect_units: unitsError.map((n) => ({ tender_id: clean[n - 1].tender_id, raw_value: rawById(n).contract_value_ksh, likely_value: clean[n - 1].contract_value_ksh })),
+    status_counts_unique: Object.fromEntries(['Completed', 'Ongoing', 'Cancelled'].map((s) => [s, cleaned.filter((r) => r.contract_status === s).length])),
+    method_counts_unique: Object.fromEntries(methods.map((m) => [m.name, cleaned.filter((r) => r.procurement_method === m.name).length])),
+    department_counts_unique: Object.fromEntries(departments.map((d) => [d.name, cleaned.filter((r) => r.department === d.name).length])),
+    last_requisition_date: lastRequisition,
+    latest_award_date: cleaned.map((r) => r.award_date).filter(Boolean).sort().slice(-1)[0],
+    mean_estimated_value_unique_ksh: Math.round(mean(cleaned.map((r) => Number(r.estimated_value_ksh)))),
+  };
+
+  // Module 4 answer key: indicators from the clean file, with their bases.
+  const awarded = cleaned.filter((r) => r.contract_status !== 'Cancelled');
+  const validTime = awarded.filter((r) => r.processing_days !== '');
+  const competitive = cleaned.filter((r) => r.procurement_method !== 'Direct procurement' && r.contract_status !== 'Cancelled');
+  const competitiveWithBids = competitive.filter((r) => r.number_of_bids !== '');
+  const completedValid = cleaned.filter((r) => r.contract_status === 'Completed' && r.final_payment_ksh !== '' && r.data_quality_flag !== 'contract_value_suspect_units');
+  const overruns = completedValid.filter((r) => Number(r.final_payment_ksh) > Number(r.contract_value_ksh));
+  const valueBase = awarded.filter((r) => r.data_quality_flag !== 'contract_value_suspect_units');
+  const indicator = (rows) => {
+    const t = rows.filter((r) => r.processing_days !== '' && r.contract_status !== 'Cancelled');
+    const c = rows.filter((r) => r.procurement_method !== 'Direct procurement' && r.contract_status !== 'Cancelled' && r.number_of_bids !== '');
+    const done = rows.filter((r) => r.contract_status === 'Completed' && r.final_payment_ksh !== '' && r.data_quality_flag !== 'contract_value_suspect_units');
+    const v = rows.filter((r) => r.contract_status !== 'Cancelled' && r.data_quality_flag !== 'contract_value_suspect_units');
+    return {
+      tenders: rows.length,
+      processing_days_n: t.length,
+      mean_processing_days: round(mean(t.map((r) => Number(r.processing_days)))),
+      median_processing_days: median(t.map((r) => Number(r.processing_days))),
+      competitive_with_bids_n: c.length,
+      single_bidder_n: c.filter((r) => Number(r.number_of_bids) === 1).length,
+      single_bidder_rate_pct: c.length ? round((c.filter((r) => Number(r.number_of_bids) === 1).length / c.length) * 100) : null,
+      completed_valid_n: done.length,
+      overrun_n: done.filter((r) => Number(r.final_payment_ksh) > Number(r.contract_value_ksh)).length,
+      cost_overrun_rate_pct: done.length ? round((done.filter((r) => Number(r.final_payment_ksh) > Number(r.contract_value_ksh)).length / done.length) * 100) : null,
+      value_n: v.length,
+      mean_contract_value_ksh: v.length ? Math.round(mean(v.map((r) => Number(r.contract_value_ksh)))) : null,
+    };
+  };
+  keys.module4 = {
+    file: cleanFile,
+    all: {
+      ...indicator(cleaned),
+      awarded_n: awarded.length,
+      excluded_from_time: awarded.length - validTime.length,
+      competitive_n: competitive.length,
+      competitive_missing_bids: competitive.length - competitiveWithBids.length,
+      mean_overrun_pct_among_overruns: round(mean(overruns.map((r) => ((Number(r.final_payment_ksh) - Number(r.contract_value_ksh)) / Number(r.contract_value_ksh)) * 100))),
+      total_contract_value_ksh: valueBase.reduce((s, r) => s + Number(r.contract_value_ksh), 0),
+    },
+    by_department: Object.fromEntries(departments.map((d) => [d.name, indicator(cleaned.filter((r) => r.department === d.name))])),
+    by_method: Object.fromEntries(methods.map((m) => [m.name, indicator(cleaned.filter((r) => r.procurement_method === m.name))])),
+    open_tender_processing_by_department: Object.fromEntries(departments.map((d) => {
+      const timed = cleaned.filter((r) => r.department === d.name && r.processing_days !== '');
+      const open = timed.filter((r) => r.procurement_method === 'Open tender').map((r) => Number(r.processing_days));
+      return [d.name, { open_n: open.length, open_mean_days: round(mean(open)), open_share_of_timed_pct: Math.round((open.length / timed.length) * 100) }];
+    })),
+    open_tender_mean_days_excluding_roads: round(mean(cleaned.filter((r) => r.procurement_method === 'Open tender' && r.processing_days !== '' && r.department !== 'Roads and Public Works').map((r) => Number(r.processing_days)))),
+  };
+
+  const fieldDefs = [
+    ['tender_id', 'Unique procurement reference, MCG/SCM/2024-25/NNN.'],
+    ['department', 'County department that requested the purchase.'],
+    ['category', 'Goods, Works (construction and repair) or Services.'],
+    ['procurement_method', 'Open tender, Request for quotations, Restricted tender or Direct procurement.'],
+    ['requisition_date', 'Date the department submitted its purchase requisition (YYYY-MM-DD).'],
+    ['award_date', 'Date the contract was awarded. Blank for cancelled tenders.'],
+    ['number_of_bids', 'Number of bids or quotations received. Direct procurement always has 1. Blank when not recorded.'],
+    ['estimated_value_ksh', 'The department\u2019s cost estimate before tendering, in Kenya shillings.'],
+    ['contract_value_ksh', 'Value of the awarded contract, in Kenya shillings. Blank for cancelled tenders.'],
+    ['final_payment_ksh', 'Total paid to the supplier on completion. Blank until the contract is completed.'],
+    ['contract_status', 'Completed, Ongoing or Cancelled at 30 June 2025.'],
+    ['supplier_id', 'Anonymised supplier code, SUP-NNN. Blank for cancelled tenders.'],
+  ];
+  files['mwangaza_procurement_register_fy2024_25_raw_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County procurement register, 2024/25 (raw extract)',
+    file: rawFile,
+    description: 'The procurement register as extracted from the county\u2019s system, before any checking. It contains data-quality problems for you to find.',
+    unit: 'One procurement (tender) per row. Some rows may be repeated.',
+    period: periodText,
+    fields: fieldDefs,
+    instructions: [
+      'Open the file and freeze the header row. Count the rows.',
+      'Sort by tender_id and look for tender_ids that appear more than once (or use COUNTIF on the tender_id column).',
+      'Filter the department column and list every spelling you find.',
+      'Count blank cells in number_of_bids, award_date, contract_value_ksh, final_payment_ksh and supplier_id (=COUNTBLANK). Decide which blanks are expected and which are problems.',
+      'Check that no award_date is earlier than its requisition_date.',
+      'Sort contract_value_ksh from smallest to largest and look for values that seem implausible.',
+      'Count tenders by contract_status and by procurement_method, and calculate the average estimated value.',
+      'Write a short data quality summary: what you found, how many rows each problem affects, and what you would do about each.',
+    ],
+    notes: ['Supplier codes are anonymised. The register holds no names of people.'],
+  });
+  files['mwangaza_procurement_register_fy2024_25_clean_data_guide.txt'] = dataGuide({
+    title: 'Mwangaza County procurement register, 2024/25 (cleaned)',
+    file: cleanFile,
+    description: 'The same register after the documented cleaning rules were applied. Use it for Module 4 indicators and later modules.',
+    unit: 'One procurement (tender) per row.',
+    period: periodText,
+    fields: [
+      ...fieldDefs,
+      ['processing_days', 'Calendar days from requisition_date to award_date. Blank when cancelled or when the dates are flagged as impossible.'],
+      ['data_quality_flag', 'award_before_requisition: dates kept but excluded from processing time. contract_value_suspect_units: value kept but excluded from value-based indicators. Blank when no problem was found.'],
+    ],
+    instructions: [
+      'Average processing time: average processing_days over awarded tenders with a valid processing_days value.',
+      'Single-bidder rate: among competitive tenders (not Direct procurement, not Cancelled) with a recorded number_of_bids, the share with exactly 1 bid.',
+      'Cost overrun rate: among Completed contracts with a final payment and no value flag, the share where final_payment_ksh is greater than contract_value_ksh.',
+      'Average contract value: average contract_value_ksh over awarded tenders with no value flag.',
+      'Repeat the four indicators for each department and compare them.',
+    ],
+    notes: [
+      'Cleaning rules applied: (1) exact duplicate rows removed; (2) department names standardised; (3) impossible dates kept but flagged; (4) a suspect contract value kept but flagged; (5) missing bid counts left blank.',
+    ],
+  });
+}
+
 // ── Write or check ───────────────────────────────────────────────────────
 const keyJson = JSON.stringify(keys, null, 2) + '\n';
 if (CHECK) {
