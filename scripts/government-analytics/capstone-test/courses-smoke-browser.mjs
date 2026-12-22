@@ -22,6 +22,7 @@ const handler = async (name) => {
   }
   return H[name];
 };
+const P = await import(`${R}/shared/practice-checks.js`);
 const learner = { id: 'L1', role: 'user', full_name: 'A', learner_category: 'General Learner' };
 const COURSES = [
   ['understanding-african-economies-and-the-global-system', '/courses/understanding-african-economies-and-the-global-system/module-1', /knowledge check/i],
@@ -59,9 +60,10 @@ for (const [slug, url, checkPattern] of COURSES) {
   await p.goto('http://localhost:5173' + url, { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
   const t = await p.evaluate(() => document.body.innerText.replace(/\s+/g, ' '));
   const practice = !!(await p.$('#tpl-step-practice'));
-  const expectPractice = slug === 'diaspora-remittance-economy';
+  const firstSets = (P.PRACTICE_SETS[slug] || {})['module-1'] || [];
+  const expectPractice = firstSets.length > 0;
   check(`${slug}: module 1 loads with its content and assessment`, t.length > 2000 && checkPattern.test(t) && !/not found|could not load/i.test(t), `${t.length} chars`);
-  check(`${slug}: practice section ${expectPractice ? 'shown' : 'absent (no sets yet)'}`, practice === expectPractice);
+  check(`${slug}: practice section ${expectPractice ? 'shown' : 'absent (no sets yet)'}`, practice === expectPractice && firstSets.every((set) => t.includes(set.title)));
   check(`${slug}: no page errors`, errors.length === 0, errors.slice(0, 2).join(' / '));
   await ctx.close();
 }
