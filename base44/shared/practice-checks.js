@@ -29,6 +29,8 @@ import { DIASPORA_PRACTICE } from './practice/diaspora-remittance-economy.js';
 import { ECONOMICS_PRACTICE } from './practice/understanding-african-economies.js';
 import { SOKO_PRACTICE } from './practice/sauti-za-soko.js';
 import { WEALTH_PRACTICE } from './practice/building-wealth-together.js';
+import { MENTAL_HEALTH_PRACTICE } from './practice/mental-health-community-and-culture.js';
+import { WAIYAKI_PRACTICE } from './practice/waiyaki-wa-hinga.js';
 import { gradeLessonAnswers, lessonQuestionProblems } from './template-lessons.js';
 
 export const PRACTICE_SETS = {
@@ -36,6 +38,8 @@ export const PRACTICE_SETS = {
   'understanding-african-economies-and-the-global-system': ECONOMICS_PRACTICE,
   'sauti-za-soko': SOKO_PRACTICE,
   'building-wealth-together': WEALTH_PRACTICE,
+  'mental-health-community-and-culture': MENTAL_HEALTH_PRACTICE,
+  'waiyaki-wa-hinga': WAIYAKI_PRACTICE,
 };
 
 /** The practice sets of one module (with answer keys), or []. */

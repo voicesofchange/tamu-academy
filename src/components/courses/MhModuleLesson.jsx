@@ -2,6 +2,7 @@ import React from 'react';
 import PageMeta from '@/components/seo/PageMeta';
 import ModuleLessonLayout from '@/components/courses/module/ModuleLessonLayout';
 import ModuleLessonSection from '@/components/courses/module/ModuleLessonSection';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
 import ModuleHero from '@/components/courses/module/ModuleHero';
 import ModuleProgressBar from '@/components/courses/module/ModuleProgressBar';
@@ -339,6 +340,11 @@ export default function MhModuleLesson({ course, module: mod, lesson }) {
       <ModuleLessonSection id="private-reflection" eyebrow={c.reflectEyebrow} heading={lesson.privateReflection.heading}>
         <MhPrivateReflection config={lesson.privateReflection} />
       </ModuleLessonSection>
+
+      {/* Practice (shared across courses; never affects completion) */}
+
+      <CoursePractice courseSlug="mental-health-community-and-culture" moduleRoute="module-1" />
+
 
       <ModuleLessonSection id="knowledge-check" eyebrow={c.assessEyebrow} heading={lesson.knowledgeCheck.heading}>
         <MhKnowledgeCheck

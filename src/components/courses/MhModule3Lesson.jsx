@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import PageMeta from '@/components/seo/PageMeta';
 import ModuleLessonLayout from '@/components/courses/module/ModuleLessonLayout';
 import ModuleLessonSection from '@/components/courses/module/ModuleLessonSection';
+import CoursePractice from '@/components/courses/shared/CoursePractice';
 import ModuleBreadcrumbs from '@/components/courses/module/ModuleBreadcrumbs';
 import ModuleHero from '@/components/courses/module/ModuleHero';
 import ModuleProgressBar from '@/components/courses/module/ModuleProgressBar';
@@ -511,6 +512,11 @@ export default function MhModule3Lesson({ course, module: mod, lesson }) {
           {c.clearReflection}
         </button>
       </ModuleLessonSection>
+
+      {/* Practice (shared across courses; never affects completion) */}
+
+      <CoursePractice courseSlug={course.slug} moduleRoute={mod.route} />
+
 
       <ModuleLessonSection id="knowledge-check" eyebrow={c.knowledgeCheckEyebrow} heading={lesson.knowledgeCheck.heading}>
         <MhModule3KnowledgeCheck

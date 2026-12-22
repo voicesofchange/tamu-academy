@@ -1,5 +1,6 @@
 // Practice checks in a real browser for the bespoke courses (African
-// Economies, Sauti za Soko, Building Wealth Together), with each course's
+// Economies, Sauti za Soko, Building Wealth Together, Mental Health, Waiyaki wa
+// Hinga), with each course's
 // real server functions on the in-memory database.
 //   npx vite --port 5173   (in another terminal)
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/practice-courses-browser.mjs /tmp/screens
@@ -33,6 +34,8 @@ const COURSES = [
   ['understanding-african-economies-and-the-global-system', 'module-6'],
   ['sauti-za-soko', 'module-4'],
   ['building-wealth-together', 'module-6'],
+  ['mental-health-community-and-culture', 'module-2'],
+  ['waiyaki-wa-hinga', 'module-3'],
 ];
 for (const [slug] of COURSES) db.CourseEnrollment.push({ id: `E-${slug}`, learner_id: 'L1', course_slug: slug, status: 'active', enrolled_at: '2026-12-01T00:00:00Z' });
 const matches = (row, q) => Object.entries(q || {}).every(([k, v]) => (v && typeof v === 'object' && '$in' in v ? v.$in.includes(row[k]) : row[k] === v));
