@@ -20,12 +20,13 @@ export default function SaverMediaBlock({
   title,
   meta,
   note,
-  loadLabel = uiText.loadRecording,
+  loadLabel: loadLabelProp,
   alternativeHref,
   alternativeLabel,
   children,
 }) {
   const { content: uiText } = useTranslatedContent('ui-components-display-savermediablock', UI_TEXT);
+  const loadLabel = loadLabelProp || uiText.loadRecording;
   const [loaded, setLoaded] = useState(false);
 
   if (loaded) return <>{children}</>;
