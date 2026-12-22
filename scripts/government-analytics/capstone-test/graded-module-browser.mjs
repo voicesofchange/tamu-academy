@@ -22,6 +22,9 @@ const cfg = await import(`${R}/shared/course-template-config.js`);
 const M1 = (await import(`${R}/shared/government-analytics-curriculum.js`)).GOVERNMENT_ANALYTICS_CURRICULUM[ROUTE];
 const N = Number(ROUTE.split('-')[1]);
 const TOTAL = M1.lessons.length;
+const LAB = M1.activity && M1.activity.lab ? M1.activity.lab : null;
+const SELF_STEPS = (M1.requirements || []).filter((step) => ['media', 'activity', 'scenario', 'reflection'].includes(step));
+const HAS_CAPSTONE = (M1.requirements || []).includes('capstone');
 const L1Q = M1.lessons[0].questions.length;
 const blocksOf = (lesson) => lesson.blocks || [];
 const names = ['enrollTemplateCourse', 'getTemplateCourseModule', 'updateTemplateCourseProgress', 'checkTemplateCourseQuiz', 'checkTemplateLessonQuestions', 'completeTemplateCourseModule'];
@@ -157,39 +160,52 @@ for (const [i, lesson] of M1.lessons.entries()) {
 t = await text(page);
 check('all lessons complete', done().length === TOTAL);
 check('the module\u2019s lesson step was recorded by the server', !!row().lesson_and_case_reviewed_at);
-check('last lesson leads on to the exercise', !!(await page.$('a[href="#tpl-step-activity"]')));
+check('last lesson leads on to the next part of the module', !!(await page.$(M1.activity ? 'a[href="#tpl-step-activity"]' : 'a[href="#tpl-step-requirements"]')));
 
 // The lab and downloads.
 await go(page, `/courses/government-analytics/${ROUTE}`);
 t = await text(page);
-check('lab has every part', ['The scenario', 'In this lab you will', 'The dataset', 'Step by step', 'Calculations', 'Interpret the results', 'Show the answer guidance'].every((h) => t.toLowerCase().includes(h.toLowerCase())));
-check('lab shows every formula', M1.activity.lab.calculations.every((calc) => t.includes(calc.formula)));
+if (LAB) {
+  const parts = [['The scenario', LAB.scenario], ['In this lab you will', LAB.objectives], ['The dataset', LAB.dataset], ['Step by step', LAB.steps], ['Calculations', LAB.calculations], ['Interpret the results', LAB.questions], ['Show the answer guidance', M1.activity.solution]]
+    .filter(([, present]) => present).map(([heading]) => heading);
+  check(`lab has its ${parts.length} parts`, parts.every((h) => t.toLowerCase().includes(h.toLowerCase())), parts.join(', '));
+  check('lab shows every formula', (LAB.calculations || []).every((calc) => t.includes(calc.formula)));
+}
 const hrefs = await page.$$eval('a[download]', (as) => [...new Set(as.map((a) => a.getAttribute('href')))]);
 const statuses = [];
 for (const href of hrefs) { const res = await page.request.get(BASE + href); statuses.push(`${href.split('/').pop()}:${res.status()}:${(await res.body()).length}`); }
-check('every download in the module opens (HTTP 200, not empty)', hrefs.length >= 2 && statuses.every((s) => /:200:[1-9]/.test(s)), statuses.join(' '));
-const csv = await (await page.request.get(BASE + M1.activity.lab.dataset.href)).text();
-check(`the lab dataset has the stated ${M1.activity.lab.dataset.rows} rows`, csv.trim().split('\n').length === M1.activity.lab.dataset.rows + 1);
+check('every download in the module opens (HTTP 200, not empty)', hrefs.length >= 1 && statuses.every((s) => /:200:[1-9]/.test(s)), statuses.join(' '));
+if (LAB && LAB.dataset && LAB.dataset.rows) {
+  const csv = await (await page.request.get(BASE + LAB.dataset.href)).text();
+  check(`the lab dataset has the stated ${LAB.dataset.rows} rows`, csv.trim().split('\n').length === LAB.dataset.rows + 1);
+}
 
 // Requirements: no hand tick for the lesson step.
 const markButtons = await page.$$eval('button', (bs) => bs.filter((b) => /Mark done/i.test(b.textContent)).length);
-check('no "Mark done" for lessons (activity and reflection only)', markButtons === 2, String(markButtons));
+check(`no "Mark done" for lessons (${SELF_STEPS.length ? `only ${SELF_STEPS.join(' and ')}` : 'no self-ticked steps'})`, markButtons === SELF_STEPS.length, String(markButtons));
 
 // Module quiz, then history.
-const groups = await page.$$('#tpl-step-knowledge-check [role="radiogroup"]');
-for (const [i, g] of groups.entries()) { const opts = await g.$$('[role="radio"]'); await opts[M1.quiz.questions[i].correctIndex].click(); }
-await page.click('#tpl-step-knowledge-check button:has-text("Check my answers")');
-await page.waitForTimeout(900);
+if (M1.quiz) {
+  const groups = await page.$$('#tpl-step-knowledge-check [role="radiogroup"]');
+  for (const [i, g] of groups.entries()) { const opts = await g.$$('[role="radio"]'); await opts[M1.quiz.questions[i].correctIndex].click(); }
+  await page.click('#tpl-step-knowledge-check button:has-text("Check my answers")');
+  await page.waitForTimeout(900);
+}
 await go(page, `/courses/government-analytics/${ROUTE}`);
 t = await text(page);
-check('attempt history lists lesson and module attempts', /Your Attempts/i.test(t) && /Module knowledge check/.test(t) && /Lesson 1 questions/.test(t) && (await page.$$('#tpl-step-history tbody tr')).length === TOTAL + 2);
+check('attempt history lists lesson and module attempts', /Your Attempts/i.test(t) && (!M1.quiz || /Module knowledge check/.test(t)) && /Lesson 1 questions/.test(t) && (await page.$$('#tpl-step-history tbody tr')).length === TOTAL + 1 + (M1.quiz ? 1 : 0));
 
 // Finish the module.
 for (let i = 0; i < 2; i++) { const b = await page.$('button:has-text("Mark done")'); if (b) { await b.click(); await page.waitForTimeout(500); } }
 const completeBtn = await page.$('button:has-text("Mark Complete & Continue")');
 if (completeBtn) { await completeBtn.click(); await page.waitForTimeout(1000); }
-check(`${ROUTE} completed and saved`, row().status === 'completed');
-if (N < entry.modules.length) {
+if (HAS_CAPSTONE) {
+  // The final module also needs the submitted project (tested in e2e-browser.mjs).
+  check(`${ROUTE} not complete until the project is submitted`, row().status !== 'completed' && !!row().lesson_and_case_reviewed_at);
+} else {
+  check(`${ROUTE} completed and saved`, row().status === 'completed');
+}
+if (!HAS_CAPSTONE && N < entry.modules.length) {
   await go(page, `/courses/government-analytics/module-${N + 1}`);
   check(`module ${N + 1} opens after ${ROUTE}`, (await text(page)).includes(entry.modules[N].title) && !/not available yet/i.test(await text(page)));
 }
@@ -197,7 +213,7 @@ check('no page errors (desktop)', errors.length === 0, errors.slice(0, 2).join('
 
 // Phone width: lesson with a chart, lesson with a diagram, the lab.
 const phone = await newPage({ width: 375, height: 812 });
-for (const url of [...M1.lessons.map((_, i) => `/courses/government-analytics/${ROUTE}?lesson=${i + 1}`), `/courses/government-analytics/${ROUTE}#tpl-step-activity`]) {
+for (const url of [...M1.lessons.map((_, i) => `/courses/government-analytics/${ROUTE}?lesson=${i + 1}`), `/courses/government-analytics/${ROUTE}#tpl-step-${M1.activity ? 'activity' : 'requirements'}`]) {
   await go(phone.page, url);
   const overflow = await phone.page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
   check(`phone: no horizontal overflow (${url.split(ROUTE)[1]})`, !overflow);

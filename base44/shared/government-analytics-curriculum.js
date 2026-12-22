@@ -3517,6 +3517,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm6-l1',
         title: 'Correlation versus causation',
         estimatedTime: '25 minutes',
         objectives: [
@@ -3550,13 +3551,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Wards with more county health workers have more recorded malaria cases. Does adding health workers cause malaria? What is a more likely explanation?',
-          answer: 'No. Health workers are probably sent where malaria is common (reverse causation), and more health workers also means more cases are diagnosed and recorded (a measurement effect).',
-        },
+        questions: [
+          {
+            id: 'm6-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Wards with more county health workers have more recorded malaria cases. What is the most likely explanation?',
+            options: [
+              'Health workers spread malaria.',
+              'Health workers are sent where malaria is common, and more health workers diagnose and record more cases.',
+              'The law requires one health worker per malaria case.',
+              'It must be pure coincidence.',
+            ],
+            correctIndex: 1,
+            explanation: 'This is reverse causation (staff go where the disease is) combined with a measurement effect (more staff record more cases). Adding health workers does not cause malaria.',
+          },
+          {
+            id: 'm6-l1-q2',
+            questionType: 'true_false',
+            prompt: 'If two things tend to move together, one of them must cause the other.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Correlation is a starting point. A confounder, reverse causation or chance can each produce it without one causing the other.',
+          },
+          {
+            id: 'm6-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: '"The faster office may have been given the tracking system because it was already well managed." Which alternative explanation is this?',
+            options: [
+              'Confounding by applicant type',
+              'Chance',
+              'Reverse causation',
+              'Spillover',
+            ],
+            correctIndex: 2,
+            explanation: 'Good performance may have led to the system, rather than the system leading to good performance.',
+          },
+        ],
         takeaway: 'A correlation is a starting point; before claiming a cause, rule out confounding, reverse causation and chance.',
       },
       {
+        id: 'm6-l2',
         title: 'Counterfactual reasoning',
         estimatedTime: '25 minutes',
         objectives: [
@@ -3595,18 +3629,65 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Average monthly processing days, before and after the pilot (fictional)',
+              unit: 'days',
+              decimals: 2,
+              bars: [
+                { label: 'Ziwani, January to June', value: 14.38 },
+                { label: 'Ziwani, July to December (pilot)', value: 10.22 },
+                { label: 'Kati, January to June', value: 7.5 },
+                { label: 'Kati, July to December (no change)', value: 6.83 },
+              ],
+              note: 'Both offices improved; Ziwani improved more.',
+            },
+          },
+          {
             paragraphs: [
               'Ziwani\u2019s processing time fell by about 4.2 days. Was all of that the revised procedure? Kati, which changed nothing, also improved slightly. Something else, perhaps seasonal demand or a county-wide change, seems to have helped both offices. A before-and-after comparison at Ziwani alone would credit the procedure with that general improvement too.',
             ],
           },
         ],
-        check: {
-          question: 'Why can a counterfactual never be observed directly?',
-          answer: 'Because the same office in the same period cannot both use and not use the procedure. We see only what happened; what would have happened otherwise must be estimated, usually from a comparison group.',
-        },
+        questions: [
+          {
+            id: 'm6-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why can a counterfactual never be observed directly?',
+            options: [
+              'Because the data are confidential.',
+              'Because pilots are always too short.',
+              'Because the comparison office did not change anything.',
+              'Because the same office in the same period cannot both use and not use the procedure.',
+            ],
+            correctIndex: 3,
+            explanation: 'We see only what happened. What would have happened otherwise has to be estimated, usually from a comparison group.',
+          },
+          {
+            id: 'm6-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Ziwani\u2019s processing time fell by 4.17 days after the pilot. Why should not all of that be credited to the revised procedure?',
+            options: [
+              'Because Kati, which changed nothing, also improved, so something else seems to have helped both offices.',
+              'Because Ziwani\u2019s data are wrong.',
+              'Because 4.17 days is too small to matter.',
+              'Because Kati also used the revised procedure.',
+            ],
+            correctIndex: 0,
+            explanation: 'A before-and-after comparison at Ziwani alone would credit the procedure with that general improvement too.',
+          },
+          {
+            id: 'm6-l2-q3',
+            questionType: 'true_false',
+            prompt: 'A before-and-after comparison gives a fair estimate of impact only if nothing else changed over the period.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Seasons, staffing, systems and the economy all change, which is why a comparison group is needed.',
+          },
+        ],
         takeaway: 'Impact is the difference from the counterfactual; before-and-after comparisons assume nothing else changed, which is rarely true.',
       },
       {
+        id: 'm6-l3',
         title: 'Treatment and comparison groups',
         estimatedTime: '30 minutes',
         objectives: [
@@ -3621,6 +3702,17 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               { term: 'Comparison group', meaning: 'Similar units that do not receive it, used to estimate the counterfactual: here, Kati Service Office.' },
               { term: 'Difference-in-differences', meaning: 'An estimate of impact: the change in the treatment group minus the change in the comparison group over the same period.' },
             ],
+          },
+          {
+            diagram: {
+              caption: 'Difference-in-differences in four steps',
+              steps: [
+                { title: 'Change in the treatment group', text: 'Ziwani: after minus before.' },
+                { title: 'Change in the comparison group', text: 'Kati: after minus before, over the same months.' },
+                { title: 'Subtract', text: 'Treatment change minus comparison change.' },
+                { title: 'Check the assumption', text: 'Did the two move in parallel before the programme?' },
+              ],
+            },
           },
           {
             heading: 'Difference-in-differences, step by step',
@@ -3646,13 +3738,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'If Kati had improved by 3 days over the same period instead of 0.67, what would the difference-in-differences estimate be?',
-          answer: '\u22124.17 \u2212 (\u22123) = \u22121.17 days. More of Ziwani\u2019s improvement would then be attributed to general trends, and less to the pilot.',
-        },
+        questions: [
+          {
+            id: 'm6-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'If Kati had improved by 3 days over the same period, instead of 0.67, what would the difference-in-differences estimate be?',
+            options: [
+              '\u22127.17 days',
+              '\u22124.17 days',
+              '+1.17 days',
+              '\u22121.17 days',
+            ],
+            correctIndex: 3,
+            explanation: '\u22124.17 \u2212 (\u22123) = \u22121.17 days. More of Ziwani\u2019s improvement would be put down to general trends, and less to the pilot.',
+          },
+          {
+            id: 'm6-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Before the pilot Ziwani was 6.88 days slower than Kati; afterwards it was 3.38 days slower. By how much did the gap narrow?',
+            options: [
+              '10.26 days',
+              '3.50 days',
+              '4.17 days',
+              '0.67 days',
+            ],
+            correctIndex: 1,
+            explanation: '6.88 \u2212 3.38 = 3.50 days: the same answer as subtracting Kati\u2019s change from Ziwani\u2019s.',
+          },
+          {
+            id: 'm6-l3-q3',
+            questionType: 'true_false',
+            prompt: 'Difference-in-differences requires the two offices to start at the same processing time.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'They may start at different levels. The assumption (parallel trends) is that, without the pilot, both would have changed by the same amount.',
+          },
+        ],
         takeaway: 'Subtract the comparison group\u2019s change from the treatment group\u2019s change; the estimate is only as good as the parallel trends assumption.',
       },
       {
+        id: 'm6-l4',
         title: 'Introduction to randomized controlled trials',
         estimatedTime: '30 minutes',
         objectives: [
@@ -3686,13 +3811,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Ethics', text: 'Randomisation is not appropriate where a programme is a legal entitlement, where delaying it would cause harm, or where it is already known to work. Evaluations involving people should be reviewed for ethics and should protect participants\u2019 data.' },
           },
         ],
-        check: {
-          question: 'Mwangaza wants to test SMS reminders for permit renewals across 400 businesses. Could it randomise? How?',
-          answer: 'Yes. With 400 similar units it could randomly assign half to receive reminders and half not (or to receive them later), then compare on-time renewal rates. Missing a reminder delays a renewal but does not cause serious harm, so it is reasonable to randomise.',
-        },
+        questions: [
+          {
+            id: 'm6-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Mwangaza wants to test SMS reminders for permit renewals across 400 businesses. Could it randomise?',
+            options: [
+              'No: randomisation is never ethical in government.',
+              'No: 400 businesses are too few.',
+              'Yes: randomly assign half to receive reminders (or to receive them later) and compare on-time renewal rates.',
+              'Yes: send reminders to the businesses most likely to renew.',
+            ],
+            correctIndex: 2,
+            explanation: 'With many similar units and little harm from a delayed reminder, a lottery creates comparable groups. Choosing the likeliest renewers would bias the result.',
+          },
+          {
+            id: 'm6-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Why could Mwangaza not randomise its permit pilot?',
+            options: [
+              'Because randomisation is illegal in Kenya.',
+              'Because there were only two offices, and the pilot site was chosen because it was struggling.',
+              'Because permits are not a public service.',
+              'Because the procedure was already known to work.',
+            ],
+            correctIndex: 1,
+            explanation: 'Two units are far too few to balance by chance, and choosing the slowest office is the opposite of random assignment.',
+          },
+          {
+            id: 'm6-l4-q3',
+            questionType: 'true_false',
+            prompt: 'Randomisation is appropriate even where delaying a programme would cause serious harm.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'It is not appropriate where a programme is a legal entitlement, where delay would cause harm, or where it is already known to work.',
+          },
+        ],
         takeaway: 'Random assignment makes treatment and comparison groups alike on average, giving a credible counterfactual when there are many units and roll-out can fairly be randomised.',
       },
       {
+        id: 'm6-l5',
         title: 'Common evaluation challenges',
         estimatedTime: '30 minutes',
         objectives: [
@@ -3718,19 +3876,68 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            chart: {
+              caption: 'Ziwani\u2019s monthly average processing days before the pilot, 2025',
+              unit: 'days',
+              decimals: 1,
+              bars: [
+                { label: 'January', value: 12.9 },
+                { label: 'February', value: 16.0 },
+                { label: 'March', value: 12.1 },
+                { label: 'April', value: 16.2 },
+                { label: 'May', value: 15.4 },
+                { label: 'June', value: 13.7 },
+              ],
+              note: 'Months varied by up to 4.1 days, more than the estimated effect of the pilot.',
+            },
+          },
+          {
             heading: 'Uncertainty',
             paragraphs: [
               'Ziwani\u2019s monthly averages before the pilot ranged from 12.1 to 16.2 days. With so much variation, a different six months might have produced a somewhat different estimate. Statistical methods can put a range around the estimate; at a minimum, report it as approximate ("about 3.5 days") and avoid false precision.',
             ],
           },
         ],
-        check: {
-          question: 'How would spillovers to Kati affect the difference-in-differences estimate?',
-          answer: 'They would make Kati improve more than it otherwise would, so subtracting Kati\u2019s change would remove some genuine effect of the pilot. The estimate would understate the procedure\u2019s impact.',
-        },
+        questions: [
+          {
+            id: 'm6-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'How would spillovers to Kati affect the difference-in-differences estimate?',
+            options: [
+              'They would make it overstate the pilot\u2019s effect.',
+              'They would have no effect.',
+              'They would make it understate the pilot\u2019s effect, because Kati\u2019s improvement would include some of the pilot\u2019s effect.',
+              'They would make it exactly zero.',
+            ],
+            correctIndex: 2,
+            explanation: 'Subtracting Kati\u2019s change would then remove some genuine effect of the procedure.',
+          },
+          {
+            id: 'm6-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Ziwani was chosen for the pilot because it had the worst processing times. Which challenge does this raise most directly?',
+            options: [
+              'Regression to the mean',
+              'Spillover',
+              'Recall bias',
+              'Acquiescence bias',
+            ],
+            correctIndex: 0,
+            explanation: 'Units chosen for extreme results tend to move back towards average anyway, which can be mistaken for an effect.',
+          },
+          {
+            id: 'm6-l5-q3',
+            questionType: 'true_false',
+            prompt: 'Ziwani\u2019s monthly averages before the pilot ranged from 12.1 to 16.2 days, so the estimate of about 3.5 days should be reported as approximate.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'With so much month-to-month variation, a different six months could give a somewhat different estimate. Avoid false precision.',
+          },
+        ],
         takeaway: 'Check how the treatment group was chosen, whether it was at an extreme, whether the comparison was affected, what else changed, and how much the figures vary.',
       },
       {
+        id: 'm6-l6',
         title: 'Interpreting evaluation findings responsibly',
         estimatedTime: '30 minutes',
         objectives: [
@@ -3761,10 +3968,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'A councillor says: "The pilot proves the new procedure cuts 3.5 days. Let\u2019s promise every trader a 3.5-day faster permit." What would you say?',
-          answer: 'That 3.5 days is an approximate estimate from one office, resting on assumptions, with considerable uncertainty. Results may differ elsewhere. It supports a phased roll-out with continued measurement, not a promise of a specific improvement.',
-        },
+        questions: [
+          {
+            id: 'm6-l6-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A councillor says: "The pilot proves the new procedure cuts 3.5 days. Let\u2019s promise every trader a 3.5-day faster permit." What would you say?',
+            options: [
+              'Agree: the estimate is exact.',
+              'That 3.5 days is an approximate estimate from one office, resting on assumptions; it supports a phased roll-out with continued measurement, not a promise.',
+              'Say the pilot failed because Kati also improved.',
+              'Suggest promising 4.2 days instead.',
+            ],
+            correctIndex: 1,
+            explanation: 'Results may differ in offices with different staff, systems and applicants.',
+          },
+          {
+            id: 'm6-l6-q2',
+            questionType: 'multiple_choice',
+            prompt: 'What belongs in a balanced evaluation finding?',
+            options: [
+              'Only the most impressive figure',
+              'The names of the staff involved',
+              'The estimate, the method, the main assumption and the main uncertainties',
+              'A guarantee of future results',
+            ],
+            correctIndex: 2,
+            explanation: 'Reporting the method, assumption and uncertainty lets readers judge how far to rely on the estimate.',
+          },
+          {
+            id: 'm6-l6-q3',
+            questionType: 'true_false',
+            prompt: 'Before scaling up, a county should check whether quality held up, for example through reopened cases.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Faster processing that produces more errors is not an improvement. Cost, quality and workability all matter.',
+          },
+        ],
         takeaway: 'Report the estimate with its method, assumptions and uncertainty, and treat scaling up as a new question to test.',
       },
     ],
@@ -3785,6 +4024,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'Part A asks you to calculate the pilot\u2019s estimated effect; Part B asks you to design a better evaluation. Download the pilot file and its data guide.',
+      lab: {
+        scenario:
+          'Mwangaza County piloted a revised permit procedure at Ziwani Service Office from July 2025: documents checked against a written checklist on day one, and SMS status updates. Kati Service Office continued as before. The county wants to know whether the procedure reduced processing times, and how to evaluate a wider roll-out properly.',
+        objectives: [
+          'Calculate averages with two conditions using AVERAGEIFS.',
+          'Calculate a before-and-after change and a difference-in-differences estimate.',
+          'Explain what a comparison group adds.',
+          'Gauge uncertainty from month-to-month variation.',
+          'Design an evaluation with a fair, randomised roll-out.',
+        ],
+        dataset: {
+          title: 'Mwangaza permit procedure pilot, 2025',
+          href: `${DOWNLOADS}/mwangaza_permit_pilot_2025.csv`,
+          format: 'CSV',
+          rows: 24,
+          unit: 'one service office in one month',
+          description:
+            'Monthly records for the fictional Kati and Ziwani offices for January to December 2025: the period (before or after the pilot), whether the revised procedure was in use, applications completed and average processing days. January to June repeats the Module 2 records.',
+        },
+        steps: [
+          'Open the CSV. Check the columns: A office, B month, C period, D revised_procedure, E applications_completed, F average_processing_days. The data is in rows 2 to 25.',
+          'Part A: calculate the four averages: each office, before and after.',
+          'Part A: calculate each office\u2019s change (after minus before), then the difference-in-differences: Ziwani\u2019s change minus Kati\u2019s change.',
+          'Part A: find the lowest and highest monthly average at Ziwani before the pilot, to see how much months vary.',
+          'Part B: Mwangaza plans to roll the procedure out to 20 ward sub-offices over a year. Describe the question, the outcome measure, how sub-offices would be assigned to start early or late, the comparison, the data needed and two risks.',
+          'Answer the interpretation questions below, then compare your work with the answer guide.',
+        ],
+        calculations: [
+          { label: 'Ziwani before the pilot', formula: '=AVERAGEIFS(F2:F25,A2:A25,"Ziwani Service Office",C2:C25,"Before (Jan-Jun 2025)")' },
+          { label: 'Ziwani after the pilot', formula: '=AVERAGEIFS(F2:F25,A2:A25,"Ziwani Service Office",C2:C25,"After (Jul-Dec 2025)")' },
+          { label: 'Kati before (comparison)', formula: '=AVERAGEIFS(F2:F25,A2:A25,"Kati Service Office",C2:C25,"Before (Jan-Jun 2025)")' },
+          { label: 'Kati after (comparison)', formula: '=AVERAGEIFS(F2:F25,A2:A25,"Kati Service Office",C2:C25,"After (Jul-Dec 2025)")' },
+          { label: 'Lowest monthly average at Ziwani before the pilot (MAXIFS gives the highest)', formula: '=MINIFS(F2:F25,A2:A25,"Ziwani Service Office",C2:C25,"Before (Jan-Jun 2025)")' },
+        ],
+        questions: [
+          'Why does the difference-in-differences estimate differ from Ziwani\u2019s before-and-after change?',
+          'Ziwani\u2019s months before the pilot ranged from 12.1 to 16.2 days. What does that suggest about how precisely the effect should be reported?',
+          'In your Part B design, how does a lottery for the start date make the comparison fairer than the Ziwani pilot?',
+        ],
+      },
       steps: [
         'Part A: use =AVERAGEIFS(F2:F25,A2:A25,"Ziwani Service Office",C2:C25,"Before*") and the matching formulas to find the four averages.',
         'Part A: calculate the change at each office and the difference-in-differences.',
@@ -3805,12 +4084,20 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
                 ['Difference-in-differences', '\u22123.50 days'],
               ],
               rowHeaders: true,
-              note: 'Columns: A office, C period, F average_processing_days. The wildcard "Before*" matches "Before (Jan-Jun 2025)". Unrounded averages give exactly \u22123.50.',
+              note: 'Columns: A office, C period, F average_processing_days. Use the exact period labels, "Before (Jan-Jun 2025)" and "After (Jul-Dec 2025)". Unrounded averages give exactly \u22123.50. Ziwani\u2019s months before the pilot ranged from 12.1 to 16.2 days.',
             },
           },
           {
             paragraphs: [
               'The before-and-after change at Ziwani (\u22124.17) includes improvements that would have happened anyway. Kati\u2019s change (\u22120.67) estimates that general improvement, so subtracting it gives a fairer estimate of the procedure\u2019s effect (\u22123.50).',
+            ],
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Ziwani\u2019s change (\u22124.17) includes improvement that would have happened anyway; Kati\u2019s change (\u22120.67) estimates it. Subtracting gives \u22123.50.',
+              'Months varied by up to 4.1 days, more than the estimate itself, so report "about 3.5 days" and avoid false precision.',
+              'A lottery makes early and late starters similar on average, so later differences can be credited to the procedure. Ziwani was chosen because it was slow, which invites regression to the mean.',
             ],
           },
           {
@@ -3931,6 +4218,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm7-l1',
         title: 'Defining an actionable government problem',
         estimatedTime: '25 minutes',
         objectives: [
@@ -3957,6 +4245,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Mean days from requisition to award, 2024/25 (fictional)',
+              unit: 'days',
+              decimals: 1,
+              bars: [
+                { label: 'Roads and Public Works', value: 85.5 },
+                { label: 'All departments', value: 63.2 },
+              ],
+              note: 'From the cleaned procurement register used in Module 4.',
+            },
+          },
+          {
             heading: 'Symptoms and causes',
             paragraphs: [
               'Long processing times are a symptom. Causes might include late approvals, unclear specifications, missing documents or too few evaluation committee members. Asking "why?" several times, and checking each answer against evidence, moves from symptom to a cause that a reform can address. Module 5\u2019s survey pointed to approvals and specifications; the register can show where in the sequence the days are lost, if approval dates are recorded.',
@@ -3970,13 +4270,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           },
           { callout: { label: 'About the case', text: FICTION_NOTE } },
         ],
-        check: {
-          question: 'Rewrite "Health clinics have poor stock management" as an actionable problem statement, inventing plausible figures if needed.',
-          answer: 'For example: "In the last six months, 9 of 24 county clinics ran out of at least one essential medicine for more than a week; stock-out reports show orders were placed late, after stocks had already fallen below the reorder level." It names the problem, its scale, the evidence and a likely cause.',
-        },
+        questions: [
+          {
+            id: 'm7-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Which is the most actionable problem statement about clinic stock?',
+            options: [
+              'Health clinics have poor stock management.',
+              'Clinics need a new stock management system.',
+              'Stock management should be improved.',
+              'In the last six months, 9 of 24 county clinics ran out of at least one essential medicine for more than a week; orders were placed after stocks had fallen below the reorder level.',
+            ],
+            correctIndex: 3,
+            explanation: 'It names the problem, its scale, the evidence and a likely cause. The second option is a solution in disguise; the others are too broad.',
+          },
+          {
+            id: 'm7-l1-q2',
+            questionType: 'true_false',
+            prompt: '"Mwangaza needs an e-procurement system" is a solution in disguise rather than a problem statement.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'It assumes the answer before the problem and its cause have been shown.',
+          },
+          {
+            id: 'm7-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Long procurement processing times are best described as:',
+            options: [
+              'A cause',
+              'A symptom',
+              'An intervention',
+              'A stakeholder',
+            ],
+            correctIndex: 1,
+            explanation: 'Causes might be late approvals, unclear specifications or missing documents. Asking "why?" and checking the evidence moves from symptom to cause.',
+          },
+        ],
         takeaway: 'An actionable problem is specific, measured, evidenced and framed around a cause the institution can address.',
       },
       {
+        id: 'm7-l2',
         title: 'Moving from findings to policy recommendations',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4002,6 +4335,17 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            diagram: {
+              caption: 'From finding to recommendation',
+              steps: [
+                { title: 'Finding', text: 'What the evidence shows.' },
+                { title: 'Likely cause', text: 'Why it happens, to be checked.' },
+                { title: 'Recommendation', text: 'The change that addresses the cause.' },
+                { title: 'Indicator', text: 'What should move, and by how much.' },
+              ],
+            },
+          },
+          {
             list: [
               'Specific: say what changes, for whom and by when.',
               'Feasible: within the institution\u2019s legal powers, budget and capacity.',
@@ -4010,13 +4354,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why does the third recommendation in the table begin with a review rather than a rule change?',
-          answer: 'Because the evidence (a higher single-bidder rate) does not establish the cause. A review of actual tenders would show whether advertising periods, specifications or the nature of the works explain it, so the eventual rule change targets the real cause.',
-        },
+        questions: [
+          {
+            id: 'm7-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why does the Roads recommendation begin with a review of tenders rather than a rule change?',
+            options: [
+              'Because reviews are always cheaper.',
+              'Because the evidence does not establish the cause, so a review shows what the eventual change should target.',
+              'Because procurement rules can never be changed.',
+              'Because Roads refused to change.',
+            ],
+            correctIndex: 1,
+            explanation: 'A higher single-bidder rate could reflect advertising periods, specifications or the nature of the works.',
+          },
+          {
+            id: 'm7-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'When is a recommendation testable?',
+            options: [
+              'When it is long and detailed',
+              'When everyone has approved it',
+              'When it avoids numbers',
+              'When it names the indicator that should move, and by how much',
+            ],
+            correctIndex: 3,
+            explanation: 'Naming the indicator lets the recommendation be judged later against what actually happened.',
+          },
+          {
+            id: 'm7-l2-q3',
+            questionType: 'true_false',
+            prompt: 'A recommendation with no visible link to a finding and a likely cause is an opinion.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'The chain is finding, likely cause, change, indicator to watch.',
+          },
+        ],
         takeaway: 'Each recommendation should follow a visible chain from finding to cause to change to indicator.',
       },
       {
+        id: 'm7-l3',
         title: 'Stakeholder engagement and institutional support',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4050,13 +4427,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Chief Officers have high influence and mixed interest. What is the risk of ignoring them, and what would you do instead?',
-          answer: 'They could block or quietly ignore the deadlines. Consult them early on what deadlines are realistic and what support they need, so the procedure is one they help shape rather than one imposed on them.',
-        },
+        questions: [
+          {
+            id: 'm7-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Chief Officers have high influence and mixed interest in approval deadlines. What should you do?',
+            options: [
+              'Ignore them: the CECM can override them.',
+              'Inform them once the reform is launched.',
+              'Consult them early on realistic deadlines and the support they need.',
+              'Remove them from the approval chain.',
+            ],
+            correctIndex: 2,
+            explanation: 'Ignored, they could block or quietly ignore the deadlines. Helping shape the procedure makes them more likely to follow it.',
+          },
+          {
+            id: 'm7-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Suppliers have a high interest in the reform but little influence. How should they be engaged?',
+            options: [
+              'As sponsors who approve the procedure',
+              'By informing them and publishing timelines',
+              'By co-designing the tracker',
+              'Not at all',
+            ],
+            correctIndex: 1,
+            explanation: 'Engagement is matched to interest and influence. Suppliers benefit from faster awards, so clear information serves them well.',
+          },
+          {
+            id: 'm7-l3-q3',
+            questionType: 'true_false',
+            prompt: 'Involving the people who do the work can improve a reform\u2019s design, not only build support for it.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'They know where a new procedure will break.',
+          },
+        ],
         takeaway: 'Map who is affected, who decides and who does the work; engage them early, both to build support and to improve the design.',
       },
       {
+        id: 'm7-l4',
         title: 'Authority, acceptance and implementation ability',
         estimatedTime: '30 minutes',
         objectives: [
@@ -4089,13 +4499,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'The county launches the shared tracker, but six months later approval times have not changed. What might be missing?',
-          answer: 'Possibly acceptance (officers do not update or consult the tracker) or ability (nobody maintains it), or authority (deadlines are not enforced). The form exists, but the function, faster approvals, has not followed.',
-        },
+        questions: [
+          {
+            id: 'm7-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'The county launches the shared tracker, but six months later approval times have not changed. What is most likely?',
+            options: [
+              'The reform has succeeded, because the tracker exists.',
+              'Approval times cannot be measured.',
+              'Acceptance, ability or authority is missing: the form exists, but the function has not followed.',
+              'The tracker should be replaced by a second tracker.',
+            ],
+            correctIndex: 2,
+            explanation: 'Officers may not update it, nobody may maintain it, or deadlines may not be enforced.',
+          },
+          {
+            id: 'm7-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'In the authority, acceptance and ability test, "ability" means:',
+            options: [
+              'The skills, time, money and systems to carry out the reform',
+              'The backing of people who can make it happen',
+              'Support from those affected',
+              'The legal power to make rules',
+            ],
+            correctIndex: 0,
+            explanation: 'Authority is backing; acceptance is support from those affected; ability is the capacity to do the work.',
+          },
+          {
+            id: 'm7-l4-q3',
+            questionType: 'true_false',
+            prompt: '"Tracker launched" is a result, and "median approval time fell" is a milestone.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The other way round: launching the tracker is a milestone (an activity), while a change in approval time is the result.',
+          },
+        ],
         takeaway: 'Check authority, acceptance and ability before launching, and judge success by changed performance, not by new structures.',
       },
       {
+        id: 'm7-l5',
         title: 'Planning government reforms',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4132,13 +4575,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why does the plan measure baseline approval times in Month 2, before the pilot starts?',
-          answer: 'Because without a baseline there is nothing to compare later results with. Measuring before the change makes it possible to see whether approval times actually fall, and with a comparison department, to estimate the reform\u2019s effect as in Module 6.',
-        },
+        questions: [
+          {
+            id: 'm7-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why does the plan measure baseline approval times in Month 2, before the pilot starts?',
+            options: [
+              'Because auditors require it in every case.',
+              'Because baselines are cheaper than later measurements.',
+              'To show that the reform is already working.',
+              'Because without a baseline there is nothing to compare later results with.',
+            ],
+            correctIndex: 3,
+            explanation: 'With a comparison department as well, the reform\u2019s effect can be estimated as in Module 6.',
+          },
+          {
+            id: 'm7-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Why pilot in Roads and Public Works with one comparison department before a county-wide roll-out?',
+            options: [
+              'To learn and adjust before committing everywhere, and to estimate the effect against a comparison',
+              'Because the law forbids county-wide changes',
+              'Because Roads has the fewest tenders',
+              'To avoid measuring results',
+            ],
+            correctIndex: 0,
+            explanation: 'Starting small, with a comparison, reduces risk and produces evidence for the decision to scale.',
+          },
+          {
+            id: 'm7-l5-q3',
+            questionType: 'true_false',
+            prompt: 'If approval dates are not recorded, the reform\u2019s effect on approval times cannot be measured.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Data is an implementation constraint: record the dates the indicators need from day one.',
+          },
+        ],
         takeaway: 'Plan in short, owned milestones; pilot before scaling; and measure the baseline before anything changes.',
       },
       {
+        id: 'm7-l6',
         title: 'Monitoring implementation progress',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4158,6 +4634,17 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            diagram: {
+              caption: 'A monthly monitoring cycle',
+              steps: [
+                { title: 'Update the indicators', text: 'Activities and results, with their bases.' },
+                { title: 'Meet', text: 'The people who can act, on a fixed date.' },
+                { title: 'Check the triggers', text: 'Has anything crossed an agreed threshold?' },
+                { title: 'Decide and record', text: 'Who will do what by when; then the next cycle.' },
+              ],
+            },
+          },
+          {
             heading: 'A monthly monitoring routine',
             list: [
               'A one-page dashboard: three or four indicators with their definitions, bases and targets.',
@@ -4168,10 +4655,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'All 40 staff have been trained and the tracker is live, but median approval time is unchanged. Which kind of monitoring caught this, and what should happen next?',
-          answer: 'Results monitoring. Implementation is on track but performance has not moved, so the team should investigate why (acceptance, enforcement, data) and adjust the reform rather than declare success.',
-        },
+        questions: [
+          {
+            id: 'm7-l6-q1',
+            questionType: 'multiple_choice',
+            prompt: 'All 40 staff have been trained and the tracker is live, but median approval time is unchanged. Which kind of monitoring caught this?',
+            options: [
+              'Implementation monitoring',
+              'A financial audit',
+              'Results monitoring',
+              'A staff survey',
+            ],
+            correctIndex: 2,
+            explanation: 'Implementation is on track but performance has not moved. The team should find out why and adjust rather than declare success.',
+          },
+          {
+            id: 'm7-l6-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which is an example of an agreed trigger for changing course?',
+            options: [
+              'If median approval time has not fallen after three months, review the procedure with Chief Officers.',
+              'Hold a meeting whenever someone complains.',
+              'Change the indicators each month.',
+              'Stop measuring if results are disappointing.',
+            ],
+            correctIndex: 0,
+            explanation: 'A trigger agreed in advance makes it clear when, and with whom, a reform will be reconsidered.',
+          },
+          {
+            id: 'm7-l6-q3',
+            questionType: 'true_false',
+            prompt: 'Implementation monitoring on its own shows whether a reform is working.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Activities can all be completed while results do not move. Results monitoring is needed too.',
+          },
+        ],
         takeaway: 'Monitor both activities and results, review them on a fixed routine, and agree in advance what will trigger a change of course.',
       },
     ],
@@ -4186,6 +4705,39 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'Action planning worksheet: develop an implementation plan for Mwangaza County\u2019s revised procurement approval procedure (or for a reform in an organisation you know). Download the worksheet and write a few sentences under each heading.',
+      lab: {
+        scenario:
+          'Mwangaza County is considering a revised procurement approval procedure: specifications checked against a standard template, approval deadlines for each senior officer, and a shared tracker showing where every requisition sits. The Finance CECM has asked for an implementation plan before deciding.',
+        objectives: [
+          'Write an actionable problem statement with evidence from Modules 4 and 5.',
+          'Link the intervention to a likely cause.',
+          'Map stakeholders and test authority, acceptance and ability.',
+          'Set owned milestones that start with a baseline and a pilot.',
+          'Define indicators with a base and a target, and a monitoring routine with triggers.',
+        ],
+        dataset: {
+          title: 'Implementation plan worksheet',
+          href: `${DOWNLOADS}/mwangaza_implementation_plan_worksheet.txt`,
+          format: 'TXT',
+          description:
+            'The ten headings of the action planning worksheet, with space for your answers. There are no calculations in this lab: use the figures you produced in Modules 4 and 5.',
+        },
+        steps: [
+          'Problem definition and supporting evidence: use figures from Modules 4 and 5, each with its base.',
+          'Proposed intervention, linked to the likely cause.',
+          'Stakeholders and the approvals required.',
+          'Institutional capacity: the skills, staff, systems and money needed.',
+          'At least four implementation milestones, each with an owner.',
+          'Performance indicators, each with a definition, base and target.',
+          'Risks and how you would manage them.',
+          'Monitoring arrangements and the triggers for changing course.',
+        ],
+        questions: [
+          'Which of authority, acceptance and ability is weakest for this reform, and what would you do about it?',
+          'Which single indicator would best show that the reform works (function), not just that it was adopted (form)?',
+          'What evidence would make you change or stop the plan?',
+        ],
+      },
       steps: [
         'Problem definition and supporting evidence (use figures from Modules 4 and 5).',
         'Proposed intervention.',
@@ -4198,6 +4750,14 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
       ],
       solution: {
         blocks: [
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Ability is weakest in the illustrative assessment: there is no tracker yet. A simple shared spreadsheet with a named owner closes the gap; acceptance needs consultation with Chief Officers.',
+              'Median days from requisition to approval, measured from a baseline before the change. "Tracker launched" shows only that the form exists.',
+              'For example: no fall in median approval time after three months, the tracker not being updated, or a rise in re-specified tenders.',
+            ],
+          },
           {
             heading: 'What a strong plan includes',
             list: [
@@ -4304,6 +4864,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm8-l1',
         title: 'Selecting a practical analytical problem',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4341,13 +4902,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           },
           { callout: { label: 'About the data', text: FICTION_NOTE } },
         ],
-        check: {
-          question: '"Improve governance in Kenya" fails which of the four tests?',
-          answer: 'It is far too broad to analyse in one proposal and too broad to measure; it also does not identify an institution that could act. A narrower version might focus on resolution times for water complaints in one county ward.',
-        },
+        questions: [
+          {
+            id: 'm8-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: '"Improve governance in Kenya" fails which tests for a project problem?',
+            options: [
+              'It does not matter to anyone.',
+              'It is too narrow.',
+              'It is far too broad to measure or analyse in one proposal, and names no institution that could act.',
+              'It uses fictional data.',
+            ],
+            correctIndex: 2,
+            explanation: 'A narrower version might focus on resolution times for water complaints in one county ward.',
+          },
+          {
+            id: 'm8-l1-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which pathway uses the budget execution data?',
+            options: [
+              'Pathway A: County procurement efficiency',
+              'Pathway B: Administrative case management and service delivery',
+              'An independent project only',
+              'Pathway C: Public expenditure monitoring',
+            ],
+            correctIndex: 3,
+            explanation: 'Pathway C provides quarterly approved, released and spent amounts for six departments.',
+          },
+          {
+            id: 'm8-l1-q3',
+            questionType: 'true_false',
+            prompt: 'An independent project may use personal data you are not authorised to share, as long as you remove names before submitting.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Use only public or fictional data, or data you are authorised to use. Removing names afterwards does not make unauthorised use acceptable.',
+          },
+        ],
         takeaway: 'Pick a problem that matters, can be measured, can be acted on, and is narrow enough to analyse well.',
       },
       {
+        id: 'm8-l2',
         title: 'Defining a research question',
         estimatedTime: '20 minutes',
         objectives: [
@@ -4373,13 +4967,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Classify: "Did the revised permit procedure reduce processing time at Ziwani?"',
-          answer: 'Causal. It asks what the procedure changed compared with what would have happened without it, which is why Module 6 used a comparison office.',
-        },
+        questions: [
+          {
+            id: 'm8-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Classify this question: "Did the revised permit procedure reduce processing time at Ziwani?"',
+            options: [
+              'Descriptive',
+              'Comparative',
+              'Causal',
+              'Not an analytical question',
+            ],
+            correctIndex: 2,
+            explanation: 'It asks what the procedure changed compared with what would have happened without it, which is why Module 6 used a comparison office.',
+          },
+          {
+            id: 'm8-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Classify: "Do requests from Mto Safi ward take longer to resolve than those from other wards, for the same type of problem?"',
+            options: [
+              'Comparative',
+              'Descriptive',
+              'Causal',
+              'A recommendation',
+            ],
+            correctIndex: 0,
+            explanation: 'It compares groups like with like. It does not ask what would fix the difference.',
+          },
+          {
+            id: 'm8-l2-q3',
+            questionType: 'true_false',
+            prompt: 'The Pathway B service request log can, on its own, establish what would fix Mto Safi\u2019s long waits.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'The data can show that Mto Safi waits longer. What would fix it is a causal question, which needs a pilot with a comparison group.',
+          },
+        ],
         takeaway: 'Ask one precise question, and be clear whether your data answers it directly or whether it needs an evaluation.',
       },
       {
+        id: 'm8-l3',
         title: 'Identifying and evaluating data sources',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4405,13 +5032,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Your project uses budget data that repeats each department\u2019s annual approved budget on every quarterly row. What mistake must you avoid?',
-          answer: 'Adding the approved budget across the four quarters, which would count it four times. Use it once per department, and add only the quarterly released and spent amounts.',
-        },
+        questions: [
+          {
+            id: 'm8-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Your budget data repeats each department\u2019s annual approved budget on every quarterly row. What mistake must you avoid?',
+            options: [
+              'Using the approved budget at all',
+              'Adding the approved budget across the four quarters, which counts it four times',
+              'Adding the quarterly amounts spent',
+              'Reporting figures by department',
+            ],
+            correctIndex: 1,
+            explanation: 'Use the approved budget once per department; add only the quarterly released and spent amounts.',
+          },
+          {
+            id: 'm8-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: '14 of the 150 service requests were still open at 30 June. What does that mean for the average resolution time?',
+            options: [
+              'Nothing: open cases do not matter.',
+              'The average should count them as zero days.',
+              'An average of resolved cases only would understate how long residents wait.',
+              'The file cannot be used.',
+            ],
+            correctIndex: 2,
+            explanation: 'As with pending permits in Module 1, the cases still waiting are left out of the average. Report the open count beside it.',
+          },
+          {
+            id: 'm8-l3-q3',
+            questionType: 'true_false',
+            prompt: 'The Pathway B log records why each case took as long as it did.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'It has no field for the cause of a delay, so causes would need interviews or a review of case notes.',
+          },
+        ],
         takeaway: 'For each source, state its coverage, definitions, quality problems and ethical constraints before using it.',
       },
       {
+        id: 'm8-l4',
         title: 'Constructing useful indicators',
         estimatedTime: '30 minutes',
         objectives: [
@@ -4441,13 +5101,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Why might a department with a low "spent \u00f7 approved" rate not be responsible for its under-spending?',
-          answer: 'Because funds may not have been released to it. Comparing spending with funds released separates a release problem (outside the department\u2019s control) from a spending problem.',
-        },
+        questions: [
+          {
+            id: 'm8-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why might a department with a low "spent \u00f7 approved budget" rate not be responsible for its under-spending?',
+            options: [
+              'Because approved budgets are always too large.',
+              'Because funds may not have been released to it.',
+              'Because spending can never be measured.',
+              'Because it spent more than it was given.',
+            ],
+            correctIndex: 1,
+            explanation: 'Comparing spending with funds released separates a release problem, outside the department\u2019s control, from a spending problem.',
+          },
+          {
+            id: 'm8-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Roads spent only 61.3% of the funds it actually received. What does that point to?',
+            options: [
+              'A problem with releasing funds to Roads',
+              'Full use of its budget',
+              'A data-entry error',
+              'A spending problem within the department',
+            ],
+            correctIndex: 3,
+            explanation: 'Unlike Education, Roads under-spent even the money it received, which is consistent with its slow procurement in Module 4.',
+          },
+          {
+            id: 'm8-l4-q3',
+            questionType: 'true_false',
+            prompt: 'A balanced set of indicators helps stop an improvement in one measure from hiding a decline in another.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Cover speed, quality and coverage or cost, so that gaming one indicator shows up in another.',
+          },
+        ],
         takeaway: 'Define each indicator precisely, choose a balanced set, and use denominators that separate different causes.',
       },
       {
+        id: 'm8-l5',
         title: 'Interpreting findings and limitations',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4465,6 +5158,21 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            chart: {
+              caption: 'Pathway B: mean days to resolve a service request, by ward, January to June 2025',
+              unit: 'days',
+              decimals: 1,
+              bars: [
+                { label: 'Mto Safi', value: 27.5 },
+                { label: 'Milimani', value: 16.5 },
+                { label: 'Ziwani', value: 15.8 },
+                { label: 'Barabara', value: 14.2 },
+                { label: 'Kati', value: 13.0 },
+              ],
+              note: 'Resolved requests only (136 of 150) from the fictional service request log. Check the mix of categories before blaming a ward.',
+            },
+          },
+          {
             list: [
               'State the base of every figure.',
               'Compare like with like.',
@@ -4473,13 +5181,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why check Mto Safi\u2019s resolution times within each category before blaming the ward?',
-          answer: 'Because if Mto Safi has a higher share of roads and drainage cases, which take longest everywhere, its average would be higher even with the same performance on each type. That would be a composition effect, as in Module 4.',
-        },
+        questions: [
+          {
+            id: 'm8-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why check Mto Safi\u2019s resolution times within each category before blaming the ward?',
+            options: [
+              'Because categories are confidential.',
+              'Because Mto Safi may have a higher share of roads and drainage cases, which take longest everywhere: a composition effect.',
+              'Because wards cannot be compared.',
+              'Because the averages are wrong.',
+            ],
+            correctIndex: 1,
+            explanation: 'Comparing within category separates the mix of cases from performance on comparable cases, as in Module 4.',
+          },
+          {
+            id: 'm8-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: '"Resolved requests took 16.8 days on average." What is the base of that figure?',
+            options: [
+              'All 150 requests',
+              'The 14 open requests',
+              'The 136 resolved requests',
+              'The five wards',
+            ],
+            correctIndex: 2,
+            explanation: 'Only resolved requests have a resolution time. State the base with the figure: "16.8 days across 136 resolved requests".',
+          },
+          {
+            id: 'm8-l5-q3',
+            questionType: 'true_false',
+            prompt: 'Separating what the data shows from what you infer is part of a careful interpretation.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Reviewers look for claims that match the evidence, and for honesty about what is inferred.',
+          },
+        ],
         takeaway: 'Interpret within comparable groups, report bases and limitations, and separate evidence from inference.',
       },
       {
+        id: 'm8-l6',
         title: 'Developing an actionable intervention',
         estimatedTime: '25 minutes',
         objectives: [
@@ -4491,6 +5232,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             paragraphs: [
               'Your intervention should follow from your findings (Module 7): this finding, this likely cause, this change, this indicator. Then plan how you would know whether it worked: a baseline, a pilot, a comparison group and a review date (Module 6). Check authority, acceptance and ability, and avoid recommending a new structure as if it were a result.',
             ],
+          },
+          {
+            diagram: {
+              caption: 'From finding to an evaluated intervention',
+              steps: [
+                { title: 'Finding', text: 'What your data shows, with its base.' },
+                { title: 'Likely cause', text: 'To verify with records, staff or users.' },
+                { title: 'Intervention', text: 'A change that addresses the cause.' },
+                { title: 'Indicators', text: 'A balanced set: speed and quality.' },
+                { title: 'Evaluation', text: 'A baseline, a pilot and a comparison group.' },
+              ],
+            },
           },
           {
             table: {
@@ -4507,13 +5260,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Why include "share reopened" alongside resolution time as an indicator?',
-          answer: 'To make sure faster resolution is not achieved by closing cases before the problem is fixed. Tracking quality alongside speed guards against gaming.',
-        },
+        questions: [
+          {
+            id: 'm8-l6-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why include "share reopened" alongside resolution time as an indicator?',
+            options: [
+              'To make sure faster resolution is not achieved by closing cases before the problem is fixed',
+              'Because resolution time cannot be measured',
+              'To make the proposal longer',
+              'Because reopened cases are always the main problem',
+            ],
+            correctIndex: 0,
+            explanation: 'Tracking quality alongside speed guards against gaming the speed indicator.',
+          },
+          {
+            id: 'm8-l6-q2',
+            questionType: 'multiple_choice',
+            prompt: 'How would you evaluate a weekly inspection slot for Mto Safi roads cases?',
+            options: [
+              'Compare Mto Safi before and after only.',
+              'Compare Mto Safi\u2019s change with similar wards over six months (difference-in-differences).',
+              'Ask the engineer whether it worked.',
+              'No evaluation is needed for a small change.',
+            ],
+            correctIndex: 1,
+            explanation: 'A comparison with similar wards estimates what would have happened anyway, as in Module 6.',
+          },
+          {
+            id: 'm8-l6-q3',
+            questionType: 'true_false',
+            prompt: 'Recommending a new committee is itself a result.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'A new structure is a form. The result is a change in performance, such as shorter resolution times.',
+          },
+        ],
         takeaway: 'Link the intervention to the cause, measure it with balanced indicators, and plan an evaluation from the start.',
       },
       {
+        id: 'm8-l7',
         title: 'Communicating results',
         estimatedTime: '20 minutes',
         objectives: [
@@ -4540,13 +5326,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Why should a proposal end with the decision being asked for?',
-          answer: 'Because decision-makers read for what they are being asked to approve. Ending with a clear request (for example, approval of a six-month pilot) makes it easy to act.',
-        },
+        questions: [
+          {
+            id: 'm8-l7-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why should a proposal end with the decision being asked for?',
+            options: [
+              'Because decision-makers read for what they are being asked to approve, so a clear request makes it easy to act',
+              'Because the rubric awards most points for the ending',
+              'Because the analysis is less important',
+              'Because it shortens the proposal',
+            ],
+            correctIndex: 0,
+            explanation: 'For example: approval of a six-month pilot.',
+          },
+          {
+            id: 'm8-l7-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which is the clearest way to report the average resolution time?',
+            options: [
+              'About 17 days',
+              '16.8',
+              'Many days',
+              '16.8 days on average across 136 resolved requests',
+            ],
+            correctIndex: 3,
+            explanation: 'Each number should come with its base, so readers know what it covers.',
+          },
+          {
+            id: 'm8-l7-q3',
+            questionType: 'true_false',
+            prompt: 'A proposal should lead with its finding and recommendation.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Busy readers may read only the first paragraph, so put the answer there.',
+          },
+        ],
         takeaway: 'Lead with the answer, keep numbers few and based, be honest about uncertainty, and end with the decision you need.',
       },
       {
+        id: 'm8-l8',
         title: 'Completing and reviewing the final proposal',
         estimatedTime: '30 minutes',
         objectives: [
@@ -4589,10 +5408,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Which two criteria together are worth the most points, and why might that be?',
-          answer: 'Any two of the five 15-point criteria (problem definition, data selection and quality, indicators, analytical reasoning, intervention) are worth 30 together. The weighting reflects the course\u2019s core skills: defining problems, handling data, measuring well and reasoning honestly.',
-        },
+        questions: [
+          {
+            id: 'm8-l8-q1',
+            questionType: 'multiple_choice',
+            prompt: 'What is the minimum score a proposal needs for the certificate?',
+            options: [
+              '50 out of 100',
+              '70 out of 100',
+              '85 out of 100',
+              '100 out of 100',
+            ],
+            correctIndex: 1,
+            explanation: 'A proposal below 70, or one that needs changes, is returned with feedback so it can be revised and resubmitted.',
+          },
+          {
+            id: 'm8-l8-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which criterion is worth 5 points?',
+            options: [
+              'Problem definition',
+              'Ethics and limitations',
+              'Implementation and evaluation',
+              'Communication and organisation',
+            ],
+            correctIndex: 3,
+            explanation: 'Five criteria are worth 15 points each, implementation and evaluation and ethics and limitations are worth 10 each, and communication and organisation is worth 5.',
+          },
+          {
+            id: 'm8-l8-q3',
+            questionType: 'true_false',
+            prompt: 'A proposal that scores below 70 is returned with feedback so it can be revised and resubmitted.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'The certificate is issued only after a reviewer approves a proposal at 70 or more.',
+          },
+        ],
         takeaway: 'Review your draft against each criterion before submitting; a returned proposal comes with feedback so you can revise and resubmit.',
       },
     ],
