@@ -15,6 +15,7 @@ import SoftLaunchGate from '@/components/SoftLaunchGate';
 import AppLoadingSpinner from '@/components/AppLoadingSpinner';
 import AppErrorBoundary from '@/components/errors/AppErrorBoundary';
 import ProtectedRoute from '@/components/ProtectedRoute';
+import RecordingPrivacyBoundary from '@/components/RecordingPrivacyBoundary';
 import ModulePreviewGate from '@/components/courses/preview/ModulePreviewGate';
 // Add page imports here
 import { Navigate } from 'react-router-dom';
@@ -261,12 +262,18 @@ function App() {
           <Router>
             <ScrollToTop />
             {/* The short, skippable profile prompt after a learner's first enrollment */}
-            <ProfileCompletionPrompt />
+            <RecordingPrivacyBoundary always>
+              <ProfileCompletionPrompt />
+            </RecordingPrivacyBoundary>
             {/* Pages are code-split: the same loading spinner covers the
                 session check and the download of a page's code. */}
             <AppErrorBoundary>
               <Suspense fallback={<AppLoadingSpinner />}>
-                <AuthenticatedApp />
+                {/* Lessons, assessments, certificates and account pages stay
+                    out of session recordings (src/lib/recording-privacy.js). */}
+                <RecordingPrivacyBoundary>
+                  <AuthenticatedApp />
+                </RecordingPrivacyBoundary>
               </Suspense>
             </AppErrorBoundary>
           </Router>
