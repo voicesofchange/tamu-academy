@@ -704,6 +704,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm2-l1',
         title: 'Understanding government resources and inputs',
         estimatedTime: '25 minutes',
         objectives: [
@@ -744,13 +745,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Ziwani\u2019s manager asks for two more staff because "we are the slower office". Based on the inputs table alone, is that request well supported?',
-          answer: 'Not yet. Both offices have the same number of staff and almost the same budget, so a shortage of staff or money is not an obvious explanation. Other differences, such as training and the case-tracking system, need to be examined first.',
-        },
+        questions: [
+          {
+            id: 'm2-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Ziwani\u2019s manager asks for two more staff because "we are the slower office". Based on the inputs table alone, is that request well supported?',
+            options: [
+              'Yes: the slower office always needs more staff.',
+              'Yes: Ziwani has the smaller budget.',
+              'No: both offices have six staff and similar budgets, so a shortage of staff or money is not an obvious explanation.',
+              'No: staff numbers never affect performance.',
+            ],
+            correctIndex: 2,
+            explanation: 'Staff and budgets are almost identical, so the inputs table does not point to a shortage. Differences such as training and the case-tracking system need to be examined first. Ziwani\u2019s budget is in fact slightly larger.',
+          },
+          {
+            id: 'm2-l1-q2',
+            questionType: 'true_false',
+            prompt: 'A department that has spent its whole budget has shown that it delivered good services.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Spending is an input measure: it shows money was used, not what was achieved. Outputs and their quality have to be measured separately.',
+          },
+          {
+            id: 'm2-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which of these is an input?',
+            options: [
+              'Applications completed',
+              'Average processing days',
+              'Six front-office staff on duty',
+              'Complaints received',
+            ],
+            correctIndex: 2,
+            explanation: 'Staff are a resource the office uses. Completed applications and processing days describe what it produces, and complaints describe quality.',
+          },
+        ],
         takeaway: 'Inputs are what an organisation has; they are easy to measure but say little on their own about what it achieves.',
       },
       {
+        id: 'm2-l2',
         title: 'Administrative processes and management practices',
         estimatedTime: '25 minutes',
         objectives: [
@@ -787,13 +821,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Is "documents are checked for completeness at the counter" an input, a process or management practice, or an output?',
-          answer: 'A process or management practice. It describes how the work is done, not a resource the office holds or a result it produces.',
-        },
+        questions: [
+          {
+            id: 'm2-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: '"Documents are checked for completeness at the counter." This is best described as:',
+            options: [
+              'An input',
+              'A process or management practice',
+              'An output',
+              'An outcome',
+            ],
+            correctIndex: 1,
+            explanation: 'It describes how the work is done, not a resource the office holds or a result it produces.',
+          },
+          {
+            id: 'm2-l2-q2',
+            questionType: 'true_false',
+            prompt: 'Studies that link structured management practices to better performance prove that introducing one practice will make a particular office improve.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Those studies show an association across many organisations. They are a strong reason to measure practices, but they do not prove what one change will do in one office.',
+          },
+          {
+            id: 'm2-l2-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which practice would let a manager see what is waiting and for how long?',
+            options: [
+              'Raising the permit fee',
+              'Logging each application in a case-tracking system',
+              'Moving to a larger building',
+              'Publishing the annual budget',
+            ],
+            correctIndex: 1,
+            explanation: 'A tracking system records each case and its status, so backlogs and waiting times become visible. Kati has one; Ziwani does not.',
+          },
+        ],
         takeaway: 'Processes and management practices are where offices with the same resources most often diverge, so they deserve measurement in their own right.',
       },
       {
+        id: 'm2-l3',
         title: 'Organisational culture and employee behaviour',
         estimatedTime: '25 minutes',
         objectives: [
@@ -834,13 +901,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Comparison', text: 'Many national governments, including the United States federal government through its annual Federal Employee Viewpoint Survey, ask public servants directly about leadership, engagement and working conditions, precisely because administrative records cannot capture these things.' },
           },
         ],
-        check: {
-          question: 'A manager says Ziwani\u2019s higher complaint numbers prove its staff are less motivated. What is wrong with that reasoning?',
-          answer: 'Complaints have several possible causes: slower processing, missing tracking systems, less training or harder cases. Motivation may play a part, but the complaint count alone cannot show it. Direct evidence, such as a staff survey or interviews, would be needed.',
-        },
+        questions: [
+          {
+            id: 'm2-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A manager says Ziwani\u2019s higher complaint numbers prove its staff are less motivated. What is wrong with that reasoning?',
+            options: [
+              'Nothing: complaints measure motivation directly.',
+              'Kati must be hiding complaints.',
+              'Complaints should never be used as evidence.',
+              'Complaints have several possible causes, such as slower processing, no tracking system, less training or harder cases.',
+            ],
+            correctIndex: 3,
+            explanation: 'Motivation may play a part, but the complaint count alone cannot show it. Direct evidence, such as a staff survey or interviews, would be needed.',
+          },
+          {
+            id: 'm2-l3-q2',
+            questionType: 'true_false',
+            prompt: 'A payroll file shows which staff are motivated.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'A payroll shows who is employed, in which post and at what pay. Motivation, norms and leadership rarely appear in administrative records.',
+          },
+          {
+            id: 'm2-l3-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which source gives the most direct evidence about an office\u2019s culture?',
+            options: [
+              'A survey of, or interviews with, the office\u2019s staff',
+              'The office\u2019s operating budget',
+              'The number of permits it issued',
+              'Its opening hours',
+            ],
+            correctIndex: 0,
+            explanation: 'Culture is about shared norms and behaviour, so asking staff directly is the most direct evidence. Module 5 covers staff surveys.',
+          },
+        ],
         takeaway: 'Culture and behaviour shape performance but rarely appear directly in administrative records; treat records as clues and look for direct evidence.',
       },
       {
+        id: 'm2-l4',
         title: 'Government outputs and public outcomes',
         estimatedTime: '25 minutes',
         objectives: [
@@ -855,6 +955,18 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               { term: 'Outcome', meaning: 'The change in people\u2019s lives or conditions that the outputs are meant to bring about: businesses operating legally and growing, safer roads, healthier communities.' },
               { term: 'Results chain', meaning: 'The sequence from inputs, through processes and outputs, to outcomes.' },
             ],
+          },
+          {
+            diagram: {
+              caption: 'The results chain',
+              steps: [
+                { title: 'Inputs', text: 'Staff, money, systems and time.' },
+                { title: 'Processes and practices', text: 'How the work is organised and managed.' },
+                { title: 'Outputs', text: 'What the office directly produces.' },
+                { title: 'Outcomes', text: 'Changes in people\u2019s lives that the outputs aim for.' },
+              ],
+              note: 'An office controls most of the first three; outcomes also depend on many things outside it.',
+            },
           },
           {
             table: {
@@ -876,13 +988,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Is "the number of permits issued in Ziwani" an output or an outcome? What would a related outcome be?',
-          answer: 'It is an output: something the office directly produces. A related outcome would be, for example, the share of Ziwani businesses operating with a valid permit, or the time and cost it takes to start a business there.',
-        },
+        questions: [
+          {
+            id: 'm2-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: '"The number of permits issued in Ziwani" is:',
+            options: [
+              'An input',
+              'A process',
+              'An output',
+              'An outcome',
+            ],
+            correctIndex: 2,
+            explanation: 'It is something the office directly produces. A related outcome would be the share of Ziwani businesses operating with a valid permit.',
+          },
+          {
+            id: 'm2-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which of these is an outcome?',
+            options: [
+              'Applications completed',
+              'More businesses operating legally',
+              'Average processing days',
+              'Staff training hours',
+            ],
+            correctIndex: 1,
+            explanation: 'An outcome is a change in people\u2019s lives or conditions that outputs aim for. The others are outputs or inputs.',
+          },
+          {
+            id: 'm2-l4-q3',
+            questionType: 'true_false',
+            prompt: 'An office should be held accountable mainly for its outputs and the quality of its processes, because outcomes also depend on many factors outside its control.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Outcomes are shaped by the economy, other services and much more. They are used to ask whether the outputs are the right ones.',
+          },
+        ],
         takeaway: 'Outputs are what an office produces; outcomes are the changes in people\u2019s lives those outputs aim for, and they are shaped by much more than one office.',
       },
       {
+        id: 'm2-l5',
         title: 'Understanding efficiency and effectiveness',
         estimatedTime: '30 minutes',
         objectives: [
@@ -904,6 +1049,17 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
           {
+            chart: {
+              caption: 'Average processing days, January to June 2025 (mean of the six monthly averages)',
+              unit: 'days',
+              bars: [
+                { label: 'Kati Service Office', value: 7.5 },
+                { label: 'Ziwani Service Office', value: 14.4 },
+              ],
+              note: 'From the fictional file mwangaza_service_offices_jan_jun_2025.csv. Ziwani took almost twice as long with the same staff and almost the same budget.',
+            },
+          },
+          {
             heading: 'Worked comparison',
             example: {
               title: 'Kati and Ziwani, January to June 2025 (fictional)',
@@ -923,10 +1079,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
         ],
-        check: {
-          question: 'Why is "budget per completed application" a better comparison between the two offices than "total budget spent"?',
-          answer: 'Because the offices spent almost the same total, but completed different numbers of applications. Dividing by completed applications shows the cost of each unit of output, which reveals that Ziwani\u2019s applications cost about KSh 360 more each.',
-        },
+        questions: [
+          {
+            id: 'm2-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why is "budget per completed application" a better comparison between the offices than "total budget spent"?',
+            options: [
+              'Because total budget cannot be calculated.',
+              'Because the offices spent almost the same total but completed different numbers of applications, so the cost of each unit of output shows the difference.',
+              'Because a cost per application is always smaller.',
+              'Because total budget includes staff salaries.',
+            ],
+            correctIndex: 1,
+            explanation: 'Dividing by completed applications reveals that each Ziwani application cost about KSh 360 more (KSh 3,155 against KSh 2,796).',
+          },
+          {
+            id: 'm2-l5-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Ziwani completed 800 of the 1,011 applications it received. What is its completion rate, to one decimal place?',
+            options: [
+              '126.4%',
+              '21.1%',
+              '80.0%',
+              '79.1%',
+            ],
+            correctIndex: 3,
+            explanation: '800 \u00f7 1,011 \u00d7 100 = 79.1%. Dividing the other way round (1,011 \u00f7 800) gives 126.4%, which is not a completion rate.',
+          },
+          {
+            id: 'm2-l5-q3',
+            questionType: 'true_false',
+            prompt: 'An office can be efficient without being effective.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'It can complete many applications cheaply but with frequent errors. Good analysis looks at efficiency and effectiveness together.',
+          },
+        ],
         takeaway: 'Efficiency relates outputs to inputs; effectiveness asks whether outputs achieve their purpose. Compare offices with rates, not raw totals.',
       },
     ],
@@ -947,6 +1135,50 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'Classify the administrative variables in the service offices file, then compare the two offices. Download the file and its data guide.',
+      lab: {
+        scenario:
+          'Traders say the Ziwani Service Office is slower than Kati. Mwangaza County\u2019s Chief Officer for Trade wants a fair comparison before deciding anything: the two offices handle the same kinds of applications under the same rules, have the same number of staff and almost the same budget. You have six months of monthly records for both offices.',
+        objectives: [
+          'Classify variables as inputs, processes or practices, outputs, or quality measures.',
+          'Sort records to group them.',
+          'Total values by group with SUMIF.',
+          'Turn totals into rates: a percentage, a figure per staff member and a cost per unit.',
+          'Compare two offices fairly and say what the comparison cannot show.',
+        ],
+        dataset: {
+          title: 'Mwangaza service offices, January to June 2025',
+          href: `${DOWNLOADS}/mwangaza_service_offices_jan_jun_2025.csv`,
+          format: 'CSV',
+          rows: 12,
+          unit: 'one service office in one month',
+          description:
+            'Monthly records for the fictional Kati and Ziwani service offices: staff on duty, operating budget, training hours, whether the office has a digital queue and case-tracking system, applications received and completed, average processing days, complaints and reopened cases. Each office appears six times, once per month.',
+        },
+        steps: [
+          'Open the CSV. Check the columns: A office, B month, C staff_on_duty, D operating_budget_ksh, E staff_training_hours, F digital_queue_system, G applications_received, H applications_completed, I average_processing_days, J complaints_received, K cases_reopened. The data is in rows 2 to 13.',
+          'Sort by office, then by month, so each office\u2019s six months sit together.',
+          'Classify every variable as an input, a process or management practice, an output, or a quality measure. Note anything that fits more than one.',
+          'For each office, total the applications received and completed, the staff-months (staff on duty summed over six months), the budget, the complaints and the reopened cases with SUMIF.',
+          'Turn the totals into rates: completion rate, completed applications per staff member per month, budget per completed application, and complaints and reopened cases per 100 completed applications.',
+          'Calculate each office\u2019s average processing days with AVERAGEIF.',
+          'Answer the interpretation questions below, then compare your work with the answer guide.',
+        ],
+        calculations: [
+          { label: 'Applications received by Kati (use "Ziwani Service Office" for Ziwani)', formula: '=SUMIF(A2:A13,"Kati Service Office",G2:G13)' },
+          { label: 'Applications completed by Kati', formula: '=SUMIF(A2:A13,"Kati Service Office",H2:H13)' },
+          { label: 'Staff-months at Kati (6 staff \u00d7 6 months = 36)', formula: '=SUMIF(A2:A13,"Kati Service Office",C2:C13)' },
+          { label: 'Completion rate (%)', formula: '=SUMIF(A2:A13,"Kati Service Office",H2:H13)/SUMIF(A2:A13,"Kati Service Office",G2:G13)*100' },
+          { label: 'Completed applications per staff member per month', formula: '=SUMIF(A2:A13,"Kati Service Office",H2:H13)/SUMIF(A2:A13,"Kati Service Office",C2:C13)' },
+          { label: 'Budget per completed application (KSh)', formula: '=SUMIF(A2:A13,"Kati Service Office",D2:D13)/SUMIF(A2:A13,"Kati Service Office",H2:H13)' },
+          { label: 'Complaints per 100 completed applications (use column K for reopened cases)', formula: '=SUMIF(A2:A13,"Kati Service Office",J2:J13)/SUMIF(A2:A13,"Kati Service Office",H2:H13)*100' },
+          { label: 'Average processing days (mean of the monthly averages)', formula: '=AVERAGEIF(A2:A13,"Kati Service Office",I2:I13)' },
+        ],
+        questions: [
+          'Which of your measures describe efficiency, and which describe effectiveness?',
+          'Both offices have the same staff and almost the same budget. What does that rule out as the main explanation, and what does it leave open?',
+          'Write three sentences comparing the offices, and two questions you would ask before deciding why they differ.',
+        ],
+      },
       steps: [
         'For each variable in the file, decide whether it is an input, a process or management practice, an output, or a quality and outcome-related measure.',
         'For each office, add up applications received and completed over the six months (use =SUMIF).',
@@ -989,6 +1221,13 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               rowHeaders: true,
               note: 'Formula example: =SUMIF(A2:A13,"Kati Service Office",H2:H13) totals completed applications for Kati. The processing-days figure averages the six monthly averages, which treats each month equally.',
             },
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Efficiency: completed applications per staff member per month and budget per completed application. Effectiveness: completion rate, processing days, and complaints and reopened cases per 100 completed.',
+              'Equal staff and nearly equal budgets make a shortage of people or money an unlikely main explanation. Differences in practice (the tracking system, training), in the kinds of cases, or in who applies remain open.',
+            ],
           },
           {
             heading: 'Questions to ask before naming a cause',
@@ -1126,6 +1365,7 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     ],
     lessons: [
       {
+        id: 'm3-l1',
         title: 'Common administrative data sources',
         estimatedTime: '25 minutes',
         objectives: [
@@ -1163,15 +1403,63 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               'Mwangaza County\u2019s supply chain management unit keeps a register of every purchase it handles. For the 2024/25 financial year (July 2024 to June 2025) the register covers 120 tenders requested by six departments: Health Services, Roads and Public Works, Water and Environment, Agriculture and Livestock, Education and Youth, and Trade and Enterprise. In this module you will receive the register exactly as it was extracted from the system, with the problems such extracts usually carry. In Module 4 you will use a cleaned version to measure procurement performance.',
             ],
           },
+          {
+            chart: {
+              caption: 'Tenders requested by each department, Mwangaza County 2024/25',
+              unit: 'tenders',
+              bars: [
+                { label: 'Agriculture and Livestock', value: 26 },
+                { label: 'Education and Youth', value: 25 },
+                { label: 'Trade and Enterprise', value: 19 },
+                { label: 'Roads and Public Works', value: 18 },
+                { label: 'Health Services', value: 16 },
+                { label: 'Water and Environment', value: 16 },
+              ],
+              note: 'The 120 unique tenders in the fictional register, after duplicate rows are removed and department names are standardised.',
+            },
+          },
           { callout: { label: 'About the case', text: FICTION_NOTE } },
         ],
-        check: {
-          question: 'A county wants to know whether hospitals have enough nurses on duty. Which of the four sources would it start with, and what might it lack?',
-          answer: 'Payroll and personnel records, which show nurses in post by facility. They may not show who was actually on duty, absences or overtime, which would need rosters or attendance records.',
-        },
+        questions: [
+          {
+            id: 'm3-l1-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A county wants to know whether its hospitals have enough nurses on duty. Which source would it start with?',
+            options: [
+              'Procurement records',
+              'Payroll and personnel records',
+              'Budget and expenditure records',
+              'Service and case records',
+            ],
+            correctIndex: 1,
+            explanation: 'Payroll and personnel records show nurses in post by facility. They may not show who was actually on duty, absences or overtime, which would need rosters or attendance records.',
+          },
+          {
+            id: 'm3-l1-q2',
+            questionType: 'true_false',
+            prompt: 'Procurement leaves a trail of dated, numbered documents, which makes it one of the richest administrative sources for studying how government works.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'Requisitions, bids, awards, contracts and payments are each dated and referenced, so the speed and competitiveness of buying can be measured.',
+          },
+          {
+            id: 'm3-l1-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which source shows whether money is being spent as planned, programme by programme?',
+            options: [
+              'Payroll and personnel',
+              'Service and case records',
+              'Budget and expenditure records',
+              'Procurement records',
+            ],
+            correctIndex: 2,
+            explanation: 'Budget and expenditure records hold approved budget lines, releases and actual spending by programme.',
+          },
+        ],
         takeaway: 'Payroll, procurement, budget and service records each answer different questions; procurement leaves an especially detailed, dated trail.',
       },
       {
+        id: 'm3-l2',
         title: 'Understanding datasets, observations and variables',
         estimatedTime: '30 minutes',
         objectives: [
@@ -1214,13 +1502,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             ],
           },
         ],
-        check: {
-          question: 'Why would it be a mistake to average the supplier_id column, even if the codes were stored as numbers?',
-          answer: 'Because supplier_id is an identifier. Its numbers are labels, not quantities, so their average has no meaning. Identifiers are used to count and match records.',
-        },
+        questions: [
+          {
+            id: 'm3-l2-q1',
+            questionType: 'multiple_choice',
+            prompt: 'Why would it be a mistake to average the supplier_id column, even if the codes were stored as numbers?',
+            options: [
+              'Because the column has blanks.',
+              'Because supplier_id is an identifier: its numbers are labels, not quantities.',
+              'Because AVERAGE only works on dates.',
+              'Because supplier names are confidential.',
+            ],
+            correctIndex: 1,
+            explanation: 'Identifiers are used to count and match records. The average of a set of labels has no meaning.',
+          },
+          {
+            id: 'm3-l2-q2',
+            questionType: 'multiple_choice',
+            prompt: 'What is the unit of observation in the Module 2 service offices file?',
+            options: [
+              'One office',
+              'One application',
+              'One office in one month',
+              'One month',
+            ],
+            correctIndex: 2,
+            explanation: 'Each row describes one office in one month, which is why each office appears six times.',
+          },
+          {
+            id: 'm3-l2-q3',
+            questionType: 'true_false',
+            prompt: 'A blank final_payment_ksh on an ongoing contract is a data-quality problem.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'Final payment is blank by definition until a contract is completed. The data dictionary is how you tell an expected blank from a missing value.',
+          },
+        ],
         takeaway: 'Know what one row represents, what type each variable is, and when a blank is expected; the data dictionary tells you all three.',
       },
       {
+        id: 'm3-l3',
         title: 'Data quality, missing records and inconsistencies',
         estimatedTime: '35 minutes',
         objectives: [
@@ -1279,19 +1600,64 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             },
           },
           {
+            diagram: {
+              caption: 'A cleaning routine you can repeat',
+              steps: [
+                { title: 'Keep the original', text: 'Save an untouched copy; work on a second one.' },
+                { title: 'Find problems', text: 'Duplicates, inconsistent labels, impossible values, unit errors, unexpected blanks.' },
+                { title: 'Write a rule', text: 'Decide how each problem is handled, in words someone else could apply.' },
+                { title: 'Apply and flag', text: 'Fix what the rule allows; flag what remains uncertain.' },
+                { title: 'Report', text: 'Say what you found, what you changed and what is still open.' },
+              ],
+            },
+          },
+          {
             heading: 'Rules, not guesses',
             paragraphs: [
               'Fix data with written rules that someone else could apply and check. The cleaned Mwangaza register applies five: remove exact duplicate rows; standardise department names; keep impossible dates but flag them and leave them out of durations; keep the suspect value but flag it and leave it out of value calculations; and leave unrecorded bid counts blank rather than guessing them. Note that the suspect value was flagged, not corrected to 595,000, because the analyst cannot be certain of the true figure without checking the contract.',
             ],
           },
         ],
-        check: {
-          question: 'The raw register has 51 blank final_payment_ksh cells. Is that 51 data-quality problems?',
-          answer: 'No. Final payment is blank by definition for ongoing contracts (43 rows in the raw file, including one duplicate) and for cancelled tenders (8). None of the 51 is a problem; what matters is whether any completed contract lacks a final payment, and none does.',
-        },
+        questions: [
+          {
+            id: 'm3-l3-q1',
+            questionType: 'multiple_choice',
+            prompt: 'The raw register has 51 blank final_payment_ksh cells. How many of them are data-quality problems?',
+            options: [
+              '51',
+              'None: every one is an ongoing contract or a cancelled tender, where a blank is expected',
+              '43',
+              '8',
+            ],
+            correctIndex: 1,
+            explanation: '43 blanks are on ongoing rows (including one duplicate) and 8 on cancelled tenders. What would matter is a completed contract with no final payment, and there is none.',
+          },
+          {
+            id: 'm3-l3-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Tender 030\u2019s award date is before its requisition date. What does the cleaned register do with it?',
+            options: [
+              'Deletes the tender',
+              'Swaps the two dates',
+              'Sets its processing time to zero',
+              'Keeps it, flags it, and leaves it out of processing times',
+            ],
+            correctIndex: 3,
+            explanation: 'The rule keeps the record, so nothing is hidden, but leaves the impossible duration out of calculations until the dates are checked against the files.',
+          },
+          {
+            id: 'm3-l3-q3',
+            questionType: 'true_false',
+            prompt: 'Removing the three duplicate rows changed the average contract value.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'It moved from KSh 9,748,301 over 115 values to KSh 9,848,032 over 112. Duplicates distort averages as well as counts.',
+          },
+        ],
         takeaway: 'Find duplicates, inconsistencies, impossible values and unit errors; separate them from expected blanks; and fix them with written rules that can be checked.',
       },
       {
+        id: 'm3-l4',
         title: 'Introductory spreadsheet analysis',
         estimatedTime: '40 minutes',
         objectives: [
@@ -1345,13 +1711,46 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Good habit', text: 'Write every figure with its base and its definition: "Average contract value KSh 9,936,748 across 111 awarded contracts, excluding one flagged value." A figure without a base cannot be checked.' },
           },
         ],
-        check: {
-          question: 'You need the number of awarded tenders in the cleaned file, where awarded means any status other than Cancelled. Which formula works, given that contract_status is in column K and there are 120 rows of data?',
-          answer: '=COUNTA(K2:K121)-COUNTIF(K2:K121,"Cancelled"), which gives 120 \u2212 8 = 112. Alternatively, =COUNTIF(K2:K121,"<>Cancelled").',
-        },
+        questions: [
+          {
+            id: 'm3-l4-q1',
+            questionType: 'multiple_choice',
+            prompt: 'In the cleaned file (120 rows of data, contract_status in column K), which formula counts the tenders that were not cancelled?',
+            options: [
+              '=COUNTIF(K2:K121,"Cancelled")',
+              '=COUNTA(K2:K121)',
+              '=SUM(K2:K121)-8',
+              '=COUNTIF(K2:K121,"<>Cancelled")',
+            ],
+            correctIndex: 3,
+            explanation: '"<>Cancelled" means "not equal to Cancelled", so it returns 112. =COUNTA(K2:K121)-COUNTIF(K2:K121,"Cancelled") gives the same answer.',
+          },
+          {
+            id: 'm3-l4-q2',
+            questionType: 'multiple_choice',
+            prompt: 'Which formula, filled down a new column, flags a tender_id that appears more than once in A2:A124?',
+            options: [
+              '=COUNTIF($A$2:$A$124,A2)>1',
+              '=COUNTBLANK(A2)',
+              '=AVERAGE(A2:A124)',
+              '=COUNTA(A2)>1',
+            ],
+            correctIndex: 0,
+            explanation: 'COUNTIF counts how often this row\u2019s tender_id appears in the whole column; more than once means a duplicate. The $ signs keep the range fixed as the formula is filled down.',
+          },
+          {
+            id: 'm3-l4-q3',
+            questionType: 'true_false',
+            prompt: 'Before using the spreadsheet\u2019s Remove duplicates tool, count the duplicates first so you can report how many you removed.',
+            options: ['True', 'False'],
+            correctIndex: 0,
+            explanation: 'A cleaning step should be reported with its effect. Counting first means you can write "3 duplicate rows removed".',
+          },
+        ],
         takeaway: 'Sorting, filtering, COUNTIF, COUNTBLANK and AVERAGEIF cover most of what an introductory analysis needs; always report the base.',
       },
       {
+        id: 'm3-l5',
         title: 'Privacy, confidentiality and responsible data use',
         estimatedTime: '30 minutes',
         objectives: [
@@ -1386,10 +1785,42 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
             callout: { label: 'Comparison', text: 'Many governments publish contract-level procurement data while protecting personal data. In the United States, federal spending data is published on USAspending.gov. The Open Contracting Data Standard, used by governments in several countries, offers a common format for publishing procurement records.' },
           },
         ],
-        check: {
-          question: 'A colleague wants to email the full payroll file to a consultant analysing staffing gaps. What would you suggest instead?',
-          answer: 'Share only the fields needed for the analysis (for example post, grade, department and vacancy status), with names and identity numbers removed or replaced by codes, through a controlled channel, and with an agreement on how the data will be used and deleted.',
-        },
+        questions: [
+          {
+            id: 'm3-l5-q1',
+            questionType: 'multiple_choice',
+            prompt: 'A colleague wants to email the full payroll file to a consultant analysing staffing gaps. What should you suggest?',
+            options: [
+              'Email the full file, because the consultant is trusted.',
+              'Put it on a public link so the work is transparent.',
+              'Refuse to share any data at all.',
+              'Share only the fields needed, with names and identity numbers removed or coded, through a controlled channel and with an agreement on use and deletion.',
+            ],
+            correctIndex: 3,
+            explanation: 'Minimisation, de-identification, access control and an agreement protect employees while still allowing the analysis.',
+          },
+          {
+            id: 'm3-l5-q2',
+            questionType: 'true_false',
+            prompt: 'A high single-bidder rate in one department is evidence that its officials acted corruptly.',
+            options: ['True', 'False'],
+            correctIndex: 1,
+            explanation: 'An indicator points to where to look. Short advertising periods, specialised works or few local suppliers can also reduce competition. Investigation, with due process, decides what happened.',
+          },
+          {
+            id: 'm3-l5-q3',
+            questionType: 'multiple_choice',
+            prompt: 'Which Kenyan law sets out principles for processing personal data and established the Office of the Data Protection Commissioner?',
+            options: [
+              'The Access to Information Act, 2016',
+              'The Public Procurement and Asset Disposal Act, 2015',
+              'The Data Protection Act, 2019',
+              'The County Governments Act, 2012',
+            ],
+            correctIndex: 2,
+            explanation: 'The Data Protection Act, 2019 covers personal data. The Access to Information Act, 2016 gives citizens a right to information held by public bodies, with exceptions that include personal privacy.',
+          },
+        ],
         takeaway: 'Use only the data you need, de-identify and aggregate it, control who can see it, and never treat an indicator as proof of wrongdoing.',
       },
     ],
@@ -1416,6 +1847,51 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
     activity: {
       intro:
         'You are the analyst asked to prepare the procurement register for a performance review. Download the raw register and its data guide, keep an untouched copy, and work on a second copy.',
+      lab: {
+        scenario:
+          'Mwangaza County\u2019s supply chain management unit has extracted its 2024/25 procurement register for a performance review. Before anyone measures speed or competition, the county needs to know whether the extract can be trusted: how many tenders it really holds, which blanks are genuine gaps, and which values look wrong.',
+        objectives: [
+          'Identify the unit of observation and find duplicate records.',
+          'Find inconsistent category labels with a filter.',
+          'Separate expected blanks from missing data with COUNTBLANK.',
+          'Calculate a duration from two dates and spot impossible values.',
+          'Sort values to find a likely units error.',
+          'Summarise the register after cleaning and write a data quality note.',
+        ],
+        dataset: {
+          title: 'Mwangaza County procurement register 2024/25, raw extract',
+          href: `${DOWNLOADS}/mwangaza_procurement_register_fy2024_25_raw.csv`,
+          format: 'CSV',
+          rows: 123,
+          unit: 'one tender (but some tenders appear twice)',
+          description:
+            'Every purchase the fictional supply chain management unit handled for six departments from July 2024 to June 2025: department, category, procurement method, requisition and award dates, number of bids, estimated and contract values, final payment, status and a coded supplier identifier. It is exactly as extracted, problems included.',
+        },
+        steps: [
+          'Save an untouched copy, then work on a second copy. Check the columns: A tender_id, B department, C category, D procurement_method, E requisition_date, F award_date, G number_of_bids, H estimated_value_ksh, I contract_value_ksh, J final_payment_ksh, K contract_status, L supplier_id. The data is in rows 2 to 124.',
+          'Count the rows. In a new column M, flag any tender_id that appears more than once, then sort by tender_id to see the pairs side by side.',
+          'Filter the department column and list every label. Which labels refer to the same department?',
+          'Count blanks in number_of_bids, award_date, contract_value_ksh, final_payment_ksh and supplier_id. Filter contract_status to Cancelled and to Ongoing to see which blanks are expected.',
+          'In a new column N, subtract requisition_date from award_date. Sort by it and find any negative results.',
+          'Sort contract_value_ksh from smallest to largest and compare the smallest values with their estimates.',
+          'Remove the duplicate rows (count them first), then count tenders by contract_status and procurement_method and calculate the average estimated value.',
+          'Answer the interpretation questions below, then compare your work with the answer guide and the cleaned register.',
+        ],
+        calculations: [
+          { label: 'Rows in the raw file', formula: '=COUNTA(A2:A124)' },
+          { label: 'Flag a repeated tender_id (type in M2, fill down)', formula: '=COUNTIF($A$2:$A$124,A2)>1' },
+          { label: 'Rows with the short label "Health" (repeat with "Roads")', formula: '=COUNTIF(B2:B124,"Health")' },
+          { label: 'Blank bid counts (repeat for columns F, I, J and L)', formula: '=COUNTBLANK(G2:G124)' },
+          { label: 'Cancelled rows', formula: '=COUNTIF(K2:K124,"Cancelled")' },
+          { label: 'Days from requisition to award (type in N2, fill down)', formula: '=F2-E2' },
+          { label: 'Average estimated value after removing the 3 duplicate rows (data now in rows 2 to 121)', formula: '=AVERAGE(H2:H121)' },
+        ],
+        questions: [
+          'Which blanks in the register are expected, and why are they not data-quality problems?',
+          'Why must the duplicate rows be removed before any count or average is reported?',
+          'Write a data quality summary of five to eight sentences: each problem, how many rows it affects, how you would handle it, and what remains uncertain.',
+        ],
+      },
       steps: [
         'Count the rows. Use COUNTIF on tender_id to find any tender that appears more than once.',
         'Filter the department column and list every label you find. Which labels refer to the same department?',
@@ -1447,6 +1923,13 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
               rowHeaders: true,
               note: 'Including the duplicate rows, the average estimated value would be KSh 9,998,878: duplicates distort averages as well as counts.',
             },
+          },
+          {
+            heading: 'Interpretation questions (model answers)',
+            list: [
+              'Cancelled tenders have no award date, contract value or supplier because no contract was signed (8 each), and four of them have no bid count because they were withdrawn before bids were opened. Ongoing contracts have no final payment yet. These blanks are correct by definition.',
+              'Each duplicate counts one tender twice, so counts, totals and averages are all wrong until they are removed: the average estimated value is KSh 9,998,878 with the duplicates and KSh 10,104,942 without them.',
+            ],
           },
           {
             heading: 'A model data quality summary',
