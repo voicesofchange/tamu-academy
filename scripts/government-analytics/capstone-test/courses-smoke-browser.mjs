@@ -39,7 +39,7 @@ const check = (name, ok, extra = '') => { results.push(ok); console.log(`${ok ? 
 const b = await chromium.launch();
 for (const [slug, url, checkPattern] of COURSES) {
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
-  await ctx.addInitScript(() => localStorage.setItem('base44_access_token', 't'));
+  await ctx.addInitScript(() => { try { localStorage.setItem('base44_access_token', 't'); } catch (e) { /* frames without storage */ } });
   await ctx.route(/^https:\/\/([a-z0-9-]+\.)*(base44\.com|youtube\.com|youtube-nocookie\.com|ytimg\.com|vimeo\.com)\//, (r) => r.abort());
   await ctx.route(/\/api\/apps\//, async (r) => {
     const req = r.request(); const u = new URL(req.url());
