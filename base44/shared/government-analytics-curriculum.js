@@ -192,10 +192,10 @@ export const GOVERNMENT_ANALYTICS_CURRICULUM = {
           {
             id: 'm1-l2-q2',
             questionType: 'multiple_choice',
-            prompt: 'A report says: "Applications decided in March averaged 11 days, so the new manager has fixed the delays." Which of the three tests is weakest?',
+            prompt: 'A report says: "Applications decided in January averaged 8.4 days, so the new manager has fixed the delays." Which of the three tests is weakest?',
             options: ['Relevance', 'Reliability', 'Sufficiency', 'None: the claim is well supported.'],
             correctIndex: 2,
-            explanation: 'One month of figures is not enough to show a lasting change. It also does not rule out other explanations, such as fewer applications arriving that month, or slow applications still pending and therefore not counted.',
+            explanation: 'One month of figures is not enough to show a lasting change: in the permit file, January\u2019s 7 decisions averaged 8.4 days, but February\u2019s averaged 13.0 and March\u2019s 15.8. It also does not rule out other explanations, such as fewer applications arriving that month, or slow applications still pending and therefore not counted.',
           },
           {
             id: 'm1-l2-q3',
