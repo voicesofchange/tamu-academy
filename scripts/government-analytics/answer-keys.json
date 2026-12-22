@@ -361,5 +361,158 @@
       }
     },
     "open_tender_mean_days_excluding_roads": 87.6
+  },
+  "module5": {
+    "file": "mwangaza_procurement_staff_survey_2025.csv",
+    "invited": {
+      "Supply chain officer": 22,
+      "Department requisitioning officer": 42
+    },
+    "invited_total": 64,
+    "responded": {
+      "Supply chain officer": 19,
+      "Department requisitioning officer": 29
+    },
+    "responded_total": 48,
+    "response_rate_pct": 75,
+    "response_rate_by_role_pct": {
+      "Supply chain officer": 86.4,
+      "Department requisitioning officer": 69
+    },
+    "item_text": {
+      "q1_status_visible": "I can find out the status of a requisition without having to chase people.",
+      "q2_approvals_timely": "Approvals I need from senior officers arrive within the expected time.",
+      "q3_specs_clear": "Specifications I receive (or prepare) are clear enough to advertise without revision.",
+      "q4_safe_to_raise": "I can raise a problem in the procurement process with my supervisor without negative consequences.",
+      "q5_communication": "Communication between the supply chain unit and user departments works well."
+    },
+    "all": {
+      "q1_status_visible": {
+        "answered": 42,
+        "mean": 2.4,
+        "agree_n": 3,
+        "agree_pct": 7.1,
+        "disagree_pct": 57.1
+      },
+      "q2_approvals_timely": {
+        "answered": 46,
+        "mean": 2.3,
+        "agree_n": 0,
+        "agree_pct": 0,
+        "disagree_pct": 52.2
+      },
+      "q3_specs_clear": {
+        "answered": 47,
+        "mean": 3,
+        "agree_n": 14,
+        "agree_pct": 29.8,
+        "disagree_pct": 23.4
+      },
+      "q4_safe_to_raise": {
+        "answered": 48,
+        "mean": 3.1,
+        "agree_n": 16,
+        "agree_pct": 33.3,
+        "disagree_pct": 20.8
+      },
+      "q5_communication": {
+        "answered": 47,
+        "mean": 2.1,
+        "agree_n": 1,
+        "agree_pct": 2.1,
+        "disagree_pct": 59.6
+      }
+    },
+    "by_role": {
+      "Supply chain officer": {
+        "q1_status_visible": {
+          "answered": 16,
+          "mean": 2.6,
+          "agree_n": 3,
+          "agree_pct": 18.8,
+          "disagree_pct": 56.3
+        },
+        "q2_approvals_timely": {
+          "answered": 18,
+          "mean": 2.1,
+          "agree_n": 0,
+          "agree_pct": 0,
+          "disagree_pct": 55.6
+        },
+        "q3_specs_clear": {
+          "answered": 19,
+          "mean": 2.2,
+          "agree_n": 0,
+          "agree_pct": 0,
+          "disagree_pct": 57.9
+        },
+        "q4_safe_to_raise": {
+          "answered": 19,
+          "mean": 3.2,
+          "agree_n": 8,
+          "agree_pct": 42.1,
+          "disagree_pct": 26.3
+        },
+        "q5_communication": {
+          "answered": 19,
+          "mean": 2.2,
+          "agree_n": 1,
+          "agree_pct": 5.3,
+          "disagree_pct": 68.4
+        }
+      },
+      "Department requisitioning officer": {
+        "q1_status_visible": {
+          "answered": 26,
+          "mean": 2.2,
+          "agree_n": 0,
+          "agree_pct": 0,
+          "disagree_pct": 57.7
+        },
+        "q2_approvals_timely": {
+          "answered": 28,
+          "mean": 2.4,
+          "agree_n": 0,
+          "agree_pct": 0,
+          "disagree_pct": 50
+        },
+        "q3_specs_clear": {
+          "answered": 28,
+          "mean": 3.5,
+          "agree_n": 14,
+          "agree_pct": 50,
+          "disagree_pct": 0
+        },
+        "q4_safe_to_raise": {
+          "answered": 29,
+          "mean": 3.1,
+          "agree_n": 8,
+          "agree_pct": 27.6,
+          "disagree_pct": 17.2
+        },
+        "q5_communication": {
+          "answered": 28,
+          "mean": 2.1,
+          "agree_n": 0,
+          "agree_pct": 0,
+          "disagree_pct": 53.6
+        }
+      }
+    },
+    "missing_answers": 10
+  },
+  "module6": {
+    "file": "mwangaza_permit_pilot_2025.csv",
+    "means_2dp": {
+      "ziwani_before": 14.38,
+      "ziwani_after": 10.22,
+      "kati_before": 7.5,
+      "kati_after": 6.83
+    },
+    "ziwani_change": -4.17,
+    "kati_change": -0.67,
+    "difference_in_differences": -3.5,
+    "after_gap_ziwani_minus_kati": 3.38,
+    "before_gap_ziwani_minus_kati": 6.88
   }
 }

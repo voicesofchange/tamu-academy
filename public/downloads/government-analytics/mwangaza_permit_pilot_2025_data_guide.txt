@@ -1,0 +1,33 @@
+Mwangaza County revised permit procedure pilot, 2025
+====================================================
+
+FICTIONAL DATA. Mwangaza County is a fictional county created for the Tamu Academy course Government Analytics: Using Data to Improve Public Services. Every record in this file is simulated for teaching. It does not describe any real county, office, business or person.
+
+File: mwangaza_permit_pilot_2025.csv
+Description: Monthly average processing days at the two service offices before and after Ziwani Service Office piloted a revised permit procedure in July 2025.
+Unit of observation: One office in one month.
+Period covered: January to December 2025 (24 rows). January to June repeats the Module 2 office records.
+
+DATA DICTIONARY
+---------------
+office
+    Kati Service Office (comparison) or Ziwani Service Office (pilot).
+month
+    Calendar month (YYYY-MM).
+period
+    Before (Jan-Jun 2025) or After (Jul-Dec 2025).
+revised_procedure
+    Yes when the office used the revised procedure that month.
+applications_completed
+    Applications completed that month.
+average_processing_days
+    Average days from receipt to completion for applications completed that month.
+
+EXERCISE INSTRUCTIONS
+---------------------
+1. Calculate the average of average_processing_days for each office in each period (four numbers).
+2. Calculate the change at Ziwani (after minus before) and at Kati.
+3. Calculate the difference-in-differences: Ziwani’s change minus Kati’s change.
+4. Explain what the comparison group adds, and list the assumptions the estimate relies on.
+
+The worked answers are in the module’s answer guidance on Tamu Academy.

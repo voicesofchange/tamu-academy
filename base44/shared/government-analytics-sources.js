@@ -89,6 +89,23 @@ const OCP = {
   url: 'https://www.open-contracting.org/',
 };
 
+const UK_PEOPLE_SURVEY = {
+  title: 'Civil Service People Survey',
+  publisher: 'UK Government (GOV.UK)',
+  url: 'https://www.gov.uk/government/collections/civil-service-people-survey-hub',
+};
+const MIGUEL_KREMER = {
+  title: 'Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities (Miguel and Kremer), Econometrica 72(1)',
+  publisher: 'The Econometric Society / Wiley',
+  year: '2004',
+  url: 'https://doi.org/10.1111/j.1468-0262.2004.00481.x',
+};
+const JPAL_RANDOMIZED = {
+  title: 'Introduction to randomized evaluations',
+  publisher: 'Abdul Latif Jameel Poverty Action Lab (J-PAL)',
+  url: 'https://www.povertyactionlab.org/resource/introduction-randomized-evaluations',
+};
+
 const SOURCES = {
   'module-1': {
     sources: [
@@ -126,6 +143,20 @@ const SOURCES = {
     unsourced: [
       'Goodhart\u2019s law: the observation, usually attributed to the economist Charles Goodhart and often paraphrased by later writers, that a measure used as a target tends to lose its value as a measure. (A primary citation is to be added at editorial review.)',
     ],
+  },
+  'module-5': {
+    sources: [
+      { claim: 'The United States federal government runs an annual survey of its employees.', ...FEVS },
+      { claim: 'The United Kingdom runs the Civil Service People Survey of its civil servants.', ...UK_PEOPLE_SURVEY },
+    ],
+    unsourced: [],
+  },
+  'module-6': {
+    sources: [
+      { claim: 'A school-based deworming programme in Busia District, Kenya, was phased in across 75 primary schools in randomly assigned groups, and the evaluation found that deworming reduced pupil absence.', ...MIGUEL_KREMER },
+      { claim: 'Random assignment creates comparison groups that are similar on average, and phased roll-outs are a common way to randomise fairly.', ...JPAL_RANDOMIZED },
+    ],
+    unsourced: [],
   },
 };
 

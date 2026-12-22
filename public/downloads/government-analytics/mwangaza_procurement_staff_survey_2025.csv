@@ -1,0 +1,49 @@
+response_id,role,department,tenure_band,q1_status_visible,q2_approvals_timely,q3_specs_clear,q4_safe_to_raise,q5_communication
+R001,Supply chain officer,Supply chain management unit,10 years or more,2,1,3,5,1
+R002,Supply chain officer,Supply chain management unit,3 to 9 years,4,2,3,4,2
+R003,Supply chain officer,Supply chain management unit,10 years or more,4,1,3,3,2
+R004,Supply chain officer,Supply chain management unit,10 years or more,2,1,1,2,2
+R005,Supply chain officer,Supply chain management unit,Under 3 years,3,3,1,3,2
+R006,Supply chain officer,Supply chain management unit,10 years or more,3,3,1,3,2
+R007,Supply chain officer,Supply chain management unit,Under 3 years,,,2,4,3
+R008,Supply chain officer,Supply chain management unit,10 years or more,2,3,2,3,2
+R009,Supply chain officer,Supply chain management unit,Under 3 years,3,3,3,4,1
+R010,Supply chain officer,Supply chain management unit,Under 3 years,,3,2,4,3
+R011,Supply chain officer,Supply chain management unit,10 years or more,3,3,2,3,3
+R012,Supply chain officer,Supply chain management unit,10 years or more,2,2,3,2,4
+R013,Supply chain officer,Supply chain management unit,3 to 9 years,4,1,2,4,2
+R014,Supply chain officer,Supply chain management unit,Under 3 years,2,3,1,3,3
+R015,Supply chain officer,Supply chain management unit,Under 3 years,2,1,2,2,2
+R016,Supply chain officer,Supply chain management unit,Under 3 years,2,2,2,2,1
+R017,Supply chain officer,Supply chain management unit,Under 3 years,2,1,3,2,2
+R018,Supply chain officer,Supply chain management unit,10 years or more,2,3,3,4,3
+R019,Supply chain officer,Supply chain management unit,Under 3 years,,2,3,4,1
+R020,Department requisitioning officer,Health Services,10 years or more,3,2,4,3,2
+R021,Department requisitioning officer,Roads and Public Works,10 years or more,3,3,4,2,3
+R022,Department requisitioning officer,Water and Environment,10 years or more,3,2,3,3,1
+R023,Department requisitioning officer,Agriculture and Livestock,Under 3 years,3,3,4,4,1
+R024,Department requisitioning officer,Education and Youth,10 years or more,1,3,4,3,1
+R025,Department requisitioning officer,Trade and Enterprise,10 years or more,3,3,4,3,1
+R026,Department requisitioning officer,Health Services,3 to 9 years,,1,3,2,1
+R027,Department requisitioning officer,Roads and Public Works,10 years or more,2,2,4,2,1
+R028,Department requisitioning officer,Water and Environment,Under 3 years,3,3,3,3,3
+R029,Department requisitioning officer,Agriculture and Livestock,10 years or more,2,3,3,3,1
+R030,Department requisitioning officer,Education and Youth,10 years or more,2,3,4,3,3
+R031,Department requisitioning officer,Trade and Enterprise,10 years or more,2,2,,3,1
+R032,Department requisitioning officer,Health Services,3 to 9 years,2,3,3,4,3
+R033,Department requisitioning officer,Roads and Public Works,10 years or more,3,3,3,3,3
+R034,Department requisitioning officer,Water and Environment,3 to 9 years,3,3,3,4,2
+R035,Department requisitioning officer,Agriculture and Livestock,Under 3 years,2,2,4,2,2
+R036,Department requisitioning officer,Education and Youth,3 to 9 years,3,2,3,4,3
+R037,Department requisitioning officer,Trade and Enterprise,Under 3 years,3,3,3,4,
+R038,Department requisitioning officer,Health Services,10 years or more,2,3,4,4,1
+R039,Department requisitioning officer,Roads and Public Works,Under 3 years,1,1,4,3,3
+R040,Department requisitioning officer,Water and Environment,Under 3 years,2,2,5,4,2
+R041,Department requisitioning officer,Agriculture and Livestock,10 years or more,1,2,4,3,3
+R042,Department requisitioning officer,Education and Youth,3 to 9 years,1,3,3,2,3
+R043,Department requisitioning officer,Trade and Enterprise,10 years or more,1,2,4,3,2
+R044,Department requisitioning officer,Health Services,3 to 9 years,,1,3,3,3
+R045,Department requisitioning officer,Roads and Public Works,3 to 9 years,2,2,3,3,3
+R046,Department requisitioning officer,Water and Environment,10 years or more,3,3,3,3,3
+R047,Department requisitioning officer,Agriculture and Livestock,3 to 9 years,2,2,3,3,1
+R048,Department requisitioning officer,Education and Youth,10 years or more,,,4,4,3
