@@ -1,0 +1,1302 @@
+[
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-1",
+  "id": 1,
+  "prompt": "Which statement best defines scarcity?",
+  "correct": "A situation in which resources are limited relative to possible uses",
+  "options": [
+   "A decision made only by governments",
+   "A situation in which no resources exist",
+   "A situation in which resources are limited relative to possible uses",
+   "A temporary increase in prices"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-1",
+  "id": 2,
+  "prompt": "A county government chooses to spend additional funding on a new road instead of expanding a health clinic. What is the opportunity cost?",
+  "correct": "The clinic expansion that was not funded",
+  "options": [
+   "The clinic expansion that was not funded",
+   "The number of people using the road",
+   "The taxes collected by the county",
+   "The total price of the road"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-1",
+  "id": 3,
+  "prompt": "Which of the following is an informal institution?",
+  "correct": "A community savings group based on trust and shared obligations",
+  "options": [
+   "A commercial bank",
+   "A community savings group based on trust and shared obligations",
+   "A government tax agency",
+   "A national court"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-1",
+  "id": 4,
+  "prompt": "A worker sends part of their income to support relatives even though saving the money would increase their personal financial security. Which explanation best applies the broader economic lens used in this lesson?",
+  "correct": "The choice may reflect family obligations, social incentives, shared security, and cultural expectations.",
+  "options": [
+   "The choice has no economic significance because it involves relatives.",
+   "The choice is necessarily irrational because it reduces personal savings.",
+   "The choice may reflect family obligations, social incentives, shared security, and cultural expectations.",
+   "The worker does not understand economics."
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-2",
+  "id": 1,
+  "prompt": "Which statement best describes informal economic activity?",
+  "correct": "Activity operating partly or fully outside some registration, taxation, labour-protection, or regulatory systems",
+  "options": [
+   "Activity operating partly or fully outside some registration, taxation, labour-protection, or regulatory systems",
+   "Activity performed only within households",
+   "Activity that is always illegal and should not be counted",
+   "Activity that never interacts with formal institutions"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-2",
+  "id": 2,
+  "prompt": "Why is unpaid care work economically significant?",
+  "correct": "It supports paid work, education, health, and household survival even when it is not fully counted",
+  "options": [
+   "It has no economic value because no wage is paid",
+   "It is the same as unemployment",
+   "It matters only when it is performed by a registered business",
+   "It supports paid work, education, health, and household survival even when it is not fully counted"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-2",
+  "id": 3,
+  "prompt": "Which example best illustrates underemployment?",
+  "correct": "A trained technician works a few casual hours and wants more work",
+  "options": [
+   "A retired person is not seeking employment",
+   "A student chooses not to work during examinations",
+   "A trained technician works a few casual hours and wants more work",
+   "A worker has stable hours, a contract, and sufficient income"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-2",
+  "id": 4,
+  "prompt": "A farmer produces tomatoes, but poor roads cause delays and spoilage before the tomatoes reach market. Which lesson concept best explains the constraint?",
+  "correct": "Infrastructure shapes productivity and market access",
+  "options": [
+   "GDP automatically solves local transport problems",
+   "Informal work has no connection to formal systems",
+   "Infrastructure shapes productivity and market access",
+   "The farmer is not participating in the economy"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-3",
+  "id": 1,
+  "prompt": "Which statement best defines inflation?",
+  "correct": "A sustained increase in the general level of prices across an economy",
+  "options": [
+   "A government decision to increase wages",
+   "A reduction in the number of people working",
+   "A sustained increase in the general level of prices across an economy",
+   "Any increase in the price of one product"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-3",
+  "id": 2,
+  "prompt": "A worker receives a 5 percent wage increase while the cost of their usual household basket rises by 8 percent. What is the best interpretation?",
+  "correct": "Nominal income increased, but real purchasing power likely declined",
+  "options": [
+   "Both nominal and real income increased by the same amount",
+   "Inflation no longer affects the worker",
+   "Nominal income increased, but real purchasing power likely declined",
+   "The worker became unemployed"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-3",
+  "id": 3,
+  "prompt": "Which example best illustrates underemployment?",
+  "correct": "A qualified electrician receives only a few casual hours each week and wants more work",
+  "options": [
+   "A qualified electrician receives only a few casual hours each week and wants more work",
+   "A retired person is not seeking work",
+   "A student chooses not to work during an examination period",
+   "A worker has stable full-time hours and sufficient income"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-3",
+  "id": 4,
+  "prompt": "A central bank raises interest rates to reduce inflation. Which trade-off is most likely?",
+  "correct": "Loans may become more expensive for households and businesses",
+  "options": [
+   "Every household immediately receives a higher wage",
+   "Imported goods automatically become free",
+   "Loans may become more expensive for households and businesses",
+   "Underemployment disappears immediately"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-4",
+  "id": 1,
+  "prompt": "Which statement best explains a trade deficit?",
+  "correct": "It occurs when the value of imports exceeds the value of exports",
+  "options": [
+   "It always proves that an economy has failed",
+   "It means a country has no exports",
+   "It occurs only when a government borrows from another country",
+   "It occurs when the value of imports exceeds the value of exports"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-4",
+  "id": 2,
+  "prompt": "What is a likely effect when a national currency loses value against the currency used to pay for imports?",
+  "correct": "Imported fuel and medicine may become more expensive in local currency",
+  "options": [
+   "Foreign-currency debt becomes easier to repay",
+   "Global commodity prices disappear",
+   "Imported fuel and medicine may become more expensive in local currency",
+   "Imports become cheaper in local currency"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-4",
+  "id": 3,
+  "prompt": "Which change would most directly help a producing country retain more value from a commodity?",
+  "correct": "Expanding local processing, branding, and market access",
+  "options": [
+   "Avoiding all regional trade",
+   "Eliminating all domestic suppliers",
+   "Expanding local processing, branding, and market access",
+   "Exporting only the raw commodity"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-4",
+  "id": 4,
+  "prompt": "What does debt service refer to?",
+  "correct": "Principal and interest payments made on debt",
+  "options": [
+   "Any public spending on roads or schools",
+   "Principal and interest payments made on debt",
+   "The amount of money held by private banks",
+   "The value of all goods exported in one year"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-5",
+  "id": 1,
+  "prompt": "Which statement best distinguishes economic growth from development?",
+  "correct": "Growth concerns increases in output, while development also considers wellbeing, opportunity, capability, and distribution",
+  "options": [
+   "Development refers only to foreign aid",
+   "Growth and development always mean exactly the same thing",
+   "Growth concerns increases in output, while development also considers wellbeing, opportunity, capability, and distribution",
+   "Growth measures only population, while development measures exports"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-5",
+  "id": 2,
+  "prompt": "Which example best represents wealth inequality?",
+  "correct": "One household owns land, housing, and financial assets while another owns no significant assets",
+  "options": [
+   "A government changes an interest rate",
+   "Food prices increase across a country",
+   "One household owns land, housing, and financial assets while another owns no significant assets",
+   "Two workers receive different monthly wages"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-5",
+  "id": 3,
+  "prompt": "How can an institution reinforce inequality?",
+  "correct": "By applying rules or access requirements that mainly benefit people who already possess assets, connections, or influence",
+  "options": [
+   "By applying rules or access requirements that mainly benefit people who already possess assets, connections, or influence",
+   "By eliminating every informal relationship",
+   "By guaranteeing that every person receives the same outcome",
+   "By measuring GDP more frequently"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-5",
+  "id": 4,
+  "prompt": "Which question is most consistent with an inclusive-development framework?",
+  "correct": "Were people able to gain access, voice, capability, security, accountability, and dignity?",
+  "options": [
+   "Did exports increase?",
+   "Did national output rise?",
+   "Did one sector attract foreign investment?",
+   "Were people able to gain access, voice, capability, security, accountability, and dignity?"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-5",
+  "id": 5,
+  "prompt": "A country has had strong national growth, but a large region consistently lags in school completion, electricity, safe water, and access to trained health workers. Which response best applies the inclusive-development framework introduced in this module?",
+  "correct": "Examine who has access and who is excluded, the formal and informal institutions shaping exclusion, the historical and geographic conditions behind the gap, and propose an institutional reform that expands access, voice, capability, and dignity",
+  "options": [
+   "Concentrate all new services in the capital city and assume residents of the lagging region will eventually migrate",
+   "Examine who has access and who is excluded, the formal and informal institutions shaping exclusion, the historical and geographic conditions behind the gap, and propose an institutional reform that expands access, voice, capability, and dignity",
+   "Raise the national income-tax rate without changing public-service delivery or institutions in the lagging region",
+   "Set only a higher national-output target and measure success by GDP growth in the lagging region"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-6",
+  "id": 1,
+  "prompt": "Which statement best distinguishes raw extraction from value creation?",
+  "correct": "Value creation adds processing, skills, technology, branding, or ownership that can retain more income and capability locally",
+  "options": [
+   "Raw extraction always creates more employment than manufacturing",
+   "Raw extraction and value creation are identical stages of production",
+   "Value creation adds processing, skills, technology, branding, or ownership that can retain more income and capability locally",
+   "Value creation means stopping all trade with other countries"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-6",
+  "id": 2,
+  "prompt": "Which policy approach is most consistent with inclusive digital transformation?",
+  "correct": "Combining infrastructure, affordable access, local capacity, data governance, skills, and safeguards for workers and communities",
+  "options": [
+   "Allowing only foreign firms to own digital infrastructure and data",
+   "Combining infrastructure, affordable access, local capacity, data governance, skills, and safeguards for workers and communities",
+   "Expanding digital platforms without investing in electricity, connectivity, skills, or worker protection",
+   "Treating technology as separate from institutions and inequality"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-6",
+  "id": 3,
+  "prompt": "When is regional integration most likely to support structural transformation?",
+  "correct": "When it connects African producers, infrastructure, finance, standards, and markets in ways that expand productive capacity",
+  "options": [
+   "When each country avoids regional coordination and supply chains",
+   "When it connects African producers, infrastructure, finance, standards, and markets in ways that expand productive capacity",
+   "When it only increases the movement of imported finished goods",
+   "When smaller economies are excluded from implementation decisions"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-6",
+  "id": 4,
+  "prompt": "Which statement best describes economic sovereignty in this module?",
+  "correct": "The capacity to make strategic decisions, negotiate terms, govern key assets, and retain meaningful value while participating in the global economy",
+  "options": [
+   "Complete isolation from global trade and technology",
+   "Government ownership of every business and household asset",
+   "Refusing all foreign investment regardless of its terms",
+   "The capacity to make strategic decisions, negotiate terms, govern key assets, and retain meaningful value while participating in the global economy"
+  ]
+ },
+ {
+  "course": "understanding-african-economies-and-the-global-system",
+  "module": "module-6",
+  "id": 5,
+  "prompt": "A government is designing a ten-year economic strategy for an African country with a young and growing workforce, a small manufacturing base, and heavy dependence on raw-commodity exports. Which strategy best reflects this module’s emphasis on productive capacity, ownership, and shared prosperity?",
+  "correct": "Invest in productive capacity, processing and value addition, regional integration, climate resilience, and digital systems while strengthening local ownership, institutions, and worker protections so that more value and capability remain local",
+  "options": [
+   "Borrow heavily to build an unconnected large-scale industrial park without a clear market, ownership, climate, or accountability plan",
+   "Continue exporting all raw commodities unprocessed and import finished goods, leaving technology, branding, and value capture to foreign firms",
+   "Ignore regional integration and the AfCFTA and assume that the national market alone will attract investment",
+   "Invest in productive capacity, processing and value addition, regional integration, climate resilience, and digital systems while strengthening local ownership, institutions, and worker protections so that more value and capability remain local"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-1",
+  "id": 1,
+  "prompt": "Which statement best explains why a market can be described as an economy?",
+  "correct": "Because it produces, moves, prices and distributes goods while depending on rules, credit, trust and risk",
+  "options": [
+   "Because it is regulated by a government",
+   "Because it produces, moves, prices and distributes goods while depending on rules, credit, trust and risk",
+   "Because money changes hands there",
+   "Because traders keep written accounts"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-1",
+  "id": 2,
+  "prompt": "A trader buys tomatoes at dawn, sorts them, and sells them by midday. What value is she adding?",
+  "correct": "Sorting, timing and availability to the buyer",
+  "options": [
+   "Lending to other traders",
+   "Production of the tomatoes",
+   "Regulation of the market",
+   "Sorting, timing and availability to the buyer"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-1",
+  "id": 3,
+  "prompt": "Which statement best distinguishes revenue from margin?",
+  "correct": "Revenue is what is taken in; margin is what remains after the direct cost of the goods",
+  "options": [
+   "Margin is what is taken in; revenue is what remains after costs",
+   "Revenue is profit; margin is turnover",
+   "Revenue is what is taken in; margin is what remains after the direct cost of the goods",
+   "They mean the same thing in a market stall"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-1",
+  "id": 4,
+  "prompt": "Stock is bought on credit in the morning and the day is rained out. Who usually absorbs the loss?",
+  "correct": "The trader holding the perishable goods",
+  "options": [
+   "The county government",
+   "The customers who did not buy",
+   "The trader holding the perishable goods",
+   "The wholesaler who supplied the stock"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-1",
+  "id": 5,
+  "prompt": "Why does this course begin with what traders already know?",
+  "correct": "Because traders already hold detailed working knowledge of how their market functions, and analysis should start from that expertise",
+  "options": [
+   "Because formal economic training is not useful",
+   "Because informal trade does not need regulation",
+   "Because traders already hold detailed working knowledge of how their market functions, and analysis should start from that expertise",
+   "Because traders’ records are more accurate than official statistics"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-2",
+  "id": 1,
+  "prompt": "In this module, what does it mean to describe an enterprise as a system?",
+  "correct": "Describing its stocks, flows, customers and obligations together",
+  "options": [
+   "Describing its stocks, flows, customers and obligations together",
+   "Employing at least one other person",
+   "Recording every shilling spent and earned",
+   "Registering it formally with the county"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-2",
+  "id": 2,
+  "prompt": "Which of these is a hidden cost?",
+  "correct": "Unpaid family labour and spoilage",
+  "options": [
+   "The cost of a new stall",
+   "The county market fee",
+   "The price paid for stock at the wholesaler",
+   "Unpaid family labour and spoilage"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-2",
+  "id": 3,
+  "prompt": "Why does pricing from habit become a problem over time?",
+  "correct": "Because prices set by habit can drift below cost as costs rise",
+  "options": [
+   "Because customers expect prices to change",
+   "Because fixed prices are illegal in most markets",
+   "Because habits cannot be explained to customers",
+   "Because prices set by habit can drift below cost as costs rise"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-2",
+  "id": 4,
+  "prompt": "What makes a business record worth keeping?",
+  "correct": "It is quick to keep and answers a question the trader actually has",
+  "options": [
+   "It is kept by someone other than the trader",
+   "It is long and detailed",
+   "It is quick to keep and answers a question the trader actually has",
+   "It is written in an official format"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-2",
+  "id": 5,
+  "prompt": "A trader stops stocking one slow-selling item and uses that capital for a fast-selling one. What has she changed?",
+  "correct": "The decisions that matter most, by changing what her capital does",
+  "options": [
+   "Her customer groups",
+   "Her licence obligations",
+   "Her revenue only",
+   "The decisions that matter most, by changing what her capital does"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-3",
+  "id": 1,
+  "prompt": "Why does separating household and business money matter in a small enterprise?",
+  "correct": "Because without it the business cannot tell whether it is growing or shrinking",
+  "options": [
+   "Because customers prefer traders who have an account",
+   "Because it is required by law",
+   "Because it reduces the price of stock",
+   "Because without it the business cannot tell whether it is growing or shrinking"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-3",
+  "id": 2,
+  "prompt": "A trader pays a fixed daily cost for stall and transport. How should that cost be covered?",
+  "correct": "By each unit sold carrying its share of the shared cost before margin begins",
+  "options": [
+   "By each unit sold carrying its share of the shared cost before margin begins",
+   "By the household, separately",
+   "By the wholesaler, as a discount",
+   "It should not be counted, because it is fixed"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-3",
+  "id": 3,
+  "prompt": "Which statement best describes giving credit in a small enterprise?",
+  "correct": "It is a lending decision, with a limit, a repayment point, and acceptance that some will not return",
+  "options": [
+   "It is a favour and should be generous to everyone who asks",
+   "It is a form of advertising",
+   "It is a lending decision, with a limit, a repayment point, and acceptance that some will not return",
+   "It should never be given under any circumstances"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-3",
+  "id": 4,
+  "prompt": "Why can savings work like working capital?",
+  "correct": "Because money available for a good buying opportunity earns a margin a loan cannot reach in time",
+  "options": [
+   "Because lenders require them",
+   "Because money available for a good buying opportunity earns a margin a loan cannot reach in time",
+   "Because savings earn high interest",
+   "Because savings reduce the household’s obligations"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-3",
+  "id": 5,
+  "prompt": "Which loan should a trader be most cautious about?",
+  "correct": "One that is easy to obtain, hard to repay, and secured against the stock the business depends on",
+  "options": [
+   "One repaid weekly from daily sales",
+   "One taken from a member-owned savings cooperative",
+   "One that is easy to obtain, hard to repay, and secured against the stock the business depends on",
+   "One whose purpose is clear and whose total cost is known"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-4",
+  "id": 1,
+  "prompt": "Which statement best describes weather as a market variable?",
+  "correct": "Weather changes supply, demand, perishability, transport and customer numbers at once",
+  "options": [
+   "Weather affects price but not demand",
+   "Weather changes supply, demand, perishability, transport and customer numbers at once",
+   "Weather matters only during the long rains",
+   "Weather matters only to farmers"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-4",
+  "id": 2,
+  "prompt": "What does a seasonal calendar show a trader?",
+  "correct": "When supply, prices, customer spending and transport costs typically change across the year",
+  "options": [
+   "The best month to take a loan",
+   "The exact weather for each day of the year",
+   "When supply, prices, customer spending and transport costs typically change across the year",
+   "Which day the county collects market fees"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-4",
+  "id": 3,
+  "prompt": "In a difficult week, which response best reduces risk without requiring new capital?",
+  "correct": "Buying less, more often, and adding a product that keeps through a slow week",
+  "options": [
+   "Borrowing to hold more stock",
+   "Buying a larger quantity to get a lower unit price",
+   "Buying less, more often, and adding a product that keeps through a slow week",
+   "Stopping trade until conditions improve"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-4",
+  "id": 4,
+  "prompt": "What does this module mean by spreading risk with others?",
+  "correct": "Sharing storage, transport or an emergency fund so risk is held collectively",
+  "options": [
+   "Asking relatives for money after a loss",
+   "Selling on credit to more customers",
+   "Sharing storage, transport or an emergency fund so risk is held collectively",
+   "Waiting for government compensation"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-4",
+  "id": 5,
+  "prompt": "Why does a changing climate make written records more valuable?",
+  "correct": "Because when seasons no longer follow the remembered pattern, memory alone cannot show what has changed",
+  "options": [
+   "Because insurers require them",
+   "Because records are required by the county",
+   "Because records reduce the price of stock",
+   "Because when seasons no longer follow the remembered pattern, memory alone cannot show what has changed"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-5",
+  "id": 1,
+  "prompt": "Why are most decisions about market fees, stalls and licences made at county level in Kenya?",
+  "correct": "Because devolution under the 2010 Constitution moved local services, licensing and much local regulation to 47 counties",
+  "options": [
+   "Because county governments set national tax rates",
+   "Because devolution under the 2010 Constitution moved local services, licensing and much local regulation to 47 counties",
+   "Because markets are privately owned",
+   "Because national government does not collect revenue"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-5",
+  "id": 2,
+  "prompt": "Which is the strongest form of evidence for a traders’ case?",
+  "correct": "Stall numbers, names with permission, fee receipts, dates, and sales estimates from members’ own records",
+  "options": [
+   "A general statement that traders suffer",
+   "A newspaper article about markets",
+   "An estimate made by one trader from memory without figures",
+   "Stall numbers, names with permission, fee receipts, dates, and sales estimates from members’ own records"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-5",
+  "id": 3,
+  "prompt": "Why should a proposal include a fallback?",
+  "correct": "Because it keeps negotiation open when the first proposal is refused",
+  "options": [
+   "Because it is legally required",
+   "Because it keeps negotiation open when the first proposal is refused",
+   "Because it makes the case sound less demanding",
+   "Because officials prefer longer documents"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-5",
+  "id": 4,
+  "prompt": "What does public participation require of a traders’ association in practice?",
+  "correct": "Watching for notices, reading the draft, submitting an evidenced memorandum within the stated period, and keeping a dated copy",
+  "options": [
+   "Attending a protest outside the county offices",
+   "Paying a fee to be heard",
+   "Waiting until the decision is implemented and then objecting",
+   "Watching for notices, reading the draft, submitting an evidenced memorandum within the stated period, and keeping a dated copy"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-5",
+  "id": 5,
+  "prompt": "Why does following up after a decision matter?",
+  "correct": "Because it checks what was implemented against what was promised, and builds the continuity that makes a traders’ group taken seriously over years",
+  "options": [
+   "Because it allows a second protest",
+   "Because it checks what was implemented against what was promised, and builds the continuity that makes a traders’ group taken seriously over years",
+   "Because it is required by law",
+   "Because the county publishes results annually"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-6",
+  "id": 1,
+  "prompt": "Why does a group have bargaining power that an individual trader does not?",
+  "correct": "Because a group aggregates demand, supply, savings and voice, which changes the terms offered",
+  "options": [
+   "Because a group aggregates demand, supply, savings and voice, which changes the terms offered",
+   "Because group members work harder",
+   "Because groups are protected by law",
+   "Because suppliers prefer large customers for social reasons"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-6",
+  "id": 2,
+  "prompt": "Which practice most directly prevents a group’s money from drifting?",
+  "correct": "Reading the accounts aloud at each meeting and requiring two signatories",
+  "options": [
+   "Keeping the group small",
+   "Keeping the records with the treasurer alone",
+   "Lending only to founding members",
+   "Reading the accounts aloud at each meeting and requiring two signatories"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-6",
+  "id": 3,
+  "prompt": "What is the main economic benefit of shared storage for a trading group?",
+  "correct": "It allows members to wait for a better price instead of selling immediately into a weak market",
+  "options": [
+   "It allows members to wait for a better price instead of selling immediately into a weak market",
+   "It increases the quantity of stock available",
+   "It reduces the county market fee",
+   "It removes the need for records"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-6",
+  "id": 4,
+  "prompt": "Which risk most often breaks a group, according to this module?",
+  "correct": "Unclear decision-making about who decides and how",
+  "options": [
+   "Groups being too small to matter",
+   "Members being dishonest from the beginning",
+   "Trading in too many products",
+   "Unclear decision-making about who decides and how"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-6",
+  "id": 5,
+  "prompt": "What must a group have before it can negotiate collectively?",
+  "correct": "A mandate from members, one clear ask, a named speaker and a fallback",
+  "options": [
+   "A lawyer present",
+   "A mandate from members, one clear ask, a named speaker and a fallback",
+   "A registered constitution",
+   "At least fifty members"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-7",
+  "id": 1,
+  "prompt": "Which plan is most likely to be started?",
+  "correct": "One that begins with an action the trader can take alone this week",
+  "options": [
+   "One that begins with a loan application",
+   "One that begins with an action the trader can take alone this week",
+   "One that changes the whole product line at once",
+   "One that depends on a county allocation"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-7",
+  "id": 2,
+  "prompt": "Why does this module say a plan should fit on one page?",
+  "correct": "Because a plan that is short enough to reread is the one that stays in use",
+  "options": [
+   "Because a plan that is short enough to reread is the one that stays in use",
+   "Because long plans are inaccurate",
+   "Because officials will not read more",
+   "Because paper is expensive"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-7",
+  "id": 3,
+  "prompt": "What should appear beside each named risk in a plan?",
+  "correct": "The response to that risk",
+  "options": [
+   "The cost of the risk",
+   "The date the risk is expected",
+   "The person to blame if it happens",
+   "The response to that risk"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-7",
+  "id": 4,
+  "prompt": "What is the purpose of a weekly review day?",
+  "correct": "To read the record against the plan so the plan stays in use and can be revised",
+  "options": [
+   "To meet the county officer",
+   "To pay the market fee",
+   "To read the record against the plan so the plan stays in use and can be revised",
+   "To restock"
+  ]
+ },
+ {
+  "course": "sauti-za-soko",
+  "module": "module-7",
+  "id": 5,
+  "prompt": "What does leading a market improvement require of a trader?",
+  "correct": "Explaining decisions, teaching the practice to others, rotating roles and preparing a successor",
+  "options": [
+   "Explaining decisions, teaching the practice to others, rotating roles and preparing a successor",
+   "Holding responsibility personally for as long as possible",
+   "Keeping records private so they cannot be questioned",
+   "Waiting for the county to act first"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-1",
+  "id": 1,
+  "prompt": "In a ten-member merry-go-round where everyone pays on time and no interest is charged, who gains the greatest financial advantage?",
+  "correct": "The first member to receive the pot",
+  "options": [
+   "Everyone gains exactly the same",
+   "The first member to receive the pot",
+   "The last member to receive the pot",
+   "The treasurer"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-1",
+  "id": 2,
+  "prompt": "Which safeguard best protects a group against misuse of its funds?",
+  "correct": "A written constitution, records open to all members, and two signatories for any withdrawal",
+  "options": [
+   "A written constitution, records open to all members, and two signatories for any withdrawal",
+   "Choosing the most trusted, well-liked member as treasurer",
+   "Keeping cash with the treasurer so payouts are fast",
+   "Raising contributions so small losses matter less"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-1",
+  "id": 3,
+  "prompt": "What does \"social collateral\" mean?",
+  "correct": "A member’s reputation and relationships, which are put at risk if they fail to pay",
+  "options": [
+   "A loan guaranteed by a bank",
+   "A member’s reputation and relationships, which are put at risk if they fail to pay",
+   "Money held back by the treasurer as a reserve",
+   "Physical property pledged to the group"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-2",
+  "id": 1,
+  "prompt": "Which of these is the best example of paper wealth?",
+  "correct": "A partly built house in another country",
+  "options": [
+   "A partly built house in another country",
+   "A paycheck deposited this morning",
+   "Cash in a mobile money wallet",
+   "Money in a checking account"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-2",
+  "id": 2,
+  "prompt": "Someone has 9,000 in accessible savings and essential monthly spending of 3,000. What is their runway?",
+  "correct": "3 months",
+  "options": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "9 months"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-2",
+  "id": 3,
+  "prompt": "Why should family support appear as a fixed line in a budget?",
+  "correct": "Planned, predictable giving protects both the relationship and the household, while unplanned rescues tend to arrive as emergencies",
+  "options": [
+   "Budgets should only include expenses you enjoy",
+   "It lets you avoid saving",
+   "It makes family members ask for less",
+   "Planned, predictable giving protects both the relationship and the household, while unplanned rescues tend to arrive as emergencies"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-3",
+  "id": 1,
+  "prompt": "Which question best tells you whether a debt is productive?",
+  "correct": "Will the purchase produce more income or savings than the loan costs, and can you repay if things go wrong?",
+  "options": [
+   "Did a trusted person recommend it?",
+   "Is it a business loan rather than a personal loan?",
+   "Is the interest rate under 20%?",
+   "Will the purchase produce more income or savings than the loan costs, and can you repay if things go wrong?"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-3",
+  "id": 2,
+  "prompt": "A lender charges 10% interest for a one-month loan. Roughly what is that per year, before compounding?",
+  "correct": "120%",
+  "options": [
+   "10%",
+   "12%",
+   "120%",
+   "60%"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-3",
+  "id": 3,
+  "prompt": "Which feature is the clearest warning sign of a predatory loan?",
+  "correct": "Fast approval with no check on your ability to repay, plus automatic rollover fees",
+  "options": [
+   "A fixed monthly repayment schedule",
+   "A written agreement",
+   "Fast approval with no check on your ability to repay, plus automatic rollover fees",
+   "Questions about your income before approval"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-4",
+  "id": 1,
+  "prompt": "Which question produces the most reliable information about a customer’s need?",
+  "correct": "\"Tell me about the last time this happened. What did you do, and what did it cost you?\"",
+  "options": [
+   "\"Do you not think this would really help?\"",
+   "\"How much would you pay for this in the future?\"",
+   "\"Tell me about the last time this happened. What did you do, and what did it cost you?\"",
+   "\"Would you use this if I built it?\""
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-4",
+  "id": 2,
+  "prompt": "Which is the strongest evidence of demand?",
+  "correct": "Fifteen customers pay a deposit, and ten buy again the next month",
+  "options": [
+   "A respected leader promises her members will buy",
+   "Fifteen customers pay a deposit, and ten buy again the next month",
+   "Many people share your announcement online",
+   "Twenty friends say it is a great idea"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-4",
+  "id": 3,
+  "prompt": "Why are repeat purchases more meaningful than first purchases in a close community?",
+  "correct": "Some people buy once out of social obligation, but only real need brings them back",
+  "options": [
+   "First purchases are always refunded",
+   "First purchases do not count as sales",
+   "Repeat customers pay higher prices",
+   "Some people buy once out of social obligation, but only real need brings them back"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-5",
+  "id": 1,
+  "prompt": "A product sells for 200, costs 120 per unit to make, and the business has fixed costs of 4,000 a month. What is the break-even point?",
+  "correct": "50 units",
+  "options": [
+   "20 units",
+   "33 units",
+   "50 units",
+   "80 units"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-5",
+  "id": 2,
+  "prompt": "Three producers start buying raw materials together in bulk. What is the main effect on each one?",
+  "correct": "Their variable cost per unit falls, so every sale earns more",
+  "options": [
+   "Their fixed costs disappear",
+   "Their prices automatically rise",
+   "Their sales automatically increase",
+   "Their variable cost per unit falls, so every sale earns more"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-5",
+  "id": 3,
+  "prompt": "Why should business owners count their own labor as a cost?",
+  "correct": "Without it, a business can look profitable while really surviving on unpaid work",
+  "options": [
+   "Customers expect to see it on receipts",
+   "It makes the business look bigger",
+   "Tax rules require it everywhere",
+   "Without it, a business can look profitable while really surviving on unpaid work"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-6",
+  "id": 1,
+  "prompt": "A small business has three profitable months in a row but cannot pay its supplier this week. What is the most likely cause?",
+  "correct": "Much of its profit is tied up in money customers still owe, or in unsold stock",
+  "options": [
+   "It loses money on every sale",
+   "Much of its profit is tied up in money customers still owe, or in unsold stock",
+   "Profit calculations are always wrong",
+   "The supplier raised prices"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-6",
+  "id": 2,
+  "prompt": "A business spends about 5,000 a week and holds 15,000 in cash, with no money expected for the next month. How many weeks can it cover?",
+  "correct": "3 weeks",
+  "options": [
+   "15 weeks",
+   "2 weeks",
+   "3 weeks",
+   "5 weeks"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-6",
+  "id": 3,
+  "prompt": "Why keep business and household money in separate wallets?",
+  "correct": "It lets you see whether the business is actually working and stops one side from quietly draining the other",
+  "options": [
+   "It eliminates the need for a budget",
+   "It increases sales",
+   "It is legally required everywhere",
+   "It lets you see whether the business is actually working and stops one side from quietly draining the other"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-7",
+  "id": 1,
+  "prompt": "A group decides to have no official leaders. A year later, three outspoken members make every decision. What does this illustrate?",
+  "correct": "The tyranny of structurelessness, where hidden hierarchies form without accountability",
+  "options": [
+   "Founder’s syndrome",
+   "Restorative accountability",
+   "Successful distributed leadership",
+   "The tyranny of structurelessness, where hidden hierarchies form without accountability"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-7",
+  "id": 2,
+  "prompt": "A member misplaces receipts and cannot account for part of a month’s contributions, with no sign of theft. Which response best reflects restorative accountability?",
+  "correct": "Name the problem openly, ask the member to help rebuild the records and cover any proven loss, and introduce a receipt system for everyone",
+  "options": [
+   "Have the chairperson take over the books personally",
+   "Ignore it to keep the peace",
+   "Name the problem openly, ask the member to help rebuild the records and cover any proven loss, and introduce a receipt system for everyone",
+   "Remove the member immediately"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-7",
+  "id": 3,
+  "prompt": "What is the main purpose of accountability structures such as open records and terms of office?",
+  "correct": "To protect both the group and honest leaders by making decisions and money visible",
+  "options": [
+   "To protect both the group and honest leaders by making decisions and money visible",
+   "To replace trust entirely",
+   "To show that members distrust their leaders",
+   "To slow down all decisions"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-8",
+  "id": 1,
+  "prompt": "A group uses consent decision-making. A member says she would personally prefer a different venue for the annual event, but cannot name any way the proposed venue would harm the group’s goals. What should happen?",
+  "correct": "The proposal proceeds, because a personal preference is not a reasoned objection",
+  "options": [
+   "The chair decides alone",
+   "The group switches to a majority vote",
+   "The proposal is blocked until she agrees",
+   "The proposal proceeds, because a personal preference is not a reasoned objection"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-8",
+  "id": 2,
+  "prompt": "A fishing cooperative gives a warning for a first rule violation, a fine for the second, and a temporary suspension for the third. Which of Ostrom’s principles is this?",
+  "correct": "Graduated sanctions",
+  "options": [
+   "Accessible conflict resolution",
+   "Clear membership",
+   "Graduated sanctions",
+   "Members help make the rules"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-8",
+  "id": 3,
+  "prompt": "Why should irreversible decisions get more time and evidence than reversible ones?",
+  "correct": "A mistake in a reversible decision can be corrected later, while an irreversible one cannot be undone",
+  "options": [
+   "A mistake in a reversible decision can be corrected later, while an irreversible one cannot be undone",
+   "Groups should never make irreversible decisions",
+   "Irreversible decisions are always more expensive",
+   "Reversible decisions do not matter"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-9",
+  "id": 1,
+  "prompt": "Which is the best example of a project goal?",
+  "correct": "\"Build and plant twenty raised beds by March 15\"",
+  "options": [
+   "\"Build and plant twenty raised beds by March 15\"",
+   "\"Have more garden meetings\"",
+   "\"Help the community be greener\"",
+   "\"Make the neighborhood nicer\""
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-9",
+  "id": 2,
+  "prompt": "A project is falling behind schedule. According to the project triangle, what must happen?",
+  "correct": "At least one of scope, time or resources has to change",
+  "options": [
+   "At least one of scope, time or resources has to change",
+   "Nothing; work harder and hope",
+   "The coordinator should do the remaining work alone",
+   "The project should be cancelled"
+  ]
+ },
+ {
+  "course": "building-wealth-together",
+  "module": "module-9",
+  "id": 3,
+  "prompt": "Why should every task have one clear owner, even when many people help?",
+  "correct": "When everyone is responsible, no one is, and tasks slip through the cracks",
+  "options": [
+   "Because volunteers prefer to work alone",
+   "Ownership is not important in community projects",
+   "So that person can be blamed if it fails",
+   "When everyone is responsible, no one is, and tasks slip through the cracks"
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-1",
+  "id": "q1",
+  "prompt": "Which description best fits a remittance as this module defines it?",
+  "correct": "Money sent by one household to another across a border, usually without repayment.",
+  "options": [
+   "A loan from an international bank to a government.",
+   "A share purchase in a foreign company.",
+   "Aid given by one country to another.",
+   "Money sent by one household to another across a border, usually without repayment."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-1",
+  "id": "q2",
+  "prompt": "Why does the module describe remittances as counter-cyclical?",
+  "correct": "They rise when the receiving country is in difficulty.",
+  "options": [
+   "They are paid back when the economy recovers.",
+   "They fall when the receiving economy improves.",
+   "They move in step with foreign investment.",
+   "They rise when the receiving country is in difficulty."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-1",
+  "id": "q3",
+  "prompt": "A country receives large sums through informal channels. What is the most likely effect on its official statistics?",
+  "correct": "They understate the amount received.",
+  "options": [
+   "They overstate the amount received.",
+   "They record it as foreign direct investment.",
+   "They record the amount accurately.",
+   "They understate the amount received."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-1",
+  "id": "q4",
+  "prompt": "Which list makes up the real cost of sending, as the module sets it out?",
+  "correct": "The fee, the exchange rate accepted, the time taken and the risk of loss.",
+  "options": [
+   "Only the advertised transfer fee.",
+   "Only the exchange rate.",
+   "Only the tax paid in the receiving country.",
+   "The fee, the exchange rate accepted, the time taken and the risk of loss."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-2",
+  "id": "q1",
+  "prompt": "A sender pays 200 in total, including the fee, and the recipient receives the equivalent of 190. What did the transfer cost, as a share of the amount sent?",
+  "correct": "5 per cent",
+  "options": [
+   "1 per cent",
+   "10 per cent",
+   "19 per cent",
+   "5 per cent"
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-2",
+  "id": "q2",
+  "prompt": "Why is comparing transfer fees alone misleading?",
+  "correct": "The exchange rate also carries a margin that the sender pays without seeing it as a charge.",
+  "options": [
+   "Fees are always too small to matter.",
+   "Fees are set by the receiving country.",
+   "Only banks charge fees.",
+   "The exchange rate also carries a margin that the sender pays without seeing it as a charge."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-2",
+  "id": "q3",
+  "prompt": "What most reliably makes a corridor cheaper, according to the module?",
+  "correct": "More competing providers and interoperable payment systems.",
+  "options": [
+   "A larger sending country population.",
+   "A shorter distance between the two countries.",
+   "Higher transfer volumes from a single provider.",
+   "More competing providers and interoperable payment systems."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-2",
+  "id": "q4",
+  "prompt": "What does the sustainable development goal target for remittance costs ask for?",
+  "correct": "Less than three per cent on average, and no corridor above five per cent.",
+  "options": [
+   "A flat fee of three units per transfer.",
+   "A single provider per corridor.",
+   "Free transfers by 2030.",
+   "Less than three per cent on average, and no corridor above five per cent."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-3",
+  "id": "q1",
+  "prompt": "Why does the module describe spending on food, school fees and medicine as investment rather than waste?",
+  "correct": "Because it sustains the household’s capacity to work, study and earn.",
+  "options": [
+   "Because it is counted as investment in national accounts.",
+   "Because it is spent locally by definition.",
+   "Because it is tax deductible.",
+   "Because it sustains the household’s capacity to work, study and earn."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-3",
+  "id": "q2",
+  "prompt": "What is the sharper risk behind the dependency argument, as the module frames it?",
+  "correct": "That one source of support carries almost everything, so a single shock removes the safety net.",
+  "options": [
+   "That governments stop collecting tax.",
+   "That households stop working entirely.",
+   "That one source of support carries almost everything, so a single shock removes the safety net.",
+   "That senders stop saving altogether."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-3",
+  "id": "q3",
+  "prompt": "Which arrangement keeps the most value in the receiving community?",
+  "correct": "Spending with a local trader who buys from nearby producers.",
+  "options": [
+   "Holding the money in a foreign currency account.",
+   "Spending at a shop supplied from outside the region.",
+   "Spending with a local trader who buys from nearby producers.",
+   "Transferring the money onward to a third country."
+  ]
+ },
+ {
+  "course": "diaspora-remittance-economy",
+  "module": "module-3",
+  "id": "q4",
+  "prompt": "Which policy choice would most directly lower the cost of receiving support in a rural area?",
+  "correct": "Extending agent networks and interoperable digital payments to rural areas.",
+  "options": [
+   "Extending agent networks and interoperable digital payments to rural areas.",
+   "Limiting the number of providers to simplify the market.",
+   "Requiring transfers to pass through a single state bank.",
+   "Taxing incoming transfers."
+  ]
+ }
+]

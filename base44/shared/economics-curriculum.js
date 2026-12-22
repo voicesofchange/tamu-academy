@@ -95,12 +95,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which statement best defines scarcity?',
             options: [
-              'A situation in which no resources exist',
               'A situation in which resources are limited relative to possible uses',
+              'A situation in which no resources exist',
               'A temporary increase in prices',
               'A decision made only by governments',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Scarcity means resources are limited relative to the many possible ways they could be used.',
           },
@@ -110,11 +110,11 @@ export const ECONOMICS_MODULE_CONTENT = {
               'A county government chooses to spend additional funding on a new road instead of expanding a health clinic. What is the opportunity cost?',
             options: [
               'The total price of the road',
-              'The taxes collected by the county',
               'The clinic expansion that was not funded',
+              'The taxes collected by the county',
               'The number of people using the road',
             ],
-            correctIndex: 2,
+            correctIndex: 1,
             feedback:
               'Opportunity cost is the most valuable alternative given up \u2014 in this case, expanding the clinic.',
           },
@@ -124,10 +124,10 @@ export const ECONOMICS_MODULE_CONTENT = {
             options: [
               'A national court',
               'A commercial bank',
-              'A government tax agency',
               'A community savings group based on trust and shared obligations',
+              'A government tax agency',
             ],
-            correctIndex: 3,
+            correctIndex: 2,
             feedback:
               'Community savings groups may operate through trust, relationships, and shared norms.',
           },
@@ -138,10 +138,10 @@ export const ECONOMICS_MODULE_CONTENT = {
             options: [
               'The worker does not understand economics.',
               'The choice is necessarily irrational because it reduces personal savings.',
-              'The choice may reflect family obligations, social incentives, shared security, and cultural expectations.',
               'The choice has no economic significance because it involves relatives.',
+              'The choice may reflect family obligations, social incentives, shared security, and cultural expectations.',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'Economic decisions can reflect family responsibility, culture, reciprocity, and collective security.',
           },
@@ -267,12 +267,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which statement best describes informal economic activity?',
             options: [
-              'Activity that is always illegal and should not be counted',
               'Activity operating partly or fully outside some registration, taxation, labour-protection, or regulatory systems',
+              'Activity that is always illegal and should not be counted',
               'Activity performed only within households',
               'Activity that never interacts with formal institutions',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Informal activity operates partly or fully outside some formal registration, taxation, labour-protection, or regulatory systems. It is not automatically illegal or unimportant.',
           },
@@ -281,11 +281,11 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'Why is unpaid care work economically significant?',
             options: [
               'It has no economic value because no wage is paid',
-              'It matters only when it is performed by a registered business',
               'It supports paid work, education, health, and household survival even when it is not fully counted',
+              'It matters only when it is performed by a registered business',
               'It is the same as unemployment',
             ],
-            correctIndex: 2,
+            correctIndex: 1,
             feedback:
               'Unpaid care and household production support paid work, education, health, and survival even when no wage is exchanged.',
           },
@@ -294,11 +294,11 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'Which example best illustrates underemployment?',
             options: [
               'A worker has stable hours, a contract, and sufficient income',
-              'A trained technician works a few casual hours and wants more work',
               'A retired person is not seeking employment',
+              'A trained technician works a few casual hours and wants more work',
               'A student chooses not to work during examinations',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Underemployment includes too few hours, insufficient income, or work that does not fully use a person\u2019s skills.',
           },
@@ -307,12 +307,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt:
               'A farmer produces tomatoes, but poor roads cause delays and spoilage before the tomatoes reach market. Which lesson concept best explains the constraint?',
             options: [
-              'Infrastructure shapes productivity and market access',
               'The farmer is not participating in the economy',
               'Informal work has no connection to formal systems',
               'GDP automatically solves local transport problems',
+              'Infrastructure shapes productivity and market access',
             ],
-            correctIndex: 0,
+            correctIndex: 3,
             feedback:
               'Roads and transport systems affect market access, spoilage, productivity, and income.',
           },
@@ -465,12 +465,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which statement best defines inflation?',
             options: [
-              'Any increase in the price of one product',
               'A sustained increase in the general level of prices across an economy',
+              'Any increase in the price of one product',
               'A reduction in the number of people working',
               'A government decision to increase wages',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Inflation refers to a broad and sustained rise in the general price level. A single price increase may have a specific cause and does not necessarily represent economy-wide inflation.',
           },
@@ -493,11 +493,11 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'Which example best illustrates underemployment?',
             options: [
               'A worker has stable full-time hours and sufficient income',
-              'A qualified electrician receives only a few casual hours each week and wants more work',
               'A retired person is not seeking work',
+              'A qualified electrician receives only a few casual hours each week and wants more work',
               'A student chooses not to work during an examination period',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Underemployment includes too few hours, insufficient income, or work that does not fully use a person\u2019s skills.',
           },
@@ -506,12 +506,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt:
               'A central bank raises interest rates to reduce inflation. Which trade-off is most likely?',
             options: [
-              'Loans may become more expensive for households and businesses',
               'Every household immediately receives a higher wage',
               'Imported goods automatically become free',
               'Underemployment disappears immediately',
+              'Loans may become more expensive for households and businesses',
             ],
-            correctIndex: 0,
+            correctIndex: 3,
             feedback:
               'Higher interest rates can reduce borrowing and spending, but they also increase financing costs and may slow investment or hiring.',
           },
@@ -644,12 +644,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which statement best explains a trade deficit?',
             options: [
-              'It always proves that an economy has failed',
               'It occurs when the value of imports exceeds the value of exports',
+              'It always proves that an economy has failed',
               'It means a country has no exports',
               'It occurs only when a government borrows from another country',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'A trade deficit occurs when imports exceed exports. Its implications depend on what is imported, how it is financed, and whether imports expand productive capacity.',
           },
@@ -659,11 +659,11 @@ export const ECONOMICS_MODULE_CONTENT = {
               'What is a likely effect when a national currency loses value against the currency used to pay for imports?',
             options: [
               'Imports become cheaper in local currency',
-              'Foreign-currency debt becomes easier to repay',
               'Imported fuel and medicine may become more expensive in local currency',
+              'Foreign-currency debt becomes easier to repay',
               'Global commodity prices disappear',
             ],
-            correctIndex: 2,
+            correctIndex: 1,
             feedback:
               'Currency depreciation raises the local-currency cost of imports and foreign-currency obligations.',
           },
@@ -673,11 +673,11 @@ export const ECONOMICS_MODULE_CONTENT = {
               'Which change would most directly help a producing country retain more value from a commodity?',
             options: [
               'Exporting only the raw commodity',
-              'Expanding local processing, branding, and market access',
               'Eliminating all domestic suppliers',
+              'Expanding local processing, branding, and market access',
               'Avoiding all regional trade',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Local processing, branding, and market access can help a producing economy retain more value.',
           },
@@ -686,11 +686,11 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'What does debt service refer to?',
             options: [
               'The value of all goods exported in one year',
-              'Principal and interest payments made on debt',
               'Any public spending on roads or schools',
               'The amount of money held by private banks',
+              'Principal and interest payments made on debt',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'Debt service consists of principal and interest payments.',
           },
@@ -824,12 +824,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which statement best distinguishes economic growth from development?',
             options: [
-              'Growth measures only population, while development measures exports',
               'Growth concerns increases in output, while development also considers wellbeing, opportunity, capability, and distribution',
+              'Growth measures only population, while development measures exports',
               'Growth and development always mean exactly the same thing',
               'Development refers only to foreign aid',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Economic growth concerns increases in output, while development also considers wellbeing, opportunity, capability, and how gains are distributed.',
           },
@@ -850,12 +850,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 3,
             prompt: 'How can an institution reinforce inequality?',
             options: [
-              'By applying rules or access requirements that mainly benefit people who already possess assets, connections, or influence',
               'By guaranteeing that every person receives the same outcome',
               'By eliminating every informal relationship',
+              'By applying rules or access requirements that mainly benefit people who already possess assets, connections, or influence',
               'By measuring GDP more frequently',
             ],
-            correctIndex: 0,
+            correctIndex: 2,
             feedback:
               'Institutions can reinforce inequality when rules, access requirements, or enforcement mainly benefit people who already possess assets, connections, or influence.',
           },
@@ -865,10 +865,10 @@ export const ECONOMICS_MODULE_CONTENT = {
             options: [
               'Did national output rise?',
               'Did exports increase?',
-              'Were people able to gain access, voice, capability, security, accountability, and dignity?',
               'Did one sector attract foreign investment?',
+              'Were people able to gain access, voice, capability, security, accountability, and dignity?',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'Inclusive development asks whether people gain access, voice, capability, security, accountability, and dignity.',
           },
@@ -877,12 +877,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt:
               'A country has had strong national growth, but a large region consistently lags in school completion, electricity, safe water, and access to trained health workers. Which response best applies the inclusive-development framework introduced in this module?',
             options: [
-              'Set only a higher national-output target and measure success by GDP growth in the lagging region',
               'Examine who has access and who is excluded, the formal and informal institutions shaping exclusion, the historical and geographic conditions behind the gap, and propose an institutional reform that expands access, voice, capability, and dignity',
+              'Set only a higher national-output target and measure success by GDP growth in the lagging region',
               'Raise the national income-tax rate without changing public-service delivery or institutions in the lagging region',
               'Concentrate all new services in the capital city and assume residents of the lagging region will eventually migrate',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'An inclusive-development response examines access, voice, capability, security, accountability, and dignity; recognises formal and informal institutions and historical or geographic conditions; and proposes institutional reform rather than relying on national output growth alone.',
           },
@@ -1179,11 +1179,11 @@ export const ECONOMICS_MODULE_CONTENT = {
             prompt: 'Which policy approach is most consistent with inclusive digital transformation?',
             options: [
               'Expanding digital platforms without investing in electricity, connectivity, skills, or worker protection',
-              'Combining infrastructure, affordable access, local capacity, data governance, skills, and safeguards for workers and communities',
               'Allowing only foreign firms to own digital infrastructure and data',
+              'Combining infrastructure, affordable access, local capacity, data governance, skills, and safeguards for workers and communities',
               'Treating technology as separate from institutions and inequality',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Inclusive digital transformation requires infrastructure, access, skills, local capacity, governance, and protections. Technology alone does not guarantee broad participation or fair outcomes.',
           },
@@ -1193,10 +1193,10 @@ export const ECONOMICS_MODULE_CONTENT = {
             options: [
               'When it only increases the movement of imported finished goods',
               'When each country avoids regional coordination and supply chains',
-              'When it connects African producers, infrastructure, finance, standards, and markets in ways that expand productive capacity',
               'When smaller economies are excluded from implementation decisions',
+              'When it connects African producers, infrastructure, finance, standards, and markets in ways that expand productive capacity',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'Regional integration supports transformation when it helps build African supply chains, productive capacity, infrastructure, and market access rather than merely reorganizing existing imports.',
           },
@@ -1204,12 +1204,12 @@ export const ECONOMICS_MODULE_CONTENT = {
             id: 4,
             prompt: 'Which statement best describes economic sovereignty in this module?',
             options: [
-              'Complete isolation from global trade and technology',
               'The capacity to make strategic decisions, negotiate terms, govern key assets, and retain meaningful value while participating in the global economy',
+              'Complete isolation from global trade and technology',
               'Government ownership of every business and household asset',
               'Refusing all foreign investment regardless of its terms',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Economic sovereignty concerns strategic capacity, ownership, bargaining power, and the ability to retain value. It does not require isolation or the rejection of all external partnership.',
           },

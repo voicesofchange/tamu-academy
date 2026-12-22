@@ -128,12 +128,12 @@ export const WEALTH_MODULE_CONTENT = {
             prompt:
               'In a ten-member merry-go-round where everyone pays on time and no interest is charged, who gains the greatest financial advantage?',
             options: [
-              'The last member to receive the pot',
               'The first member to receive the pot',
+              'The last member to receive the pot',
               'Everyone gains exactly the same',
               'The treasurer',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'The first recipient gets the full pot immediately and repays it over time, which works like an interest-free loan. Everyone receives the same total, but not at the same time.',
           },
@@ -155,11 +155,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'What does "social collateral" mean?',
             options: [
               'Physical property pledged to the group',
-              'A member\u2019s reputation and relationships, which are put at risk if they fail to pay',
               'Money held back by the treasurer as a reserve',
               'A loan guaranteed by a bank',
+              'A member\u2019s reputation and relationships, which are put at risk if they fail to pay',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'Savings circles lend on trust rather than property, and a member\u2019s standing in the community is what they stand to lose.',
           },
@@ -281,12 +281,12 @@ export const WEALTH_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which of these is the best example of paper wealth?',
             options: [
-              'Cash in a mobile money wallet',
               'A partly built house in another country',
+              'Cash in a mobile money wallet',
               'Money in a checking account',
               'A paycheck deposited this morning',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'A partly built house has real value, but it cannot be turned into usable cash quickly, especially from another country. The other options are cash available now.',
           },
@@ -303,11 +303,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Why should family support appear as a fixed line in a budget?',
             options: [
               'It makes family members ask for less',
-              'Planned, predictable giving protects both the relationship and the household, while unplanned rescues tend to arrive as emergencies',
               'Budgets should only include expenses you enjoy',
+              'Planned, predictable giving protects both the relationship and the household, while unplanned rescues tend to arrive as emergencies',
               'It lets you avoid saving',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'A clear, fixed amount lets you give generously without putting your own stability at risk, and it gives your family something they can rely on.',
           },
@@ -419,12 +419,12 @@ export const WEALTH_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which question best tells you whether a debt is productive?',
             options: [
-              'Is the interest rate under 20%?',
               'Will the purchase produce more income or savings than the loan costs, and can you repay if things go wrong?',
+              'Is the interest rate under 20%?',
               'Is it a business loan rather than a personal loan?',
               'Did a trusted person recommend it?',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Productive capital pays for itself and stays survivable when things go wrong. Labels like "business loan" and low-sounding rates do not guarantee either.',
           },
@@ -442,11 +442,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Which feature is the clearest warning sign of a predatory loan?',
             options: [
               'A written agreement',
-              'Questions about your income before approval',
               'Fast approval with no check on your ability to repay, plus automatic rollover fees',
+              'Questions about your income before approval',
               'A fixed monthly repayment schedule',
             ],
-            correctIndex: 2,
+            correctIndex: 1,
             feedback:
               'Predatory lenders profit when borrowers struggle, so they skip affordability checks and design loans that renew instead of ending.',
           },
@@ -567,10 +567,10 @@ export const WEALTH_MODULE_CONTENT = {
             options: [
               '"Would you use this if I built it?"',
               '"Do you not think this would really help?"',
-              '"Tell me about the last time this happened. What did you do, and what did it cost you?"',
               '"How much would you pay for this in the future?"',
+              '"Tell me about the last time this happened. What did you do, and what did it cost you?"',
             ],
-            correctIndex: 2,
+            correctIndex: 3,
             feedback:
               'People describe past events far more accurately than they predict their future behavior. The other questions invite polite agreement.',
           },
@@ -578,12 +578,12 @@ export const WEALTH_MODULE_CONTENT = {
             id: 2,
             prompt: 'Which is the strongest evidence of demand?',
             options: [
+              'Fifteen customers pay a deposit, and ten buy again the next month',
               'Twenty friends say it is a great idea',
               'A respected leader promises her members will buy',
-              'Fifteen customers pay a deposit, and ten buy again the next month',
               'Many people share your announcement online',
             ],
-            correctIndex: 2,
+            correctIndex: 0,
             feedback:
               'Deposits and repeat purchases cost customers real money more than once. Praise, promises and shares cost nothing.',
           },
@@ -722,11 +722,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Three producers start buying raw materials together in bulk. What is the main effect on each one?',
             options: [
               'Their prices automatically rise',
-              'Their variable cost per unit falls, so every sale earns more',
               'Their fixed costs disappear',
               'Their sales automatically increase',
+              'Their variable cost per unit falls, so every sale earns more',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'Bulk buying lowers the cost per unit, which raises the margin on each sale. It does not change prices or guarantee more customers by itself.',
           },
@@ -734,12 +734,12 @@ export const WEALTH_MODULE_CONTENT = {
             id: 3,
             prompt: 'Why should business owners count their own labor as a cost?',
             options: [
-              'Tax rules require it everywhere',
               'Without it, a business can look profitable while really surviving on unpaid work',
+              'Tax rules require it everywhere',
               'It makes the business look bigger',
               'Customers expect to see it on receipts',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'If the owner stops working for free, an unpriced business may collapse. Counting labor shows its true sustainability.',
           },
@@ -859,11 +859,11 @@ export const WEALTH_MODULE_CONTENT = {
               'A small business has three profitable months in a row but cannot pay its supplier this week. What is the most likely cause?',
             options: [
               'It loses money on every sale',
-              'Much of its profit is tied up in money customers still owe, or in unsold stock',
               'Profit calculations are always wrong',
+              'Much of its profit is tied up in money customers still owe, or in unsold stock',
               'The supplier raised prices',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'Profit counts sales when they are made, but cash only arrives when customers pay, so profit can be locked in receivables or inventory.',
           },
@@ -881,11 +881,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Why keep business and household money in separate wallets?',
             options: [
               'It is legally required everywhere',
-              'It lets you see whether the business is actually working and stops one side from quietly draining the other',
               'It increases sales',
               'It eliminates the need for a budget',
+              'It lets you see whether the business is actually working and stops one side from quietly draining the other',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'When the money is mixed, neither the business nor the household can be planned properly. Separation makes both visible.',
           },
@@ -1034,12 +1034,12 @@ export const WEALTH_MODULE_CONTENT = {
             prompt:
               'What is the main purpose of accountability structures such as open records and terms of office?',
             options: [
-              'To show that members distrust their leaders',
               'To protect both the group and honest leaders by making decisions and money visible',
+              'To show that members distrust their leaders',
               'To slow down all decisions',
               'To replace trust entirely',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'Visible structures protect good leaders from suspicion and the group from misuse. They support trust rather than replace it.',
           },
@@ -1162,8 +1162,13 @@ export const WEALTH_MODULE_CONTENT = {
             id: 2,
             prompt:
               'A fishing cooperative gives a warning for a first rule violation, a fine for the second, and a temporary suspension for the third. Which of Ostrom\u2019s principles is this?',
-            options: ['Clear membership', 'Graduated sanctions', 'Members help make the rules', 'Accessible conflict resolution'],
-            correctIndex: 1,
+            options: [
+            'Clear membership',
+            'Members help make the rules',
+            'Graduated sanctions',
+            'Accessible conflict resolution',
+          ],
+            correctIndex: 2,
             feedback:
               'Graduated sanctions start mild and increase with repeated violations, enforcing rules while keeping members in the community.',
           },
@@ -1172,11 +1177,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Why should irreversible decisions get more time and evidence than reversible ones?',
             options: [
               'Irreversible decisions are always more expensive',
-              'A mistake in a reversible decision can be corrected later, while an irreversible one cannot be undone',
               'Reversible decisions do not matter',
               'Groups should never make irreversible decisions',
+              'A mistake in a reversible decision can be corrected later, while an irreversible one cannot be undone',
             ],
-            correctIndex: 1,
+            correctIndex: 3,
             feedback:
               'The cost of being wrong is much higher when you cannot change course, so it is worth slowing down.',
           },
@@ -1299,12 +1304,12 @@ export const WEALTH_MODULE_CONTENT = {
             id: 1,
             prompt: 'Which is the best example of a project goal?',
             options: [
-              '"Help the community be greener"',
               '"Build and plant twenty raised beds by March 15"',
+              '"Help the community be greener"',
               '"Have more garden meetings"',
               '"Make the neighborhood nicer"',
             ],
-            correctIndex: 1,
+            correctIndex: 0,
             feedback:
               'It is specific and checkable, with a clear finish line and deadline. The others can never be clearly finished.',
           },
@@ -1326,11 +1331,11 @@ export const WEALTH_MODULE_CONTENT = {
             prompt: 'Why should every task have one clear owner, even when many people help?',
             options: [
               'So that person can be blamed if it fails',
-              'When everyone is responsible, no one is, and tasks slip through the cracks',
               'Because volunteers prefer to work alone',
+              'When everyone is responsible, no one is, and tasks slip through the cracks',
               'Ownership is not important in community projects',
             ],
-            correctIndex: 1,
+            correctIndex: 2,
             feedback:
               'A named owner makes sure someone is watching the task and will raise a problem early. It is about follow-through, not blame.',
           },
