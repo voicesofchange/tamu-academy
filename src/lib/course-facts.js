@@ -98,6 +98,14 @@ export function getCourseFacts(slug) {
   return COURSE_FACTS[slug] || null;
 }
 
+/**
+ * A course's learning-area id, whether or not it is listed yet (a draft
+ * course's overview page still shows the area it belongs to).
+ */
+export function getCourseAreaId(slug) {
+  return (COURSE_PRESENTATION[slug] && COURSE_PRESENTATION[slug].area) || null;
+}
+
 export function getLearningArea(id) {
   return LEARNING_AREAS.find((a) => a.id === id) || null;
 }

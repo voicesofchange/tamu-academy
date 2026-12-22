@@ -119,12 +119,29 @@ check('history lists own attempts, newest first, both kinds', attempts.length ==
   && attempts.every((a, i) => i === 0 || String(attempts[i - 1].submittedAt) >= String(a.submittedAt)), `count=${attempts.length}`);
 check('history reports lessons and scores', attempts.filter((a) => a.lessonId === 'm1-l1').length === 4);
 
-// Other modules (lessons without graded questions) are unchanged.
-db.ModuleProgress.push({ id: 'Pm1', learner_id: 'L2', course_slug: SLUG, module_slug: 'module-1', status: 'completed', completed_at: '2026-12-01T00:00:00Z' });
-r = await call(updateProgress, { courseSlug: SLUG, moduleRoute: 'module-2', action: 'complete_step', step: 'lesson' }, other);
-check('module 2 (not yet graded) keeps its self-attested lesson step', r.status === 200, JSON.stringify(r.body));
-r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-2' }, other);
-check('module 2 lessons still use their self-check', r.status === 200 && !!r.body.module.lessons[0].check && !r.body.module.lessons[0].questions);
+// Modules not yet converted (lessons without graded questions) are unchanged.
+const L = await import(`${R}/shared/template-lessons.js`);
+const UNGRADED = Object.keys(C).find((key) => Array.isArray(C[key].lessons) && C[key].lessons.length && !L.hasInteractiveLessons(C[key]) && C[key].lessons.some((l) => l.check));
+if (UNGRADED) {
+  const n = Number(UNGRADED.split('-')[1]);
+  for (let i = 1; i < n; i += 1) db.ModuleProgress.push({ id: `Pu${i}`, learner_id: 'L2', course_slug: SLUG, module_slug: `module-${i}`, status: 'completed', completed_at: '2026-12-01T00:00:00Z' });
+  r = await call(updateProgress, { courseSlug: SLUG, moduleRoute: UNGRADED, action: 'complete_step', step: 'lesson' }, other);
+  check(`${UNGRADED} (not yet graded) keeps its self-attested lesson step`, r.status === 200, JSON.stringify(r.body));
+  r = await call(getModule, { courseSlug: SLUG, moduleRoute: UNGRADED }, other);
+  check(`${UNGRADED} lessons still use their self-check`, r.status === 200 && !!r.body.module.lessons[0].check && !r.body.module.lessons[0].questions);
+} else {
+  console.log('(every module with lessons is graded; the ungraded-module checks do not apply)');
+}
+
+// Every graded module's questions are well formed, and none leaks its keys.
+const svc = await import(`${R}/shared/course-template-service.js`);
+for (const key of Object.keys(C).filter((k) => L.hasInteractiveLessons(C[k]))) {
+  const problems = L.lessonQuestionProblems(C[key]);
+  check(`${key}: lesson questions well formed`, problems.length === 0, problems.join('; '));
+  check(`${key}: no answer keys or explanations sent`, !/correctIndex|"explanation"/.test(JSON.stringify(svc.withoutAnswerKey(C[key]).lessons)));
+}
+const allIds = Object.values(C).flatMap((m) => (m.lessons || []).flatMap((l) => (l.questions || []).map((q) => q.id)));
+check('question ids are unique across the course', new Set(allIds).size === allIds.length);
 
 console.log(`\n${results.filter(Boolean).length}/${results.length} checks passed`);
 process.exit(results.every(Boolean) ? 0 : 1);

@@ -118,7 +118,7 @@ The tests below release it in memory only, never on the live app.
 - **History:** lists the learner's own attempts, newest first.
 - **Other modules:** Module 2 is unchanged.
 
-**Browser test of Module 1** (`capstone-test/module1-browser.mjs`): 33 of 33
+**Browser test of Module 1** (first written as `module1-browser.mjs`, now `capstone-test/graded-module-browser.mjs module-1`): 33 of 33
 checks pass, against the real handlers.
 - Enrollment; opens at Lesson 1 of 5; no empty video area.
 - The submit button waits for every answer; viewing a lesson records nothing.

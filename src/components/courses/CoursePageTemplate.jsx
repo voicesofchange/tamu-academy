@@ -11,7 +11,7 @@ import EconomicsCourseProgress from '@/components/courses/EconomicsCourseProgres
 import AtAGlanceCard from '@/components/courses/shared/AtAGlanceCard';
 import LearningAreaBadge from '@/components/courses/shared/LearningAreaBadge';
 import SectionJumpBar from '@/components/courses/shared/SectionJumpBar';
-import { getCourseFacts } from '@/lib/course-facts';
+import { getCourseFacts, getCourseAreaId } from '@/lib/course-facts';
 import { useAuth } from '@/lib/AuthContext';
 import { useTranslation } from '@/lib/i18n';
 import { fillTemplate } from '@/lib/i18n/fill-template';
@@ -60,6 +60,7 @@ export default function CoursePageTemplate({
   const { isAuthenticated } = useAuth();
   const { hash } = useLocation();
   const facts = getCourseFacts(course.slug);
+  const areaId = facts ? facts.areaId : getCourseAreaId(course.slug);
 
   // A link to one of this page's sections (the homepage's View Syllabus goes
   // to #syllabus) lands there once the page has laid out, including on a
@@ -101,7 +102,7 @@ export default function CoursePageTemplate({
           transition={{ duration: 0.7, ease: 'easeOut', delay: 0.1 }}
         >
           <div className="cpt-hero-main">
-            {facts && <LearningAreaBadge areaId={facts.areaId} />}
+            {areaId && <LearningAreaBadge areaId={areaId} />}
             <h1 className="font-heading cpt-title">{course.title}</h1>
             {course.subtitle && <p className="font-body cpt-subtitle">{course.subtitle}</p>}
             <div className="cpt-action"><CourseActionButton courseSlug={course.slug} /></div>
