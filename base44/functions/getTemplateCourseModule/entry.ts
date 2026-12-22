@@ -14,7 +14,7 @@ import {
 import { recordModuleOpened } from '../../shared/module-open-tracking.js';
 import { isModulePreviewRequest } from '../../shared/module-preview.js';
 import { getTemplateModuleMeta, isTemplateModulePublished } from '../../shared/course-template-config.js';
-import { getModuleSources } from '../../shared/diaspora-remittance-sources.js';
+import { getTemplateModuleSources } from '../../shared/template-course-sources.js';
 
 /**
  * getTemplateCourseModule — the single module endpoint for every course built
@@ -101,7 +101,7 @@ export default async function (req: Request): Promise<Response> {
 
     // The module's source list is quoted material — titles and URLs as
     // published — so it is attached after translation and never translated.
-    const sources = getModuleSources(courseSlug, moduleRoute);
+    const sources = getTemplateModuleSources(courseSlug, moduleRoute);
 
     // Record the learner's first open of this module, apart from completion.
     // Administrators previewing content are not learners, so their opens are

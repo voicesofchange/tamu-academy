@@ -12,6 +12,7 @@ import CourseCompleteFooter from '@/components/courses/player/CourseCompleteFoot
 import { useCoursePlayerLabels } from '@/components/courses/player/CoursePlayerLabelsProvider';
 import { moduleSteps, stepAnchorId, REQUIREMENT_LABEL_KEYS } from '@/components/courses/template/template-player-steps';
 import ModuleSources from '@/components/courses/module/ModuleSources';
+import TemplateLessonBlocks, { AnswerGuidance, ModuleDownloads } from '@/components/courses/template/TemplateLessonBlocks';
 import { base44 } from '@/api/base44Client';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
@@ -47,6 +48,8 @@ const CONTENT = {
   certificateReady: 'Your course certificate is ready when you are.',
   yourCertificate: 'Your certificate of completion',
   viewCertificate: 'View your certificate →',
+  downloadsEyebrow: 'Resources',
+  downloadsHeading: 'Downloads',
   sourcesEyebrow: 'Sources',
   sourcesHeading: 'Sources',
   unsourcedHeading: 'Unsourced claims',
@@ -198,7 +201,14 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
             )}
           </div>
         ))}
+        <TemplateLessonBlocks lessons={module.lessons} />
       </ModuleLessonSection>
+
+      {Array.isArray(module.resources) && module.resources.length > 0 && (
+        <ModuleLessonSection id={stepAnchorId('resources')} eyebrow={c.downloadsEyebrow} heading={c.downloadsHeading}>
+          <ModuleDownloads resources={module.resources} />
+        </ModuleLessonSection>
+      )}
 
       {module.activity && (
         <ModuleLessonSection id={stepAnchorId('activity')} eyebrow={c.tryIt} heading={c.tryItHeading}>
@@ -208,6 +218,7 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
               <li key={stepIndex} style={{ marginBottom: '0.6rem' }}>{step}</li>
             ))}
           </ol>
+          <AnswerGuidance solution={module.activity.solution} />
         </ModuleLessonSection>
       )}
 

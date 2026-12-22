@@ -1,0 +1,63 @@
+{
+  "module1": {
+    "file": "mwangaza_permit_applications_q1_2025.csv",
+    "total_applications": 40,
+    "decided": 32,
+    "pending": 8,
+    "approved": 25,
+    "rejected": 7,
+    "online_applications": 17,
+    "walkin_applications": 23,
+    "mean_days_all_decided": 13.6,
+    "median_days_all_decided": 12.5,
+    "mean_days_online": 8,
+    "mean_days_walkin": 17,
+    "decided_online": 12,
+    "decided_walkin": 20,
+    "longest_days": 30,
+    "shortest_days": 4,
+    "over_14_days": 13,
+    "approval_rate_of_decided_pct": 78.1,
+    "applications_by_ward": {
+      "Kati": 10,
+      "Ziwani": 5,
+      "Milimani": 6,
+      "Mto Safi": 6,
+      "Barabara": 13
+    }
+  },
+  "module2": {
+    "file": "mwangaza_service_offices_jan_jun_2025.csv",
+    "months": 6,
+    "offices": {
+      "Kati Service Office": {
+        "total_received": 947,
+        "total_completed": 895,
+        "completion_rate_pct": 94.5,
+        "completed_per_staff_per_month": 24.9,
+        "mean_processing_days": 7.5,
+        "total_budget_ksh": 2502000,
+        "budget_per_completed_ksh": 2796,
+        "total_complaints": 32,
+        "complaints_per_100_completed": 3.6,
+        "total_reopened": 22,
+        "reopened_per_100_completed": 2.5,
+        "total_training_hours": 47
+      },
+      "Ziwani Service Office": {
+        "total_received": 1011,
+        "total_completed": 800,
+        "completion_rate_pct": 79.1,
+        "completed_per_staff_per_month": 22.2,
+        "mean_processing_days": 14.4,
+        "total_budget_ksh": 2524000,
+        "budget_per_completed_ksh": 3155,
+        "total_complaints": 65,
+        "complaints_per_100_completed": 8.1,
+        "total_reopened": 47,
+        "reopened_per_100_completed": 5.9,
+        "total_training_hours": 10
+      }
+    }
+  }
+}

@@ -34,6 +34,8 @@
  * Server-side only. Never import this file from src/.
  */
 
+import { GOVERNMENT_ANALYTICS_CURRICULUM } from './government-analytics-curriculum.js';
+
 export const TEMPLATE_CURRICULUM = {
   // ── Example course ──────────────────────────────────────────────────────
   'template-example': {
@@ -559,6 +561,10 @@ export const TEMPLATE_CURRICULUM = {
       requirements: ['lesson', 'activity', 'knowledge_check', 'reflection'],
     },
   },
+  // Government Analytics: Using Data to Improve Public Services. Its modules
+  // live in their own file; modules not yet written are absent here and
+  // return 404 until they are added.
+  'government-analytics': GOVERNMENT_ANALYTICS_CURRICULUM,
 };
 
 /** The content for one module, or null when the curriculum does not hold it. */
