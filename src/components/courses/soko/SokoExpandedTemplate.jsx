@@ -74,7 +74,7 @@ export default function SokoExpandedTemplate({
   prevPath = null,
   nextModule = null,
   nextPath = null,
-  nextLabel = uiText.nextModule,
+  nextLabel: nextLabelProp,
   canSave = false,
   facilitatorSlot = null,
   onActivitySaved,
@@ -82,6 +82,7 @@ export default function SokoExpandedTemplate({
   onProgressChange,
 }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-soko-sokoexpandedtemplate', UI_TEXT);
+  const nextLabel = nextLabelProp || uiText.nextModule;
   const labels = useSokoLabels();
   const [quizPassedTrigger, setQuizPassedTrigger] = useState(0);
   const coursePath = `/courses/${courseSlug}`;

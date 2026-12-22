@@ -36,6 +36,9 @@ export default [
     },
     rules: {
       "no-unused-vars": "off",
+      // The recommended rule set is replaced by this list, so undefined names
+      // must be caught explicitly (a missed one broke Mental Health modules).
+      "no-undef": "error",
       "react/jsx-uses-vars": "error",
       "react/jsx-uses-react": "error",
       "unused-imports/no-unused-imports": "error",

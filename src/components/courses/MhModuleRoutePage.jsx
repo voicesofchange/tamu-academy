@@ -199,6 +199,7 @@ function sameReport(a, b) {
  */
 function MhPlayerFrame({ moduleRoute, found, lesson }) {
   const L = useCoursePlayerLabels();
+  const { language } = useTranslation();
   const { preview } = useModulePreview();
   // Same page key as the course overview, so its translation is reused.
   const { content: translatedCourse } = useTranslatedContent('mh-course-data', MENTAL_HEALTH_COURSE);
