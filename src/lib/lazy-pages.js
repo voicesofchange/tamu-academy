@@ -78,6 +78,7 @@ export const Privacy = lazyPage(() => import('@/pages/Privacy'));
 export const PartnershipInquiry = lazyPage(() => import('@/pages/PartnershipInquiry'));
 
 export const MyCourses = lazyPage(() => import('@/pages/MyCourses'));
+export const Connections = lazyPage(() => import('@/pages/Connections'));
 export const MotivationCoach = lazyPage(() => import('@/pages/MotivationCoach'));
 export const Welcome = lazyPage(() => import('@/pages/Welcome'));
 export const Profile = lazyPage(() => import('@/pages/Profile'));

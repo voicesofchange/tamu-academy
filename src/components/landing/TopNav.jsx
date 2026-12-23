@@ -10,6 +10,7 @@ import {
   LEARNER_LINKS,
   LEARNER_CORE_LINKS,
   READING_LINKS,
+  withConnections,
   NavIcon,
   desktopTabStyle,
   mobileTabStyle,
@@ -91,14 +92,14 @@ export default function TopNav() {
   // — grouped, never blended.
   const isAdmin = user?.role === 'admin';
   const navGroups = !isAuthenticated
-    ? [{ key: 'public', links: PUBLIC_LINKS }]
+    ? [{ key: 'public', links: withConnections(PUBLIC_LINKS) }]
     : isAdmin
       ? [
           { key: 'learner', label: t('nav.myLearning'), links: LEARNER_LINKS },
-          { key: 'public', links: PUBLIC_LINKS },
+          { key: 'public', links: withConnections(PUBLIC_LINKS, { isAdmin }) },
           { key: 'reading', label: t('nav.readingGroup'), links: READING_LINKS },
         ]
-      : [{ key: 'learning', links: LEARNER_CORE_LINKS }];
+      : [{ key: 'learning', links: withConnections(LEARNER_CORE_LINKS) }];
 
   const renderTab = ({ key, to, icon }, size) => {
     const active = isActive(to);
