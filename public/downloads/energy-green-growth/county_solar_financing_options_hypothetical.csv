@@ -1,0 +1,4 @@
+option,structure,grant_share_pct,borrowed_amount_ksh_million,loan_currency,interest_rate_pct,repayment_years,upfront_fees_pct_of_borrowing,main_conditions
+A,Commercial bank loan in Kenya shillings,0,800,KES,14,10,1,County revenue pledged as security; no technical conditions
+B,Concessional development bank loan in US dollars,0,800,USD,3,20,0.5,Procurement and safeguard rules of the lender; national Treasury guarantee required; currency risk stays with the county
+C,Blended: climate fund grant plus county green bond in shillings,25,600,KES,11,15,2,Grant paid in tranches against verified results; bond needs a credit rating and independent verification of green use of proceeds
