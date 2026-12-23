@@ -1,0 +1,5 @@
+technology,capacity_mw,capital_cost_usd_per_kw,fixed_om_usd_per_kw_per_year,fuel_and_variable_cost_usd_per_mwh,capacity_factor_pct,lifetime_years,operating_note
+Solar PV (utility-scale),50,800,15,0,22,25,Daytime only; output varies with cloud and season
+Onshore wind,50,1400,40,0,40,25,Varies with wind speed; strongest seasons differ by site
+Geothermal,50,4200,120,4,85,30,Runs day and night; high drilling risk before construction
+Diesel or heavy fuel oil (thermal),50,900,25,190,30,25,Dispatchable on demand; fuel cost dominates; emits CO2

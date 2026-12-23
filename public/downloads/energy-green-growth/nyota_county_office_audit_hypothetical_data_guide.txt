@@ -1,0 +1,38 @@
+NYOTA COUNTY HEADQUARTERS ENERGY AUDIT (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 4 practical exercise
+
+IMPORTANT: HYPOTHETICAL EDUCATIONAL DATA. Nyota County and its headquarters
+building are fictional. The equipment list, operating hours and prices are
+illustrative and simplified; they are not measurements of any real building.
+
+THE BUILDING
+A four-storey county office block, built in the 1990s, with about 300 staff,
+open 260 working days a year. Outdoor security lights run every night.
+
+COLUMNS (one row per equipment group)
+item                       equipment group
+quantity                   number of units
+power_now_w_each           average electrical power drawn by each unit, watts
+hours_per_day              average hours in use per day of operation
+days_per_year              days of operation per year
+efficiency_measure         proposed replacement or change
+power_after_w_each         average power after the measure, watts
+cost_per_unit_ksh          installed cost of the measure per unit, KSh
+                           (0 = settings change with no purchase)
+
+ASSUMED ELECTRICITY PRICE
+KSh 22 per kWh, all-in (energy charge, pass-through charges, levies and taxes)
+for a commercial customer. This is an assumption for the exercise.
+
+HOW TO CALCULATE
+Annual kWh now   = quantity x power_now_w_each x hours_per_day x days_per_year / 1,000
+Annual kWh after = quantity x power_after_w_each x hours_per_day x days_per_year / 1,000
+Saving (kWh)     = now - after;  saving (KSh) = saving (kWh) x 22
+Investment (KSh) = quantity x cost_per_unit_ksh
+Simple payback   = investment / annual KSh saving
+
+WHAT A REAL AUDIT WOULD ADD
+Metered data rather than estimates, the building envelope (insulation, shading,
+windows), maintenance costs, equipment remaining life, peak demand charges,
+and staff comfort. Actual savings depend on how people use the building after
+the changes (rebound effects, Lesson 1).

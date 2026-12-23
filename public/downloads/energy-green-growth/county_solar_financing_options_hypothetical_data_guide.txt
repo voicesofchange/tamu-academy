@@ -1,0 +1,42 @@
+COUNTY SOLAR PROJECT FINANCING OPTIONS (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 6 practical exercise
+
+IMPORTANT: HYPOTHETICAL EDUCATIONAL DATA. The county, project, lenders and terms
+are invented. Interest rates and conditions are illustrative, not offers or
+quotations from any real bank, fund or development institution.
+
+THE PROJECT
+Nyota County plans solar power with battery storage for its water pumping
+stations and main offices. Total cost: KSh 800 million. Engineers estimate it
+will cut the county's electricity bills by about KSh 150 million a year for at
+least 20 years. The county must choose how to finance it.
+
+COLUMNS (one row per option)
+option, structure
+grant_share_pct                    share of the cost covered by a grant (not repaid)
+borrowed_amount_ksh_million        amount borrowed, KSh million
+loan_currency                      KES (Kenya shilling) or USD (US dollar)
+interest_rate_pct                  annual interest rate
+repayment_years                    years over which the loan is repaid
+upfront_fees_pct_of_borrowing      arrangement, rating and verification costs
+main_conditions                    what the financier requires
+
+HOW TO CALCULATE
+Annual repayment (equal instalments) = borrowed x r(1+r)^n / ((1+r)^n - 1),
+  where r = interest rate / 100 and n = repayment years. (This is the capital
+  recovery factor from Module 2.)
+Total repaid = annual repayment x years.
+Up-front fees = borrowed x fee % / 100.
+
+CURRENCY RISK (OPTION B)
+Option B's repayments are fixed in US dollars. The KSh figures assume today's
+exchange rate. If the shilling weakens against the dollar, each dollar
+repayment costs more shillings. To test this, assume the shilling loses 5% a
+year: the KSh cost of the repayment in year t = year-1 repayment x 1.05^(t-1).
+This is a scenario for learning, not a forecast.
+
+WHAT THE NUMBERS LEAVE OUT
+The value of the county's time and capacity to meet conditions, the risk that a
+grant tranche is not paid if results are late, the effect on the county's
+borrowing limits under public finance law, and the possibility that interest
+rates change.

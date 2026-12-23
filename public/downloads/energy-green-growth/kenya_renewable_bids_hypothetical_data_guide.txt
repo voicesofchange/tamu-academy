@@ -1,0 +1,54 @@
+RENEWABLE ELECTRICITY PROCUREMENT BIDS (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 3 practical exercise
+
+IMPORTANT: THESE ARE HYPOTHETICAL EDUCATIONAL BIDS. No real company, project,
+auction or tariff is described. The scenario is set in Kenya because Kenya's
+National Energy Compact 2025-2030 commits to operationalising a Renewable Energy
+Auction Policy and launching auction bids by 2027, but the bids are invented.
+
+SCENARIO
+The national utility (the single buyer) needs new renewable supply, especially
+at the evening peak (19:00-21:00). Four compliant bids have been received.
+You are on the evaluation committee.
+
+COLUMNS (one row per bid)
+bid                                   A, B, C or D
+technology
+capacity_mw                           contracted capacity
+expected_capacity_factor_pct          expected annual output as % of maximum
+tariff_us_cents_per_kwh               price offered for each kWh delivered
+firm_capacity_at_evening_peak_mw      capacity the bidder can reliably supply at
+                                      19:00-21:00 (solar without storage: zero)
+grid_connection_status                whether the grid can take the power on time
+similar_projects_delivered_by_bidder  bidder's track record
+months_to_commercial_operation        promised construction time
+share_of_tariff_in_us_dollars_pct     % of the tariff paid in, or indexed to, USD
+                                      (the rest is in Kenya shillings)
+deemed_energy_payable_if_grid_late    "yes" means the buyer must pay for energy the
+                                      plant could have delivered if the grid
+                                      connection is not ready
+
+SCORING RULES (each criterion scored 1 to 5)
+Cost (weight 30):       tariff <= 4.5 cents: 5; <= 5.5: 4; <= 7.0: 3; <= 8.0: 2;
+                        above 8.0: 1
+Evening peak (25):      firm peak MW / capacity MW: below 0.1: 1; below 0.4: 2;
+                        below 0.6: 3; below 0.8: 4; otherwise 5
+Grid readiness (15):    existing substation with spare capacity: 5;
+                        upgrade needed and funded: 3; new line not yet funded: 1
+Delivery risk (15):     fewer than 2 similar projects delivered: 2;
+                        2 or more and <= 24 months: 5; 2 or more and > 24 months: 4
+Public financial
+exposure (15):          deemed energy payable if grid late: 1;
+                        otherwise USD share <= 50%: 5; otherwise: 3
+
+Weighted score (out of 100) = sum of (weight x score) / 5.
+
+USEFUL CALCULATIONS
+Annual energy (GWh) = capacity_mw x capacity factor / 100 x 8.76
+Annual payment (USD million) = annual energy (GWh) x tariff (cents) / 100
+
+LIMITS OF THIS EXERCISE
+Real evaluations also check legal compliance, financial strength of bidders,
+environmental and social impacts, community consultation, local content and
+the full contract terms. Weights are a policy choice: change them and the
+ranking can change.

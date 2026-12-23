@@ -1,0 +1,4 @@
+option,households_reached,capital_cost_ksh_million,connection_fee_ksh_per_household,typical_household_use_kwh_per_month,typical_household_monthly_payment_ksh,expected_outage_hours_per_month,service_level_multi_tier_framework,months_to_deliver,supports_productive_use
+Grid extension (14 km medium-voltage line plus local network),420,126.0,15000,30,600,20,Tier 4-5 when supply is available,36,Yes: mills; welding and cold storage can run
+Solar-battery mini-grid (120 kW solar with 400 kWh battery) serving the trading centre and nearby cluster,320,41.6,2000,20,1200,4,Tier 3-4,12,Limited: small mills and refrigeration within the system size
+Solar home systems (pay-as-you-go 100 W panel with battery),420,14.7,0,6,1000,0,Tier 1-2,3,No: lighting; phone charging; radio; TV and a small fan only

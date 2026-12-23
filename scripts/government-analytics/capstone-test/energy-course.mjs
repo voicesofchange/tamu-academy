@@ -90,6 +90,122 @@ check('the unofficial mission300.org site is never cited', !JSON.stringify(SRC.E
   check('lesson figures match the file (Kenya, Nigeria renewable shares; Kenya access)', lessonText.includes(`${num('Kenya', 'renewable_share_of_electricity_output_pct')}%`) && lessonText.includes(`${num('Nigeria', 'renewable_share_of_final_energy_pct')}%`) && lessonText.includes(String(num('Kenya', 'access_electricity_total_pct'))));
 }
 
+// ── Module 2 technology costs are recomputed from the file ─────────────────
+if (C['module-2']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/technology_cost_assumptions_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const crf = (r, n) => (r * (1 + r) ** n) / ((1 + r) ** n - 1);
+  const lcoe = (row, r, cf = Number(row[5])) => (Number(row[2]) * crf(r, Number(row[6])) + Number(row[3])) / (cf / 100 * 8.76) + Number(row[4]);
+  const guide = JSON.stringify(C['module-2'].activity.solution);
+  const labels = ['solar', 'wind', 'geothermal', 'diesel or fuel oil'];
+  rows.forEach((row, i) => {
+    const gen = (Number(row[1]) * Number(row[5]) / 100 * 8760 / 1000).toFixed(1);
+    const l8 = lcoe(row, 0.08).toFixed(1); const l12 = lcoe(row, 0.12).toFixed(1);
+    const pct = Math.round((lcoe(row, 0.12) / lcoe(row, 0.08) - 1) * 100);
+    check(`module-2 lab: ${labels[i]} generation ${gen} GWh, LCOE ${l8} and ${l12} (+${pct}%)`, guide.includes(`${gen} GWh`) && guide.includes(`${labels[i]} ${l8}`) && guide.includes(`${l12} (+${pct}%)`));
+  });
+  check('module-2 lab: diesel at 60% and solar at 18% capacity factors', guide.includes(lcoe(rows[3], 0.08, 60).toFixed(1)) && guide.includes(lcoe(rows[0], 0.08, 18).toFixed(1)));
+  const lesson = JSON.stringify(C['module-2'].lessons[3]);
+  check('module-2 lesson 4: worked solar LCOE matches the file (46.7 and 60.7)', lesson.includes(lcoe(rows[0], 0.08).toFixed(1)) && lesson.includes(lcoe(rows[0], 0.12).toFixed(1)));
+}
+
+// ── Module 3 bid scores are recomputed from the published rules ────────────
+if (C['module-3']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/kenya_renewable_bids_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const sc = (b) => {
+    const t = Number(b[4]); const ratio = Number(b[5]) / Number(b[2]);
+    return [t <= 4.5 ? 5 : t <= 5.5 ? 4 : t <= 7 ? 3 : t <= 8 ? 2 : 1,
+      ratio < 0.1 ? 1 : ratio < 0.4 ? 2 : ratio < 0.6 ? 3 : ratio < 0.8 ? 4 : 5,
+      b[6].startsWith('existing') ? 5 : /funded/.test(b[6]) && !/not/.test(b[6]) ? 3 : 1,
+      Number(b[7]) < 2 ? 2 : Number(b[8]) <= 24 ? 5 : 4,
+      b[10] === 'yes' ? 1 : Number(b[9]) <= 50 ? 5 : 3];
+  };
+  const guide = JSON.stringify(C['module-3'].activity.solution);
+  for (const b of rows) {
+    const s = sc(b);
+    const w1 = ((30 * s[0] + 25 * s[1] + 15 * (s[2] + s[3] + s[4])) / 5).toFixed(1);
+    const w2 = ((50 * s[0] + 12.5 * (s[1] + s[2] + s[3] + s[4])) / 5).toFixed(1);
+    const gwh = (Number(b[2]) * Number(b[3]) / 100 * 8.76).toFixed(1);
+    const pay = (Number(b[2]) * Number(b[3]) / 100 * 8.76 * Number(b[4]) / 100).toFixed(2);
+    check(`module-3 lab: Bid ${b[0]} scores ${s.join(', ')}, weighted ${w1} / ${w2}, ${gwh} GWh, USD ${pay} million`, guide.includes(`Bid ${b[0]} ${s.join(', ')}`) && guide.includes(`Bid ${b[0]} ${w1}`) && guide.includes(`Bid ${b[0]} ${w2}`) && guide.includes(`${gwh} GWh, USD ${pay} million`));
+  }
+}
+
+// ── Module 4 audit and Module 5 access options are recomputed ──────────────
+if (C['module-4']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_office_audit_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const fmt = (n) => Math.round(n).toLocaleString('en-US');
+  const guide = JSON.stringify(C['module-4'].activity.solution);
+  let before = 0; let after = 0; let ksh = 0; let cost = 0;
+  for (const r of rows) {
+    const [q, w0, h, d, w1, c] = [r[1], r[2], r[3], r[4], r[6], r[7]].map(Number);
+    const kb = q * w0 * h * d / 1000; const ka = q * w1 * h * d / 1000;
+    before += kb; after += ka; ksh += (kb - ka) * 22; cost += q * c;
+    check(`module-4 lab: ${r[0].slice(0, 28)}: ${fmt(kb)} to ${fmt(ka)} kWh, saving KSh ${fmt((kb - ka) * 22)}`, guide.includes(`${fmt(kb)} to ${fmt(ka)}`) && guide.includes(`KSh ${fmt((kb - ka) * 22)}`));
+  }
+  check(`module-4 lab: totals ${fmt(before)} to ${fmt(after)} kWh (${((before - after) / before * 100).toFixed(1)}%), KSh ${fmt(ksh)}, investment KSh ${fmt(cost)}, payback ${(cost / ksh).toFixed(2)} years`,
+    guide.includes(`${fmt(before)} kWh to ${fmt(after)} kWh`) && guide.includes(`(${((before - after) / before * 100).toFixed(1)}%)`) && guide.includes(`KSh ${fmt(ksh)}`) && guide.includes(`KSh ${fmt(cost)}`) && guide.includes(`${(cost / ksh).toFixed(2)} years`));
+}
+if (C['module-5']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/mto_safi_access_options_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const guide = JSON.stringify(C['module-5'].activity.solution);
+  for (const r of rows) {
+    const perHh = Math.round(Number(r[2]) * 1e6 / Number(r[1])).toLocaleString('en-US');
+    const burden = (Number(r[5]) / 9000 * 100).toFixed(1);
+    check(`module-5 lab: ${r[0].slice(0, 24)}: KSh ${perHh} per household, burden ${burden}%`, guide.includes(`KSh ${perHh}`) && guide.includes(`${burden}%`));
+  }
+}
+
+// ── Module 6 financing and Module 7 enterprise figures are recomputed ──────
+if (C['module-6']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/county_solar_financing_options_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const ann = (p, r, n) => p * r * (1 + r) ** n / ((1 + r) ** n - 1);
+  const guide = JSON.stringify(C['module-6'].activity.solution);
+  const f1 = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  for (const r of rows) {
+    const a = ann(Number(r[3]), Number(r[5]) / 100, Number(r[6]));
+    check(`module-6 lab: option ${r[0]} repays KSh ${f1(a)} million a year, ${f1(a * Number(r[6]))} in total`, guide.includes(`KSh ${f1(a)} million`) && guide.includes(`${r[0]} KSh ${f1(a * Number(r[6]))} million`));
+  }
+  const b = rows.find((r) => r[0] === 'B');
+  const ab = ann(Number(b[3]), Number(b[5]) / 100, Number(b[6]));
+  let tot = 0; for (let t = 1; t <= 20; t += 1) tot += ab * 1.05 ** (t - 1);
+  check(`module-6 lab: dollar loan with 5% depreciation, year 10 ${f1(ab * 1.05 ** 9)}, year 20 ${f1(ab * 1.05 ** 19)}, total ${f1(tot)}`, guide.includes(f1(ab * 1.05 ** 9)) && guide.includes(f1(ab * 1.05 ** 19)) && guide.includes(f1(tot)) && JSON.stringify(C['module-6'].lessons[3]).includes(f1(tot)));
+}
+if (C['module-7']) {
+  const v = Object.fromEntries(fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/solar_cold_room_enterprise_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => { const c = l.split(','); return [c[0], Number(c[c.length - 1])]; }));
+  const guide = JSON.stringify(C['module-7'].activity.solution);
+  for (const u of [60, 80, 40]) {
+    const rev = v.crate_capacity * u / 100 * v.fee_ksh_per_crate_per_day * v.operating_days_per_month;
+    const m = rev - v.monthly_operating_cost_ksh;
+    check(`module-7 lab: ${u}% utilisation, margin KSh ${m.toLocaleString('en-US')}, payback ${(v.capital_cost_ksh / m).toFixed(1)} months`, guide.includes(`margin KSh ${m.toLocaleString('en-US')}`) && guide.includes(`payback ${(v.capital_cost_ksh / m).toFixed(1)} months`));
+  }
+  const be = v.monthly_operating_cost_ksh / (v.crate_capacity * v.fee_ksh_per_crate_per_day * v.operating_days_per_month) * 100;
+  check(`module-7 lab: break-even ${be}%`, guide.includes(`${be}%`));
+}
+
+// ── Module 8 capstone calculations are recomputed from the capstone files ──
+if (C['module-8']) {
+  const wards = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_ward_energy_profile.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const opts = Object.fromEntries(fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_intervention_options.csv'), 'utf8').trim().split('\n').slice(1).map((l) => { const c = l.split(','); return [c[0], { hh: Number(c[2]), capex: Number(c[3]) }]; }));
+  const lesson = JSON.stringify(C['module-8'].lessons[3]);
+  const fmt = (n) => Math.round(n).toLocaleString('en-US');
+  let hh = 0; let grid = 0; let solar = 0; let unserved = 0; let clean = 0;
+  for (const w of wards) {
+    const h = Number(w[3]); const u = h * (100 - Number(w[4]) - Number(w[5])) / 100;
+    hh += h; grid += h * Number(w[4]) / 100; solar += h * Number(w[5]) / 100; clean += h * Number(w[6]) / 100; unserved += u;
+    check(`module-8 lesson 4: ${w[0]} has ${fmt(u)} households without electricity`, lesson.includes(JSON.stringify([w[0], fmt(h), w[4], w[5], fmt(u)])));
+  }
+  check(`module-8 lesson 4: county ${fmt(hh)} households, grid ${(grid / hh * 100).toFixed(1)}%, off-grid ${(solar / hh * 100).toFixed(1)}%, ${fmt(unserved)} without (${(unserved / hh * 100).toFixed(1)}%), clean cooking ${(clean / hh * 100).toFixed(1)}%`,
+    lesson.includes(fmt(hh)) && lesson.includes(`${(grid / hh * 100).toFixed(1)}%`) && lesson.includes(`${(solar / hh * 100).toFixed(1)}%`) && lesson.includes(fmt(unserved)) && lesson.includes(`${(unserved / hh * 100).toFixed(1)}%`) && lesson.includes(`${(clean / hh * 100).toFixed(1)}%`));
+  const kisima = wards.find((w) => w[0] === 'Kisima'); const kq = C['module-8'].lessons[3].questions[0];
+  check('module-8 graded question: Kisima answer key matches the file', kq.options[kq.correctIndex] === fmt(Number(kisima[3]) * (100 - Number(kisima[4]) - Number(kisima[5])) / 100));
+  const most = wards.map((w) => [w[0], Number(w[3]) * (100 - Number(w[4]) - Number(w[5])) / 100]).sort((a, b) => b[1] - a[1])[0];
+  const mq = C['module-8'].lessons[3].questions[1];
+  check(`module-8 graded question: ward with most unserved households is ${most[0]}`, mq.options[mq.correctIndex].startsWith(most[0]));
+  check(`module-8: option B KSh ${fmt(opts.B.capex * 1e6 / opts.B.hh)} per household; B+D = ${opts.B.capex + opts.D.capex} within 600; B+C+D+E = ${opts.B.capex + opts.C.capex + opts.D.capex + opts.E.capex}`,
+    lesson.includes(fmt(opts.B.capex * 1e6 / opts.B.hh)) && opts.B.capex + opts.D.capex <= 600 && lesson.includes(`KSh ${opts.B.capex + opts.D.capex} million`) && lesson.includes(`KSh ${opts.B.capex + opts.C.capex + opts.D.capex + opts.E.capex} million`));
+  check('capstone brief quotes the same county totals', (() => { const brief = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_capstone_brief_and_data_guide.txt'), 'utf8'); return brief.includes(fmt(unserved)) && brief.includes(`${(grid / hh * 100).toFixed(1)}%`) && brief.includes(`${(clean / hh * 100).toFixed(1)}%`); })());
+}
+
 // ── Draft state ────────────────────────────────────────────────────────────
 check('registry: enrollment closed and every module unpublished (draft)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
 let r = await call(enroll, { courseSlug: SLUG }, learner);
