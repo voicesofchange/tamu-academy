@@ -1,0 +1,24 @@
+MODULE 3 WORKSHEET: CAUSAL MAP, OPTIONS APPRAISAL AND LOGIC CHAIN
+Power, Policy and the Public Good (Tamu Academy). Amani County is fictional.
+Work on paper, in a word processor or in a spreadsheet. Do not include personal,
+confidential or employer data. If you use a real issue, use only public documents
+and cite them with their dates.
+Data: Datasets A and D.
+
+PART 1: CAUSAL MAP (draw or list links)
+Write each link as: A -> B (+ or -), evidence or hypothesis?
+Mark at least one reinforcing loop, one balancing loop and one delay.
+
+PART 2: OPTIONS MATRIX (score 1 low to 5 high; state why)
+| Criterion (weight) | Status quo | Simplified forms + coaching | Assisted digital + offline |
+|---|---|---|---|
+| Effectiveness (30) | | | |
+| Equity (25) | | | |
+| Feasibility (20) | | | |
+| Cost (15) | | | |
+| Risk (10) | | | |
+Weighted score = sum(weight x score) / 5. Then change one weight and recheck.
+
+PART 3: LOGIC CHAIN
+Inputs -> Activities -> Outputs -> Outcomes, with 3-4 indicators (denominator,
+period, source, owner).

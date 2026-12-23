@@ -1,0 +1,26 @@
+AMANI COUNTY SERVICE BUDGET (FICTIONAL), DATASET C: DATA GUIDE
+Power, Policy and the Public Good (Tamu Academy)
+IMPORTANT: FICTIONAL TEACHING DATA. Amani County, its wards, staff and budget are
+invented by Tamu Academy for practice. No row describes a real county, office or
+person, and none comes from an official source. Use it for arithmetic and policy
+reasoning, not for statistical inference about any real place.
+
+WHAT IT IS: approved and actual spending for the service centre in one fiscal
+period, in local currency units (LCU). 3 rows, no total row.
+
+COLUMNS
+budget_line    Staff and training; Service access and outreach; Systems and maintenance
+approved_lcu   amount in the approved budget
+actual_lcu     amount actually spent in the same period
+
+KEY CALCULATIONS
+Execution ratio  = actual / approved
+Underspend       = approved - actual
+
+LIMITS
+- This simple ratio is a classroom measure, related to but not the same as the
+  official SDG indicator 16.6.1 methodology (primary government expenditure as
+  a proportion of the original approved budget, compiled nationally).
+- Underspending is not automatically waste, savings or corruption. Ask about
+  timing, committed but unpaid obligations, procurement delays, approvals and
+  whether services were delivered.

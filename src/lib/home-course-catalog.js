@@ -5,6 +5,7 @@ import { SAUTI_ZA_SOKO_COURSE } from '@/lib/sauti-za-soko-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
+import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { LEARNING_AREAS, getCourseFacts } from '@/lib/course-facts';
 
@@ -51,6 +52,7 @@ export const HOME_COURSES = [
   // Listed only once the course is published.
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [live(GOVERNMENT_ANALYTICS_COURSE)] : []),
   ...(ENERGY_COURSE_PUBLISHED ? [live(ENERGY_COURSE)] : []),
+  ...(POWER_POLICY_PUBLISHED ? [live(POWER_POLICY_COURSE)] : []),
   {
     slug: 'ai-literacy-for-african-and-diaspora-leaders',
     title: 'AI Literacy for African and Diaspora Leaders',
@@ -62,7 +64,9 @@ export const HOME_COURSES = [
     accent: 'rgba(86,128,138,0.5)',
     live: false,
   },
-  {
+  // The placeholder card stays until the course is published, then gives way
+  // to the single live card above (never both).
+  ...(POWER_POLICY_PUBLISHED ? [] : [{
     slug: 'power-policy-and-the-public-good',
     title: 'Power, Policy and the Public Good',
     description:
@@ -72,7 +76,7 @@ export const HOME_COURSES = [
     icon: 'Landmark',
     accent: 'rgba(122,90,56,0.55)',
     live: false,
-  },
+  }]),
 ];
 
 /** The figures on the homepage stats strip, derived from the list above. */

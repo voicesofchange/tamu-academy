@@ -1,6 +1,7 @@
 import { COURSE_DIRECTORY } from '@/lib/course-directory';
 import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
+import { POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 
 /**
  * course-facts — the one place the public site reads a live course's
@@ -80,6 +81,9 @@ const COURSE_PRESENTATION = {
     alsoIn: ['public-policy-and-governance'],
     icon: 'Zap', accent: 'rgba(196,150,52,0.55)', hours: { min: 23, max: 23, note: 'plus the capstone strategy' },
   },
+  'power-policy-and-the-public-good': {
+    area: 'public-policy-and-governance', icon: 'Landmark', accent: 'rgba(122,90,56,0.55)', hours: { min: 17, max: 17, note: 'plus 3–5 hours for the capstone' },
+  },
 };
 
 /** Live course slugs, in the order the homepage and catalog list them. */
@@ -94,6 +98,9 @@ export const LIVE_COURSE_SLUGS = [
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? ['government-analytics'] : []),
   // Listed only once the course is published (see energy-tracks.js).
   ...(ENERGY_COURSE_PUBLISHED ? ['energy-green-growth-sustainable-development'] : []),
+  // Listed only once the course is published (see power-policy-tracks.js);
+  // until then the catalog shows its "In development" placeholder.
+  ...(POWER_POLICY_PUBLISHED ? ['power-policy-and-the-public-good'] : []),
 ];
 
 function buildFacts(slug) {

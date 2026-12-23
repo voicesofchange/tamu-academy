@@ -1,0 +1,32 @@
+MODULE 5 WORKSHEET: SERVICE BLUEPRINT, PROTOTYPE AND PILOT PLAN
+Power, Policy and the Public Good (Tamu Academy). Amani County is fictional.
+Work on paper, in a word processor or in a spreadsheet. Do not include personal,
+confidential or employer data. If you use a real issue, use only public documents
+and cite them with their dates.
+Data: Datasets A and D.
+
+PART 1: SERVICE BLUEPRINT
+| Stage | What the user does | What the user sees (front stage) | What staff do (back stage) | Friction point |
+|---|---|---|---|---|
+| Find out / eligibility | | | | |
+| Apply | | | | |
+| Verify | | | | |
+| Decide | | | | |
+| Appeal / feedback | | | | |
+
+PART 2: PROTOTYPE
+Describe or sketch one change (a plain-language form, a checklist, an assisted
+digital step). Note how it works for someone with low literacy, a disability,
+no smartphone or a different language.
+
+PART 3: PILOT PLAN
+| Element | Your plan |
+|---|---|
+| Scope (where, who, how long) | |
+| Cost (from Dataset D; label any new estimate as an assumption) | |
+| Accessibility and offline route | |
+| Privacy and data minimisation | |
+| Human escalation and appeal | |
+| Roles | |
+| Indicators with baseline (from Dataset A) | |
+| Review date and stop rule | |

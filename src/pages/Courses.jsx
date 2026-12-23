@@ -12,7 +12,7 @@ import CourseCard from '@/components/courses/shared/CourseCard';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { HOME_STATS } from '@/lib/home-course-catalog';
-import { getLearningAreaNumber, getLiveCourseSlugsForArea } from '@/lib/course-facts';
+import { getLearningAreaNumber, getLiveCourseSlugsForArea, LIVE_COURSE_SLUGS } from '@/lib/course-facts';
 import { Check } from 'lucide-react';
 import { ECONOMICS_DEVELOPMENT_TRACKS } from '@/lib/economics-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -166,6 +166,9 @@ const CONTENT = {
       courses: [
         {
           title: 'Power, Policy and the Public Good',
+          // Shown until this course is published; then its live card (added
+          // from course-facts) takes its place. See isRetiredPlaceholder().
+          placeholderFor: 'power-policy-and-the-public-good',
           status: 'In development',
           description:
             'A course exploring public policy, institutions, implementation, accountability, community participation, policy analysis, and writing for public decision-making.',
@@ -242,6 +245,16 @@ const rise = (delay = 0) => ({
 });
 
 const eyebrowStyle = (color) => ({ color, fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' });
+
+/**
+ * True for a catalog placeholder whose course is now live (its live card is
+ * listed instead). Read from the untranslated CONTENT by position, so a
+ * translated identifier can never hide or keep a card by mistake.
+ */
+function isRetiredPlaceholder(areaIndex, courseIndex) {
+  const original = CONTENT.courseAreas[areaIndex] && CONTENT.courseAreas[areaIndex].courses[courseIndex];
+  return !!(original && original.placeholderFor && LIVE_COURSE_SLUGS.includes(original.placeholderFor));
+}
 
 /**
  * Live courses that belong in an area's section but are not named in the
@@ -321,7 +334,7 @@ export default function Courses() {
                 <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.7, color: '#6f5b4a', marginBottom: '1.5rem', fontStyle: 'italic', maxWidth: '640px' }}>{c.heritageNote}</p>
               )}
               <ul className="cat-grid">
-                {area.courses.map((course) => (
+                {area.courses.map((course, ci) => (isRetiredPlaceholder(ai, ci) ? null : (
                   <li key={course.title}>
                     {course.slug ? (
                       <CourseCard slug={course.slug} />
@@ -336,7 +349,7 @@ export default function Courses() {
                       />
                     )}
                   </li>
-                ))}
+                )))}
                 {/* Live courses listed in this area that the catalog text does
                     not name: courses added after it was written (Government
                     Analytics) and cross-listed courses, shown under each of

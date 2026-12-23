@@ -75,8 +75,10 @@ function withoutQuizAnswerKey(content) {
     ...content,
     quiz: {
       ...content.quiz,
+      // `feedback` explains the right answer, so it is held back with the key
+      // and returned only by checkTemplateCourseQuiz after submission.
       questions: questions.map((question) => {
-        const { correctIndex, ...rest } = question;
+        const { correctIndex, feedback, ...rest } = question;
         return rest;
       }),
     },

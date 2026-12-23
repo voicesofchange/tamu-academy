@@ -1,0 +1,27 @@
+AMANI COUNTY STAFF PULSE SURVEY (FICTIONAL), DATASET B: DATA GUIDE
+Power, Policy and the Public Good (Tamu Academy)
+IMPORTANT: FICTIONAL TEACHING DATA. Amani County, its wards, staff and budget are
+invented by Tamu Academy for practice. No row describes a real county, office or
+person, and none comes from an official source. Use it for arithmetic and policy
+reasoning, not for statistical inference about any real place.
+
+WHAT IT IS: a short anonymous survey of front-office staff at the Amani County
+service centre. 3 statements. The same 24 respondents answered every statement;
+there are no missing item responses and no individual identifiers.
+
+COLUMNS
+statement                 the survey statement
+eligible_staff            staff invited (30)
+respondents               staff who responded (24)
+agree_or_strongly_agree   respondents who chose "agree" or "strongly agree"
+
+KEY CALCULATIONS
+Response rate      = respondents / eligible_staff
+Agreement          = agree_or_strongly_agree / respondents  (share of respondents)
+Do not divide agreement by eligible staff: that answers a different question
+and assumes non-respondents disagree.
+
+LIMITS
+- Perceptions, not observed behaviour or output.
+- Non-respondents (6 staff) may differ from respondents.
+- Low agreement on tools does not prove tools cause delays.

@@ -28,6 +28,7 @@
 
 import { GOVERNMENT_ANALYTICS_CAPSTONE } from './government-analytics-capstone.js';
 import { ENERGY_CAPSTONE } from './energy-capstone.js';
+import { POWER_POLICY_CAPSTONE } from './power-policy-capstone.js';
 
 /**
  * The steps a module can require, and the ModuleProgress field each one
@@ -233,6 +234,41 @@ export const TEMPLATE_COURSE_REGISTRY = {
       { route: 'module-6', number: 'Module 6', title: 'Green Financing and Infrastructure Investment', published: true, prerequisite: 'module-5' },
       { route: 'module-7', number: 'Module 7', title: 'Green Innovation and Technology Adoption', published: true, prerequisite: 'module-6' },
       { route: 'module-8', number: 'Module 8', title: 'Energy Governance and Policy Implementation', published: true, prerequisite: 'module-7' },
+    ],
+  },
+
+  // ── Power, Policy and the Public Good ───────────────────────────────────
+  // An original Tamu Academy course (Learning Area 04), not affiliated with,
+  // sponsored by, accredited or endorsed by the United Nations, the African
+  // Union, the World Bank, the OECD or any government. DRAFT: closed to
+  // learner enrollment and every module unpublished until the course owner
+  // authorises release; administrators can preview every module. The catalog
+  // shows its "In development" placeholder until then. Content:
+  // power-policy-curriculum.js.
+  'power-policy-and-the-public-good': {
+    slug: 'power-policy-and-the-public-good',
+    title: 'Power, Policy and the Public Good',
+    pillar: 'Public Policy and Governance',
+    track: 'Public Leadership, Policy and Institutions',
+    completionStatement:
+      'This certifies that the learner named below has completed every module of Power, Policy and the Public Good, an independently developed Tamu Academy course, including its lessons, practical activities, knowledge checks and reviewed institutional reform strategy. This certificate confirms completion of an educational course. It is not issued, accredited or endorsed by any government, the United Nations, the African Union, the World Bank or the OECD.',
+    enrollmentOpen: false,
+    certificate: {
+      includeEnrollmentId: true,
+      verificationCode: true,
+      requiresCompletedEnrollment: false,
+      // Issued only once the capstone is reviewed and approved at or above
+      // capstone.passingScore, after every module is complete.
+      extraRequirements: 'template-capstone',
+      finalizesEnrollment: true,
+    },
+    capstone: POWER_POLICY_CAPSTONE,
+    modules: [
+      { route: 'module-1', number: 'Module 1', title: 'Transformational Leadership & the 2030 Agenda', published: false, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Shifting Public Sector Mindsets', published: false, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Policy Coherence & Systems Thinking', published: false, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Inclusive Governance, Ethics & Accountability', published: false, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Public Service Innovation & Digital Transformation', published: false, prerequisite: 'module-4' },
     ],
   },
 };
