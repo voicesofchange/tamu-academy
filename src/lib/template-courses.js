@@ -1,5 +1,6 @@
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 
 /**
  * Courses built with the shared course template. Their progress comes from the
@@ -12,10 +13,11 @@ import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/l
  * shown to learners.
  */
 export const TEMPLATE_COURSE_DATA = Object.fromEntries(
-  [DIASPORA_REMITTANCE_COURSE, GOVERNMENT_ANALYTICS_COURSE].map((course) => [course.slug, course]),
+  [DIASPORA_REMITTANCE_COURSE, GOVERNMENT_ANALYTICS_COURSE, ENERGY_COURSE].map((course) => [course.slug, course]),
 );
 
 export const TEMPLATE_COURSES = [
   DIASPORA_REMITTANCE_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
+  ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
 ];

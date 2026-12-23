@@ -18,6 +18,7 @@ import { BUILDING_WEALTH_TOGETHER_COURSE } from './building-wealth-together-trac
 import { SAUTI_ZA_SOKO_COURSE } from './sauti-za-soko-tracks.js';
 import { DIASPORA_REMITTANCE_COURSE } from './diaspora-remittance-tracks.js';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from './government-analytics-tracks.js';
+import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks.js';
 
 export const SITE_ORIGIN = 'https://tamuacademy.org';
 
@@ -30,6 +31,7 @@ export const PUBLIC_COURSES = [
   SAUTI_ZA_SOKO_COURSE,
   DIASPORA_REMITTANCE_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
+  ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
 ];
 
 const STATIC_PAGES = [

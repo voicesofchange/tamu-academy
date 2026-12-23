@@ -28,6 +28,7 @@ export const TemplateCourseCertificate = lazyPage(() => import('@/pages/Template
 export const TemplateCourseCapstone = lazyPage(() => import('@/pages/TemplateCourseCapstone'));
 export const DiasporaRemittanceEconomy = lazyPage(() => import('@/pages/DiasporaRemittanceEconomy'));
 export const GovernmentAnalytics = lazyPage(() => import('@/pages/GovernmentAnalytics'));
+export const EnergyGreenGrowth = lazyPage(() => import('@/pages/EnergyGreenGrowth'));
 export const WealthCourseCompletion = lazyPage(() => import('@/pages/WealthCourseCompletion'));
 export const WealthCertificate = lazyPage(() => import('@/pages/WealthCertificate'));
 export const WealthCapstone = lazyPage(() => import('@/pages/WealthCapstone'));

@@ -4,6 +4,7 @@ import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-
 import { SAUTI_ZA_SOKO_COURSE } from '@/lib/sauti-za-soko-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { LEARNING_AREAS, getCourseFacts } from '@/lib/course-facts';
 
@@ -31,6 +32,9 @@ const live = (course) => {
     description: course.subtitle || course.description,
     moduleCount: facts.moduleCount,
     area: facts.areaId,
+    // Every area the course is listed in (more than one for a cross-listed
+    // course); the area filter matches any of them.
+    areas: facts.areaIds,
     icon: facts.icon,
     accent: facts.accent,
     live: true,
@@ -46,6 +50,7 @@ export const HOME_COURSES = [
   live(WAIYAKI_COURSE),
   // Listed only once the course is published.
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [live(GOVERNMENT_ANALYTICS_COURSE)] : []),
+  ...(ENERGY_COURSE_PUBLISHED ? [live(ENERGY_COURSE)] : []),
   {
     slug: 'ai-literacy-for-african-and-diaspora-leaders',
     title: 'AI Literacy for African and Diaspora Leaders',

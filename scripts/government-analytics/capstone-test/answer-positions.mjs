@@ -35,7 +35,9 @@ for (const r of soko.SOKO_CORE_MODULE_ROUTES) { const c = soko.getSokoSensitiveM
 const wc = await import(B + 'building-wealth-together-config.js'); const w = await import(B + 'building-wealth-together-curriculum.js');
 for (const r of wc.WEALTH_MODULE_ROUTES) { const q = w.getWealthModuleContent(wc.WEALTH_COURSE_SLUG, r).quiz; add('building-wealth-together', 'module quiz', r, q.passingScore, q.questions, (x) => x.correctIndex); }
 const tc = await import(B + 'course-template-curriculum.js'); const tg = await import(B + 'course-template-config.js');
-for (const slug of ['diaspora-remittance-economy', 'government-analytics']) {
+// Every real template course (the internal example course is excluded), so a
+// new template course is checked as soon as it is registered.
+for (const slug of Object.keys(tg.TEMPLATE_COURSE_REGISTRY).filter((key) => !tg.TEMPLATE_COURSE_REGISTRY[key].internal)) {
   for (const r of tg.getTemplateModuleRoutes(slug)) {
     const c = tc.getTemplateModuleContent(slug, r) || {};
     if (c.quiz) add(slug, 'module quiz', r, c.quiz.passingScore, c.quiz.questions, (x) => x.correctIndex);

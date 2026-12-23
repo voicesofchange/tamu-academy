@@ -16,6 +16,7 @@ import { WAIYAKI_COURSE } from './waiyaki-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from './building-wealth-together-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from './diaspora-remittance-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from './government-analytics-tracks';
+import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks';
 
 /** Every course a learner can hold progress in. */
 export const LEARNER_COURSES = [
@@ -27,6 +28,7 @@ export const LEARNER_COURSES = [
   DIASPORA_REMITTANCE_COURSE,
   // Listed only once the course is published.
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
+  ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
 ];
 
 /** How a course reads to a learner who has not finished it yet. */

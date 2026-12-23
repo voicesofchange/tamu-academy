@@ -1,5 +1,6 @@
 import { COURSE_DIRECTORY } from '@/lib/course-directory';
 import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 
 /**
  * course-facts — the one place the public site reads a live course's
@@ -41,7 +42,14 @@ export const COURSE_LANGUAGES = ['EN', 'SW', 'ES', 'FR'];
 
 /**
  * Per course: area, icon (a lucide-react name), accent, and hours as
- * { min, max } with an optional note. The hours restate the course's own
+ * { min, max } with an optional note.
+ *
+ * CROSS-LISTING. `area` is the course's primary learning area. A course may
+ * also be listed in other areas with `alsoIn: [areaId, …]`. It is still ONE
+ * course: one slug, one overview page, one enrollment, one progress record and
+ * one certificate. Every listing links to the same /courses/<slug> page, so
+ * nothing about a learner's record depends on where they found the course.
+ * Single-area courses simply omit `alsoIn` and behave exactly as before. The hours restate the course's own
  * estimate: Building Wealth Together's is "2–3 hours per module" across nine
  * modules, so 18–27 hours plus the capstone.
  */
@@ -67,6 +75,11 @@ const COURSE_PRESENTATION = {
   'government-analytics': {
     area: 'public-policy-and-governance', icon: 'Landmark', accent: 'rgba(122,90,56,0.55)', hours: { min: 23, max: 23, note: 'plus the final project' },
   },
+  'energy-green-growth-sustainable-development': {
+    area: 'economics-and-development',
+    alsoIn: ['public-policy-and-governance'],
+    icon: 'Zap', accent: 'rgba(196,150,52,0.55)', hours: { min: 23, max: 23, note: 'plus the capstone strategy' },
+  },
 };
 
 /** Live course slugs, in the order the homepage and catalog list them. */
@@ -79,6 +92,8 @@ export const LIVE_COURSE_SLUGS = [
   'waiyaki-wa-hinga',
   // Listed only once the course is published (see government-analytics-tracks.js).
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? ['government-analytics'] : []),
+  // Listed only once the course is published (see energy-tracks.js).
+  ...(ENERGY_COURSE_PUBLISHED ? ['energy-green-growth-sustainable-development'] : []),
 ];
 
 function buildFacts(slug) {
@@ -90,6 +105,7 @@ function buildFacts(slug) {
     title: course.title,
     summary: course.subtitle || course.description,
     areaId: look.area,
+    areaIds: getCourseAreaIds(slug),
     icon: look.icon,
     accent: look.accent,
     moduleCount: Number(course.modulesCount) || (course.modules || []).length,
@@ -116,6 +132,25 @@ export function getCourseFacts(slug) {
  */
 export function getCourseAreaId(slug) {
   return (COURSE_PRESENTATION[slug] && COURSE_PRESENTATION[slug].area) || null;
+}
+
+/**
+ * Every learning area a course is listed in, primary area first
+ * (['economics-and-development', 'public-policy-and-governance'] for a
+ * cross-listed course; a one-element list for every other course).
+ */
+export function getCourseAreaIds(slug) {
+  const look = COURSE_PRESENTATION[slug];
+  if (!look) return [];
+  return [look.area, ...(look.alsoIn || []).filter((id) => id !== look.area)];
+}
+
+/**
+ * Live courses listed in an area, in catalog order, whether the area is their
+ * primary area or a cross-listing.
+ */
+export function getLiveCourseSlugsForArea(areaId) {
+  return LIVE_COURSE_SLUGS.filter((slug) => getCourseAreaIds(slug).includes(areaId));
 }
 
 export function getLearningArea(id) {
