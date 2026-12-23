@@ -602,11 +602,11 @@ export const MENTAL_HEALTH_MODULE_7_LESSON = {
         prompt: 'Which statement makes the most responsible claim about storytelling and healing?',
         options: [
           'Sharing a painful story publicly is necessary for recovery.',
-          'A well designed storytelling space can support meaning, agency, connection, and critical reflection, but it is not automatically healing and does not replace qualified care.',
           'A powerful story proves that an intervention is clinically effective.',
+          'A well designed storytelling space can support meaning, agency, connection, and critical reflection, but it is not automatically healing and does not replace qualified care.',
           'People who do not want to tell their stories are resisting healing.',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 2,
         feedback: 'Storytelling can be meaningful when participation is voluntary, culturally grounded, supported, and controlled by the storyteller. It is not a guaranteed outcome, a clinical treatment by default, or a duty.',
       },
       {
@@ -615,22 +615,22 @@ export const MENTAL_HEALTH_MODULE_7_LESSON = {
         options: [
           'Resilience depends mainly on suppressing emotion and continuing to perform.',
           'Resilience is an inherited personality trait that institutions cannot affect.',
-          'Resilience develops through access to interacting personal, relational, cultural, community, institutional, material, and environmental resources that fit the setting.',
           'Resilience means returning quickly to exactly how life was before adversity.',
+          'Resilience develops through access to interacting personal, relational, cultural, community, institutional, material, and environmental resources that fit the setting.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 3,
         feedback: 'A social ecological view asks which resources are available, accessible, culturally meaningful, and coordinated. It does not place the full burden of adaptation on one person.',
       },
       {
         id: 'm7-q3',
         prompt: 'How should a learner move from an individual story to structural analysis?',
         options: [
+          "Honor the speaker's account, separate testimony from general evidence, map relevant institutions and conditions, identify community responses, and ask what should change.",
           'Diagnose the speaker based on the details they shared.',
           'Treat one account as representative of every person in the community.',
           'Ignore the story and discuss policy only.',
-          "Honor the speaker's account, separate testimony from general evidence, map relevant institutions and conditions, identify community responses, and ask what should change.",
         ],
-        correctAnswerIndex: 3,
+        correctAnswerIndex: 0,
         feedback: 'Structural analysis keeps the person\'s meaning and dignity visible while examining the policies, institutions, histories, resources, and community responses connected to the account.',
       },
       {

@@ -572,11 +572,11 @@ export const MENTAL_HEALTH_MODULE_3_LESSON = {
         prompt: 'Which statement best describes a family cultural script?',
         options: [
           'A rule shared identically by every African and diaspora family',
-          'A repeated message about how a good family member should think, feel, behave, or seek help',
           'A mental health diagnosis passed between generations',
+          'A repeated message about how a good family member should think, feel, behave, or seek help',
           'A private belief that has no connection to relationships or institutions',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 2,
         feedback: 'A cultural script is a repeated message about roles, emotion, duty, privacy, help seeking, or belonging. Scripts vary within and across families, and they can protect values while also creating pressure.',
       },
       {
@@ -585,22 +585,22 @@ export const MENTAL_HEALTH_MODULE_3_LESSON = {
         options: [
           '"I know exactly what this means because I understand your culture."',
           '"You should not use mental health language in this family."',
-          '"Tell me what this has meant for you, what words feel right, and what kind of support you would consider."',
           '"Do not tell anyone outside the family, no matter what happens."',
+          '"Tell me what this has meant for you, what words feel right, and what kind of support you would consider."',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 3,
         feedback: 'Cultural humility begins with curiosity, self reflection, and attention to power. It asks for the person\'s meaning and preferences instead of assuming that one label or one family response fits.',
       },
       {
         id: 'm3-q3',
         prompt: 'Which opening best applies the first three steps of the BRIDGE framework?',
         options: [
-          '"You are depressed, and you need therapy. I have already made the appointment."',
           '"Can we talk privately tonight? I have noticed you seem exhausted and have stopped attending practice. I care about you. What has this been like for you?"',
+          '"You are depressed, and you need therapy. I have already made the appointment."',
           '"Everyone has problems, so you need to be stronger."',
           '"I told the whole family so they can decide what is wrong."',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 0,
         feedback: 'The response begins with care and observable changes, respects timing and privacy, and invites the person\'s meaning. It does not diagnose, shame, or remove choice.',
       },
       {
@@ -608,11 +608,11 @@ export const MENTAL_HEALTH_MODULE_3_LESSON = {
         prompt: 'A relative says prayer is the only acceptable response to distress. What is the strongest culturally respectful reply?',
         options: [
           'Reject the family\'s faith as irrational.',
-          'Agree that professional support is unnecessary whenever prayer is available.',
           'Acknowledge the importance of prayer, ask what support the person wants, and explore whether spiritual, practical, and qualified professional care can work together.',
+          'Agree that professional support is unnecessary whenever prayer is available.',
           'Avoid the topic permanently to preserve harmony.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 1,
         feedback: 'Spiritual support can provide meaning, hope, and belonging. Respect does not require making it the only pathway. The person\'s wishes, safety, practical needs, and access to qualified care still matter.',
       },
       {
