@@ -12,14 +12,18 @@ export async function callConnections(action, params = {}) {
     if (body && body.ok === false) {
       const err = new Error(body.error || 'generic');
       err.code = body.error || 'generic';
+      err.fromConnections = true;
       throw err;
     }
     return body || {};
   } catch (e) {
-    if (e && e.code) throw e;
-    const data = e && e.response && e.response.data;
+    if (e && e.fromConnections) throw e;
+    // The Base44 SDK rejects with its own error, which carries the response
+    // body as `data` (plain axios errors carry it as `response.data`).
+    const data = (e && e.data) || (e && e.response && e.response.data);
     const err = new Error((data && data.error) || 'generic');
     err.code = (data && data.error) || 'generic';
+    err.fromConnections = true;
     throw err;
   }
 }

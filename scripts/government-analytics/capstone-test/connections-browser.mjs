@@ -21,6 +21,10 @@ const check = (name, ok, extra = '') => { results.push(!!ok); console.log(`${ok 
 const AMA = { id: 'U1', role: 'admin', full_name: 'Ama Mensah', email: 'ama@example.com', age_range: '25-34' };
 const BEN = { id: 'U2', role: 'admin', full_name: 'Ben Otieno', email: 'ben@example.com', age_range: '35-44' };
 const LEARNER = { id: 'L9', role: 'user', full_name: 'Lea', email: 'lea@example.com' };
+const CHI = { id: 'U3', role: 'admin', full_name: 'Chi Okafor', email: 'chi@example.com', age_range: '18-24' };
+// How the stubbed Base44 file upload answers: 'credits' (402, as on production now) or 'ok'.
+let uploadMode = 'credits';
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==', 'base64');
 
 const b = await chromium.launch();
 async function open(user, url, viewport = { width: 1280, height: 900 }) {
@@ -31,6 +35,9 @@ async function open(user, url, viewport = { width: 1280, height: 900 }) {
     const req = r.request(); const u = new URL(req.url());
     const j = (o, s = 200) => r.fulfill({ status: s, contentType: 'application/json', body: JSON.stringify(o) });
     if (/\/entities\/User\/me/.test(u.pathname)) return user ? j(user) : j({}, 401);
+    if (/integration-endpoints\/Core\/UploadFile/.test(u.pathname)) {
+      return uploadMode === 'ok' ? j({ file_url: 'https://media.base44.com/images/public/test/avatar.png' }) : j({ message: 'You have reached the limit of integrations for this month.', extra_data: { reason: 'integration_credits_limit_reached' } }, 402);
+    }
     if (/\/functions\/connectionsApi/.test(u.pathname)) {
       session.user = user;
       const res = await api(new Request('http://x', { method: 'POST', body: req.postData() || '{}' }));
@@ -78,6 +85,14 @@ await s.p.click('header a[href="/connections"]'); await s.p.waitForTimeout(800);
 let t = await text(s.p);
 check('administrator preview notice and activation form', /Administrator preview/.test(t) && /Create Your Connections Profile/.test(t));
 await shot(s.p, '1-activate-profile');
+check('the Community Guidelines are shown before activation, with a Privacy Policy link', /Community Guidelines/.test(t) && /Ubuntu/.test(t) && /Adults only/.test(t) && !!(await s.p.$('a[href="/privacy#connections"]')));
+await s.p.setInputFiles('#tc-p-photo', { name: 'notes.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF') });
+await s.p.waitForTimeout(300);
+check('photo: other file types are refused with a message', /Please choose a JPG, PNG or WebP image/.test(await text(s.p)));
+await s.p.setInputFiles('#tc-p-photo', { name: 'me.png', mimeType: 'image/png', buffer: PNG });
+await s.p.waitForTimeout(700);
+check('photo: when uploads are unavailable (no integration credits) a clear fallback message appears', /Photo uploads are not available right now/.test(await text(s.p)));
+check('photo: the initials avatar stays in place', !(await s.p.$('img.tc-avatar')) && !!(await s.p.$('span.tc-avatar')));
 const activate = s.p.getByRole('button', { name: 'Activate My Profile' });
 check('activation is disabled until 18+ and the principles are confirmed', await activate.isDisabled());
 await s.p.fill('#tc-p-displayName', 'Ama Mensah');
@@ -89,11 +104,23 @@ await s.p.fill('#tc-p-skills', 'Policy writing');
 await s.p.getByLabel('Guiding others').check();
 await s.p.getByLabel('Thinking partnerships').check();
 await s.p.getByLabel('I confirm that I am 18 years of age or older.').check();
-await s.p.getByLabel('I have read and accept the community principles.').check();
+await s.p.getByLabel('I have read and accept the Community Guidelines.').check();
 await activate.click(); await s.p.waitForTimeout(800);
 t = await text(s.p);
 check('profile saved; the seven sections and Moderation appear', ['Discover', 'My Profile', 'My Connections', 'Thinking Partners', 'Guides', 'Collaborations', 'Messages', 'Moderation'].every((x) => t.includes(x)));
 check('stored profile has no email and records confirmations', db.ConnectionProfile.length === 1 && !JSON.stringify(db.ConnectionProfile[0]).includes('@') && db.ConnectionProfile[0].age_confirmed_at);
+check('photo: the profile saves without a photo', db.ConnectionProfile[0].photo_url === '');
+await s.p.click('a[href="/connections/profile"]'); await s.p.waitForTimeout(700);
+check('My Profile keeps the Community Guidelines available', /Community Guidelines/.test(await text(s.p)));
+uploadMode = 'ok';
+await s.p.setInputFiles('#tc-p-photo', { name: 'me.png', mimeType: 'image/png', buffer: PNG });
+await s.p.waitForTimeout(700);
+await s.p.getByRole('button', { name: 'Save Profile' }).click(); await s.p.waitForTimeout(700);
+check('photo: when uploads work, the photo is saved and shown', db.ConnectionProfile[0].photo_url.startsWith('https://media.base44.com/') && !!(await s.p.$('img.tc-avatar')));
+await s.p.getByRole('button', { name: 'Remove photo' }).click();
+await s.p.getByRole('button', { name: 'Save Profile' }).click(); await s.p.waitForTimeout(700);
+check('photo: a member can remove their photo', db.ConnectionProfile[0].photo_url === '');
+uploadMode = 'credits';
 await s.ctx.close();
 
 // ── Ben activates ──
@@ -103,7 +130,7 @@ await s.p.fill('#tc-p-country', 'Kenya');
 await s.p.fill('#tc-p-interests', 'Water, Climate');
 await s.p.getByLabel('Receiving guidance').check();
 await s.p.getByLabel('I confirm that I am 18 years of age or older.').check();
-await s.p.getByLabel('I have read and accept the community principles.').check();
+await s.p.getByLabel('I have read and accept the Community Guidelines.').check();
 await s.p.getByRole('button', { name: 'Activate My Profile' }).click(); await s.p.waitForTimeout(800);
 check('Ben activates', db.ConnectionProfile.length === 2);
 await s.ctx.close();
@@ -188,6 +215,92 @@ s = await open(AMA, '/connections/moderation');
 check('the report appears in Moderation', /Ben Otieno reported Ama Mensah/.test(await text(s.p)));
 await axe(s.p, 'Moderation');
 await shot(s.p, '6-moderation');
+await s.ctx.close();
+
+// ── Thinking partnerships ──
+session.user = CHI;
+await api(new Request('http://x', { method: 'POST', body: JSON.stringify({ action: 'saveProfile', confirmAdult: true, acceptPrinciples: true, profile: { displayName: 'Chi Okafor', country: 'Nigeria', interests: ['Water', 'Philosophy'], openTo: ['general', 'thinking_partner', 'seeking_guidance'] } }) }));
+s = await open(AMA, '/connections/partners');
+t = await text(s.p);
+check('Thinking Partners lists only members open to thinking partnerships', /Chi Okafor/.test(t) && !/Ben Otieno/.test(t.split('My Thinking Partners')[0]));
+await s.p.getByRole('link', { name: 'View the profile of Chi Okafor' }).click(); await s.p.waitForTimeout(700);
+await s.p.getByRole('button', { name: 'Invite as Thinking Partner' }).click(); await s.p.waitForTimeout(700);
+check('Ama invites Chi as a thinking partner', db.Connection.some((c) => c.type === 'thinking_partner' && c.recipient_id === 'U3'));
+await s.ctx.close();
+s = await open(CHI, '/connections/partners');
+await s.p.getByRole('button', { name: 'Accept the request from Ama Mensah' }).click(); await s.p.waitForTimeout(700);
+t = await text(s.p);
+check('Chi accepts in Thinking Partners and sees Ama under "My Thinking Partners"', db.Connection.find((c) => c.type === 'thinking_partner').status === 'accepted' && /Thinking partner/.test(t));
+await axe(s.p, 'Thinking Partners');
+await s.ctx.close();
+
+// ── Guidance ──
+s = await open(BEN, '/connections/guides');
+t = await text(s.p);
+check('Guides shows the "not verified" note and lists Ama as a guide', /not verified experts/.test(t) && /Ama Mensah/.test(t));
+await s.p.getByRole('link', { name: 'View the profile of Ama Mensah' }).click(); await s.p.waitForTimeout(700);
+check('an unverified guide\'s profile says so', /has not been verified by Tamu Academy/.test(await text(s.p)));
+await s.p.getByRole('button', { name: 'Ask for Guidance' }).click(); await s.p.waitForTimeout(700);
+await s.ctx.close();
+s = await open(AMA, '/connections/guides');
+await s.p.getByRole('button', { name: 'Find a guide' }).waitFor();
+await s.p.getByRole('button', { name: 'Accept the request from Ben Otieno' }).click(); await s.p.waitForTimeout(700);
+t = await text(s.p);
+check('Ama accepts Ben\'s guidance request and is shown as his guide', db.Connection.some((c) => c.type === 'guidance' && c.status === 'accepted' && c.guide_id === 'U1') && /You guide/.test(t));
+await s.p.getByRole('button', { name: 'Members seeking guidance' }).click(); await s.p.waitForTimeout(700);
+check('guides can find members seeking guidance', /Chi Okafor/.test(await text(s.p)));
+await axe(s.p, 'Guides');
+// Administrator verifies Ama as a guide (Moderation).
+await s.p.goto('http://localhost:5173/connections/moderation', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(700);
+await s.p.getByRole('button', { name: 'Mark Ama Mensah as a verified guide' }).click(); await s.p.waitForTimeout(700);
+check('an administrator marks Ama as a verified guide', db.ConnectionProfile.find((p) => p.user_id === 'U1').guide_verified === true);
+await s.ctx.close();
+s = await open(BEN, '/connections/guides');
+check('the verified badge then appears in Guides', /Verified guide/.test(await text(s.p)));
+await s.ctx.close();
+
+// ── Blocking ──
+s = await open(CHI, '/connections/member/U1');
+s.p.once('dialog', (d) => d.accept());
+await s.p.getByRole('button', { name: 'Block This Member' }).click(); await s.p.waitForTimeout(700);
+check('Chi blocks Ama from her profile page', db.ConnectionBlock.some((x) => x.blocker_id === 'U3' && x.blocked_id === 'U1'));
+await s.ctx.close();
+s = await open(AMA, '/connections/partners');
+t = await text(s.p);
+check('after the block, Ama no longer sees Chi anywhere in Connections', !/Chi Okafor/.test(t));
+await s.p.goto('http://localhost:5173/connections/member/U3', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(600);
+const blockedView = await text(s.p);
+check('and cannot open Chi\'s profile', /could not be found/.test(blockedView) && !/Nigeria/.test(blockedView), blockedView.slice(blockedView.indexOf('Discover Members') > 0 ? 0 : 0, 0) + (blockedView.match(/Moderation(.{0,160})/) || [])[1]);
+await s.ctx.close();
+s = await open(CHI, '/connections/profile');
+check('Chi sees Ama in her blocked list and can unblock', /Blocked Members/.test(await text(s.p)) && !!(await s.p.$('button[aria-label="Unblock Ama Mensah"]')));
+
+// ── Deleting a profile ──
+s.p.once('dialog', (d) => d.accept());
+await s.p.getByRole('button', { name: 'Delete My Connections Profile' }).click(); await s.p.waitForTimeout(800);
+check('Chi deletes her Connections profile and returns to the activation form', !db.ConnectionProfile.some((p) => p.user_id === 'U3') && /Create Your Connections Profile/.test(await text(s.p)));
+await s.ctx.close();
+
+// ── Suspension ──
+s = await open(AMA, '/connections/moderation');
+await s.p.getByRole('button', { name: 'Suspend Ben Otieno' }).click(); await s.p.waitForTimeout(700);
+await s.ctx.close();
+s = await open(BEN, '/connections');
+check('a suspended member sees only a suspension notice', /Connections access is suspended/.test(await text(s.p)) && !(await s.p.$('.tc-tabs')));
+await s.ctx.close();
+s = await open(AMA, '/connections');
+check('the suspended member disappears from Discover', !/Ben Otieno/.test(await text(s.p)));
+await s.p.goto('http://localhost:5173/connections/moderation', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(700);
+await s.p.getByRole('button', { name: 'Restore Ben Otieno' }).click(); await s.p.waitForTimeout(700);
+check('an administrator restores the member', db.ConnectionProfile.find((p) => p.user_id === 'U2').status === 'active');
+await s.ctx.close();
+
+// ── Privacy Policy ──
+s = await open(null, '/privacy#connections');
+t = await text(s.p);
+check('Privacy Policy has the Tamu Connections section (profiles, messages, collaborations, visibility, moderation, deletion)', ['10. Tamu Connections', 'What Connections stores', 'Who can see it', 'Moderation', 'Deleting your Connections data', '11. Contact Us'].every((x) => t.includes(x)));
+await axe(s.p, 'Privacy Policy');
+if (SHOTS) await (await s.p.$('#connections')).screenshot({ path: path.join(SHOTS, '8-privacy-policy-connections-section.png') });
 await s.ctx.close();
 
 for (const w of [1024, 1280, 1440]) {

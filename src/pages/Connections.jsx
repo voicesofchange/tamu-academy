@@ -19,6 +19,7 @@ import MessagesSection from '@/components/connections/MessagesSection';
 import CollaborationsSection from '@/components/connections/CollaborationsSection';
 import CollaborationWorkspace from '@/components/connections/CollaborationWorkspace';
 import ModerationSection from '@/components/connections/ModerationSection';
+import CommunityGuidelines from '@/components/connections/CommunityGuidelines';
 
 /**
  * Tamu Connections — a community inside Tamu Academy where members discover
@@ -130,6 +131,7 @@ function Intro({ c }) {
         ))}
       </ul>
       <p className="tc-notice">{c.safety}</p>
+      <CommunityGuidelines id="tc-guidelines-intro" />
       <div className="tc-row">
         <Link to={`/login?returnTo=${back}`} className="tc-btn">{c.signIn}</Link>
         <Link to={`/register?returnTo=${back}`} className="tc-btn is-ghost">{c.createAccount}</Link>
