@@ -394,6 +394,17 @@ const MODULE_SOURCES = {
       { claim: 'Enhanced geothermal pilot and early commercial projects in the United States', note: 'Described in general terms without figures.' },
     ],
   },
+  'module-8': {
+    sources: [
+      cite('KENYA_ENERGY_ACT_2019', 'Functions of EPRA and other institutions; county energy plans (Lesson 1).'),
+      cite('EPRA_STATS_2026', 'System losses against target; SAIFI, SAIDI and CAIDI against targets (Lessons 1 and 3).'),
+      cite('KENYA_ENERGY_COMPACT', 'Institutions, SMART targets and the PPA moratorium (Lessons 1 and 2).'),
+      cite('WB_MISSION_300', 'International institutions and country-led compacts (Lesson 1).'),
+    ],
+    unsourced: [
+      { claim: 'The Constitution\u2019s Fourth Schedule assigns counties "electricity and gas reticulation and energy regulation"', note: 'Quoted from the Constitution of Kenya, 2010; link the schedule on Kenya Law before publication.' },
+    ],
+  },
 };
 
 export function getEnergySources(courseSlug, moduleRoute) {

@@ -7,6 +7,8 @@ import PageNotFound from '@/lib/PageNotFound';
 import { useTranslation } from '@/lib/i18n';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
+import { useLocalizedModuleList } from '@/lib/i18n/useLocalizedCourse';
+import { getCourseData } from '@/lib/course-directory';
 
 // Visible text on this screen, translated with the rest of the page. The
 // project brief arrives already translated from the server; the learner's
@@ -51,8 +53,10 @@ const UI_TEXT = {
   previewNote: 'Administrator preview: you are not enrolled, so nothing is saved.',
   notEnrolledHeading: 'Enroll to start your project',
   notEnrolledBody: 'The project is part of the course. Enroll from the course page to begin.',
-  lockedHeading: 'Your project opens after Module 7',
-  lockedBody: 'Complete Module 7, From Evidence to Reform, to open the project page.',
+  lockedHeading: 'Your project opens after {module}',
+  lockedBody: 'Complete {module}, {title}, to open the project page.',
+  lockedHeadingGeneric: 'Your project opens after the final module',
+  lockedBodyGeneric: 'Complete the course modules to open the project page.',
   notOpenHeading: 'This project is not open yet',
   notOpenBody: 'The course is not yet open to learners.',
   errorHeading: 'Project unavailable',
@@ -84,6 +88,7 @@ const countWords = (text) => String(text || '').split(/\s+/).filter(Boolean).len
 export default function TemplateCourseCapstone() {
   const { courseSlug } = useParams();
   const { language } = useTranslation();
+  const localizeModules = useLocalizedModuleList(courseSlug);
   const { content: t } = useTranslatedContent('ui-pages-templatecoursecapstone', UI_TEXT);
   const [state, setState] = useState({ status: 'loading' });
   const [attempt, setAttempt] = useState(0);
@@ -116,7 +121,7 @@ export default function TemplateCourseCapstone() {
         const reason = err && err.response && err.response.data && err.response.data.error;
         if (code === 404) setState({ status: 'notfound' });
         else if (code === 403 && reason === 'Not enrolled') setState({ status: 'notEnrolled' });
-        else if (code === 403 && reason === 'Prerequisite incomplete') setState({ status: 'locked' });
+        else if (code === 403 && reason === 'Prerequisite incomplete') setState({ status: 'locked', prerequisite: err.response.data.prerequisite || null });
         else if (code === 403) setState({ status: 'notOpen' });
         else setState({ status: 'error' });
       });
@@ -167,9 +172,16 @@ export default function TemplateCourseCapstone() {
   }
 
   if (state.status !== 'ready') {
+    // The module the capstone waits for comes from the server (the course's
+    // opensAfterModule), shown with its number and title in the reader's language.
+    const course = getCourseData(courseSlug);
+    const prerequisite = state.prerequisite && course ? (course.modules || []).find((m) => m.route === state.prerequisite) : null;
+    const lockedModule = prerequisite ? localizeModules([prerequisite])[0] : null;
     const view = {
       notEnrolled: [t.notEnrolledHeading, t.notEnrolledBody],
-      locked: [t.lockedHeading, t.lockedBody],
+      locked: lockedModule
+        ? [fillTemplate(t.lockedHeading, { module: lockedModule.number }), fillTemplate(t.lockedBody, { module: lockedModule.number, title: lockedModule.title })]
+        : [t.lockedHeadingGeneric, t.lockedBodyGeneric],
       notOpen: [t.notOpenHeading, t.notOpenBody],
       error: [t.errorHeading, t.errorBody],
     }[state.status] || [t.errorHeading, t.errorBody];

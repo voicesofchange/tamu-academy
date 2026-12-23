@@ -678,12 +678,12 @@ export const ENERGY_MODULE_5 = {
         id: 'q3',
         question: 'Which statement about clean cooking programmes is best supported by the lesson?',
         options: [
-          'Success should be measured by sustained use of clean options, because households often keep using polluting fuels alongside them.',
+          'Clean cooking matters only in urban areas.',
           'Distributing stoves guarantees health benefits.',
           'Running costs are always the main barrier.',
-          'Clean cooking matters only in urban areas.',
+          'Success should be measured by sustained use of clean options, because households often keep using polluting fuels alongside them.',
         ],
-        correctIndex: 0,
+        correctIndex: 3,
         feedback: 'Fuel stacking means stove numbers can overstate impact. Sustained, exclusive use drives health benefits.',
       },
       {
