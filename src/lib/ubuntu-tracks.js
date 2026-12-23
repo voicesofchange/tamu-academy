@@ -11,12 +11,9 @@
  * graded questions and answer keys live server-side in
  * base44/shared/ubuntu-*.js and reach learners through getTemplateCourseModule.
  *
- * LEARNING AREA AND THE PARTNER PROGRAMME
- * Learning Area 04 (Public Policy & Governance), listed once as a live course.
- * The Courses page also describes the optional four-week facilitated version
- * for institutions (src/pages/Courses.jsx, area `extra`), with a partnership
- * enquiry link. That is the same course run with a group, not a second
- * listing or enrollment (see the optional partner facilitator guide).
+ * LEARNING AREA
+ * Learning Area 04 (Public Policy & Governance), listed once as a regular
+ * live course. Institutions use the general partnership enquiry form.
  *
  * COMPLETION
  * Independent: graded lesson and module checks, four activities and a

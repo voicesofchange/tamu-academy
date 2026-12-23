@@ -35,7 +35,7 @@ const opt = opts.find((o) => o.value === STORED);
 check('option keeps the stored value', !!opt);
 check('option shows the available label', opt && opt.text === LABEL, opt && opt.text);
 check('no option text still says "Under Development" for this course', !opts.some((o) => /Power, Policy/.test(o.text) && /Under Development/i.test(o.text)));
-check('the Ubuntu option keeps its stored value and shows the partner-program label', opts.some((o) => o.value === 'Ubuntu and the Public Good (Proposed Pilot)' && o.text === 'Ubuntu and the Public Good (Facilitated Partner Program)'));
+check('the Ubuntu option keeps its stored value and shows the available label', opts.some((o) => o.value === 'Ubuntu and the Public Good (Proposed Pilot)' && o.text === 'Ubuntu and the Public Good (Course Available Now)'));
 check('URL parameter still preselects the course', (await p.$eval('#field-programme', (s) => s.value)) === STORED);
 
 const fields = await p.$$eval('input, textarea, select', (els) => els.map((e) => e.id || e.name));
