@@ -768,8 +768,8 @@ export const ENERGY_MODULE_1 = {
       {
         id: 'q2',
         question: 'A solar plant has 50 MW of capacity and runs at full output for the equivalent of 2,200 hours a year. How much electricity does it generate?',
-        options: ['110 GWh', '2,250 MWh', '44 GWh', '110 MW'],
-        correctIndex: 0,
+        options: ['110 MW', '2,250 MWh', '44 GWh', '110 GWh'],
+        correctIndex: 3,
         feedback: '50 MW \u00d7 2,200 hours = 110,000 MWh = 110 GWh. Energy is power multiplied by time.',
       },
       {
