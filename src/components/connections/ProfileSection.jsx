@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
+import CommunityGuidelines from './CommunityGuidelines';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { Avatar } from './MemberCard';
@@ -16,7 +18,8 @@ const CONTENT = {
   photoHint: 'JPG, PNG or WebP, up to 2 MB.',
   photoUploading: 'Uploading photo…',
   photoTooLarge: 'Please choose an image smaller than 2 MB.',
-  photoFailed: 'The photo could not be uploaded. You can continue without one.',
+  photoFailed: 'Photo uploads are not available right now. You can save your profile without a photo; your initials are shown instead.',
+  photoType: 'Please choose a JPG, PNG or WebP image.',
   removePhoto: 'Remove photo',
   bio: 'Short biography',
   country: 'Country',
@@ -33,14 +36,9 @@ const CONTENT = {
   visibility: 'Profile visibility',
   visibilityMembers: 'Visible to Connections members',
   visibilityHidden: 'Hidden from the directory (only my connections can see it)',
-  principlesHeading: 'Community Principles',
-  principles1: 'Ubuntu guides this community: everyone has something to learn and something to share.',
-  principles2: 'Treat every member with dignity and respect, whatever their country, background or experience.',
-  principles3: 'Keep personal contact details private until you choose to share them, and never pressure anyone to share theirs.',
-  principles4: 'Guides share their own knowledge and experience. They are not verified experts unless their profile says "Verified guide".',
-  principles5: 'Report anything unsafe. Administrators review reports and may suspend accounts.',
   confirmAdult: 'I confirm that I am 18 years of age or older.',
-  acceptPrinciples: 'I have read and accept the community principles.',
+  acceptPrinciples: 'I have read and accept the Community Guidelines.',
+  privacyLink: 'Read how Tamu Academy handles Connections data in the Privacy Policy.',
   activate: 'Activate My Profile',
   save: 'Save Profile',
   saving: 'Saving…',
@@ -86,10 +84,13 @@ export default function ProfileSection({ profile, onProfileChange }) {
   const uploadPhoto = async (e) => {
     const file = e.target.files && e.target.files[0];
     if (!file) return;
+    e.target.value = '';
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) { setPhotoState(c.photoType); return; }
     if (file.size > 2 * 1024 * 1024) { setPhotoState(c.photoTooLarge); return; }
     setPhotoState(c.photoUploading);
     try {
       const res = await base44.integrations.Core.UploadFile({ file });
+      if (!res || !res.file_url) throw new Error('upload_failed');
       setForm((f) => ({ ...f, photoUrl: res.file_url }));
       setPhotoState('');
     } catch (_) {
@@ -204,11 +205,9 @@ export default function ProfileSection({ profile, onProfileChange }) {
         </div>
 
         {!profile && (
-          <div className="tc-card" style={{ marginBottom: '1rem' }}>
-            <h3 className="tc-h3 font-heading">{c.principlesHeading}</h3>
-            <ul className="tc-p" style={{ paddingLeft: '1.2rem' }}>
-              {[c.principles1, c.principles2, c.principles3, c.principles4, c.principles5].map((p) => <li key={p}>{p}</li>)}
-            </ul>
+          <div style={{ marginBottom: '1rem' }}>
+            <CommunityGuidelines id="tc-guidelines-activate" />
+            <p className="tc-muted" style={{ margin: '0.75rem 0' }}><Link to="/privacy#connections" className="tc-link">{c.privacyLink}</Link></p>
             <label className="tc-check"><input type="checkbox" checked={confirmAdult} onChange={(e) => setConfirmAdult(e.target.checked)} required /> <span>{c.confirmAdult}</span></label>
             <label className="tc-check"><input type="checkbox" checked={acceptPrinciples} onChange={(e) => setAcceptPrinciples(e.target.checked)} required /> <span>{c.acceptPrinciples}</span></label>
           </div>
@@ -244,6 +243,8 @@ export default function ProfileSection({ profile, onProfileChange }) {
               </ul>
             )}
           </div>
+          <CommunityGuidelines id="tc-guidelines-profile" />
+          <p className="tc-muted"><Link to="/privacy#connections" className="tc-link">{c.privacyLink}</Link></p>
           <div className="tc-card">
             <h3 className="tc-h3 font-heading">{c.deleteHeading}</h3>
             <p className="tc-muted">{c.deleteText}</p>

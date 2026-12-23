@@ -40,7 +40,7 @@ export const COMMON = {
     profile_paused: 'Your profile is paused. Resume it on My Profile to do this.',
     suspended: 'Your Connections access is suspended. Please contact Tamu Academy.',
     adults_only: 'Tamu Connections is open to adults aged 18 and older.',
-    confirmation_required: 'Please confirm you are 18 or older and accept the community principles.',
+    confirmation_required: 'Please confirm you are 18 or older and accept the Community Guidelines.',
     display_name_required: 'Please enter the name you want other members to see.',
     photo_url_not_allowed: 'That photo could not be used. Please upload it again.',
     not_open_to_general: 'This member is not open to general connections right now.',

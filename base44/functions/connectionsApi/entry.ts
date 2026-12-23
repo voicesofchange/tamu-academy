@@ -36,7 +36,7 @@ import {
  *     user ids, statuses, verification, moderation or publication fields.
  *   - While CONNECTIONS_ENABLED is false, only administrators get in.
  *   - Members must confirm they are 18 or older (and must not have recorded
- *     "Under 18" as their age range) and accept the community principles to
+ *     "Under 18" as their age range) and accept the Community Guidelines to
  *     activate a profile.
  *   - Profiles are seen only by other active members, never by visitors;
  *     email addresses and account details are never returned.

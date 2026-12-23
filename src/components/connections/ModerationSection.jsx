@@ -27,6 +27,10 @@ const CONTENT = {
   verify: 'Mark as verified guide',
   unverify: 'Remove guide verification',
   done: 'Saved.',
+  suspendLabel: 'Suspend {name}',
+  restoreLabel: 'Restore {name}',
+  verifyLabel: 'Mark {name} as a verified guide',
+  unverifyLabel: 'Remove guide verification from {name}',
 };
 
 export default function ModerationSection() {
@@ -100,9 +104,9 @@ export default function ModerationSection() {
               <span><strong>{m.displayName}</strong> <span className="tc-muted">· {fillTemplate(c.statusLabel, { status: m.status })}{m.verifiedGuide ? ' · ✓' : ''}</span></span>
               <span className="tc-row">
                 {m.status === 'suspended'
-                  ? <button type="button" className="tc-btn is-ghost" onClick={() => run(() => callConnections('adminSetMemberStatus', { memberId: m.memberId, status: 'active' }))}>{c.restore}</button>
-                  : <button type="button" className="tc-btn is-danger" onClick={() => run(() => callConnections('adminSetMemberStatus', { memberId: m.memberId, status: 'suspended' }))}>{c.suspend}</button>}
-                <button type="button" className="tc-link" onClick={() => run(() => callConnections('adminSetGuideVerified', { memberId: m.memberId, verified: !m.verifiedGuide }))}>{m.verifiedGuide ? c.unverify : c.verify}</button>
+                  ? <button type="button" className="tc-btn is-ghost" onClick={() => run(() => callConnections('adminSetMemberStatus', { memberId: m.memberId, status: 'active' }))} aria-label={fillTemplate(c.restoreLabel, { name: m.displayName })}>{c.restore}</button>
+                  : <button type="button" className="tc-btn is-danger" onClick={() => run(() => callConnections('adminSetMemberStatus', { memberId: m.memberId, status: 'suspended' }))} aria-label={fillTemplate(c.suspendLabel, { name: m.displayName })}>{c.suspend}</button>}
+                <button type="button" className="tc-link" onClick={() => run(() => callConnections('adminSetGuideVerified', { memberId: m.memberId, verified: !m.verifiedGuide }))} aria-label={fillTemplate(m.verifiedGuide ? c.unverifyLabel : c.verifyLabel, { name: m.displayName })}>{m.verifiedGuide ? c.unverify : c.verify}</button>
               </span>
             </li>
           ))}
