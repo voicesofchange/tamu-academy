@@ -1,0 +1,5 @@
+bid,technology,capacity_mw,expected_capacity_factor_pct,tariff_us_cents_per_kwh,firm_capacity_at_evening_peak_mw,grid_connection_status,similar_projects_delivered_by_bidder,months_to_commercial_operation,share_of_tariff_in_us_dollars_pct,deemed_energy_payable_if_grid_late
+A,Solar PV,100,22,4.2,0,new 40 km line needed; not yet funded,0,18,100,yes
+B,Onshore wind,100,40,5.1,30,existing substation with spare capacity,3,24,100,no
+C,Solar PV with 4-hour battery,60,22,7.9,55,existing substation with spare capacity,2,20,50,no
+D,Geothermal (publicly drilled steam field),35,85,7.4,33,substation upgrade needed; funded,4,36,100,no

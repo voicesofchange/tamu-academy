@@ -1,0 +1,46 @@
+TECHNOLOGY COST ASSUMPTIONS (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 2 practical exercise
+
+IMPORTANT: THIS IS HYPOTHETICAL EDUCATIONAL DATA. The four plants are imaginary
+50 MW projects in a Kenya-like setting. The assumptions were chosen by Tamu Academy
+to be broadly in line with published international ranges, but they are rounded
+and simplified. They are NOT the costs of any real Kenyan project, NOT official
+Kenyan statistics, and NOT a recommendation. Real projects differ widely by site,
+year, contract and financing.
+
+For comparison, IRENA's Renewable Power Generation Costs in 2024 (published 2025)
+reports global weighted-average costs for projects commissioned in 2024 of about
+USD 0.043/kWh (USD 43/MWh) for utility-scale solar PV, USD 0.034/kWh for onshore
+wind and USD 0.060/kWh for geothermal, with installed costs of about USD 691/kW
+(solar), USD 1,041/kW (onshore wind) and USD 4,015/kW (geothermal). Africa's
+financing costs are typically higher than the global average.
+
+COLUMNS (one row per technology)
+technology
+capacity_mw                          size of the plant, megawatts
+capital_cost_usd_per_kw              up-front cost to build, US dollars per kilowatt
+fixed_om_usd_per_kw_per_year         operation and maintenance that does not depend
+                                     on output, US dollars per kW per year
+fuel_and_variable_cost_usd_per_mwh   fuel and other costs per unit of output,
+                                     US dollars per megawatt-hour
+capacity_factor_pct                  actual output as a share of the maximum
+                                     possible output over a year, per cent
+lifetime_years                       economic life used for the calculation
+operating_note                       how the plant behaves in the system
+
+HOW TO CALCULATE (the lab gives spreadsheet formulas)
+1. Annual generation (GWh) = capacity_mw x capacity_factor/100 x 8,760 / 1,000.
+2. Capital recovery factor (CRF) at discount rate r over n years:
+   CRF = r(1+r)^n / ((1+r)^n - 1). It converts a one-off capital cost into an
+   equal annual payment that also covers the return to lenders and investors.
+3. LCOE (USD/MWh) =
+   (capital_cost x CRF + fixed_om) / (capacity_factor/100 x 8.76) + fuel_and_variable
+   The divisor converts kW of capacity into MWh produced per kW per year.
+4. Repeat with r = 8% and r = 12% to see how financing costs change the result.
+
+WHAT LCOE LEAVES OUT
+LCOE is the average cost per MWh produced over the plant's life. It does not
+include grid connection and transmission, backup or storage needed when a
+variable plant is not producing, the value of being able to produce at the
+evening peak, emissions and air pollution, currency risk, or land and
+community impacts. Module 2 Lesson 4 and Module 3 discuss these.
