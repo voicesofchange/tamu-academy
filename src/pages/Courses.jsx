@@ -12,8 +12,7 @@ import CourseCard from '@/components/courses/shared/CourseCard';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { HOME_STATS } from '@/lib/home-course-catalog';
-import { getLearningAreaNumber } from '@/lib/course-facts';
-import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { getLearningAreaNumber, getLiveCourseSlugsForArea } from '@/lib/course-facts';
 import { Check } from 'lucide-react';
 import { ECONOMICS_DEVELOPMENT_TRACKS } from '@/lib/economics-tracks';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -244,6 +243,16 @@ const rise = (delay = 0) => ({
 
 const eyebrowStyle = (color) => ({ color, fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' });
 
+/**
+ * Live courses that belong in an area's section but are not named in the
+ * catalog text for that area: their slugs come from course-facts, which
+ * records each course's primary area and any cross-listings.
+ */
+function extraSlugsFor(area) {
+  const named = new Set(area.courses.map((course) => course.slug).filter(Boolean));
+  return getLiveCourseSlugsForArea(area.id).filter((slug) => !named.has(slug));
+}
+
 export default function Courses() {
   const { content: c } = useTranslatedContent('courses', CONTENT);
   const facts = useCourseFactText();
@@ -287,8 +296,7 @@ export default function Courses() {
             <p className="font-body cat-stats">{fillTemplate(c.heroStats, { courses: HOME_STATS.liveCourses, areas: HOME_STATS.learningAreas, modules: HOME_STATS.certificateModules })}</p>
             <nav aria-label={c.jumpLabel} className="cat-jump">
               {c.courseAreas.map((area) => {
-                const live = area.courses.filter((course) => course.slug).length
-                  + (area.id === 'public-policy-and-governance' && GOVERNMENT_ANALYTICS_PUBLISHED ? 1 : 0);
+                const live = area.courses.filter((course) => course.slug).length + extraSlugsFor(area).length;
                 return (
                   <a key={area.id} href={`#${area.id}`} className="font-body cat-jump-link">
                     {facts.area(area.id) || area.area}
@@ -329,10 +337,13 @@ export default function Courses() {
                     )}
                   </li>
                 ))}
-                {/* Government Analytics is listed here once it is published. */}
-                {area.id === 'public-policy-and-governance' && GOVERNMENT_ANALYTICS_PUBLISHED && (
-                  <li key="government-analytics"><CourseCard slug="government-analytics" /></li>
-                )}
+                {/* Live courses listed in this area that the catalog text does
+                    not name: courses added after it was written (Government
+                    Analytics) and cross-listed courses, shown under each of
+                    their areas. Every card links to the one course page. */}
+                {extraSlugsFor(area).map((slug) => (
+                  <li key={slug}><CourseCard slug={slug} areaId={area.id} /></li>
+                ))}
               </ul>
               {area.id === 'economics-and-development' && (
                 <div style={{ marginTop: '2rem' }}>

@@ -1,0 +1,6 @@
+option,intervention,households_served,capital_cost_ksh_million,annual_operating_cost_ksh_million,expected_lifetime_years,expected_outage_hours_per_month,tariff_or_service_note
+A,Grid extension to Kisima, Ziwani and Shambani,5800,1450,18,30,21,regulated national tariff
+B,Solar-battery mini-grids for Mlimani and Nyikani (4 sites),3300,520,21,20,4,cost-reflective mini-grid tariff about KSh 60/kWh
+C,Subsidised solar home systems for remaining dispersed households,3400,119,0,7,0,pay-as-you-go; tier 1-2 service only
+D,Efficient lighting and cooling retrofit of 38 county buildings,0,64,1,12,0,saves an estimated 410 MWh a year
+E,LPG and electric-cooking support programme (starter kits and vouchers),12000,240,30,5,0,covers 12,000 households over 3 years

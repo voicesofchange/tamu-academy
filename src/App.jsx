@@ -86,6 +86,7 @@ import {
   TemplateCourseCapstone,
   DiasporaRemittanceEconomy,
   GovernmentAnalytics,
+  EnergyGreenGrowth,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
   WaiyakiModule,
@@ -149,6 +150,8 @@ const AuthenticatedApp = () => {
       <Route path="/courses/diaspora-remittance-economy" element={<DiasporaRemittanceEconomy />} />
       {/* Draft course: the page itself shows only to administrators until publication. */}
       <Route path="/courses/government-analytics" element={<GovernmentAnalytics />} />
+      {/* Draft course, cross-listed in Learning Areas 02 and 04: one page, one slug. */}
+      <Route path="/courses/energy-green-growth-sustainable-development" element={<EnergyGreenGrowth />} />
       <Route path="/courses/sauti-za-soko/peer-facilitator" element={<SokoLabelsProvider><SokoPeerFacilitator /></SokoLabelsProvider>} />
       {/* Public certificate verification — no login. /verify?code=TAMU-… is what
           each certificate's QR code opens; /soko-certificate?id=TAMU-… shows the

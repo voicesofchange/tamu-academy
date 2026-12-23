@@ -35,6 +35,7 @@
  */
 
 import { GOVERNMENT_ANALYTICS_CURRICULUM } from './government-analytics-curriculum.js';
+import { ENERGY_CURRICULUM } from './energy-curriculum.js';
 
 export const TEMPLATE_CURRICULUM = {
   // ── Example course ──────────────────────────────────────────────────────
@@ -565,6 +566,7 @@ export const TEMPLATE_CURRICULUM = {
   // live in their own file; modules not yet written are absent here and
   // return 404 until they are added.
   'government-analytics': GOVERNMENT_ANALYTICS_CURRICULUM,
+  'energy-green-growth-sustainable-development': ENERGY_CURRICULUM,
 };
 
 /** The content for one module, or null when the curriculum does not hold it. */

@@ -51,18 +51,19 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
       ...course,
       shownTitle: live ? live.title : t.title || course.title,
       shownDescription: live ? live.summary : t.description || course.description,
-      shownArea: facts.area(course.area),
+      areaList: course.areas || [course.area],
+      shownArea: (course.areas || [course.area]).map((id) => facts.area(id)).join(' '),
     };
   });
 
   const q = normalise(query).trim();
   const visible = courses.filter((course) => {
-    if (area !== 'all' && course.area !== area) return false;
+    if (area !== 'all' && !course.areaList.includes(area)) return false;
     if (!q) return true;
     const haystack = normalise([
       course.shownTitle, course.shownDescription, course.shownArea,
       course.title, course.description,
-      (HOME_LEARNING_AREAS.find((a) => a.id === course.area) || {}).label,
+      ...course.areaList.map((id) => (HOME_LEARNING_AREAS.find((a) => a.id === id) || {}).label),
     ].join(' '));
     return q.split(/\s+/).every((word) => haystack.includes(word));
   });
@@ -136,7 +137,7 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
               {visible.map((course) => (
                 <li key={course.slug}>
                   {course.live ? (
-                    <CourseCard slug={course.slug} />
+                    <CourseCard slug={course.slug} areaId={area !== 'all' ? area : undefined} />
                   ) : (
                     <CourseCard upcoming={{
                       title: course.shownTitle,

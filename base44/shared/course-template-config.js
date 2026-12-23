@@ -27,6 +27,7 @@
  */
 
 import { GOVERNMENT_ANALYTICS_CAPSTONE } from './government-analytics-capstone.js';
+import { ENERGY_CAPSTONE } from './energy-capstone.js';
 
 /**
  * The steps a module can require, and the ModuleProgress field each one
@@ -194,6 +195,45 @@ export const TEMPLATE_COURSE_REGISTRY = {
       { route: 'module-6', number: 'Module 6', title: 'Evaluating Government Programs', published: true, prerequisite: 'module-5' },
       { route: 'module-7', number: 'Module 7', title: 'From Evidence to Reform', published: true, prerequisite: 'module-6' },
       { route: 'module-8', number: 'Module 8', title: 'Applied Government Analytics Project', published: true, prerequisite: 'module-7' },
+    ],
+  },
+
+  // ── Energy, Green Growth and Sustainable Development ────────────────────
+  // An original Tamu Academy course, not affiliated with, sponsored by or
+  // endorsed by the World Bank Group, IEA, IRENA, the African Development Bank
+  // or any government. DRAFT: closed to learner enrollment and every module
+  // unpublished until the course owner authorises release. Administrators can
+  // preview every module. One canonical course, cross-listed in Learning Areas
+  // 02 and 04 on the public site (src/lib/course-facts.js): both listings open
+  // this same slug, so enrollment, progress, attempts, the capstone and the
+  // certificate are shared. Content: energy-curriculum.js.
+  'energy-green-growth-sustainable-development': {
+    slug: 'energy-green-growth-sustainable-development',
+    title: 'Energy, Green Growth and Sustainable Development',
+    pillar: 'Economics and Development; Public Policy and Governance',
+    track: 'Energy Economics and Sustainable Development Policy',
+    completionStatement:
+      'This certifies that the learner named below has completed every module of Energy, Green Growth and Sustainable Development, an independently developed Tamu Academy course, including its lessons, practical exercises, knowledge checks and green energy strategy capstone. This certificate confirms completion of an educational course. It is not issued, accredited or endorsed by any government, the World Bank Group, the International Energy Agency, the International Renewable Energy Agency or the African Development Bank.',
+    enrollmentOpen: false,
+    certificate: {
+      includeEnrollmentId: true,
+      verificationCode: true,
+      requiresCompletedEnrollment: false,
+      // Issued only once the capstone is reviewed and approved at or above
+      // capstone.passingScore (see templateCapstoneStatus).
+      extraRequirements: 'template-capstone',
+      finalizesEnrollment: true,
+    },
+    capstone: ENERGY_CAPSTONE,
+    modules: [
+      { route: 'module-1', number: 'Module 1', title: 'Foundations of Energy and Green Growth', published: false, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Energy Economics, Markets and Development', published: false, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Renewable Energy Policy Instruments', published: false, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Energy Efficiency and Demand Management', published: false, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Energy Access, Equity and Just Transitions', published: false, prerequisite: 'module-4' },
+      { route: 'module-6', number: 'Module 6', title: 'Green Financing and Infrastructure Investment', published: false, prerequisite: 'module-5' },
+      { route: 'module-7', number: 'Module 7', title: 'Green Innovation and Technology Adoption', published: false, prerequisite: 'module-6' },
+      { route: 'module-8', number: 'Module 8', title: 'Energy Governance and Policy Implementation', published: false, prerequisite: 'module-7' },
     ],
   },
 };

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, GraduationCap,
+  Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap, GraduationCap,
   Layers, Clock, BadgeCheck, ArrowRight,
 } from 'lucide-react';
 import StartCourseButton from '@/components/courses/StartCourseButton';
@@ -9,7 +9,7 @@ import LearningAreaBadge from '@/components/courses/shared/LearningAreaBadge';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
-const ICONS = { Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark };
+const ICONS = { Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap };
 
 const CONTENT = {
   viewSyllabus: 'View Syllabus',
@@ -27,9 +27,13 @@ const CONTENT = {
  * areaId, icon, accent }); it shows "Coming soon" and no actions. Its text
  * is translated by the caller.
  *
- * Props: slug | upcoming; headingLevel ('h2' | 'h3', default 'h3').
+ * A course listed in more than one learning area shows the area it is being
+ * listed under when `areaId` names one of its areas (for example the Learning
+ * Area 04 section of the Courses page); otherwise its primary area.
+ *
+ * Props: slug | upcoming; headingLevel ('h2' | 'h3', default 'h3'); areaId.
  */
-export default function CourseCard({ slug = undefined, upcoming = null, headingLevel = 'h3' }) {
+export default function CourseCard({ slug = undefined, upcoming = null, headingLevel = 'h3', areaId: listedArea = undefined }) {
   const facts = useCourseFactText();
   const { content: c } = useTranslatedContent('course-card', CONTENT);
   const course = slug ? facts.course(slug) : null;
@@ -39,7 +43,9 @@ export default function CourseCard({ slug = undefined, upcoming = null, headingL
   const Heading = headingLevel;
   const Icon = ICONS[item.icon] || GraduationCap;
   const accent = item.accent || 'rgba(217,155,55,0.4)';
-  const areaId = course ? course.areaId : upcoming.areaId;
+  const areaId = course
+    ? (listedArea && (course.areaIds || []).includes(listedArea) ? listedArea : course.areaId)
+    : upcoming.areaId;
   const summary = course ? course.summary : upcoming.description;
 
   return (

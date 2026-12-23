@@ -11,7 +11,7 @@ import EconomicsCourseProgress from '@/components/courses/EconomicsCourseProgres
 import AtAGlanceCard from '@/components/courses/shared/AtAGlanceCard';
 import LearningAreaBadge from '@/components/courses/shared/LearningAreaBadge';
 import SectionJumpBar from '@/components/courses/shared/SectionJumpBar';
-import { getCourseFacts, getCourseAreaId } from '@/lib/course-facts';
+import { getCourseFacts, getCourseAreaIds } from '@/lib/course-facts';
 import { useAuth } from '@/lib/AuthContext';
 import { useTranslation } from '@/lib/i18n';
 import { fillTemplate } from '@/lib/i18n/fill-template';
@@ -60,7 +60,8 @@ export default function CoursePageTemplate({
   const { isAuthenticated } = useAuth();
   const { hash } = useLocation();
   const facts = getCourseFacts(course.slug);
-  const areaId = facts ? facts.areaId : getCourseAreaId(course.slug);
+  // Every learning area the course is listed in (two for a cross-listed course).
+  const areaIds = facts ? facts.areaIds : getCourseAreaIds(course.slug);
 
   // A link to one of this page's sections (the homepage's View Syllabus goes
   // to #syllabus) lands there once the page has laid out, including on a
@@ -102,7 +103,11 @@ export default function CoursePageTemplate({
           transition={{ duration: 0.7, ease: 'easeOut', delay: 0.1 }}
         >
           <div className="cpt-hero-main">
-            {areaId && <LearningAreaBadge areaId={areaId} />}
+            {areaIds.length > 0 && (
+              <div className="cpt-areas">
+                {areaIds.map((id) => <LearningAreaBadge key={id} areaId={id} />)}
+              </div>
+            )}
             <h1 className="font-heading cpt-title">{course.title}</h1>
             {course.subtitle && <p className="font-body cpt-subtitle">{course.subtitle}</p>}
             <div className="cpt-action"><CourseActionButton courseSlug={course.slug} /></div>
@@ -228,6 +233,7 @@ const TEMPLATE_CSS = `
 .cpt-hero-glow { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 55% at 22% 32%, rgba(217,155,55,0.10) 0%, transparent 65%); }
 .cpt-hero-inner { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; }
 .cpt-hero-main { max-width: min(720px, calc(100% - 396px)); }
+.cpt-areas { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 .cpt-title { font-weight: 400; font-size: clamp(2.1rem, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.02em; margin: 16px 0 18px; color: var(--tamu-ink, #f8f0df); }
 .cpt-subtitle { font-size: clamp(1rem, 1.4vw, 17px); line-height: 1.7; color: #ddcfbb; margin: 0; max-width: 660px; }
 .cpt-action { margin-top: 28px; }

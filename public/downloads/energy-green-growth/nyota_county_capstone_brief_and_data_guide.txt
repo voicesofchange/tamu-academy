@@ -1,0 +1,80 @@
+NYOTA COUNTY GREEN ENERGY STRATEGY: CAPSTONE BRIEF AND DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy)
+
+IMPORTANT: Nyota County, its wards, its figures and its intervention options are
+HYPOTHETICAL EDUCATIONAL DATA created by Tamu Academy for this capstone. They are
+not real Kenyan government statistics. They were designed to resemble the kinds of
+patterns found in Kenyan counties, using the concepts taught in the course.
+
+YOUR ROLE
+You are a policy analyst in the Nyota County Department of Energy, Environment and
+Climate Change. The Governor has asked for a three-year Green Energy Strategy
+(2027/28 to 2029/30) to present to the County Assembly.
+
+THE COUNTY
+Nyota is a mid-sized county of about 264,000 people in 61,630 households, with one
+urban centre (Mjini), two peri-urban wards and five rural wards, one of them
+semi-arid dryland (Nyikani). Agriculture (tea, dairy, horticulture, livestock) and
+small trading enterprises dominate the economy.
+
+CONSTRAINTS (treat as binding)
+1. The county can commit KSh 600 million of its own development budget over three
+   years. It may propose external finance (national programmes, development
+   partners, concessional loans, results-based grants, private investment), but
+   must say what each source requires and what happens if it does not arrive.
+2. Electricity generation, transmission and national tariffs are national
+   functions. Counties are responsible for county energy planning, and may
+   support reticulation, street lighting, county facilities and programmes.
+3. National retail tariffs are set by EPRA; the county cannot change them.
+4. Recent droughts have reduced crop yields in Nyikani and Mlimani.
+5. Any strategy must say how progress will be measured each year.
+
+FILE 1: nyota_county_ward_energy_profile.csv (one row per ward, 8 rows)
+  ward, settlement_type
+  population, households                      number of people and households (2026)
+  grid_connected_households_pct               households with a grid connection, %
+  offgrid_solar_households_pct                households whose main electricity is a
+                                              solar home system or mini-grid, %
+  clean_cooking_households_pct                households cooking mainly with LPG,
+                                              electricity, biogas or ethanol, %
+  avg_outage_hours_per_month                  average hours without grid supply for
+                                              connected households
+  median_distance_to_grid_km                  median distance from unconnected
+                                              households to the nearest 11 kV line
+  median_household_income_ksh_per_month       median household income, KSh per month
+  avg_household_electricity_spend_ksh_per_month  average spend of households with
+                                              electricity, KSh per month
+  registered_enterprises                      businesses registered with the county
+  public_facilities_without_power             schools and health facilities with no
+                                              reliable electricity
+
+  Useful derived figures (check them yourself):
+  - Households with no electricity = households x (100 - grid % - off-grid %) / 100.
+    County total: about 12,507 households (20.3%).
+  - County grid share (household-weighted): 64.6%. Any electricity: 79.7%.
+    Clean cooking: 27.1%.
+  - Electricity spending as a share of median income ("energy burden"): 4.5% in
+    Mjini to 5.7% in Mlimani and Shambani. Remember that a median income and an
+    average spend describe different households, so this is only indicative.
+  - Public facilities without power: 19.
+
+FILE 2: nyota_county_intervention_options.csv (one row per option, 5 rows)
+  option, intervention
+  households_served                 new households reached by the option
+  capital_cost_ksh_million          up-front investment, KSh million
+  annual_operating_cost_ksh_million operation and maintenance per year
+  expected_lifetime_years           technical life of the main assets
+  expected_outage_hours_per_month   expected hours without supply for users
+  tariff_or_service_note            tariff or level of service
+
+  Option D (building retrofits) and option E (cooking support) do not connect
+  households to electricity. Option C provides basic tier 1-2 service (lighting,
+  phone charging, a small appliance) and cannot run productive machinery.
+  Grid extension (option A) relies on the national grid, whose reliability in
+  those wards is currently about 20-22 outage hours a month.
+
+WHAT TO SUBMIT
+Write each section of the capstone form on the course website. The rubric is in
+energy_capstone_rubric.txt. You may choose another clearly defined African
+jurisdiction instead of Nyota County (the independent pathway), but you must then
+cite real, dated sources for every figure you use.

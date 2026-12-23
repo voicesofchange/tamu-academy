@@ -13,6 +13,7 @@ import { WAIYAKI_COURSE, WAIYAKI_COURSE_SLUG } from '@/lib/waiyaki-tracks';
 import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
+import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -44,6 +45,7 @@ const COURSE_META = {
   [DIASPORA_REMITTANCE_COURSE.slug]: DIASPORA_REMITTANCE_COURSE,
   [BUILDING_WEALTH_TOGETHER_COURSE.slug]: BUILDING_WEALTH_TOGETHER_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? { [GOVERNMENT_ANALYTICS_COURSE.slug]: GOVERNMENT_ANALYTICS_COURSE } : {}),
+  ...(ENERGY_COURSE_PUBLISHED ? { [ENERGY_COURSE.slug]: ENERGY_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -54,6 +56,7 @@ const ALL_COURSES = [
   DIASPORA_REMITTANCE_COURSE,
   BUILDING_WEALTH_TOGETHER_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
+  ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
 ];
 
 /**
@@ -125,6 +128,15 @@ const COURSE_VISUALS = {
   'government-analytics': {
     icon: 'Landmark',
     accent: 'rgba(122,90,56,0.30)',
+    meta: [
+      { icon: 'Layers', label: '8 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner to intermediate' },
+    ],
+  },
+  'energy-green-growth-sustainable-development': {
+    icon: 'Zap',
+    accent: 'rgba(196,150,52,0.30)',
     meta: [
       { icon: 'Layers', label: '8 modules' },
       { icon: 'Clock', label: 'Self-paced' },

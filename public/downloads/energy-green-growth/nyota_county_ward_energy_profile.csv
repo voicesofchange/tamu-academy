@@ -1,0 +1,9 @@
+ward,settlement_type,population,households,grid_connected_households_pct,offgrid_solar_households_pct,clean_cooking_households_pct,avg_outage_hours_per_month,median_distance_to_grid_km,median_household_income_ksh_per_month,avg_household_electricity_spend_ksh_per_month,registered_enterprises,public_facilities_without_power
+Mjini,urban,68400,17100,94,3,48,9,0.0,32000,1450,1240,0
+Bondeni,peri-urban,41200,9810,71,12,27,16,1.5,18500,980,520,1
+Kisima,rural,28600,6360,46,24,14,22,6.0,11200,620,190,3
+Mlimani,rural,19800,4300,28,31,9,25,14.0,9400,540,96,4
+Ziwani,rural,23500,5340,52,19,16,20,4.5,12600,690,240,2
+Nyikani,rural (dryland),14200,2960,11,36,5,30,27.0,7800,410,42,5
+Shambani,rural,31900,7090,39,27,12,21,8.0,10500,600,210,3
+Soko Mpya,peri-urban,36400,8670,78,9,31,14,1.0,21000,1080,610,1
