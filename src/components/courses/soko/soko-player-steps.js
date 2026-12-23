@@ -16,6 +16,8 @@
 
 /** Readable label key (in COURSE_PLAYER_LABELS) for each completion key. */
 export const SOKO_KEY_LABEL_KEYS = {
+  // Competency standard (new enrollments): the module's practice exercises.
+  practice_check: 'stepPractice',
   lesson_reviewed: 'stepLessonAndCase',
   core_reading_reviewed: 'stepCoreReading',
   activity_acknowledged: 'stepActionPlan',

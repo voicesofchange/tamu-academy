@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.40';
+import { competencyStandardForNewEnrollment } from '../../shared/competency-standard.js';
 import {
   WEALTH_COURSE_SLUG,
   wealthCourseExists,
@@ -108,6 +109,9 @@ export default async function(req: Request): Promise<Response> {
       updated_at: now,
     };
     if (pathway) initial.pathway = pathway;
+    // New enrollments start under the competency standard (shared/competency-standard.js).
+    const standard = competencyStandardForNewEnrollment(requestedCourseSlug);
+    if (standard) initial.completion_standard = standard;
 
     const created = await base44.asServiceRole.entities.CourseEnrollment.create(initial);
 

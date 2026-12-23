@@ -2,6 +2,11 @@
   "name": "CourseEnrollment",
   "type": "object",
   "properties": {
+    "completion_standard": {
+      "type": "string",
+      "title": "Completion Standard",
+      "description": "The completion rules this enrollment started under. 'competency-v1' (set for new Applied-course enrollments from December 2026): module completion also requires the module's practice sets answered fully correctly. Empty for enrollments created earlier, which keep their original rules. Holds no personal data."
+    },
     "learner_id": {
       "type": "string",
       "title": "Learner ID"

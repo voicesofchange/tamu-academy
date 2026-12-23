@@ -18,6 +18,8 @@ import { normalizeLessonVideos } from '@/components/courses/module/EconomicsMedi
 
 /** Readable label key (in COURSE_PLAYER_LABELS) for each completion key. */
 export const ECONOMICS_KEY_LABEL_KEYS = {
+  // Competency standard (new enrollments): the module's practice exercises.
+  practice_check: 'stepPractice',
   core_media_reviewed: 'stepRecordedLessons',
   lesson_reviewed: 'stepLessonAndCaseStudy',
   activity_acknowledged: 'stepAppliedActivity',

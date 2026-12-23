@@ -43,6 +43,7 @@ const CONTENT = {
   error: 'We could not check your answers just now. Please try again.',
   previewNote: 'Preview: answers are checked, but nothing is saved.',
   practiceIntro: 'Choose an answer for each question, then check your answers. Every question has an explanation, and you can try again as often as you like. Practice does not affect your course completion.',
+  practiceRequiredIntro: 'Choose an answer for each question, then check your answers. Every question has an explanation, and you can try again as often as you like. Answering every question correctly completes this part of the module.',
   practiceAllCorrect: 'All correct. Well done.',
   practiceNotYet: 'Read the explanations, then try again whenever you like.',
 };
@@ -68,7 +69,7 @@ const CONTENT = {
  * wording says that practice does not affect completion. The default mode is
  * the Government Analytics graded lesson behaviour, unchanged.
  */
-export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed = undefined, canSave, onResult, mode = 'lesson', submit: submitAnswers = undefined }) {
+export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed = undefined, canSave, onResult, mode = 'lesson', required = false, submit: submitAnswers = undefined }) {
   const { content: c } = useTranslatedContent('template-lesson-questions', CONTENT);
   const [answers, setAnswers] = useState(/** @type {Record<string, string>} */ ({}));
   const [result, setResult] = useState(null);
@@ -120,7 +121,7 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
     <section aria-labelledby={`lq-${lessonId}`} style={{ marginTop: '1.5rem', padding: '1.25rem 1.35rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', background: 'rgba(232,184,91,0.04)' }}>
       <span id={`lq-${lessonId}`} className="font-body" style={eyebrow}>{c.eyebrow}</span>
       <p className="font-body" style={{ ...bodyText, fontSize: '0.88rem', margin: '0 0 1rem' }}>
-        {mode === 'practice' ? c.practiceIntro : completed && !result ? c.completedBefore : c.intro}
+        {mode === 'practice' ? (required ? c.practiceRequiredIntro : c.practiceIntro) : completed && !result ? c.completedBefore : c.intro}
       </p>
       {!canSave && <p className="font-body" style={{ ...bodyText, fontSize: '0.84rem', color: 'rgba(243,234,216,0.62)', margin: '0 0 1rem' }}>{c.previewNote}</p>}
 

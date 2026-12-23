@@ -9,6 +9,7 @@ import {
   deriveWealthCompletedKeys,
 } from '../../shared/building-wealth-together-config.js';
 import { syncCourseEnrollmentProgress } from '../../shared/enrollment-progress.js';
+import { missingCompetencyKeys } from '../../shared/competency-standard.js';
 
 /**
  * completeWealthModule — evaluates the six uniform completion requirements
@@ -138,10 +139,17 @@ export default async function(req: Request): Promise<Response> {
     });
     const row = rows && rows.length > 0 ? rows[0] : null;
     const completedKeys = row ? deriveWealthCompletedKeys(row) : [];
-    const allComplete = WEALTH_COMPLETION_KEYS.every((k) => completedKeys.includes(k));
+    // Competency standard (new enrollments only): the module's practice sets,
+    // answered fully correctly, are the verified practical activity.
+    // A module already completed stays completed: the requirement is never
+    // applied retroactively, even if practice is added to it later.
+    const competencyMissing = row && row.status === 'completed'
+      ? []
+      : await missingCompetencyKeys(base44, { learnerId: user.id, courseSlug, moduleSlug: moduleRoute });
+    const allComplete = WEALTH_COMPLETION_KEYS.every((k) => completedKeys.includes(k)) && competencyMissing.length === 0;
 
     if (!allComplete) {
-      const missing = WEALTH_COMPLETION_KEYS.filter((k) => !completedKeys.includes(k));
+      const missing = [...WEALTH_COMPLETION_KEYS.filter((k) => !completedKeys.includes(k)), ...competencyMissing];
       return Response.json({ completed: false, missing });
     }
 

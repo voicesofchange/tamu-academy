@@ -39,6 +39,7 @@ export const COURSE_PLAYER_LABELS = {
   stepCapstone: 'Your project',
   stepHistory: 'Your attempts',
   stepKnowledgeCheck: 'Knowledge check',
+  stepPractice: 'Practice exercises (all answers correct)',
   stepReflection: 'Reflection',
   stepRequirements: 'Completion requirements',
   // Lesson steps — Sauti za Soko

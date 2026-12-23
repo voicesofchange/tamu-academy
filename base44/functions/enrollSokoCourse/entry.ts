@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.52';
+import { competencyStandardForNewEnrollment } from '../../shared/competency-standard.js';
 import {
   SOKO_COURSE_SLUG,
   SOKO_PEER_COURSE_SLUG,
@@ -94,6 +95,8 @@ export default async function(req: Request): Promise<Response> {
       status: 'active',
       enrolled_at: now,
       updated_at: now,
+      // New enrollments start under the competency standard (shared/competency-standard.js).
+      ...(competencyStandardForNewEnrollment(requestedCourseSlug) ? { completion_standard: competencyStandardForNewEnrollment(requestedCourseSlug) } : {}),
     });
 
     try {
