@@ -1,0 +1,5 @@
+option_id,project,upfront_bu,annual_recurring_bu,central_new_reliable,river_new_reliable,hills_new_reliable,temporary_households_up_to
+A,Repair existing systems,30000,5000,10,15,25,0
+B,Expand reliable access,55000,8000,0,30,40,0
+C,Temporary mobile service,20000,12000,0,0,0,80
+D,Accessibility and feedback,10000,2000,0,0,0,0

@@ -53,6 +53,8 @@ export const PROTECTED_TERMS = [
   // The Government Analytics course's fictional county keeps its name in
   // every language. Added last so earlier tokens keep their numbers.
   'Mwangaza',
+  // The fictional district in Ubuntu and the Public Good, likewise.
+  'Nuru District',
 ];
 
 /**

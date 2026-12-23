@@ -6,6 +6,7 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
+import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { LEARNING_AREAS, getCourseFacts } from '@/lib/course-facts';
 
@@ -53,6 +54,7 @@ export const HOME_COURSES = [
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [live(GOVERNMENT_ANALYTICS_COURSE)] : []),
   ...(ENERGY_COURSE_PUBLISHED ? [live(ENERGY_COURSE)] : []),
   ...(POWER_POLICY_PUBLISHED ? [live(POWER_POLICY_COURSE)] : []),
+  ...(UBUNTU_COURSE_PUBLISHED ? [live(UBUNTU_COURSE)] : []),
   {
     slug: 'ai-literacy-for-african-and-diaspora-leaders',
     title: 'AI Literacy for African and Diaspora Leaders',
