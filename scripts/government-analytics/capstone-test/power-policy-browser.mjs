@@ -1,13 +1,14 @@
 // Power, Policy and the Public Good in a real browser against the dev server
 // (npx vite --port 5173).
 //
-// 1. Draft (as committed): Learning Area 04 shows the "In development"
-//    placeholder once, with no link to the course; the course is on no live
-//    list or My Courses; its overview page is "not found" to learners and a
-//    draft preview to administrators.
-// 2. Published (simulated by rewriting the flag as the module is served; no
-//    file changes): the placeholder is gone and exactly ONE live card links
-//    to the course in Area 04; the homepage and My Courses list it once; the
+// The course is released. Both states are served by rewriting
+// POWER_POLICY_PUBLISHED as the module is served (no file changes):
+// 1. Draft: Learning Area 04 shows the "Coming soon" placeholder once, with
+//    no link to the course; the course is on no live list or My Courses;
+//    its overview page is "not found" to learners and a draft preview to
+//    administrators.
+// 2. Published: the placeholder is gone and exactly ONE live card links to
+//    the course in Area 04; the homepage and My Courses list it once; the
 //    overview page opens for learners without the draft notice.
 //   node scripts/government-analytics/capstone-test/power-policy-browser.mjs
 import { createRequire } from 'module';

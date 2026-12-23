@@ -93,6 +93,17 @@ export const TAMU_GUIDE_COURSES = [
     format: 'Self-paced, with data labs and a reviewed capstone strategy',
   },
   {
+    slug: 'power-policy-and-the-public-good',
+    title: 'Power, Policy and the Public Good',
+    shortDescription:
+      'A five-module, text-first course on how public institutions decide, deliver and improve: leadership and the 2030 Agenda and Agenda 2063, public sector mindsets, policy coherence and systems thinking, inclusive governance, ethics and accountability, and public service innovation. African-centred, with Kenya as a recurring anchor and practice data from fictional Amani County. Listed in Learning Area 04 (Public Policy and Governance). Independently developed by Tamu Academy; not affiliated with, sponsored by, or endorsed by the United Nations, the African Union, the World Bank, the OECD or any government.',
+    moduleCount: 5,
+    estimatedTime: 'About 17 hours, plus 3\u20135 hours for the capstone',
+    overviewRoute: '/courses/power-policy-and-the-public-good',
+    level: 'Beginner to Intermediate',
+    format: 'Self-paced, with practical activities and a reviewed capstone policy brief',
+  },
+  {
     slug: 'waiyaki-wa-hinga',
     title: 'Waiyaki wa Hinga: Leadership, Resistance and Historical Memory',
     shortDescription:

@@ -1,6 +1,6 @@
 // Power, Policy and the Public Good: content, draft state, enrollment
 // identity, grading and progress, through the real handlers on an in-memory
-// database. Publication is simulated in memory only.
+// database. The course is released; draft behaviour is simulated in memory.
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/power-policy-course.mjs
 import fs from 'fs';
 import path from 'path';
@@ -39,7 +39,7 @@ const routes = Object.keys(C);
 const pct = (a, b) => (a / b * 100).toFixed(1);
 
 // ── Registry and structure ──────────────────────────────────────────────────
-check('registry: draft (enrollment closed, five modules, none published)', entry && entry.enrollmentOpen === false && entry.modules.length === 5 && entry.modules.every((m) => m.published === false));
+check('registry: released (enrollment open, all five modules published)', entry && entry.enrollmentOpen === true && entry.modules.length === 5 && entry.modules.every((m) => m.published === true));
 check('registry: modules chained by prerequisite', entry.modules.every((m, i) => m.prerequisite === (i === 0 ? null : `module-${i}`)));
 check('registry: certificate needs the reviewed capstone', entry.certificate.extraRequirements === 'template-capstone' && entry.certificate.finalizesEnrollment === true);
 check('registry: capstone opens after module 5 and is not a module 5 requirement', entry.capstone.opensAfterModule === 'module-5' && !C['module-5'].requirements.includes('capstone'));
@@ -142,7 +142,9 @@ check('Dataset D: option costs 0 / 12,000 / 25,000 are those used in the lessons
   check(`Module 3 weighted scores ${ws([1, 1, 5, 5, 3])}/${ws([3, 3, 4, 4, 4])}/${ws([4, 4, 2, 2, 2])}`, m3.includes(`"${ws([1, 1, 5, 5, 3])}","${ws([3, 3, 4, 4, 4])}","${ws([4, 4, 2, 2, 2])}"`));
 }
 
-// ── Draft behaviour ────────────────────────────────────────────────────────
+// ── Draft behaviour (simulated in memory) ──────────────────────────────────
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 let r = await call(enroll, { courseSlug: SLUG }, learner);
 check('draft: learner cannot enroll', r.status >= 400 && db.CourseEnrollment.length === 0, `status ${r.status}`);
 r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-1' }, learner);
@@ -152,7 +154,7 @@ for (const route of routes) {
   check(`draft: administrator can preview ${route} with its four lessons, without answer keys`, r.status === 200 && r.body.module && r.body.module.lessons.length === 4 && !/correctIndex|"explanation"|"feedback"/.test(JSON.stringify(r.body.module)), `status ${r.status}`);
 }
 
-// ── Simulated publication, in memory only ──────────────────────────────────
+// ── Released ────────────────────────────────────────────────────────────────
 entry.enrollmentOpen = true;
 for (const m of entry.modules) m.published = true;
 r = await call(enroll, { courseSlug: SLUG }, learner);

@@ -16,6 +16,9 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
+// Area 04 also gains Power, Policy and the Public Good once it is published.
+const { POWER_POLICY_PUBLISHED } = await import(new URL('../../../src/lib/power-policy-tracks.js', import.meta.url).href);
+const AREA_04_LIVE = POWER_POLICY_PUBLISHED ? 3 : 2;
 const SLUG = 'energy-green-growth-sustainable-development';
 const TITLE = 'Energy, Green Growth and Sustainable Development';
 const results = [];
@@ -97,7 +100,7 @@ check('counted once in the live-course total', n(pubStats) === n(draftStats) + 1
 check('Government Analytics still in Area 04 only; economics courses unchanged', policy.text.includes('Government Analytics') && econ.text.includes('Building Wealth Together') && !econ.text.includes('Government Analytics: Using Data'));
 const jump02 = await s.p.$eval('a.cat-jump-link[href="#economics-and-development"]', (a) => a.innerText).catch(() => '');
 const jump04 = await s.p.$eval('a.cat-jump-link[href="#public-policy-and-governance"]', (a) => a.innerText).catch(() => '');
-check('area jump links count the course in both areas', /5 live|5\b/.test(jump02) && /2 live|2\b/.test(jump04), `${jump02.replace(/\s+/g, ' ')} | ${jump04.replace(/\s+/g, ' ')}`);
+check('area jump links count the course in both areas', /5 live|5\b/.test(jump02) && new RegExp(`${AREA_04_LIVE} live|${AREA_04_LIVE}\\b`).test(jump04), `${jump02.replace(/\s+/g, ' ')} | ${jump04.replace(/\s+/g, ' ')}`);
 
 await s.go('/');
 const countCards = () => s.p.$$eval(`#home-course-grid a[href="/courses/${SLUG}"]`, (as) => as.length);

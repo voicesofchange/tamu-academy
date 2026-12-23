@@ -240,10 +240,9 @@ export const TEMPLATE_COURSE_REGISTRY = {
   // ── Power, Policy and the Public Good ───────────────────────────────────
   // An original Tamu Academy course (Learning Area 04), not affiliated with,
   // sponsored by, accredited or endorsed by the United Nations, the African
-  // Union, the World Bank, the OECD or any government. DRAFT: closed to
-  // learner enrollment and every module unpublished until the course owner
-  // authorises release; administrators can preview every module. The catalog
-  // shows its "In development" placeholder until then. Content:
+  // Union, the World Bank, the OECD or any government. Released at the
+  // course owner's request (December 2026): enrollment open and every module
+  // published; the catalog placeholder gives way to one live card. Content:
   // power-policy-curriculum.js.
   'power-policy-and-the-public-good': {
     slug: 'power-policy-and-the-public-good',
@@ -252,7 +251,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     track: 'Public Leadership, Policy and Institutions',
     completionStatement:
       'This certifies that the learner named below has completed every module of Power, Policy and the Public Good, an independently developed Tamu Academy course, including its lessons, practical activities, knowledge checks and reviewed institutional reform strategy. This certificate confirms completion of an educational course. It is not issued, accredited or endorsed by any government, the United Nations, the African Union, the World Bank or the OECD.',
-    enrollmentOpen: false,
+    enrollmentOpen: true,
     certificate: {
       includeEnrollmentId: true,
       verificationCode: true,
@@ -264,11 +263,11 @@ export const TEMPLATE_COURSE_REGISTRY = {
     },
     capstone: POWER_POLICY_CAPSTONE,
     modules: [
-      { route: 'module-1', number: 'Module 1', title: 'Transformational Leadership & the 2030 Agenda', published: false, prerequisite: null },
-      { route: 'module-2', number: 'Module 2', title: 'Shifting Public Sector Mindsets', published: false, prerequisite: 'module-1' },
-      { route: 'module-3', number: 'Module 3', title: 'Policy Coherence & Systems Thinking', published: false, prerequisite: 'module-2' },
-      { route: 'module-4', number: 'Module 4', title: 'Inclusive Governance, Ethics & Accountability', published: false, prerequisite: 'module-3' },
-      { route: 'module-5', number: 'Module 5', title: 'Public Service Innovation & Digital Transformation', published: false, prerequisite: 'module-4' },
+      { route: 'module-1', number: 'Module 1', title: 'Transformational Leadership & the 2030 Agenda', published: true, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Shifting Public Sector Mindsets', published: true, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Policy Coherence & Systems Thinking', published: true, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Inclusive Governance, Ethics & Accountability', published: true, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Public Service Innovation & Digital Transformation', published: true, prerequisite: 'module-4' },
     ],
   },
 };
