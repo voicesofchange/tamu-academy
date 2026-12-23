@@ -7,4 +7,4 @@
  * /connections, for review and testing. Keep the two values in step (a test
  * checks it).
  */
-export const CONNECTIONS_ENABLED = false;
+export const CONNECTIONS_ENABLED = true;

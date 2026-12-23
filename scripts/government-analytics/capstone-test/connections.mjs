@@ -220,6 +220,18 @@ check('deleting a profile closes its open requests', db.Connection.filter((c) =>
 const fresh = asMember({ id: 'U9', role: 'user', age_range: '25-34' });
 await call(fresh, 'saveProfile', { profile: profile('Nia'), confirmAdult: true, acceptPrinciples: true });
 check('request limit is defined (30 a day)', S.RATE_LIMITS.request.limit === 30);
+if (S.CONNECTIONS_ENABLED) {
+  const ola = { id: 'U10', role: 'user', age_range: '35-44' };
+  await call(ola, 'saveProfile', { profile: profile('Ola'), confirmAdult: true, acceptPrinciples: true });
+  await call(fresh, 'requestConnection', { memberId: 'U10', type: 'general' });
+  const req = db.Connection.find((c) => c.requester_id === 'U9' && c.recipient_id === 'U10');
+  await call(ola, 'respondConnection', { connectionId: req.id, accept: true });
+  let okCount = 0;
+  for (let i = 0; i < S.RATE_LIMITS.message.limit; i += 1) if ((await call(fresh, 'sendMessage', { memberId: 'U10', body: `m${i}` })).status === 200) okCount += 1;
+  const over = await call(fresh, 'sendMessage', { memberId: 'U10', body: 'one too many' });
+  check(`members are rate limited: ${S.RATE_LIMITS.message.limit} messages an hour, then refused`, okCount === S.RATE_LIMITS.message.limit && over.status === 429 && over.body.error === 'rate_limited');
+  check('the other member is unaffected by that limit', (await call(ola, 'sendMessage', { memberId: 'U9', body: 'hi' })).status === 200);
+}
 
 console.log(`\n${results.filter(Boolean).length}/${results.length} checks passed`);
 process.exit(results.every(Boolean) ? 0 : 1);

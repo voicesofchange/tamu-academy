@@ -19,7 +19,7 @@
  * visibility on "members".
  */
 
-export const CONNECTIONS_ENABLED = false;
+export const CONNECTIONS_ENABLED = true;
 
 /** What a member can say they are open to. Stored values; never translated. */
 export const OPEN_TO = ['general', 'thinking_partner', 'seeking_guidance', 'guiding'];

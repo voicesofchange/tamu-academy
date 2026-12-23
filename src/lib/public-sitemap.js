@@ -17,6 +17,7 @@ import { WAIYAKI_COURSE } from './waiyaki-tracks.js';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from './building-wealth-together-tracks.js';
 import { SAUTI_ZA_SOKO_COURSE } from './sauti-za-soko-tracks.js';
 import { DIASPORA_REMITTANCE_COURSE } from './diaspora-remittance-tracks.js';
+import { CONNECTIONS_ENABLED } from './connections-flag.js';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from './government-analytics-tracks.js';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks.js';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from './power-policy-tracks.js';
@@ -46,6 +47,8 @@ const STATIC_PAGES = [
   { path: '/remote-pathway', changefreq: 'monthly', priority: 0.7 },
   { path: '/stories', changefreq: 'monthly', priority: 0.6 },
   { path: '/programmes/intercultural-ai-leadership-lab', changefreq: 'monthly', priority: 0.6 },
+  // Tamu Connections' public introduction only; member content needs sign-in.
+  ...(CONNECTIONS_ENABLED ? [{ path: '/connections', changefreq: 'monthly', priority: 0.6 }] : []),
   { path: '/contact', changefreq: 'monthly', priority: 0.6 },
   { path: '/verify', changefreq: 'yearly', priority: 0.4 },
   { path: '/privacy', changefreq: 'yearly', priority: 0.3 },
