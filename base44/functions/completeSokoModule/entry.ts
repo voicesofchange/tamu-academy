@@ -9,6 +9,7 @@ import {
 } from '../../shared/sauti-za-soko-config.js';
 import { SOKO_COMPLETION_KEYS } from '../../shared/sauti-za-soko-config.js';
 import { syncCourseEnrollmentProgress } from '../../shared/enrollment-progress.js';
+import { missingCompetencyKeys } from '../../shared/competency-standard.js';
 
 /**
  * completeSokoModule — evaluates the five completion requirements for a
@@ -134,7 +135,14 @@ export default async function(req: Request): Promise<Response> {
     });
     const row = rows && rows.length > 0 ? rows[0] : null;
     const completedKeys = row ? deriveSokoCompletedKeys(row) : [];
-    const missing = SOKO_COMPLETION_KEYS.filter((k) => !completedKeys.includes(k));
+    // Competency standard (new enrollments only): the module's practice sets,
+    // answered fully correctly, are the verified practical activity.
+    // A module already completed stays completed: the requirement is never
+    // applied retroactively, even if practice is added to it later.
+    const competencyMissing = row && row.status === 'completed'
+      ? []
+      : await missingCompetencyKeys(base44, { learnerId: user.id, courseSlug, moduleSlug: moduleRoute });
+    const missing = [...SOKO_COMPLETION_KEYS.filter((k) => !completedKeys.includes(k)), ...competencyMissing];
 
     if (missing.length > 0) {
       return Response.json({ completed: false, missing });

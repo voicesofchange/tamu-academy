@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.40';
+import { competencyStandardForNewEnrollment } from '../../shared/competency-standard.js';
 import {
   ECONOMICS_COURSE_SLUG,
   economicsCourseExists,
@@ -87,6 +88,8 @@ export default async function(req: Request): Promise<Response> {
       status: 'active',
       enrolled_at: now,
       updated_at: now,
+      // New enrollments start under the competency standard (shared/competency-standard.js).
+      ...(competencyStandardForNewEnrollment(requestedCourseSlug) ? { completion_standard: competencyStandardForNewEnrollment(requestedCourseSlug) } : {}),
     });
 
     try {

@@ -16,6 +16,8 @@
 
 /** Readable label key (in COURSE_PLAYER_LABELS) for each completion key. */
 export const WEALTH_KEY_LABEL_KEYS = {
+  // Competency standard (new enrollments): the module's practice exercises.
+  practice_check: 'stepPractice',
   core_media_reviewed: 'stepMedia',
   lesson_reviewed: 'stepLessonAndWorkedExample',
   activity_acknowledged: 'stepActivity',

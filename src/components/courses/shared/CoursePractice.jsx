@@ -17,6 +17,7 @@ const CONTENT = {
   eyebrow: 'Practice',
   heading: 'Practise What You Learned',
   intro: 'Short exercises that apply this module to realistic situations. Each answer comes with an explanation, and you can try as often as you like. Practice does not affect your course completion.',
+  introRequired: 'Short exercises that apply this module to realistic situations. Each answer comes with an explanation, and you can try as often as you like. To complete this module, answer every question in these exercises correctly.',
   historyHeading: 'Your attempts',
   downloadLabel: 'Download: {title}',
 };
@@ -38,12 +39,17 @@ export default function CoursePractice({ courseSlug, moduleRoute, showHistory = 
   const { language } = useTranslation();
   const { user, isAuthenticated } = useAuth();
   const [sets, setSets] = useState([]);
+  const [required, setRequired] = useState(false);
   const [attempts, setAttempts] = useState([]);
 
   useEffect(() => {
     let cancelled = false;
     base44.functions.invoke('getPracticeChecks', { courseSlug, moduleRoute, language })
-      .then((res) => { if (!cancelled) setSets((res && res.data && Array.isArray(res.data.sets)) ? res.data.sets : []); })
+      .then((res) => {
+        if (cancelled) return;
+        setSets((res && res.data && Array.isArray(res.data.sets)) ? res.data.sets : []);
+        setRequired(!!(res && res.data && res.data.required));
+      })
       .catch(() => { if (!cancelled) setSets([]); });
     return () => { cancelled = true; };
   }, [courseSlug, moduleRoute, language]);
@@ -76,7 +82,7 @@ export default function CoursePractice({ courseSlug, moduleRoute, showHistory = 
 
   return (
     <ModuleLessonSection id={stepAnchorId('practice')} eyebrow={c.eyebrow} heading={c.heading}>
-      {sets.length > 0 && <p className="font-body" style={{ ...bodyText, marginBottom: '1.5rem' }}>{c.intro}</p>}
+      {sets.length > 0 && <p className="font-body" style={{ ...bodyText, marginBottom: '1.5rem' }}>{required ? c.introRequired : c.intro}</p>}
       {sets.map((set) => (
         <article key={set.id} style={{ marginBottom: '2.25rem' }}>
           <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.3vw, 1.4rem)', fontWeight: 400, margin: '0 0 0.75rem' }}>{set.title}</h3>
@@ -92,6 +98,7 @@ export default function CoursePractice({ courseSlug, moduleRoute, showHistory = 
           )}
           <TemplateLessonQuestions
             mode="practice"
+            required={required}
             courseSlug={courseSlug}
             moduleRoute={moduleRoute}
             lessonId={set.id}

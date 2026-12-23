@@ -2,6 +2,7 @@ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
 import { translateCourseSections } from '../../shared/course-translation.js';
 import { isCourseModulePublished } from '../../shared/course-syllabus.js';
 import { practiceSetsFor, withoutPracticeKeys } from '../../shared/practice-checks.js';
+import { APPLIED_COURSE_SLUGS, COMPETENCY_STANDARD } from '../../shared/competency-standard.js';
 
 /**
  * getPracticeChecks — the practice sets of one course module, without their
@@ -52,7 +53,16 @@ export default async function (req: Request): Promise<Response> {
       { courseSlug, moduleSlug: moduleRoute, moduleTitle: 'Practice checks' },
     );
 
-    return Response.json({ sets: translated.practice });
+    // Under the competency standard (new Applied-course enrollments), these
+    // sets are a completion requirement; the page says so instead of
+    // describing them as optional.
+    let required = false;
+    if (user && APPLIED_COURSE_SLUGS.has(courseSlug)) {
+      const enrollments = await base44.asServiceRole.entities.CourseEnrollment.filter({ learner_id: user.id, course_slug: courseSlug });
+      const enrollment = (Array.isArray(enrollments) ? enrollments : []).find((row) => row.status === 'active' || row.status === 'completed');
+      required = !!(enrollment && enrollment.completion_standard === COMPETENCY_STANDARD);
+    }
+    return Response.json({ sets: translated.practice, required });
   } catch (error) {
     console.error('[getPracticeChecks] Unexpected error:', error && error.message);
     return Response.json({ error: 'Internal error' }, { status: 500 });
