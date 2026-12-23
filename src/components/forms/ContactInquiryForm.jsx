@@ -60,6 +60,14 @@ const PROGRAMME_PARAM_MAP = {
   'power-policy-public-good': 'Power, Policy and the Public Good (Pathway Under Development)',
 };
 
+// What the visitor sees for a programme option whose stored value no longer
+// describes it. The stored value (validated by submitContactInquiry, kept on
+// saved inquiries and used by PROGRAMME_PARAM_MAP) is unchanged.
+const PROGRAMME_DISPLAY_LABELS = {
+  // Published December 2026.
+  'Power, Policy and the Public Good (Pathway Under Development)': 'Power, Policy and the Public Good (Course Available Now)',
+};
+
 const tpl = (str, vars) => str.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
 
 // The option values above are stored exactly as the backend validates them
@@ -84,7 +92,7 @@ const CONTENT = {
   selectProgramme: 'Select a program…',
   selectOption: 'Select an option…',
   inquiryTypes: INQUIRY_TYPES.map(displayLabel),
-  programmeOptions: [...PROGRAMME_OPTIONS],
+  programmeOptions: PROGRAMME_OPTIONS.map((value) => PROGRAMME_DISPLAY_LABELS[value] || value),
   referralOptions: REFERRAL_OPTIONS.map(displayLabel),
   updatesConsent: 'I would like to receive occasional updates about Tamu Academy programs and resources.',
   privacyAck: 'I understand that the information I provide will be used to review and respond to my inquiry.',
