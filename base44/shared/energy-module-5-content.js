@@ -42,7 +42,7 @@ export const ENERGY_MODULE_5 = {
           heading: 'The dimensions of energy access',
           definitions: [
             { term: 'Availability and capacity', meaning: 'Is electricity present, and how much power can it supply? Enough for a light, or for a fridge, an iron or a welding machine?' },
-            { term: 'Reliability', meaning: 'How often and for how long does supply fail? EPRA reports that Kenyan grid customers experienced an average of 3.91 interruptions in the year to June 2026, with outages averaging 3.23 hours each.' },
+            { term: 'Reliability', meaning: 'How often and for how long does supply fail? EPRA reports that in the year to June 2026 Kenyan grid customers experienced an average of 3.91 interruptions a month (against a regulatory target of 1.10), with each outage lasting 3.23 hours on average.' },
             { term: 'Affordability', meaning: 'Can the household pay for a basic level of use without giving up other essentials? Connection fees can be a larger barrier than monthly bills.' },
             { term: 'Quality and safety', meaning: 'Is the voltage stable enough not to damage appliances? Is the wiring safe?' },
             { term: 'Duration and timing', meaning: 'Is power available in the evening, when households need it most?' },

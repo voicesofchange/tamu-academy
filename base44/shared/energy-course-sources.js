@@ -355,7 +355,7 @@ const MODULE_SOURCES = {
       cite('WHO_HAP', 'Health effects of household air pollution and clean fuel definitions (Lesson 3).'),
       cite('UN_SDG_REPORT_2025', 'Rural share of people without electricity; clean cooking access in sub-Saharan Africa (Lessons 1 and 3).'),
       cite('WDI_ENERGY', 'Rural and urban access in Kenya, Nigeria and Tanzania; renewable share of South Africa\u2019s electricity (Lessons 1 and 4).'),
-      cite('EPRA_STATS_2026', 'Grid interruptions and outage duration (Lesson 1).'),
+      cite('EPRA_STATS_2026', 'Grid interruptions per month and average outage duration (Lesson 1).'),
       cite('ESMAP_MTF', 'Multi-Tier Framework (Lesson 1).'),
       cite('SA_JETP_2021', 'South Africa\u2019s Just Energy Transition Partnership (Lesson 4).'),
     ],
