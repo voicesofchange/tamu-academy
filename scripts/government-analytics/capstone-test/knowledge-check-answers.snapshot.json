@@ -1298,5 +1298,1123 @@
    "Requiring transfers to pass through a single state bank.",
    "Taxing incoming transfers."
   ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q1",
+  "prompt": "Which statement best describes government analytics as this course uses the term?",
+  "correct": "Using records and other evidence about how government works to understand and improve public administration.",
+  "options": [
+   "Deciding which policies a government should adopt.",
+   "Publishing all government data online.",
+   "Using records and other evidence about how government works to understand and improve public administration.",
+   "Using statistical software to forecast national economic growth."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q2",
+  "prompt": "\"Of 32 decided applications, the average time to a decision was 13.6 days.\" This sentence is best described as:",
+  "correct": "Information",
+  "options": [
+   "A performance target",
+   "Data",
+   "Evidence that the process is too slow",
+   "Information"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q3",
+  "prompt": "Which of these is administrative data?",
+  "correct": "A county payroll listing staff, posts and salaries.",
+  "options": [
+   "A county payroll listing staff, posts and salaries.",
+   "A household survey asking residents how they rate county services.",
+   "A newspaper article about permit delays.",
+   "A university study of county governance."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q4",
+  "prompt": "In the Mwangaza permit file, 8 applications are pending and have no days_to_decision. What happens when you use AVERAGE on that column?",
+  "correct": "The pending applications are left out, so the average describes only decided applications.",
+  "options": [
+   "The pending applications are counted as zero days, lowering the average.",
+   "The pending applications are counted at the longest time in the file.",
+   "The pending applications are left out, so the average describes only decided applications.",
+   "The spreadsheet returns an error."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q5",
+  "prompt": "Online applications averaged 8.0 days and walk-in applications 17.0 days. Which conclusion is justified by these records alone?",
+  "correct": "Decided walk-in applications took longer on average, which is a reason to examine the walk-in process more closely.",
+  "options": [
+   "Decided walk-in applications took longer on average, which is a reason to examine the walk-in process more closely.",
+   "Moving all applicants online would halve processing time.",
+   "Online applicants are more satisfied with the service.",
+   "The walk-in counter staff are less productive."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-1",
+  "id": "q6",
+  "prompt": "Which question can the Mwangaza permit register NOT answer?",
+  "correct": "Why individual applications were delayed.",
+  "options": [
+   "How many applications were received from each ward?",
+   "How many applications were still pending at the end of March?",
+   "Whether walk-in applications took longer than online ones.",
+   "Why individual applications were delayed."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "c1",
+  "prompt": "Classify this variable from the service offices file: operating_budget_ksh.",
+  "correct": "Input",
+  "options": [
+   "Input",
+   "Outcome",
+   "Output",
+   "Process or management practice"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "c2",
+  "prompt": "Classify this variable: digital_queue_system (whether the office tracks cases digitally).",
+  "correct": "Process or management practice",
+  "options": [
+   "Input",
+   "Outcome",
+   "Output",
+   "Process or management practice"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "c3",
+  "prompt": "Classify this variable: applications_completed.",
+  "correct": "Output",
+  "options": [
+   "Input",
+   "Outcome",
+   "Output",
+   "Process or management practice"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "c4",
+  "prompt": "Classify this measure: the share of businesses in Ziwani ward operating with a valid permit.",
+  "correct": "Outcome",
+  "options": [
+   "Input",
+   "Outcome",
+   "Output",
+   "Process or management practice"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q1",
+  "prompt": "Both offices have six staff and similar budgets, but Ziwani completes a smaller share of its applications. What does this most suggest?",
+  "correct": "The difference probably lies in processes, practices or the kinds of cases, rather than in staff numbers or money.",
+  "options": [
+   "Budgets do not matter at all.",
+   "Kati’s figures must be wrong.",
+   "The difference probably lies in processes, practices or the kinds of cases, rather than in staff numbers or money.",
+   "Ziwani needs more staff."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q2",
+  "prompt": "Kati completed 895 of 947 applications received. What is its completion rate, to one decimal place?",
+  "correct": "94.5%",
+  "options": [
+   "105.8%",
+   "52.0%",
+   "89.5%",
+   "94.5%"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q3",
+  "prompt": "Which measure describes efficiency rather than effectiveness?",
+  "correct": "Budget per completed application.",
+  "options": [
+   "Average processing days.",
+   "Budget per completed application.",
+   "Complaints per 100 completed applications.",
+   "Reopened cases per 100 completed applications."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q4",
+  "prompt": "Why should the two offices be compared using rates rather than raw totals?",
+  "correct": "Because the offices received different numbers of applications, so totals reflect workload as well as performance.",
+  "options": [
+   "Because rates are always larger numbers.",
+   "Because rates remove the need to check data quality.",
+   "Because raw totals cannot be calculated in a spreadsheet.",
+   "Because the offices received different numbers of applications, so totals reflect workload as well as performance."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q5",
+  "prompt": "Ziwani had more complaints than Kati. Which statement is the most careful interpretation?",
+  "correct": "Ziwani’s complaint rate is higher, which is a reason to investigate processes, case mix and staff practices there.",
+  "options": [
+   "Complaints are not a useful measure of anything.",
+   "Kati must be discouraging complaints.",
+   "Ziwani staff are less motivated.",
+   "Ziwani’s complaint rate is higher, which is a reason to investigate processes, case mix and staff practices there."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-2",
+  "id": "q6",
+  "prompt": "Why are outcomes harder to attribute to a single office than outputs?",
+  "correct": "Because outcomes are affected by many factors outside the office, such as the economy and other services.",
+  "options": [
+   "Because outcomes are affected by many factors outside the office, such as the economy and other services.",
+   "Because outcomes are never recorded.",
+   "Because outcomes can only be measured by surveys.",
+   "Because outputs are always more important."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q1",
+  "prompt": "What is the unit of observation in the Mwangaza procurement register?",
+  "correct": "One tender",
+  "options": [
+   "One department",
+   "One month",
+   "One supplier",
+   "One tender"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q2",
+  "prompt": "Which of these blanks in the register is a data-quality problem rather than an expected blank?",
+  "correct": "No number of bids for an awarded open tender.",
+  "options": [
+   "No award date for a cancelled tender.",
+   "No final payment for an ongoing contract.",
+   "No number of bids for an awarded open tender.",
+   "No supplier for a cancelled tender."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q3",
+  "prompt": "The raw file has 123 rows. Why is \"123 tenders\" the wrong figure to report?",
+  "correct": "Because three tenders appear twice, so there are 120 tenders.",
+  "options": [
+   "Because 123 is not divisible by six departments.",
+   "Because cancelled tenders should never be counted.",
+   "Because the header row is counted.",
+   "Because three tenders appear twice, so there are 120 tenders."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q4",
+  "prompt": "Tender 052 shows a contract value of 595 against an estimate of 556,000. What is the most responsible way to handle it?",
+  "correct": "Flag it, leave it out of value calculations, and ask the supply chain unit to confirm the correct figure.",
+  "options": [
+   "Change it to 595,000 without telling anyone.",
+   "Delete the tender from the register.",
+   "Flag it, leave it out of value calculations, and ask the supply chain unit to confirm the correct figure.",
+   "Use it as recorded, because the data should not be changed."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q5",
+  "prompt": "Which formula counts the rows whose department is exactly \"Roads\" in column B, rows 2 to 124?",
+  "correct": "=COUNTIF(B2:B124,\"Roads\")",
+  "options": [
+   "=AVERAGEIF(B2:B124,\"Roads\")",
+   "=COUNT(B2:B124,\"Roads\")",
+   "=COUNTIF(B2:B124,\"Roads\")",
+   "=SUM(B2:B124,\"Roads\")"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q6",
+  "prompt": "Interpretation: removing the duplicates and setting aside the suspect value raised the average contract value from KSh 9,748,301 to KSh 9,936,748. What does this show?",
+  "correct": "Unchecked data problems can shift summary figures, so figures should be reported after cleaning and with their base.",
+  "options": [
+   "Cleaning always increases averages.",
+   "The duplicates were the most expensive contracts.",
+   "The raw average was correct and the cleaned one is wrong.",
+   "Unchecked data problems can shift summary figures, so figures should be reported after cleaning and with their base."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-3",
+  "id": "q7",
+  "prompt": "One department has a much higher single-bidder rate than the others. Which conclusion is responsible?",
+  "correct": "It is a signal worth reviewing, for example by checking how tenders were advertised and specified.",
+  "options": [
+   "It is a signal worth reviewing, for example by checking how tenders were advertised and specified.",
+   "Officials in that department are corrupt.",
+   "Single-bidder tenders should be cancelled.",
+   "The suppliers involved should be named publicly."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q1",
+  "prompt": "Which of these is a rate rather than a count?",
+  "correct": "12 of 69 completed contracts overran their value.",
+  "options": [
+   "12 contracts overran their value.",
+   "12 of 69 completed contracts overran their value.",
+   "120 tenders were recorded.",
+   "9 tenders received a single bid."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q2",
+  "prompt": "Why are direct procurements excluded from the single-bidder rate?",
+  "correct": "Because they have one supplier by design, so they say nothing about whether competition failed.",
+  "options": [
+   "Because their values are too small.",
+   "Because they are always corrupt.",
+   "Because they are never recorded properly.",
+   "Because they have one supplier by design, so they say nothing about whether competition failed."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q3",
+  "prompt": "Calculation: 9 of 90 competitive tenders with a recorded bid count received a single bid. What is the single-bidder rate?",
+  "correct": "10.0%",
+  "options": [
+   "10.0%",
+   "7.5%",
+   "9.0%",
+   "90.0%"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q4",
+  "prompt": "Calculation: 12 of 69 valid completed contracts had a final payment above the contract value. What is the cost overrun rate, to one decimal place?",
+  "correct": "17.4%",
+  "options": [
+   "12.0%",
+   "14.8%",
+   "17.4%",
+   "57.5%"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q5",
+  "prompt": "The mean processing time is 63.2 days and the median is 69 days. What does that suggest?",
+  "correct": "A group of quick tenders pulls the mean below the middle value.",
+  "options": [
+   "A group of quick tenders pulls the mean below the middle value.",
+   "Most tenders take more than 100 days.",
+   "The mean should be ignored.",
+   "There is an error, because the median must be lower than the mean."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q6",
+  "prompt": "Health Services averages 64.8 days overall but 98.4 days on open tenders alone. What explains the difference?",
+  "correct": "A composition effect: Health uses many quick methods, which lowers its overall average.",
+  "options": [
+   "A composition effect: Health uses many quick methods, which lowers its overall average.",
+   "A data error in Health Services’ records.",
+   "Health Services has the most tenders.",
+   "Open tenders are always faster than quotations."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q7",
+  "prompt": "Trade and Enterprise has a 0.0% cost overrun rate. What is the main caution?",
+  "correct": "It rests on only 9 completed contracts, so it may not hold in another year.",
+  "options": [
+   "A rate of zero is always a data error.",
+   "It proves Trade and Enterprise has the best planning.",
+   "It rests on only 9 completed contracts, so it may not hold in another year.",
+   "Overruns cannot be measured for Trade and Enterprise."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-4",
+  "id": "q8",
+  "prompt": "If departments were rewarded only for short processing times, which unintended response is most likely?",
+  "correct": "Splitting purchases or using faster, less competitive methods.",
+  "options": [
+   "Higher-quality specifications.",
+   "Longer advertising periods.",
+   "More competitive open tenders.",
+   "Splitting purchases or using faster, less competitive methods."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "q1",
+  "prompt": "What can a staff survey show that the procurement register cannot?",
+  "correct": "How staff experience the process and where they believe it breaks down.",
+  "options": [
+   "How many tenders were awarded.",
+   "How staff experience the process and where they believe it breaks down.",
+   "The exact date of each award.",
+   "The value of each contract."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "q2",
+  "prompt": "Which question is double-barrelled?",
+  "correct": "Specifications are clear and submitted on time.",
+  "options": [
+   "Approvals I need arrive within the expected time.",
+   "I can find out the status of a requisition without chasing people.",
+   "I can raise a problem with my supervisor without negative consequences.",
+   "Specifications are clear and submitted on time."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "q3",
+  "prompt": "Mwangaza invited 64 staff and received 48 responses. What is the response rate?",
+  "correct": "75.0%",
+  "options": [
+   "133.3%",
+   "48.0%",
+   "64.0%",
+   "75.0%"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "q4",
+  "prompt": "Why should results for a group of three officers not be reported?",
+  "correct": "Because individuals could be identified, which breaks confidentiality and discourages honest answers.",
+  "options": [
+   "Because individuals could be identified, which breaks confidentiality and discourages honest answers.",
+   "Because small groups always answer positively.",
+   "Because their answers are less important.",
+   "Because three is not a whole percentage."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "q5",
+  "prompt": "Which result shows the largest difference between the two roles in the Mwangaza survey?",
+  "correct": "Specifications are clear enough to advertise.",
+  "options": [
+   "Approvals arrive in expected time.",
+   "Communication works well.",
+   "Specifications are clear enough to advertise.",
+   "Status of a requisition is visible."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "b1",
+  "prompt": "Bias identification: staff who are unhappy with procurement are more likely to complete the survey than staff who are content. Which bias is this?",
+  "correct": "Non-response bias",
+  "options": [
+   "Acquiescence bias",
+   "Non-response bias",
+   "Recall bias",
+   "Social desirability bias"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "b2",
+  "prompt": "Bias identification: officers rate their own department’s specifications as clear because admitting otherwise would reflect badly on them. Which bias is most likely?",
+  "correct": "Social desirability bias",
+  "options": [
+   "Non-response bias",
+   "Recall bias",
+   "Sampling error",
+   "Social desirability bias"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-5",
+  "id": "b3",
+  "prompt": "Bias identification: a survey asks officers to rate \"procurement over the past five years\", and most answers reflect a major delay last month. Which bias is this?",
+  "correct": "Recall bias",
+  "options": [
+   "Acquiescence bias",
+   "Leading question",
+   "Non-response bias",
+   "Recall bias"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q1",
+  "prompt": "Offices with case-tracking systems process applications faster. Which is a possible alternative explanation?",
+  "correct": "Better-managed offices may have been given the systems first.",
+  "options": [
+   "Better-managed offices may have been given the systems first.",
+   "Faster offices need no further study.",
+   "The data must be wrong.",
+   "Tracking systems always speed up work."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q2",
+  "prompt": "What is the counterfactual in the Mwangaza pilot?",
+  "correct": "Ziwani’s processing time from July to December 2025 had it not used the revised procedure.",
+  "options": [
+   "Kati’s processing time before the pilot.",
+   "The county’s target processing time.",
+   "Ziwani’s processing time before the pilot.",
+   "Ziwani’s processing time from July to December 2025 had it not used the revised procedure."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q3",
+  "prompt": "Ziwani’s average fell by 4.17 days and Kati’s by 0.67 days. What is the difference-in-differences estimate?",
+  "correct": "−3.50 days",
+  "options": [
+   "−0.67 days",
+   "−3.50 days",
+   "−4.17 days",
+   "−4.84 days"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q4",
+  "prompt": "What does the parallel trends assumption require?",
+  "correct": "Without the pilot, both offices’ processing times would have changed by the same amount.",
+  "options": [
+   "Both offices had the same processing time before the pilot.",
+   "Both offices received the pilot.",
+   "Processing times never change over time.",
+   "Without the pilot, both offices’ processing times would have changed by the same amount."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q5",
+  "prompt": "Why does random assignment strengthen an evaluation?",
+  "correct": "It makes treatment and comparison groups similar on average, including on things that were not measured.",
+  "options": [
+   "It guarantees the programme will work.",
+   "It makes the evaluation cheaper.",
+   "It makes treatment and comparison groups similar on average, including on things that were not measured.",
+   "It removes the need to collect data."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q6",
+  "prompt": "Ziwani was chosen for the pilot because it had the worst processing times. Which challenge does this raise most directly?",
+  "correct": "Regression to the mean",
+  "options": [
+   "Acquiescence bias",
+   "Recall bias",
+   "Regression to the mean",
+   "Spillovers"
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-6",
+  "id": "q7",
+  "prompt": "Which statement reports the pilot result most responsibly?",
+  "correct": "Comparing the offices suggests the procedure reduced processing time by about 3.5 days, under assumptions and with considerable uncertainty.",
+  "options": [
+   "Comparing the offices suggests the procedure reduced processing time by about 3.5 days, under assumptions and with considerable uncertainty.",
+   "The new procedure cuts processing time by exactly 3.5 days.",
+   "The pilot failed because Kati also improved.",
+   "The pilot proves the procedure will work in every office."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-7",
+  "id": "q1",
+  "prompt": "Which is the most actionable problem statement?",
+  "correct": "Roads tenders took 85.5 days on average from requisition to award, against 63.2 county-wide, and staff report late approvals.",
+  "options": [
+   "Roads tenders took 85.5 days on average from requisition to award, against 63.2 county-wide, and staff report late approvals.",
+   "Suppliers are unhappy.",
+   "The county needs better procurement.",
+   "The county should buy an e-procurement system."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-7",
+  "id": "q2",
+  "prompt": "In the authority, acceptance and ability test, what does \"acceptance\" mean?",
+  "correct": "Enough support from the people affected by the reform.",
+  "options": [
+   "Acceptance of the final report by auditors.",
+   "Enough support from the people affected by the reform.",
+   "Formal approval of the reform by law.",
+   "The budget to pay for the reform."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-7",
+  "id": "q3",
+  "prompt": "Which describes adopting a form without improving function?",
+  "correct": "A tracker is launched but nobody updates it, and approval times do not change.",
+  "options": [
+   "A tracker is launched but nobody updates it, and approval times do not change.",
+   "Approval times fall after deadlines are introduced.",
+   "Staff are trained and use the new template.",
+   "The pilot is evaluated against a comparison department."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-7",
+  "id": "q4",
+  "prompt": "Why should a reform plan measure a baseline before the change begins?",
+  "correct": "So that later results can be compared with performance before the reform.",
+  "options": [
+   "Because auditors require it in every case.",
+   "Because baselines are cheaper than later measurements.",
+   "So that later results can be compared with performance before the reform.",
+   "To show that the reform is already working."
+  ]
+ },
+ {
+  "course": "government-analytics",
+  "module": "module-7",
+  "id": "q5",
+  "prompt": "Training is complete and the tracker is live, but results have not moved. What is the best next step?",
+  "correct": "Investigate why results have not changed, for example acceptance or enforcement, and adjust.",
+  "options": [
+   "Abandon the reform immediately.",
+   "Declare the reform a success because all activities were completed.",
+   "Investigate why results have not changed, for example acceptance or enforcement, and adjust.",
+   "Stop measuring results."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-1",
+  "id": "ubuntu-personhood",
+  "prompt": "What does Ubuntu propose about personhood?",
+  "correct": "A person becomes a person through other persons (umuntu ngumuntu ngabantu).",
+  "options": [
+   "A person becomes a person through other persons (umuntu ngumuntu ngabantu).",
+   "Identity has nothing to do with belonging or relationships.",
+   "Individuals are isolated minds, with identity separate from any relationships.",
+   "The community always determines the choices of each individual."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-1",
+  "id": "community-both-sides",
+  "prompt": "How does Module 1 ask you to view the relationship between Ubuntu values and mental wellbeing?",
+  "correct": "Ubuntu can both protect and strain mental wellbeing, and both sides must be examined.",
+  "options": [
+   "Ubuntu always protects wellbeing in every community without exception.",
+   "Ubuntu can both protect and strain mental wellbeing, and both sides must be examined.",
+   "Ubuntu eliminates all forms of strain in community life.",
+   "Ubuntu rejects the need for clinical or qualified professional support."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-1",
+  "id": "care-without-control",
+  "prompt": "If a community member is exhausted by caregiving obligations, which response best balances Ubuntu-informed principles and safety?",
+  "correct": "Ask what support she wants, offer concrete help, respect confidentiality, discuss boundaries, and provide information about qualified support.",
+  "options": [
+   "Ask what support she wants, offer concrete help, respect confidentiality, discuss boundaries, and provide information about qualified support.",
+   "Share her situation with the wider family so everyone can decide what she should do.",
+   "Tell her that family duty must come first because Ubuntu requires sacrifice.",
+   "Tell her to stop helping anyone and solve the problem entirely on her own."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-1",
+  "id": "community-strain-forms",
+  "prompt": "Which set of forms of strain can communal life produce even when Ubuntu values are present?",
+  "correct": "Obligation, silence, exclusion, or unequal caregiving.",
+  "options": [
+   "Negative outcomes in every situation without any exception.",
+   "Obligation, silence, exclusion, or unequal caregiving.",
+   "Only benefits and never harms.",
+   "Only individual clinical concerns unrelated to community."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-1",
+  "id": "ubuntu-clinical-coexistence",
+  "prompt": "Which statement best describes the module's comparison between Ubuntu's relational emphasis and an individual clinical emphasis?",
+  "correct": "Both emphases should be compared without treating either as internally uniform, and Ubuntu's relational view and clinical care can coexist and inform each other.",
+  "options": [
+   "Both emphases should be compared without treating either as internally uniform, and Ubuntu's relational view and clinical care can coexist and inform each other.",
+   "Individual clinical care is universally preferred and Ubuntu is irrelevant.",
+   "Ubuntu makes clinical mental health care unnecessary in every case.",
+   "Ubuntu should fully replace clinical mental health care in every community."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-2",
+  "id": "m2-q1",
+  "prompt": "Which statement best distinguishes stress, distress, and a mental health diagnosis?",
+  "correct": "Distress may reflect strain in a person's life, but diagnosis requires qualified assessment of severity, duration, functioning, risk, health, culture, and context.",
+  "options": [
+   "Any distress is proof of a mental health disorder.",
+   "Distress may reflect strain in a person's life, but diagnosis requires qualified assessment of severity, duration, functioning, risk, health, culture, and context.",
+   "Stress only comes from personal choices.",
+   "Strong people do not experience harmful stress."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-2",
+  "id": "m2-q2",
+  "prompt": "A government funds one distant psychiatric institution while providing almost no affordable community or primary care services. Which concept best describes this barrier?",
+  "correct": "Structural stigma",
+  "options": [
+   "Internalized stigma",
+   "Personal weakness",
+   "Public stigma only",
+   "Structural stigma"
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-2",
+  "id": "m2-q3",
+  "prompt": "Which statement about strength narratives is most accurate?",
+  "correct": "They can protect dignity and survival while also creating pressure to suppress emotion, overwork, or avoid help.",
+  "options": [
+   "They affect every African and diaspora community in the same way.",
+   "They are always harmful and should be abandoned.",
+   "They are caused only by family culture.",
+   "They can protect dignity and survival while also creating pressure to suppress emotion, overwork, or avoid help."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-2",
+  "id": "m2-q4",
+  "prompt": "Which response best applies the Strength Without Silence lens?",
+  "correct": "Identify the pressure, preserve dignity and agency, release compulsory silence, share burdens, and widen support options.",
+  "options": [
+   "Identify the pressure, preserve dignity and agency, release compulsory silence, share burdens, and widen support options.",
+   "Praise endurance and avoid discussing the pressures behind it.",
+   "Remove every responsibility from the person without asking what they want.",
+   "Require public disclosure so stigma can be challenged."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-2",
+  "id": "m2-q5",
+  "prompt": "Which statement best explains why stigma should not be treated only as a cultural attitude?",
+  "correct": "Help seeking is shaped by attitudes as well as cost, confidentiality, discrimination, service quality, workforce shortages, policy, and historical trust.",
+  "options": [
+   "Culture has no influence on how distress is understood.",
+   "Help seeking is shaped by attitudes as well as cost, confidentiality, discrimination, service quality, workforce shortages, policy, and historical trust.",
+   "Professional referral is enough even when services are inaccessible or unsafe.",
+   "Stigma disappears as soon as people learn clinical vocabulary."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-3",
+  "id": "m3-q1",
+  "prompt": "Which statement best describes a family cultural script?",
+  "correct": "A repeated message about how a good family member should think, feel, behave, or seek help",
+  "options": [
+   "A mental health diagnosis passed between generations",
+   "A private belief that has no connection to relationships or institutions",
+   "A repeated message about how a good family member should think, feel, behave, or seek help",
+   "A rule shared identically by every African and diaspora family"
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-3",
+  "id": "m3-q2",
+  "prompt": "A young person says, \"I have not been sleeping, and I am falling behind.\" Which response best reflects cultural humility?",
+  "correct": "\"Tell me what this has meant for you, what words feel right, and what kind of support you would consider.\"",
+  "options": [
+   "\"Do not tell anyone outside the family, no matter what happens.\"",
+   "\"I know exactly what this means because I understand your culture.\"",
+   "\"Tell me what this has meant for you, what words feel right, and what kind of support you would consider.\"",
+   "\"You should not use mental health language in this family.\""
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-3",
+  "id": "m3-q3",
+  "prompt": "Which opening best applies the first three steps of the BRIDGE framework?",
+  "correct": "\"Can we talk privately tonight? I have noticed you seem exhausted and have stopped attending practice. I care about you. What has this been like for you?\"",
+  "options": [
+   "\"Can we talk privately tonight? I have noticed you seem exhausted and have stopped attending practice. I care about you. What has this been like for you?\"",
+   "\"Everyone has problems, so you need to be stronger.\"",
+   "\"I told the whole family so they can decide what is wrong.\"",
+   "\"You are depressed, and you need therapy. I have already made the appointment.\""
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-3",
+  "id": "m3-q4",
+  "prompt": "A relative says prayer is the only acceptable response to distress. What is the strongest culturally respectful reply?",
+  "correct": "Acknowledge the importance of prayer, ask what support the person wants, and explore whether spiritual, practical, and qualified professional care can work together.",
+  "options": [
+   "Acknowledge the importance of prayer, ask what support the person wants, and explore whether spiritual, practical, and qualified professional care can work together.",
+   "Agree that professional support is unnecessary whenever prayer is available.",
+   "Avoid the topic permanently to preserve harmony.",
+   "Reject the family's faith as irrational."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-3",
+  "id": "m3-q5",
+  "prompt": "When is a family conversation plan not enough by itself?",
+  "correct": "When there is immediate danger, violence, coercion, abuse, or a need for urgent professional assessment",
+  "options": [
+   "When there is immediate danger, violence, coercion, abuse, or a need for urgent professional assessment",
+   "Whenever a person prefers to think before answering",
+   "Whenever an elder participates in the conversation",
+   "Whenever two generations use different words for distress"
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-4",
+  "id": "m4-q1",
+  "prompt": "Which statement best defines safe mental health task sharing?",
+  "correct": "Trained non specialists perform defined tasks with competency standards, supervision, referral, and quality support.",
+  "options": [
+   "Any trusted community member may provide therapy after a short orientation.",
+   "Community education and clinical treatment are the same service.",
+   "Specialists transfer all responsibility to volunteers.",
+   "Trained non specialists perform defined tasks with competency standards, supervision, referral, and quality support."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-4",
+  "id": "m4-q2",
+  "prompt": "Which comparison is most accurate?",
+  "correct": "Friendship Bench and StrongMinds provide structured psychological interventions, while Brother Be Well primarily provides education, prevention, early intervention, discussion tools, and pathways to care.",
+  "options": [
+   "All three programs provide the same form of psychotherapy.",
+   "Brother Be Well is a Zimbabwean primary care treatment program.",
+   "Friendship Bench and StrongMinds provide structured psychological interventions, while Brother Be Well primarily provides education, prevention, early intervention, discussion tools, and pathways to care.",
+   "StrongMinds is only a social media awareness campaign."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-4",
+  "id": "m4-q3",
+  "prompt": "What can the 2016 Friendship Bench trial support most directly?",
+  "correct": "The tested, supervised Zimbabwean intervention improved outcomes compared with enhanced usual care in the study population and setting.",
+  "options": [
+   "Cultural adaptation is unnecessary when an intervention has one successful trial.",
+   "Every program using a bench will produce the same outcomes.",
+   "Grandmothers can replace all mental health professionals in every country.",
+   "The tested, supervised Zimbabwean intervention improved outcomes compared with enhanced usual care in the study population and setting."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-4",
+  "id": "m4-q4",
+  "prompt": "A youth group wants to adapt ideas from all three programs. What is the safest first decision?",
+  "correct": "Define a bounded educational and navigation role, involve youth in governance, and build qualified supervision and referral before considering clinical tasks.",
+  "options": [
+   "Copy a restricted therapy manual and ask volunteers to begin treatment.",
+   "Define a bounded educational and navigation role, involve youth in governance, and build qualified supervision and referral before considering clinical tasks.",
+   "Measure only video views and call the pilot effective.",
+   "Promise absolute confidentiality even during immediate danger."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-4",
+  "id": "m4-q5",
+  "prompt": "Which program design best reflects Ubuntu informed care and safe implementation?",
+  "correct": "Participants and local partners share authority, workers have defined and supported roles, care pathways are connected, and the program measures access, quality, equity, and harm.",
+  "options": [
+   "A visiting organization makes every decision and uses community members only for recruitment.",
+   "Participants and local partners share authority, workers have defined and supported roles, care pathways are connected, and the program measures access, quality, equity, and harm.",
+   "The program uses the word Ubuntu but has no privacy, referral, or accountability process.",
+   "Unpaid peers carry unlimited cases because mutual care should be selfless."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-5",
+  "id": "m5-q1",
+  "prompt": "What does plural care mean in this module?",
+  "correct": "A person may use more than one source of support, whether those sources are coordinated or not.",
+  "options": [
+   "A person may use more than one source of support, whether those sources are coordinated or not.",
+   "Every community uses the same spiritual explanation for distress.",
+   "Professional care should replace every cultural or spiritual practice.",
+   "Traditional healing and faith healing are interchangeable."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-5",
+  "id": "m5-q2",
+  "prompt": "A learner says that a relative understands distress through a spiritual explanation. What is the most culturally humble response from a care professional?",
+  "correct": "Ask what the explanation means to the person, assess needs and safety, discuss options, and respect chosen spiritual support when it is voluntary and does not delay necessary care.",
+  "options": [
+   "Agree that the spiritual explanation is medically proven.",
+   "Ask what the explanation means to the person, assess needs and safety, discuss options, and respect chosen spiritual support when it is voluntary and does not delay necessary care.",
+   "Avoid discussing the belief because culture is outside professional care.",
+   "Ridicule the explanation so the person accepts clinical language."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-5",
+  "id": "m5-q3",
+  "prompt": "Which partnership design best protects both cultural meaning and safe care?",
+  "correct": "Distinct roles, mutual learning, consent based information sharing, warm referral, rights safeguards, qualified supervision, and community and lived experience accountability.",
+  "options": [
+   "A faith leader diagnoses conditions while the clinician approves every spiritual practice.",
+   "All providers use one explanation of distress and one treatment plan.",
+   "Distinct roles, mutual learning, consent based information sharing, warm referral, rights safeguards, qualified supervision, and community and lived experience accountability.",
+   "Referral occurs only after spiritual or traditional methods have failed for a fixed period."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-5",
+  "id": "m5-q4",
+  "prompt": "During a support meeting, a person says they may be in immediate danger. What should happen first?",
+  "correct": "Follow the established local urgent response and safeguarding pathway without delay, while allowing chosen spiritual support to continue when it is safe and does not interfere with urgent care.",
+  "options": [
+   "Ask an untrained volunteer to determine a diagnosis.",
+   "Complete a ritual before deciding whether other help is needed.",
+   "Follow the established local urgent response and safeguarding pathway without delay, while allowing chosen spiritual support to continue when it is safe and does not interfere with urgent care.",
+   "Keep the statement secret because spiritual conversations are always confidential."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-5",
+  "id": "m5-q5",
+  "prompt": "A participant uses an herbal preparation and also takes prescribed medicine. What is the safest guidance?",
+  "correct": "Encourage transparent discussion with a qualified clinician or pharmacist and the traditional practitioner, identify ingredients and doses when possible, review interaction risks, and avoid sudden treatment changes without qualified advice.",
+  "options": [
+   "Assume the combination is safe if both providers are trusted.",
+   "Encourage transparent discussion with a qualified clinician or pharmacist and the traditional practitioner, identify ingredients and doses when possible, review interaction risks, and avoid sudden treatment changes without qualified advice.",
+   "Keep the herbal preparation secret to avoid disrespecting the practitioner.",
+   "Stop the prescribed medicine immediately because natural products cannot interact with it."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-6",
+  "id": "m6-q1",
+  "prompt": "Which description best defines a culturally affirming mental health system?",
+  "correct": "A connected system that respects language, identity, community knowledge, rights, and lived experience while providing accessible, evidence informed support and real pathways to qualified care.",
+  "options": [
+   "A connected system that respects language, identity, community knowledge, rights, and lived experience while providing accessible, evidence informed support and real pathways to qualified care.",
+   "A public awareness campaign that uses local images but has no service or referral changes.",
+   "A specialist hospital that serves the entire country from one city.",
+   "A system that gives every cultural practice the same role and evidence status."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-6",
+  "id": "m6-q2",
+  "prompt": "What is the most responsible interpretation of the WHO African Region progress report used in this module?",
+  "correct": "The report identified progress and major implementation gaps, and its findings must be read with the noted data coverage limits.",
+  "options": [
+   "A national policy automatically proves that services are funded and available.",
+   "Countries without submitted data should be counted as having no mental health system.",
+   "Most Member States had fully implemented culturally affirming community care by 2025.",
+   "The report identified progress and major implementation gaps, and its findings must be read with the noted data coverage limits."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-6",
+  "id": "m6-q3",
+  "prompt": "Which arrangement reflects meaningful and safe youth participation?",
+  "correct": "Diverse young people hold defined decision rights, receive preparation and compensation, control their stories, have support and safeguarding, and help review results and harms.",
+  "options": [
+   "A youth panel appears at launch, but it has no budget, vote, or follow up role.",
+   "Diverse young people hold defined decision rights, receive preparation and compensation, control their stories, have support and safeguarding, and help review results and harms.",
+   "One young person approves all content without safeguarding or support.",
+   "Young people share personal stories after adults have made every decision."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-6",
+  "id": "m6-q4",
+  "prompt": "Which digital and media design is strongest?",
+  "correct": "Use accessible, low bandwidth content with clear source labels, privacy protections, a defined audience, safe moderation, and links to verified local support while keeping non digital options.",
+  "options": [
+   "Collect detailed personal health stories publicly so the campaign feels authentic.",
+   "Launch an artificial intelligence chatbot as therapy without clinical oversight or an urgent response pathway.",
+   "Measure success only through views and shares.",
+   "Use accessible, low bandwidth content with clear source labels, privacy protections, a defined audience, safe moderation, and links to verified local support while keeping non digital options."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-6",
+  "id": "m6-q5",
+  "prompt": "Which advocacy proposal is most likely to produce accountable system change?",
+  "correct": "Name a specific policy or service change, decision maker, affected community, evidence, cultural and language approach, care pathway, resources, timeline, safeguards, and measures.",
+  "options": [
+   "Ask young people to be more resilient without changing institutions.",
+   "Name a specific policy or service change, decision maker, affected community, evidence, cultural and language approach, care pathway, resources, timeline, safeguards, and measures.",
+   "Promise that one campaign will end stigma and close the treatment gap.",
+   "Raise awareness about mental health everywhere."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-7",
+  "id": "m7-q1",
+  "prompt": "Which statement makes the most responsible claim about storytelling and healing?",
+  "correct": "A well designed storytelling space can support meaning, agency, connection, and critical reflection, but it is not automatically healing and does not replace qualified care.",
+  "options": [
+   "A powerful story proves that an intervention is clinically effective.",
+   "A well designed storytelling space can support meaning, agency, connection, and critical reflection, but it is not automatically healing and does not replace qualified care.",
+   "People who do not want to tell their stories are resisting healing.",
+   "Sharing a painful story publicly is necessary for recovery."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-7",
+  "id": "m7-q2",
+  "prompt": "What best distinguishes social ecological resilience from a personal grit narrative?",
+  "correct": "Resilience develops through access to interacting personal, relational, cultural, community, institutional, material, and environmental resources that fit the setting.",
+  "options": [
+   "Resilience depends mainly on suppressing emotion and continuing to perform.",
+   "Resilience develops through access to interacting personal, relational, cultural, community, institutional, material, and environmental resources that fit the setting.",
+   "Resilience is an inherited personality trait that institutions cannot affect.",
+   "Resilience means returning quickly to exactly how life was before adversity."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-7",
+  "id": "m7-q3",
+  "prompt": "How should a learner move from an individual story to structural analysis?",
+  "correct": "Honor the speaker's account, separate testimony from general evidence, map relevant institutions and conditions, identify community responses, and ask what should change.",
+  "options": [
+   "Diagnose the speaker based on the details they shared.",
+   "Honor the speaker's account, separate testimony from general evidence, map relevant institutions and conditions, identify community responses, and ask what should change.",
+   "Ignore the story and discuss policy only.",
+   "Treat one account as representative of every person in the community."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-7",
+  "id": "m7-q4",
+  "prompt": "Which story circle design is strongest?",
+  "correct": "Use voluntary participation, several non disclosure options, clear confidentiality limits, trained facilitation, story control, accessibility, support and referral, and separate consent for publication.",
+  "options": [
+   "Promise that nothing will ever be shared even when safeguarding duties apply.",
+   "Record the circle by default and let the organizer decide which clips to publish.",
+   "Require every participant to describe a traumatic event so the group feels honest.",
+   "Use voluntary participation, several non disclosure options, clear confidentiality limits, trained facilitation, story control, accessibility, support and referral, and separate consent for publication."
+  ]
+ },
+ {
+  "course": "mental-health-community-and-culture",
+  "module": "module-7",
+  "id": "m7-q5",
+  "prompt": "Which evaluation plan best fits a storytelling based collective healing activity?",
+  "correct": "Track choice and safety, story control, belonging, structural understanding, cultural fit, access to support, participant defined value, complaints, and unintended harm.",
+  "options": [
+   "Count views and emotional reactions as proof of healing.",
+   "Measure how many participants disclosed trauma.",
+   "Track choice and safety, story control, belonging, structural understanding, cultural fit, access to support, participant defined value, complaints, and unintended harm.",
+   "Use only positive testimonials from published storytellers."
+  ]
  }
 ]

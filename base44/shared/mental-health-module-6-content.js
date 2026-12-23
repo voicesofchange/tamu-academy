@@ -793,11 +793,11 @@ export const MENTAL_HEALTH_MODULE_6_LESSON = {
         prompt: 'Which advocacy proposal is most likely to produce accountable system change?',
         options: [
           'Raise awareness about mental health everywhere.',
-          'Ask young people to be more resilient without changing institutions.',
           'Name a specific policy or service change, decision maker, affected community, evidence, cultural and language approach, care pathway, resources, timeline, safeguards, and measures.',
+          'Ask young people to be more resilient without changing institutions.',
           'Promise that one campaign will end stigma and close the treatment gap.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 1,
         feedback: 'An accountable advocacy proposal connects a defined problem to a specific decision, responsible actor, implementation resources, care pathway, equity safeguards, and measures that can show both benefit and harm.',
       },
     ],

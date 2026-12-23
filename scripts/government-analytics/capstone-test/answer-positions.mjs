@@ -5,7 +5,7 @@
 // 2. Re-ordering options never changed a correct answer: every knowledge check
 //    question still has the same correct option text and the same set of
 //    options as recorded in knowledge-check-answers.snapshot.json (taken
-//    before the 2026-12 re-balancing).
+//    before the December 2026 re-balancing of every course).
 //
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/answer-positions.mjs
 import fs from 'fs';
@@ -21,10 +21,7 @@ const MAX_SHARE = 0.4; // no position may hold more than 40% of a course's corre
 // Known clustering not yet corrected, reported as a warning instead of a
 // failure. Remove an entry once its content is re-balanced; a new course or
 // assessment can never be added here silently.
-const KNOWN_EXCEPTIONS = {
-  'government-analytics · module quiz': 'Not re-balanced (reference course; awaiting the owner\'s decision). Module completion also requires every graded lesson, which this cannot pass.',
-  'mental-health-community-and-culture · module quiz': 'Not re-balanced (awaiting the owner\'s decision). Always choosing one letter passes no module.',
-};
+const KNOWN_EXCEPTIONS = {};
 const warnings = [];
 
 // Every graded question set, as { course, kind, module, pass, qs: [{ id, options, correct }] }.

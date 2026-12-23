@@ -687,12 +687,12 @@ export const MENTAL_HEALTH_MODULE_5_LESSON = {
         id: 'm5-q1',
         prompt: 'What does plural care mean in this module?',
         options: [
-          'Every community uses the same spiritual explanation for distress.',
           'A person may use more than one source of support, whether those sources are coordinated or not.',
+          'Every community uses the same spiritual explanation for distress.',
           'Traditional healing and faith healing are interchangeable.',
           'Professional care should replace every cultural or spiritual practice.',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 0,
         feedback: 'Plural care describes the reality that people may seek support from family, faith communities, traditional practitioners, peers, primary care, and mental health professionals in sequence or at the same time. These supports should not be treated as identical.',
       },
       {
@@ -700,11 +700,11 @@ export const MENTAL_HEALTH_MODULE_5_LESSON = {
         prompt: 'A learner says that a relative understands distress through a spiritual explanation. What is the most culturally humble response from a care professional?',
         options: [
           'Ridicule the explanation so the person accepts clinical language.',
-          'Agree that the spiritual explanation is medically proven.',
           'Ask what the explanation means to the person, assess needs and safety, discuss options, and respect chosen spiritual support when it is voluntary and does not delay necessary care.',
+          'Agree that the spiritual explanation is medically proven.',
           'Avoid discussing the belief because culture is outside professional care.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 1,
         feedback: 'Cultural humility requires curiosity, respect, and honest limits. A professional need not dismiss a belief or present it as clinical fact. The person\u2019s goals, consent, safety, and access to appropriate care remain central.',
       },
       {
@@ -712,11 +712,11 @@ export const MENTAL_HEALTH_MODULE_5_LESSON = {
         prompt: 'Which partnership design best protects both cultural meaning and safe care?',
         options: [
           'A faith leader diagnoses conditions while the clinician approves every spiritual practice.',
-          'Distinct roles, mutual learning, consent based information sharing, warm referral, rights safeguards, qualified supervision, and community and lived experience accountability.',
           'All providers use one explanation of distress and one treatment plan.',
+          'Distinct roles, mutual learning, consent based information sharing, warm referral, rights safeguards, qualified supervision, and community and lived experience accountability.',
           'Referral occurs only after spiritual or traditional methods have failed for a fixed period.',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 2,
         feedback: 'Coordination does not require every provider to perform the same task or share the same explanation. It requires clear boundaries, respect, consent, referral, follow up, rights protection, and accountability.',
       },
       {
@@ -735,12 +735,12 @@ export const MENTAL_HEALTH_MODULE_5_LESSON = {
         id: 'm5-q5',
         prompt: 'A participant uses an herbal preparation and also takes prescribed medicine. What is the safest guidance?',
         options: [
+          'Encourage transparent discussion with a qualified clinician or pharmacist and the traditional practitioner, identify ingredients and doses when possible, review interaction risks, and avoid sudden treatment changes without qualified advice.',
           'Stop the prescribed medicine immediately because natural products cannot interact with it.',
           'Keep the herbal preparation secret to avoid disrespecting the practitioner.',
-          'Encourage transparent discussion with a qualified clinician or pharmacist and the traditional practitioner, identify ingredients and doses when possible, review interaction risks, and avoid sudden treatment changes without qualified advice.',
           'Assume the combination is safe if both providers are trusted.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 0,
         feedback: 'Herbal products can have active effects, uncertain ingredients, side effects, or interactions with other medicines. Respectful coordination includes accurate disclosure and qualified safety review.',
       },
     ],

@@ -763,8 +763,8 @@ export const MENTAL_HEALTH_MODULE_1_LESSON = {
         questionId: 'ubuntu-personhood',
         prompt: "What does Ubuntu propose about personhood?",
         options: [
-          "Individuals are isolated minds, with identity separate from any relationships.",
           "A person becomes a person through other persons (umuntu ngumuntu ngabantu).",
+          "Individuals are isolated minds, with identity separate from any relationships.",
           "The community always determines the choices of each individual.",
           "Identity has nothing to do with belonging or relationships.",
         ],
@@ -775,8 +775,8 @@ export const MENTAL_HEALTH_MODULE_1_LESSON = {
           "How does Module 1 ask you to view the relationship between Ubuntu values and mental wellbeing?",
         options: [
           "Ubuntu always protects wellbeing in every community without exception.",
-          "Ubuntu eliminates all forms of strain in community life.",
           "Ubuntu can both protect and strain mental wellbeing, and both sides must be examined.",
+          "Ubuntu eliminates all forms of strain in community life.",
           "Ubuntu rejects the need for clinical or qualified professional support.",
         ],
       },
@@ -796,10 +796,10 @@ export const MENTAL_HEALTH_MODULE_1_LESSON = {
         prompt:
           "Which set of forms of strain can communal life produce even when Ubuntu values are present?",
         options: [
-          "Obligation, silence, exclusion, or unequal caregiving.",
           "Only benefits and never harms.",
           "Negative outcomes in every situation without any exception.",
           "Only individual clinical concerns unrelated to community.",
+          "Obligation, silence, exclusion, or unequal caregiving.",
         ],
       },
       {
@@ -807,9 +807,9 @@ export const MENTAL_HEALTH_MODULE_1_LESSON = {
         prompt:
           "Which statement best describes the module's comparison between Ubuntu's relational emphasis and an individual clinical emphasis?",
         options: [
+          "Both emphases should be compared without treating either as internally uniform, and Ubuntu's relational view and clinical care can coexist and inform each other.",
           "Ubuntu makes clinical mental health care unnecessary in every case.",
           "Individual clinical care is universally preferred and Ubuntu is irrelevant.",
-          "Both emphases should be compared without treating either as internally uniform, and Ubuntu's relational view and clinical care can coexist and inform each other.",
           "Ubuntu should fully replace clinical mental health care in every community.",
         ],
       },
@@ -1370,11 +1370,11 @@ export const MENTAL_HEALTH_MODULE_2_LESSON = {
         prompt: "Which statement best distinguishes stress, distress, and a mental health diagnosis?",
         options: [
           "Any distress is proof of a mental health disorder.",
-          "Stress only comes from personal choices.",
           "Distress may reflect strain in a person's life, but diagnosis requires qualified assessment of severity, duration, functioning, risk, health, culture, and context.",
-          "Strong people do not experience harmful stress."
+          "Stress only comes from personal choices.",
+          "Strong people do not experience harmful stress.",
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 1,
         feedback: "Distress is real and deserves attention, but it is not automatically a diagnosis. Qualified assessment considers several factors and the person's context."
       },
       {
@@ -1384,7 +1384,7 @@ export const MENTAL_HEALTH_MODULE_2_LESSON = {
           "Public stigma only",
           "Internalized stigma",
           "Structural stigma",
-          "Personal weakness"
+          "Personal weakness",
         ],
         correctAnswerIndex: 2,
         feedback: "Structural stigma operates through budgets, institutions, rules, and service arrangements that restrict access, rights, quality, or participation."
@@ -1394,23 +1394,23 @@ export const MENTAL_HEALTH_MODULE_2_LESSON = {
         prompt: "Which statement about strength narratives is most accurate?",
         options: [
           "They are always harmful and should be abandoned.",
-          "They can protect dignity and survival while also creating pressure to suppress emotion, overwork, or avoid help.",
           "They affect every African and diaspora community in the same way.",
-          "They are caused only by family culture."
+          "They are caused only by family culture.",
+          "They can protect dignity and survival while also creating pressure to suppress emotion, overwork, or avoid help.",
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 3,
         feedback: "Strength narratives can carry pride, protection, and collective memory. The same narrative can become costly when it is compulsory or used to excuse unequal conditions."
       },
       {
         id: "m2-q4",
         prompt: "Which response best applies the Strength Without Silence lens?",
         options: [
+          "Identify the pressure, preserve dignity and agency, release compulsory silence, share burdens, and widen support options.",
           "Praise endurance and avoid discussing the pressures behind it.",
           "Require public disclosure so stigma can be challenged.",
           "Remove every responsibility from the person without asking what they want.",
-          "Identify the pressure, preserve dignity and agency, release compulsory silence, share burdens, and widen support options."
         ],
-        correctAnswerIndex: 3,
+        correctAnswerIndex: 0,
         feedback: "A strong response respects why endurance matters while making room for consent, boundaries, practical relief, culturally affirming care, and system change."
       },
       {
@@ -1420,7 +1420,7 @@ export const MENTAL_HEALTH_MODULE_2_LESSON = {
           "Stigma disappears as soon as people learn clinical vocabulary.",
           "Help seeking is shaped by attitudes as well as cost, confidentiality, discrimination, service quality, workforce shortages, policy, and historical trust.",
           "Culture has no influence on how distress is understood.",
-          "Professional referral is enough even when services are inaccessible or unsafe."
+          "Professional referral is enough even when services are inaccessible or unsafe.",
         ],
         correctAnswerIndex: 1,
         feedback: "Social messages matter, but real access also depends on trustworthy institutions, affordable services, rights, confidentiality, and culturally responsive care."
@@ -1873,7 +1873,7 @@ export const MENTAL_HEALTH_MODULE_1_QUIZ_ANSWERS = {
     items: {
       'ubuntu-personhood': {
         optionsCount: 4,
-        correctIndex: 1,
+        correctIndex: 0,
         correctFeedback:
           'Ubuntu proposes "umuntu ngumuntu ngabantu" — a person becomes a person through other persons. This relational view does not eliminate individual voice; it locates wellbeing in belonging and mutual recognition.',
         incorrectFeedback:
@@ -1881,7 +1881,7 @@ export const MENTAL_HEALTH_MODULE_1_QUIZ_ANSWERS = {
       },
       'community-both-sides': {
         optionsCount: 4,
-        correctIndex: 2,
+        correctIndex: 1,
         correctFeedback:
           'Module 1 examines both sides of communal life: the protection created by belonging and mutual care, and the strain created by obligation, coercion, silence, exclusion, or unequal caregiving.',
         incorrectFeedback:
@@ -1897,7 +1897,7 @@ export const MENTAL_HEALTH_MODULE_1_QUIZ_ANSWERS = {
       },
       'community-strain-forms': {
         optionsCount: 4,
-        correctIndex: 0,
+        correctIndex: 3,
         correctFeedback:
           'The module identifies obligation, coercion, silence, exclusion, and unequal caregiving as forms of strain communal life can produce even when its values emphasize mutual care.',
         incorrectFeedback:
@@ -1905,7 +1905,7 @@ export const MENTAL_HEALTH_MODULE_1_QUIZ_ANSWERS = {
       },
       'ubuntu-clinical-coexistence': {
         optionsCount: 4,
-        correctIndex: 2,
+        correctIndex: 0,
         correctFeedback:
           "Module 1's learning objectives ask you to compare a relational emphasis with a dominant individual clinical emphasis without treating either as internally uniform; the two can complement each other.",
         incorrectFeedback:

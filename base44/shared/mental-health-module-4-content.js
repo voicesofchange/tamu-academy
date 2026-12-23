@@ -685,22 +685,22 @@ export const MENTAL_HEALTH_MODULE_4_LESSON = {
         options: [
           'Any trusted community member may provide therapy after a short orientation.',
           'Specialists transfer all responsibility to volunteers.',
-          'Trained non specialists perform defined tasks with competency standards, supervision, referral, and quality support.',
           'Community education and clinical treatment are the same service.',
+          'Trained non specialists perform defined tasks with competency standards, supervision, referral, and quality support.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 3,
         feedback: 'Task sharing expands a supported team. It requires defined tasks, training, competency, supervision, referral, and quality assurance. Trust alone does not establish a clinical role.',
       },
       {
         id: 'm4-q2',
         prompt: 'Which comparison is most accurate?',
         options: [
-          'All three programs provide the same form of psychotherapy.',
           'Friendship Bench and StrongMinds provide structured psychological interventions, while Brother Be Well primarily provides education, prevention, early intervention, discussion tools, and pathways to care.',
+          'All three programs provide the same form of psychotherapy.',
           'Brother Be Well is a Zimbabwean primary care treatment program.',
           'StrongMinds is only a social media awareness campaign.',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 0,
         feedback: 'The models have different functions. A fair comparison begins by identifying whether a program provides treatment, prevention, education, peer support, referral, or another service.',
       },
       {
@@ -708,11 +708,11 @@ export const MENTAL_HEALTH_MODULE_4_LESSON = {
         prompt: 'What can the 2016 Friendship Bench trial support most directly?',
         options: [
           'Every program using a bench will produce the same outcomes.',
-          'Grandmothers can replace all mental health professionals in every country.',
           'The tested, supervised Zimbabwean intervention improved outcomes compared with enhanced usual care in the study population and setting.',
+          'Grandmothers can replace all mental health professionals in every country.',
           'Cultural adaptation is unnecessary when an intervention has one successful trial.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 1,
         feedback: 'Evidence applies first to the intervention, population, setting, comparison, and implementation studied. New adaptations require their own careful design and evaluation.',
       },
       {
@@ -720,11 +720,11 @@ export const MENTAL_HEALTH_MODULE_4_LESSON = {
         prompt: 'A youth group wants to adapt ideas from all three programs. What is the safest first decision?',
         options: [
           'Copy a restricted therapy manual and ask volunteers to begin treatment.',
-          'Define a bounded educational and navigation role, involve youth in governance, and build qualified supervision and referral before considering clinical tasks.',
           'Promise absolute confidentiality even during immediate danger.',
+          'Define a bounded educational and navigation role, involve youth in governance, and build qualified supervision and referral before considering clinical tasks.',
           'Measure only video views and call the pilot effective.',
         ],
-        correctAnswerIndex: 1,
+        correctAnswerIndex: 2,
         feedback: 'A bounded first phase can combine culturally affirming education, community participation, and navigation without assigning clinical tasks before the required system is ready.',
       },
       {
@@ -733,10 +733,10 @@ export const MENTAL_HEALTH_MODULE_4_LESSON = {
         options: [
           'Unpaid peers carry unlimited cases because mutual care should be selfless.',
           'A visiting organization makes every decision and uses community members only for recruitment.',
-          'Participants and local partners share authority, workers have defined and supported roles, care pathways are connected, and the program measures access, quality, equity, and harm.',
           'The program uses the word Ubuntu but has no privacy, referral, or accountability process.',
+          'Participants and local partners share authority, workers have defined and supported roles, care pathways are connected, and the program measures access, quality, equity, and harm.',
         ],
-        correctAnswerIndex: 2,
+        correctAnswerIndex: 3,
         feedback: 'Ubuntu informed care should appear in relationships and structures, including dignity, reciprocity, shared authority, worker care, connected support, and accountability.',
       },
     ],
