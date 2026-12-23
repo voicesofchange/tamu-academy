@@ -1,0 +1,6 @@
+item,quantity,power_now_w_each,hours_per_day,days_per_year,efficiency_measure,power_after_w_each,cost_per_unit_ksh
+Office lighting: fluorescent tube with ballast,320,44,10,260,LED tube,18,900
+Window air conditioner,24,2000,7,260,Inverter split air conditioner,1300,95000
+Desktop computer,140,120,9,260,Power-management settings and screen sleep,70,0
+Electric storage water heater,4,3000,6,260,Solar water heater with electric backup,900,180000
+Outdoor security light,30,250,12,365,LED floodlight,100,12000

@@ -130,6 +130,31 @@ if (C['module-3']) {
   }
 }
 
+// ── Module 4 audit and Module 5 access options are recomputed ──────────────
+if (C['module-4']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_office_audit_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const fmt = (n) => Math.round(n).toLocaleString('en-US');
+  const guide = JSON.stringify(C['module-4'].activity.solution);
+  let before = 0; let after = 0; let ksh = 0; let cost = 0;
+  for (const r of rows) {
+    const [q, w0, h, d, w1, c] = [r[1], r[2], r[3], r[4], r[6], r[7]].map(Number);
+    const kb = q * w0 * h * d / 1000; const ka = q * w1 * h * d / 1000;
+    before += kb; after += ka; ksh += (kb - ka) * 22; cost += q * c;
+    check(`module-4 lab: ${r[0].slice(0, 28)}: ${fmt(kb)} to ${fmt(ka)} kWh, saving KSh ${fmt((kb - ka) * 22)}`, guide.includes(`${fmt(kb)} to ${fmt(ka)}`) && guide.includes(`KSh ${fmt((kb - ka) * 22)}`));
+  }
+  check(`module-4 lab: totals ${fmt(before)} to ${fmt(after)} kWh (${((before - after) / before * 100).toFixed(1)}%), KSh ${fmt(ksh)}, investment KSh ${fmt(cost)}, payback ${(cost / ksh).toFixed(2)} years`,
+    guide.includes(`${fmt(before)} kWh to ${fmt(after)} kWh`) && guide.includes(`(${((before - after) / before * 100).toFixed(1)}%)`) && guide.includes(`KSh ${fmt(ksh)}`) && guide.includes(`KSh ${fmt(cost)}`) && guide.includes(`${(cost / ksh).toFixed(2)} years`));
+}
+if (C['module-5']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/mto_safi_access_options_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const guide = JSON.stringify(C['module-5'].activity.solution);
+  for (const r of rows) {
+    const perHh = Math.round(Number(r[2]) * 1e6 / Number(r[1])).toLocaleString('en-US');
+    const burden = (Number(r[5]) / 9000 * 100).toFixed(1);
+    check(`module-5 lab: ${r[0].slice(0, 24)}: KSh ${perHh} per household, burden ${burden}%`, guide.includes(`KSh ${perHh}`) && guide.includes(`${burden}%`));
+  }
+}
+
 // ── Draft state ────────────────────────────────────────────────────────────
 check('registry: enrollment closed and every module unpublished (draft)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
 let r = await call(enroll, { courseSlug: SLUG }, learner);

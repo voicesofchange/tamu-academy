@@ -8,9 +8,13 @@
 import { ENERGY_MODULE_1 } from './energy-module-1-content.js';
 import { ENERGY_MODULE_2 } from './energy-module-2-content.js';
 import { ENERGY_MODULE_3 } from './energy-module-3-content.js';
+import { ENERGY_MODULE_4 } from './energy-module-4-content.js';
+import { ENERGY_MODULE_5 } from './energy-module-5-content.js';
 
 export const ENERGY_CURRICULUM = {
   'module-1': ENERGY_MODULE_1,
   'module-2': ENERGY_MODULE_2,
   'module-3': ENERGY_MODULE_3,
+  'module-4': ENERGY_MODULE_4,
+  'module-5': ENERGY_MODULE_5,
 };
