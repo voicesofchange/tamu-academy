@@ -11,11 +11,11 @@ import { HOME_STATS } from '@/lib/home-course-catalog';
  */
 
 const CONTENT = {
-  liveCourses: 'Live Courses',
+  liveCourses: 'Available Courses',
   learningAreas: 'Learning Areas',
   certificateModules: 'Certificate Modules',
   free: 'Free',
-  freeLabel: 'To Learn',
+  freeLabel: 'Access to Learning',
 };
 
 export default function HomeProofStats() {

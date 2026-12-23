@@ -11,8 +11,8 @@ import { HOME_COURSES, HOME_LEARNING_AREAS } from '@/lib/home-course-catalog';
  * place of the former "Begin Here" and "Go Deeper" sections. Each tile names
  * the area, says what it covers and how many live courses it has, and
  * filters the course grid above (the page holds the filter; `onSelect`
- * sets it and scrolls back to the grid). Areas with no live course yet say
- * "Coming soon".
+ * sets it and scrolls back to the grid). Counts include cross-listed courses, as on the
+ * About and Courses pages; an area with none says "Courses in development".
  *
  * A short line underneath keeps the routes the old sections offered:
  * educators and institutions to the contact page, everyone to the open
@@ -20,20 +20,19 @@ import { HOME_COURSES, HOME_LEARNING_AREAS } from '@/lib/home-course-catalog';
  */
 
 const CONTENT = {
-  eyebrow: 'Learning Areas',
-  heading: 'Five areas, one connected curriculum.',
-  liveCount: '{count} live courses',
-  liveOne: '1 live course',
-  comingSoon: 'Coming soon',
+  heading: 'Explore Our Learning Areas',
+  liveCount: '{count} courses available',
+  liveOne: '1 course available',
+  comingSoon: 'Courses in development',
   showCourses: 'Show these courses',
   learningArea: 'Learning Area {number}',
   heritageLabel: 'Heritage and Leadership Collection',
   areas: {
-    'economics-and-development': 'Markets, money, trade and development, from household budgets to the global economy.',
-    'mind-and-wellbeing': 'Mental health, culture and community care, grounded in Ubuntu and collective healing.',
-    'waiyaki-wa-hinga': 'Leadership, resistance and historical memory through the life of Waiyaki wa Hinga.',
-    'ai-technology-and-digital-futures': 'Generative AI, responsible use, digital citizenship and technological change.',
-    'public-policy-and-governance': 'Public policy, institutions, accountability and writing for public decisions.',
+    'mind-and-wellbeing': 'Mental health, identity and wellbeing, understood through community and culture.',
+    'economics-and-development': 'How economies work, from markets and enterprise to remittances, energy and sustainable development.',
+    'ai-technology-and-digital-futures': 'Artificial intelligence, digital technology and their place in society.',
+    'public-policy-and-governance': 'How public decisions are made, implemented and held to account, with evidence and ethics.',
+    'waiyaki-wa-hinga': 'History, leadership and memory through the life and legacy of Waiyaki wa Hinga.',
   },
   partnerLine: 'Teaching a class or running a program?',
   partnerLink: 'Partner with us',
@@ -50,7 +49,7 @@ const ICONS = {
 };
 
 const LIVE_COUNTS = Object.fromEntries(HOME_LEARNING_AREAS.map((a) => [
-  a.id, HOME_COURSES.filter((course) => course.live && course.area === a.id).length,
+  a.id, HOME_COURSES.filter((course) => course.live && (course.areas || [course.area]).includes(a.id)).length,
 ]));
 
 export default function HomeLearningAreas({ onSelect = () => {} }) {
@@ -61,7 +60,6 @@ export default function HomeLearningAreas({ onSelect = () => {} }) {
     <section className="home-areas" aria-labelledby="home-areas-heading">
       <style>{AREAS_CSS}</style>
       <div className="ha-inner">
-        <p className="font-body ha-eyebrow">{c.eyebrow}</p>
         <h2 id="home-areas-heading" className="font-heading ha-heading">{c.heading}</h2>
         <ul className="ha-grid">
           {HOME_LEARNING_AREAS.map((area) => {
