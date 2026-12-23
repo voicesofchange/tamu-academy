@@ -496,7 +496,10 @@ export const POWER_POLICY_MODULE_1 = {
         'Choose one indicator and say where its data would come from.',
         'Identify the bottleneck and a first action that the actor has the authority and budget to take.',
       ],
-      calculations: [],
+      calculations: [
+        { label: 'Share of actors whose mandate you verified from a document (mandate sources in C2:C6, "to verify" where unconfirmed)', formula: '=COUNTIF(C2:C6,"<>to verify")/COUNTA(C2:C6)' },
+        { label: 'Number of actors whose bottleneck sits between two levels of government (marked "between levels" in G2:G6)', formula: '=COUNTIF(G2:G6,"between levels")' },
+      ],
       questions: [
         'Which actor has the clearest authority to act, and which actor\u2019s mandate was hardest to verify?',
         'Where does the bottleneck sit: within one organisation, between two levels of government, or between government and residents?',
