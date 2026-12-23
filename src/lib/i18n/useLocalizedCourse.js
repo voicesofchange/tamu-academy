@@ -13,6 +13,7 @@ import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
+import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 
 /**
  * Course data in the learner's language, for every screen that shows a
@@ -47,9 +48,10 @@ export function useLocalizedCourses() {
   const governmentAnalytics = useLocalizedCourse(GOVERNMENT_ANALYTICS_PUBLISHED ? GOVERNMENT_ANALYTICS_COURSE : null);
   const energy = useLocalizedCourse(ENERGY_COURSE_PUBLISHED ? ENERGY_COURSE : null);
   const powerPolicy = useLocalizedCourse(POWER_POLICY_PUBLISHED ? POWER_POLICY_COURSE : null);
+  const ubuntu = useLocalizedCourse(UBUNTU_COURSE_PUBLISHED ? UBUNTU_COURSE : null);
   return useMemo(
-    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy].filter(Boolean).map((c) => [c.slug, c])),
-    [mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy],
+    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu].filter(Boolean).map((c) => [c.slug, c])),
+    [mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu],
   );
 }
 

@@ -1,5 +1,6 @@
 import React from 'react';
 import { AnswerGuidance } from '@/components/courses/template/TemplateLessonBlocks';
+import TemplatePortfolioCalculator from '@/components/courses/template/TemplatePortfolioCalculator';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 
@@ -28,7 +29,8 @@ const CONTENT = {
  *
  *   activity.lab: {
  *     scenario, objectives: [], dataset: { title, href, format, rows, unit, description },
- *     steps: [], calculations: [{ label, formula }], questions: []
+ *     steps: [], calculations: [{ label, formula }], questions: [],
+ *     portfolio?   optional budget simulation (TemplatePortfolioCalculator)
  *   }
  *   activity.solution: { blocks }   the verified answer guide
  */
@@ -72,6 +74,8 @@ export default function TemplateLab({ activity }) {
           <ol className="font-body" style={list}>{lab.steps.map((step, index) => <li key={index} style={{ marginBottom: '0.55rem' }}>{step}</li>)}</ol>
         </>
       )}
+
+      {lab.portfolio && <TemplatePortfolioCalculator portfolio={lab.portfolio} />}
 
       {Array.isArray(lab.calculations) && lab.calculations.length > 0 && (
         <>

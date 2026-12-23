@@ -30,6 +30,7 @@ export const DiasporaRemittanceEconomy = lazyPage(() => import('@/pages/Diaspora
 export const GovernmentAnalytics = lazyPage(() => import('@/pages/GovernmentAnalytics'));
 export const EnergyGreenGrowth = lazyPage(() => import('@/pages/EnergyGreenGrowth'));
 export const PowerPolicyPublicGood = lazyPage(() => import('@/pages/PowerPolicyPublicGood'));
+export const UbuntuPublicGood = lazyPage(() => import('@/pages/UbuntuPublicGood'));
 export const WealthCourseCompletion = lazyPage(() => import('@/pages/WealthCourseCompletion'));
 export const WealthCertificate = lazyPage(() => import('@/pages/WealthCertificate'));
 export const WealthCapstone = lazyPage(() => import('@/pages/WealthCapstone'));

@@ -101,7 +101,9 @@ check(`opens at lesson 1 of ${TOTAL}`, new RegExp(`Lesson 1 of ${TOTAL}`, 'i').t
 check('lesson shows title, time, objectives and takeaway', t.includes(M1.lessons[0].title) && t.toLowerCase().includes(`estimated time: ${M1.lessons[0].estimatedTime}`.toLowerCase()) && /By the end of this lesson/i.test(t) && /Key takeaway/i.test(t));
 check('no video player or empty media area', (await page.$$('iframe, video')).length === 0 && !/Optional video/i.test(t));
 check('the old "Show the answer" self-check is gone', !/Show the answer\b/.test(t.replace(/Show the answer guidance/gi, '')));
-check('question types are labelled', /Multiple choice/i.test(t) && /True or false/i.test(t));
+// Each question type the lesson actually uses is labelled.
+const L1TYPES = new Set(M1.lessons[0].questions.map((q) => q.questionType || 'multiple_choice'));
+check('question types are labelled', (!L1TYPES.has('multiple_choice') || /Multiple choice/i.test(t)) && (!L1TYPES.has('true_false') || /True or false/i.test(t)));
 
 // Nothing counts until answered; the button waits for every answer.
 check('submit disabled until every question is answered', await page.$eval('button:has-text("Check my answers")', (b) => b.disabled));
@@ -168,7 +170,8 @@ await go(page, `/courses/${SLUG}/${ROUTE}`);
 t = await text(page);
 if (LAB) {
   const parts = [['The scenario', LAB.scenario], ['In this lab you will', LAB.objectives], ['The dataset', LAB.dataset], ['Step by step', LAB.steps], ['Calculations', LAB.calculations], ['Interpret the results', LAB.questions], ['Show the answer guidance', M1.activity.solution]]
-    .filter(([, present]) => present).map(([heading]) => heading);
+    // An empty list is not shown, so it is not expected either.
+    .filter(([, present]) => (Array.isArray(present) ? present.length > 0 : !!present)).map(([heading]) => heading);
   check(`lab has its ${parts.length} parts`, parts.every((h) => t.toLowerCase().includes(h.toLowerCase())), parts.join(', '));
   check('lab shows every formula', (LAB.calculations || []).every((calc) => t.includes(calc.formula)));
 }

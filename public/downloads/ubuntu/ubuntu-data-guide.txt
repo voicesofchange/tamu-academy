@@ -1,0 +1,74 @@
+UBUNTU AND THE PUBLIC GOOD (Tamu Academy): DATA GUIDE
+
+Every activity can be done from the course pages without downloading
+anything. These files are optional copies for a spreadsheet, paper or
+calculator. They contain data only: no answers to the graded questions.
+
+----------------------------------------------------------------------
+1. NURU DISTRICT FILES: ENTIRELY FICTIONAL
+----------------------------------------------------------------------
+Nuru District, its neighbourhoods (Central, River, Hills), the District
+Council, the District Service Office and the resident committee are a
+teaching simulation invented by Tamu Academy. They are not a real place,
+government, survey or project. Every Nuru number is invented for learning.
+
+nuru-fictional-baseline.csv (FICTIONAL)
+  One row per neighbourhood; households in different rows do not overlap.
+  total_households                    households in the neighbourhood
+  reliably_served_households          households with reliable water under
+                                      the course's fictional definition: the
+                                      usual source available on at least six
+                                      of the preceding seven days. This is
+                                      not the WHO/UNICEF JMP service ladder
+                                      and says nothing about water safety.
+  households_represented_at_meeting   unique households represented at the
+                                      recorded meeting (not repeat visits)
+  median_round_trip_minutes           illustrative median travel time; do
+                                      not compute a district median from
+                                      neighbourhood medians.
+  Coverage = reliably served / total households x 100. Weight by
+  households; do not average the three neighbourhood percentages.
+
+nuru-fictional-budget-options.csv (FICTIONAL planning estimates)
+  Costs in budget units (BU), a fictional currency with no exchange rate.
+  First-year cost = up-front cost + one full year of recurring cost.
+  Ceilings: 100,000 BU first year; 15,000 BU recurring each year.
+  Options A-D are indivisible packages, each chosen at most once.
+  *_new_reliable   projected additional reliably served households, not
+                   achieved results.
+  temporary_households_up_to   option C provides temporary service only;
+                   never add it to reliable coverage.
+  Option D improves access and feedback; it has no quantified direct
+  reliable-service gain.
+
+nuru-fictional-option-overlap.csv (FICTIONAL)
+  If A and B are both chosen, ten households (5 River, 5 Hills) are counted
+  by both options: subtract them once.
+
+----------------------------------------------------------------------
+2. PUBLISHED EXTRACTS: REAL SOURCES, SMALL TEACHING TABLES
+----------------------------------------------------------------------
+afrobarometer-kenya-r10-q37k-extract.csv (PUBLISHED, NOT FICTIONAL)
+  Source: Afrobarometer Round 10 Summary of Results for Kenya, 2024,
+  compiled by the Institute for Development Studies, University of
+  Nairobi (Afrobarometer 2025 revision), question Q37K "How much do you
+  trust ... traditional leaders?", printed page 36.
+  https://www.afrobarometer.org/publication/kenya-round-10-summary-of-results/
+  Fieldwork 10 April - 3 May 2024; 2,400 adult citizens; national margin
+  of error +/-2 percentage points at 95% confidence. The margin does not
+  apply automatically to subgroups (men, women, urban, rural).
+  Only two response categories ("somewhat", "a lot") are copied, so rows do
+  not sum to 100. Percentages are as published. Do not multiply by the
+  sample size to invent respondent counts; differences between groups are
+  descriptive and are not tests of statistical significance.
+
+namibia-socc-2023-governance-extract.csv (PUBLISHED, NOT FICTIONAL)
+  Source: MEFT/NACSO (2024), The State of Community Conservation in
+  Namibia, Annual Report 2023, Table 2 (printed p. 35) and Table 3
+  (printed p. 36).
+  https://nacso.org.na/wp-content/uploads/2025/06/SOCC-2023-Annual-Report-_-Web-_Repro-2.pdf
+  Table 2 covers 86 communal conservancies and the Kyaramacan Association
+  (87 entities); the reporting counts are those that were audited, so
+  denominators differ by indicator. Table 3 counts people, not entities.
+  A meeting held is a process measure, not proof that every member had
+  influence; benefits distributed is not proof of fair sharing.

@@ -2,6 +2,7 @@ import { COURSE_DIRECTORY } from '@/lib/course-directory';
 import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
+import { UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 
 /**
  * course-facts — the one place the public site reads a live course's
@@ -84,6 +85,9 @@ const COURSE_PRESENTATION = {
   'power-policy-and-the-public-good': {
     area: 'public-policy-and-governance', icon: 'Landmark', accent: 'rgba(122,90,56,0.55)', hours: { min: 17, max: 17, note: 'plus 3–5 hours for the capstone' },
   },
+  'ubuntu-and-the-public-good': {
+    area: 'public-policy-and-governance', icon: 'Users', accent: 'rgba(160,110,60,0.55)', hours: { min: 6, max: 8, note: 'including the one-page memo' },
+  },
 };
 
 /** Live course slugs, in the order the homepage and catalog list them. */
@@ -101,6 +105,9 @@ export const LIVE_COURSE_SLUGS = [
   // Listed only once the course is published (see power-policy-tracks.js);
   // until then the catalog shows its "In development" placeholder.
   ...(POWER_POLICY_PUBLISHED ? ['power-policy-and-the-public-good'] : []),
+  // Listed only once published (see ubuntu-tracks.js). The partner-pilot
+  // offer on the Courses page is separate and stays as it is.
+  ...(UBUNTU_COURSE_PUBLISHED ? ['ubuntu-and-the-public-good'] : []),
 ];
 
 function buildFacts(slug) {

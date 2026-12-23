@@ -15,6 +15,7 @@ import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
+import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -48,6 +49,7 @@ const COURSE_META = {
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? { [GOVERNMENT_ANALYTICS_COURSE.slug]: GOVERNMENT_ANALYTICS_COURSE } : {}),
   ...(ENERGY_COURSE_PUBLISHED ? { [ENERGY_COURSE.slug]: ENERGY_COURSE } : {}),
   ...(POWER_POLICY_PUBLISHED ? { [POWER_POLICY_COURSE.slug]: POWER_POLICY_COURSE } : {}),
+  ...(UBUNTU_COURSE_PUBLISHED ? { [UBUNTU_COURSE.slug]: UBUNTU_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -60,6 +62,7 @@ const ALL_COURSES = [
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
   ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
+  ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
 ];
 
 /**
@@ -135,6 +138,15 @@ const COURSE_VISUALS = {
       { icon: 'Layers', label: '8 modules' },
       { icon: 'Clock', label: 'Self-paced' },
       { icon: 'BarChart', label: 'Beginner to intermediate' },
+    ],
+  },
+  'ubuntu-and-the-public-good': {
+    icon: 'Users',
+    accent: 'rgba(160,110,60,0.30)',
+    meta: [
+      { icon: 'Layers', label: '4 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner' },
     ],
   },
   'power-policy-and-the-public-good': {

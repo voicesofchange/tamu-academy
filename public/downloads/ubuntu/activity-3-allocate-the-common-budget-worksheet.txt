@@ -1,0 +1,32 @@
+ACTIVITY 3: ALLOCATE THE COMMON BUDGET (MODULE 3)
+Ubuntu and the Public Good (Tamu Academy)
+Nuru District is fictional. Work on paper, in a document or in a spreadsheet.
+Do not include personal, confidential or sensitive information about yourself
+or anyone else. You do not need to interview anyone.
+Data: nuru-fictional-baseline.csv, nuru-fictional-budget-options.csv,
+nuru-fictional-option-overlap.csv, namibia-socc-2023-governance-extract.csv
+The course page has an interactive version of steps 2-3 that works on a phone.
+
+STEP 1  Baseline coverage by neighbourhood and for the district (weight by
+households).
+
+STEP 2  For each portfolio you consider:
+| Options | Up-front | Recurring | First-year (= up-front + recurring) | Within 100,000? | Within 15,000? |
+
+STEP 3  Projected new reliable households (subtract the A+B overlap once if
+both are chosen; never add option C's temporary service), projected
+coverage, and first-year cost per new reliable household (write "not
+applicable" if there is no reliable gain).
+
+STEP 4  Compare two feasible portfolios: equity, cost, continuing service,
+what is given up (opportunity cost), one uncertainty, and the condition
+under which you would change your choice.
+
+STEP 5  Namibia (published data): calculate 47/77, 63/77, 81/83 and 345/994.
+Why are the denominators different? What can a meeting count not show?
+
+MILESTONE 3 (keep for your memo)
+Option chosen and the alternative: ______________________
+Cost and constraint check: ______________________________
+Expected outcome and who benefits: ______________________
+Trade-off and uncertainty: ______________________________

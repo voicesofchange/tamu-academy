@@ -1,0 +1,31 @@
+PUBLIC RUBRIC AND SELF-CHECK: ONE-PAGE POLICY MEMO
+Ubuntu and the Public Good (Tamu Academy)
+
+This rubric is for your own review. In the self-paced course your memo is
+self-assessed: it is not reviewed or graded by Tamu Academy, and any score
+you give yourself is not a verified grade. A self-score of 70 or more is a
+suggested revision target, not a requirement for completion. Facilitated
+partner programmes may use the same rubric for optional feedback.
+
+| Criterion | Points | Strong | Developing | Revise |
+| Problem definition | 15 | 12-15: specific condition, population, scope and decision-maker; avoids preselecting a solution | 6-11: generally clear but missing scope, baseline or authority | 0-5: vague, only slogans, or presumes the solution |
+| Ubuntu and ethical reasoning | 20 | 16-20: applies relevant relational values, a rights or dignity safeguard and a trade-off, with dissent considered | 8-15: names values but weak application or safeguard | 0-7: generic slogan, treats a group as uniform, or overlooks exclusion |
+| Community inclusion | 15 | 12-15: identifies affected and overlooked groups; feasible channels and feedback | 6-11: stakeholder list but weak channels or missing groups | 0-5: assumes a majority or committee speaks for everyone |
+| Evidence and economic analysis | 20 | 16-20: credible labelled sources, comparable alternatives, valid costs and constraints, uncertainty and distribution | 8-15: some evidence and comparison with gaps; unclear assumptions | 0-7: unsupported claims, invented data, or no alternatives |
+| Feasibility and evaluation | 20 | 16-20: specific decision, responsible actor, funding and timing, safeguards, outcome baseline and review plan | 8-15: actionable but missing important feasibility or measurement detail | 0-7: no decision or no implementation or measurement path |
+| Clarity and organisation | 10 | 8-10: concise, coherent, ready for the reader, traceable sources | 4-7: understandable but cluttered or incomplete | 0-3: disorganised, unclear request, or sources missing |
+| Total | 100 | | | |
+
+SELF-CHECK
+[ ] The memo names the problem, the affected people and the decision-maker.
+[ ] It explains an Ubuntu-related ethical consideration without stereotyping,
+    and includes a rights or inclusion safeguard.
+[ ] It includes at least two traceable pieces of evidence and labels
+    fictional facts and projections.
+[ ] It compares at least two options against the constraints and names a
+    distributional trade-off.
+[ ] It requests a specific feasible action, assigns responsibility and gives
+    a feedback route.
+[ ] It defines an outcome indicator, baseline, review date and uncertainty.
+[ ] I reviewed the rubric and revised; the memo contains no personal or
+    sensitive data and does not claim to represent a whole community.

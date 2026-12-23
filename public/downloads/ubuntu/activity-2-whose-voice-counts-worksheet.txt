@@ -1,0 +1,39 @@
+ACTIVITY 2: WHOSE VOICE COUNTS? (MODULE 2)
+Ubuntu and the Public Good (Tamu Academy)
+Nuru District is fictional. Work on paper, in a document or in a spreadsheet.
+Do not include personal, confidential or sensitive information about yourself
+or anyone else. You do not need to interview anyone.
+Data: nuru-fictional-baseline.csv and afrobarometer-kenya-r10-q37k-extract.csv
+
+STEP 1  MAP THE ACTORS
+| Actor | Formal authority | Practical influence | Responsibility to affected people |
+|-------|------------------|---------------------|-----------------------------------|
+| District Council | | | |
+| District Service Office | | | |
+| Resident committee | | | |
+| Central households | | | |
+| River households | | | |
+| Hills households | | | |
+
+STEP 2  PARTICIPATION ARITHMETIC
+Representation coverage = households represented / total households x 100
+| Neighbourhood | Represented | Total | Coverage (%) |
+| Central | | | |
+| River | | | |
+| Hills | | | |
+| District (add counts first) | | | |
+
+STEP 3  SURVEY LITERACY (published data)
+Add the "somewhat" and "a lot" percentages for National, Men and Women.
+Difference between men and women (percentage points): ______
+Does this difference prove a cause? Is it shown to be statistically
+significant? Explain in one or two sentences.
+
+STEP 4  DESIGN THE PROCESS
+Choose at least two input channels and one feedback route, and say how they
+reach people the first meeting missed.
+
+MILESTONE 2 (keep for your memo)
+Decision-maker: ____________________
+Two affected groups (one comparatively overlooked): ____________________
+One input channel and one feedback route: ____________________

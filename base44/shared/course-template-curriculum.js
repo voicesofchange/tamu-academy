@@ -37,6 +37,7 @@
 import { GOVERNMENT_ANALYTICS_CURRICULUM } from './government-analytics-curriculum.js';
 import { ENERGY_CURRICULUM } from './energy-curriculum.js';
 import { POWER_POLICY_CURRICULUM } from './power-policy-curriculum.js';
+import { UBUNTU_CURRICULUM } from './ubuntu-curriculum.js';
 
 export const TEMPLATE_CURRICULUM = {
   // ── Example course ──────────────────────────────────────────────────────
@@ -569,6 +570,7 @@ export const TEMPLATE_CURRICULUM = {
   'government-analytics': GOVERNMENT_ANALYTICS_CURRICULUM,
   'energy-green-growth-sustainable-development': ENERGY_CURRICULUM,
   'power-policy-and-the-public-good': POWER_POLICY_CURRICULUM,
+  'ubuntu-and-the-public-good': UBUNTU_CURRICULUM,
 };
 
 /** The content for one module, or null when the curriculum does not hold it. */

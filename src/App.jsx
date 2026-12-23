@@ -88,6 +88,7 @@ import {
   GovernmentAnalytics,
   EnergyGreenGrowth,
   PowerPolicyPublicGood,
+  UbuntuPublicGood,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
   WaiyakiModule,
@@ -155,6 +156,8 @@ const AuthenticatedApp = () => {
       <Route path="/courses/energy-green-growth-sustainable-development" element={<EnergyGreenGrowth />} />
       {/* Draft course (Learning Area 04): the page shows only to administrators until publication. */}
       <Route path="/courses/power-policy-and-the-public-good" element={<PowerPolicyPublicGood />} />
+      {/* Draft course (Learning Area 04): the page shows only to administrators until publication. */}
+      <Route path="/courses/ubuntu-and-the-public-good" element={<UbuntuPublicGood />} />
       <Route path="/courses/sauti-za-soko/peer-facilitator" element={<SokoLabelsProvider><SokoPeerFacilitator /></SokoLabelsProvider>} />
       {/* Public certificate verification — no login. /verify?code=TAMU-… is what
           each certificate's QR code opens; /soko-certificate?id=TAMU-… shows the

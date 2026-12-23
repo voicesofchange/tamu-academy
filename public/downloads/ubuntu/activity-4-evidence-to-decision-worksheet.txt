@@ -1,0 +1,31 @@
+ACTIVITY 4: EVIDENCE TO DECISION (MODULE 4)
+Ubuntu and the Public Good (Tamu Academy)
+Nuru District is fictional. Work on paper, in a document or in a spreadsheet.
+Do not include personal, confidential or sensitive information about yourself
+or anyone else. You do not need to interview anyone.
+
+STEP 1  CLASSIFY THE EVIDENCE: observed (within the simulation), reported
+perspective, projected assumption, or unsupported causal claim?
+  (a) The Nuru baseline count of reliably served households.
+  (b) A fictional resident note that the meeting time was inconvenient.
+  (c) The estimate that option B will reach 70 new households.
+  (d) "Expansion caused the improvement", said before any work is done.
+
+STEP 2  For each item, choose the best next check: check the record's
+definition and completeness; seek accessible additional input without
+collecting identifiable data; validate engineering and household estimates
+and overlap; or measure the outcome after implementation and acknowledge the
+limits of a before-after comparison.
+
+STEP 3  CRITERIA MATRIX for two feasible bundles
+| Criterion | Bundle 1 | Bundle 2 |
+| First-year cost / recurring cost | | |
+| Newly reliable households (estimate) | | |
+| Who is affected; equity | | |
+| Accessibility | | |
+| Main uncertainty | | |
+| Accountability | | |
+Rights and safety safeguards are requirements, not scores to trade away.
+
+STEP 4  Draft your memo using memo-template.txt, then self-assess with
+memo-rubric-and-self-check.txt.
