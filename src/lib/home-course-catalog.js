@@ -17,7 +17,7 @@ import { LEARNING_AREAS, getCourseFacts } from '@/lib/course-facts';
  * course data (src/lib/*-tracks.js) — the same objects its overview page
  * renders — so the homepage cards and the stats strip cannot disagree with
  * the course pages. Area, icon and accent come from src/lib/course-facts.js.
- * The two courses in development have no course data yet, so their wording
+ * The course in development has no course data yet, so its wording
  * matches the Courses page.
  */
 

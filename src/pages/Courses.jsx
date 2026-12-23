@@ -290,7 +290,7 @@ export default function Courses() {
     <div style={{ background: '#24150f', minHeight: '100vh', overflowX: 'hidden' }}>
       <PageMeta
         title="Courses | Tamu Academy"
-        description="Explore Tamu Academy's open courses in mental health, economics, markets and heritage, and the courses in development across artificial intelligence and public policy."
+        description="Explore Tamu Academy's open courses in mental health, economics, markets, heritage and public policy, and the courses in development in artificial intelligence."
         path="/courses"
       />
       <style>{CATALOG_CSS}</style>
