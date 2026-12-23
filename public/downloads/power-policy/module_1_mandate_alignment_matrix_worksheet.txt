@@ -1,0 +1,20 @@
+MODULE 1 WORKSHEET: MANDATE AND SDG/AGENDA 2063 ALIGNMENT MATRIX
+Power, Policy and the Public Good (Tamu Academy). Amani County is fictional.
+Work on paper, in a word processor or in a spreadsheet. Do not include personal,
+confidential or employer data. If you use a real issue, use only public documents
+and cite them with their dates.
+
+ISSUE (one sentence):
+
+Fill one row per responsible actor (aim for 3-5 rows):
+| Issue | Responsible actor | Formal mandate and source | SDG target | Agenda 2063 goal | Indicator | Bottleneck | Feasible first action |
+|-------|-------------------|---------------------------|------------|------------------|-----------|------------|-----------------------|
+|       |                   |                           |            |                  |           |            |                       |
+
+CHECKS
+- Can you name the document that gives each actor its mandate? If not, write
+  "to verify" rather than assuming a power.
+- Is the indicator something that is actually measured? Note its source.
+- Is the first action within the actor's authority and budget?
+
+Keep this matrix: it is the first input to your capstone.

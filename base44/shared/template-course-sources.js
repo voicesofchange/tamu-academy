@@ -10,8 +10,9 @@
 import { getModuleSources as getDiasporaSources } from './diaspora-remittance-sources.js';
 import { getGovernmentAnalyticsSources } from './government-analytics-sources.js';
 import { getEnergySources } from './energy-course-sources.js';
+import { getPowerPolicySources } from './power-policy-sources.js';
 
-const SOURCE_LOOKUPS = [getDiasporaSources, getGovernmentAnalyticsSources, getEnergySources];
+const SOURCE_LOOKUPS = [getDiasporaSources, getGovernmentAnalyticsSources, getEnergySources, getPowerPolicySources];
 
 /** { sources, unsourced } for one module, or null when it lists none. */
 export function getTemplateModuleSources(courseSlug, moduleRoute) {

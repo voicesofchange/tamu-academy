@@ -1,0 +1,32 @@
+AMANI COUNTY SERVICE REQUESTS (FICTIONAL), DATASET A: DATA GUIDE
+Power, Policy and the Public Good (Tamu Academy)
+IMPORTANT: FICTIONAL TEACHING DATA. Amani County, its wards, staff and budget are
+invented by Tamu Academy for practice. No row describes a real county, office or
+person, and none comes from an official source. Use it for arithmetic and policy
+reasoning, not for statistical inference about any real place.
+
+WHAT IT IS: one quarter of requests for a generic local administrative service
+(for example a permit or certificate), aggregated by ward. 3 rows (wards), no
+total row: add the rows yourself.
+
+COLUMNS
+ward                        Kisiwa, Mtoni or Baraka
+requests_received           requests received in the quarter (the cohort)
+completed                   requests from that cohort resolved by quarter end
+completed_within_standard   the subset of completed requests resolved within the
+                            published service standard (a subset of completed)
+complaints_received         complaints recorded in the quarter
+complaints_resolved         complaints from that cohort resolved by quarter end
+
+KEY CALCULATIONS (state the denominator every time)
+Completion rate            = completed / requests_received
+Timeliness among completed = completed_within_standard / completed
+On-time share of ALL requests = completed_within_standard / requests_received
+Complaint resolution       = complaints_resolved / complaints_received
+Ward gap                   = difference between two ward rates, in percentage points
+
+LIMITS
+- No demographic fields: you cannot infer gender, disability or income gaps.
+- Counts are not population coverage: people who never applied are invisible.
+- A ward difference is an observed service difference, not proof of
+  discrimination. Consider distance, case complexity, staffing and access.

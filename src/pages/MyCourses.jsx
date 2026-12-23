@@ -14,6 +14,7 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { BUILDING_WEALTH_TOGETHER_COURSE } from '@/lib/building-wealth-together-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
+import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -46,6 +47,7 @@ const COURSE_META = {
   [BUILDING_WEALTH_TOGETHER_COURSE.slug]: BUILDING_WEALTH_TOGETHER_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? { [GOVERNMENT_ANALYTICS_COURSE.slug]: GOVERNMENT_ANALYTICS_COURSE } : {}),
   ...(ENERGY_COURSE_PUBLISHED ? { [ENERGY_COURSE.slug]: ENERGY_COURSE } : {}),
+  ...(POWER_POLICY_PUBLISHED ? { [POWER_POLICY_COURSE.slug]: POWER_POLICY_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -57,6 +59,7 @@ const ALL_COURSES = [
   BUILDING_WEALTH_TOGETHER_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
   ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
+  ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
 ];
 
 /**
@@ -130,6 +133,15 @@ const COURSE_VISUALS = {
     accent: 'rgba(122,90,56,0.30)',
     meta: [
       { icon: 'Layers', label: '8 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner to intermediate' },
+    ],
+  },
+  'power-policy-and-the-public-good': {
+    icon: 'Landmark',
+    accent: 'rgba(122,90,56,0.30)',
+    meta: [
+      { icon: 'Layers', label: '5 modules' },
       { icon: 'Clock', label: 'Self-paced' },
       { icon: 'BarChart', label: 'Beginner to intermediate' },
     ],

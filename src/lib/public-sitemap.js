@@ -19,6 +19,7 @@ import { SAUTI_ZA_SOKO_COURSE } from './sauti-za-soko-tracks.js';
 import { DIASPORA_REMITTANCE_COURSE } from './diaspora-remittance-tracks.js';
 import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from './government-analytics-tracks.js';
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks.js';
+import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from './power-policy-tracks.js';
 
 export const SITE_ORIGIN = 'https://tamuacademy.org';
 
@@ -32,6 +33,7 @@ export const PUBLIC_COURSES = [
   DIASPORA_REMITTANCE_COURSE,
   ...(GOVERNMENT_ANALYTICS_PUBLISHED ? [GOVERNMENT_ANALYTICS_COURSE] : []),
   ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
+  ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
 ];
 
 const STATIC_PAGES = [

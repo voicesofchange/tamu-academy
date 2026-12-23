@@ -1,0 +1,21 @@
+AMANI COUNTY 90-DAY REFORM OPTIONS (FICTIONAL), DATASET D: DATA GUIDE
+Power, Policy and the Public Good (Tamu Academy)
+IMPORTANT: FICTIONAL TEACHING DATA. Amani County, its wards, staff and budget are
+invented by Tamu Academy for practice. No row describes a real county, office or
+person, and none comes from an official source. Use it for arithmetic and policy
+reasoning, not for statistical inference about any real place.
+
+WHAT IT IS: three options the service centre could try for 90 days, with their
+incremental cost in local currency units. 3 rows.
+
+COLUMNS
+option                          Status quo; Simplified forms and staff coaching;
+                                Assisted digital service with offline support
+incremental_cost_lcu_90_days    extra cost over 90 days (planning assumption)
+expected_mechanism              how the option is expected to work
+major_risk                      the main thing that could go wrong
+
+LIMITS
+These are planning assumptions, not measured effects or procurement quotes. The
+file gives no predicted improvement. If you estimate one, label it clearly as
+your assumption and explain your reasoning.

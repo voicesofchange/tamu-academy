@@ -6,6 +6,7 @@ import { DIASPORA_REMITTANCE_COURSE } from '@/lib/diaspora-remittance-tracks';
 import { WAIYAKI_COURSE } from '@/lib/waiyaki-tracks';
 import { GOVERNMENT_ANALYTICS_COURSE } from '@/lib/government-analytics-tracks';
 import { ENERGY_COURSE } from '@/lib/energy-tracks';
+import { POWER_POLICY_COURSE } from '@/lib/power-policy-tracks';
 
 /**
  * Every live course's own public data (src/lib/*-tracks.js), by slug — the
@@ -14,7 +15,7 @@ import { ENERGY_COURSE } from '@/lib/energy-tracks';
  * each overview show the same numbers as the course itself.
  */
 export const COURSE_DIRECTORY = Object.fromEntries(
-  [MENTAL_HEALTH_COURSE, ECONOMICS_COURSE, BUILDING_WEALTH_TOGETHER_COURSE, SAUTI_ZA_SOKO_COURSE, DIASPORA_REMITTANCE_COURSE, WAIYAKI_COURSE, GOVERNMENT_ANALYTICS_COURSE, ENERGY_COURSE]
+  [MENTAL_HEALTH_COURSE, ECONOMICS_COURSE, BUILDING_WEALTH_TOGETHER_COURSE, SAUTI_ZA_SOKO_COURSE, DIASPORA_REMITTANCE_COURSE, WAIYAKI_COURSE, GOVERNMENT_ANALYTICS_COURSE, ENERGY_COURSE, POWER_POLICY_COURSE]
     .map((course) => [course.slug, course]),
 );
 
