@@ -206,8 +206,10 @@ if (C['module-8']) {
   check('capstone brief quotes the same county totals', (() => { const brief = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/nyota_county_capstone_brief_and_data_guide.txt'), 'utf8'); return brief.includes(fmt(unserved)) && brief.includes(`${(grid / hh * 100).toFixed(1)}%`) && brief.includes(`${(clean / hh * 100).toFixed(1)}%`); })());
 }
 
-// ── Draft state ────────────────────────────────────────────────────────────
-check('registry: enrollment closed and every module unpublished (draft)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
+// ── Released, and draft behaviour (simulated in memory) ───────────────────
+check('registry: released (enrollment open, all eight modules published)', entry.enrollmentOpen === true && entry.modules.length === 8 && entry.modules.every((m) => m.published === true));
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 let r = await call(enroll, { courseSlug: SLUG }, learner);
 check('draft: learner cannot enroll', r.status >= 400 && db.CourseEnrollment.length === 0, `status ${r.status}`);
 r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-1' }, learner);

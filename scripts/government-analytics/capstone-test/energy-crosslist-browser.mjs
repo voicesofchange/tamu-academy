@@ -2,11 +2,10 @@
 // Learning Areas 02 and 04, in a real browser against the dev server
 // (npx vite --port 5173).
 //
-// 1. As shipped (draft): the course is in no catalog, homepage list or My
+// 1. Draft (simulated): the course is in no catalog, homepage list or My
 //    Courses, its overview page is "not found" to learners, and every other
 //    course is listed exactly as before.
-// 2. Publication simulated in this browser only (the test rewrites
-//    ENERGY_COURSE_PUBLISHED as the module is served; no file changes): ONE
+// 2. As shipped (published): ONE
 //    course appears under both areas, both cards open the same page, it is
 //    counted once, the homepage filter finds it under either area, the
 //    overview shows both badges, My Courses shows one tile, and single-area
@@ -27,13 +26,13 @@ async function session(published, { enrolled = false, admin = false } = {}) {
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
   await ctx.addInitScript(() => localStorage.setItem('base44_access_token', 't'));
   await ctx.route(/media\.base44\.com|youtube|ytimg|vimeo/, (r) => r.abort());
-  if (published) {
-    await ctx.route(/\/src\/lib\/energy-tracks\.js/, async (r) => {
-      const res = await r.fetch();
-      const body = (await res.text()).replace('ENERGY_COURSE_PUBLISHED = false', 'ENERGY_COURSE_PUBLISHED = true');
-      await r.fulfill({ response: res, body });
-    });
-  }
+  // The course is published; the draft case is simulated by rewriting the flag
+  // as the module is served (no file changes).
+  await ctx.route(/\/src\/lib\/energy-tracks\.js/, async (r) => {
+    const res = await r.fetch();
+    const body = (await res.text()).replace(/ENERGY_COURSE_PUBLISHED = (true|false)/, `ENERGY_COURSE_PUBLISHED = ${published}`);
+    await r.fulfill({ response: res, body });
+  });
   await ctx.route(/\/api\/apps\//, (r) => {
     const u = decodeURIComponent(r.request().url());
     const j = (o) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(o) });
@@ -55,7 +54,7 @@ const sectionInfo = (p, id) => p.$eval(`#${id}`, (el, slug) => ({
   badges: [...el.querySelectorAll('.tcc-card')].filter((c) => c.querySelector(`a[href="/courses/${slug}"]`)).map((c) => c.querySelector('.tcc-badge').innerText.trim()),
 }), SLUG).catch(() => ({ text: '', links: [], badges: [] }));
 
-// ── 1. Draft, as shipped ───────────────────────────────────────────────────
+// ── 1. Draft (simulated) ───────────────────────────────────────────────────────────────────────────────────────────────────
 let s = await session(false);
 await s.go('/courses');
 const draftWhole = await s.p.evaluate(() => document.body.innerText);
@@ -77,7 +76,7 @@ const adminText = await s.p.evaluate(() => document.body.innerText.replace(/\s+/
 check('draft: an administrator sees the overview with the draft notice and both area badges', adminText.includes(TITLE) && /Draft preview for administrators/.test(adminText) && /Economics (&|and) Development/i.test(adminText) && /Public Policy (&|and) Governance/i.test(adminText));
 await s.ctx.close();
 
-// ── 2. Publication simulated in the browser ────────────────────────────────
+// ── 2. Published, as shipped ────────────────────────────────────────────────────────────────────────────
 s = await session(true);
 await s.go('/courses');
 const econ = await sectionInfo(s.p, 'economics-and-development');
