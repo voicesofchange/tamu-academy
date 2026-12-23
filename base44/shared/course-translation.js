@@ -84,6 +84,10 @@ const STRUCTURAL_KEYS = new Set([
   // Course-template lesson questions and optional lesson media.
   'questionType',
   'mediaType',
+  // Lists of identifiers (for example the options a calculator overlap names)
+  // and unit symbols shown beside numbers.
+  'ids',
+  'unitSymbol',
 ]);
 
 /**

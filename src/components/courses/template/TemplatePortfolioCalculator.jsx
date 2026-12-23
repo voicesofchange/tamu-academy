@@ -48,7 +48,7 @@ export default function TemplatePortfolioCalculator({ portfolio }) {
   const [selected, setSelected] = useState([]);
   const legendId = useId();
   if (!portfolio || !Array.isArray(portfolio.options)) return null;
-  const unit = portfolio.unit || '';
+  const unit = portfolio.unitSymbol || portfolio.unit || '';
   const r = computePortfolio(portfolio, selected);
   const areas = (portfolio.baseline && portfolio.baseline.areas) || [];
   const toggle = (id) => setSelected((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));

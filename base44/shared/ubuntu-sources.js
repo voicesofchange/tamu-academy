@@ -25,13 +25,13 @@ const CHECKED = '2026-12-23';
 export const UBUNTU_SOURCES = {
   R1: S({
     title: 'African Philosophy Through Ubuntu',
-    publisher: 'Mogobe B. Ramose; Mond Books',
+    publisher: 'Mogobe B. Ramose; Mond Books, Harare (2nd edition 2005)',
     year: '1999',
     dataYear: 'Not applicable',
     url: 'https://research.tilburguniversity.edu/en/publications/african-philosophy-through-ubuntu/',
     verifiedOn: CHECKED,
     verified: 'reference',
-    used: 'Cited as a foundational work treating Ubuntu as a basis for African philosophical inquiry. The repository page blocked automated reading and the book was not read; no page-specific or quoted claim is made.',
+    used: 'Cited as a foundational work treating Ubuntu as a basis for African philosophical inquiry. The repository page blocks automated reading (HTTP 403) and the book was not read; author, title, publisher and year were confirmed against independent library and reference records on 23 December 2026. No page-specific or quoted claim is made.',
   }),
   R2: S({
     title: 'What Is Ubuntu? Different Interpretations among South Africans of African Descent (South African Journal of Philosophy 31(3))',

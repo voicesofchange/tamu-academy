@@ -19,7 +19,8 @@ nuru-fictional-baseline.csv (FICTIONAL)
                                       the course's fictional definition: the
                                       usual source available on at least six
                                       of the preceding seven days. This is
-                                      not the WHO/UNICEF JMP service ladder
+                                      not the WHO/UNICEF Joint Monitoring
+                                      Programme (JMP) service ladder
                                       and says nothing about water safety.
   households_represented_at_meeting   unique households represented at the
                                       recorded meeting (not repeat visits)
