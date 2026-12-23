@@ -489,7 +489,7 @@ export const ENERGY_MODULE_4 = {
           list: [
             'Law and institutions: the Energy Use Rationalization Act of 1979 created the legal basis for efficiency policy, and a dedicated public agency, now the Korea Energy Agency, has implemented programmes since 1980.',
             'Appliance standards and labels: a mandatory efficiency grade label (graded 1 to 5) combined with minimum standards, steadily tightened over time, and programmes to reduce standby power.',
-            'Large energy users: obligations for major industrial and commercial users to report energy use and carry out audits, followed by negotiated agreements, the Target Management System introduced in 2010 and the Korea Emissions Trading Scheme launched in 2015, one of the first national carbon markets in Asia.',
+            'Large energy users: obligations for major industrial and commercial users to report energy use and carry out audits, followed by negotiated agreements, a mandatory Target Management System for large emitters from 2012, after a two-year pilot, and the Korea Emissions Trading Scheme launched in January 2015, one of the first national carbon markets in Asia.',
             'Finance and ESCOs: public loans and support for energy service companies.',
             'Results: World Bank data show Korea\u2019s energy intensity fell from 7.23 MJ per dollar in 2000 to 5.11 in 2022 (\u221229%), even as heavy industry expanded. It remains higher than many European economies because of its industrial structure.',
           ],

@@ -353,7 +353,7 @@ export const ENERGY_MODULE_5 = {
           heading: 'Consumer preferences and sustained adoption',
           paragraphs: [
             'Distributing stoves is not the same as changing how people cook. Households often "stack" fuels: they use LPG for tea and quick meals but return to charcoal or firewood for foods like ugali or for large gatherings, or when money is short. Taste, cooking habits, the size and shape of pots, fear of gas, and reliability of fuel supply all matter. Programmes measured only by the number of stoves handed out can show success on paper while health barely improves.',
-            'Indonesia\u2019s programme from 2007 to convert households from kerosene to LPG, using small subsidised cylinders and free starter kits, is often cited as one of the largest fuel-switching programmes in the world. It shows what a coordinated national effort can achieve, and also how subsidies, once in place, become a large and lasting fiscal commitment.',
+            'Indonesia\u2019s programme from 2007 to convert households from kerosene to LPG, with subsidised LPG and free starter kits, reached more than 50 million households by 2012 and is often cited as one of the largest fuel-switching programmes in the world. It shows what a coordinated national effort can achieve, and also how subsidies, once in place, become a large and lasting fiscal commitment.',
           ],
         },
         {

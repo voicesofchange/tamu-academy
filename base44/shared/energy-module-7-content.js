@@ -470,7 +470,7 @@ export const ENERGY_MODULE_7 = {
           heading: 'Technology transfer and South\u2013South cooperation',
           paragraphs: [
             'Technology transfer is the movement of technologies, skills and know-how from one country or organisation to another. It works best when the receiving side builds real capability, through training, joint ventures, local engineering and research partnerships, not merely by importing equipment.',
-            'South\u2013South cooperation, between developing economies, is often especially relevant because the partners share similar conditions. Kenya and Indonesia both have large geothermal resources along volcanic and rift zones, and both have built substantial geothermal industries; Indonesia is one of the world\u2019s largest geothermal producers. Kenyan geothermal expertise is in demand elsewhere in East Africa, and regional partnerships help train engineers. Indonesia\u2019s large-scale switch of households from kerosene to LPG for cooking (Module 5) offers lessons for African clean cooking programmes, including both the reach that small subsidised cylinders achieved and the lasting fiscal cost.',
+            'South\u2013South cooperation, between developing economies, is often especially relevant because the partners share similar conditions. Kenya and Indonesia both have large geothermal resources along volcanic and rift zones, and both have built substantial geothermal industries; IRENA\u2019s capacity statistics put Indonesia\u2019s installed geothermal capacity at 2,744 MW in 2025, the largest of any country, just ahead of the United States (2,725 MW). Kenyan geothermal expertise is in demand elsewhere in East Africa, and regional partnerships help train engineers. Indonesia\u2019s large-scale switch of households from kerosene to LPG for cooking (Module 5) offers lessons for African clean cooking programmes, including both the reach that small subsidised cylinders achieved and the lasting fiscal cost.',
           ],
         },
         {
@@ -496,7 +496,7 @@ export const ENERGY_MODULE_7 = {
         {
           heading: 'Emerging geothermal technologies',
           paragraphs: [
-            'Conventional geothermal power uses naturally hot, permeable rock with water, found in places like Kenya\u2019s Rift Valley. Enhanced geothermal systems (EGS) aim to create permeable reservoirs in hot dry rock, using techniques adapted from the oil and gas industry, which could greatly widen where geothermal can be used. EGS is emerging: pilot and early commercial projects, notably in the United States, have shown progress, but costs at scale are not yet proven. Kenya\u2019s Ministry of Energy and Petroleum published a draft National Geothermal Strategy in January 2026 to guide the further development of its conventional resources.',
+            'Conventional geothermal power uses naturally hot, permeable rock with water, found in places like Kenya\u2019s Rift Valley. Enhanced geothermal systems (EGS) aim to create permeable reservoirs in hot dry rock, using techniques adapted from the oil and gas industry, which could greatly widen where geothermal can be used. EGS is emerging: pilot and early commercial projects, notably in the United States, have shown progress, but costs at scale are not yet proven.',
           ],
         },
         {
