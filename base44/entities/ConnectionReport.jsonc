@@ -1,0 +1,100 @@
+{
+  "name": "ConnectionReport",
+  "type": "object",
+  "properties": {
+    "reporter_id": {
+      "type": "string",
+      "title": "Reporter ID"
+    },
+    "reported_user_id": {
+      "type": "string",
+      "title": "Reported Member ID"
+    },
+    "context": {
+      "type": "string",
+      "title": "Context",
+      "enum": [
+        "profile",
+        "message",
+        "collaboration",
+        "other"
+      ]
+    },
+    "context_id": {
+      "type": "string",
+      "title": "Context Record ID"
+    },
+    "reason": {
+      "type": "string",
+      "title": "Reason",
+      "enum": [
+        "harassment",
+        "spam",
+        "inappropriate",
+        "impersonation",
+        "safety",
+        "underage",
+        "other"
+      ]
+    },
+    "details": {
+      "type": "string",
+      "title": "Details",
+      "format": "textarea"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "open",
+        "reviewed",
+        "actioned",
+        "dismissed"
+      ],
+      "default": "open"
+    },
+    "admin_notes": {
+      "type": "string",
+      "title": "Administrator Notes",
+      "format": "textarea"
+    },
+    "resolved_by": {
+      "type": "string",
+      "title": "Resolved By"
+    },
+    "resolved_at": {
+      "type": "string",
+      "title": "Resolved At",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "reporter_id",
+    "reported_user_id",
+    "context",
+    "reason",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

@@ -11,6 +11,7 @@ export default {
     resources: 'Recursos',
     remotePathway: 'Ruta Remota',
     contact: 'Contacto',
+    connections: 'Conexiones',
     myCourses: 'Mis Cursos',
     learnersGuide: 'Guía del Estudiante',
     myProgress: 'Mi Progreso',

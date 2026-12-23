@@ -55,6 +55,8 @@ export const PROTECTED_TERMS = [
   'Mwangaza',
   // The fictional district in Ubuntu and the Public Good, likewise.
   'Nuru District',
+  // The community feature's name stays in English in every language.
+  'Tamu Connections',
 ];
 
 /**

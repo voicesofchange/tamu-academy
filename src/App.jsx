@@ -65,6 +65,7 @@ import {
   Module6Economics,
   MotivationCoach,
   MyCourses,
+  Connections,
   PartnershipInquiry,
   Privacy,
   Profile,
@@ -247,6 +248,8 @@ const AuthenticatedApp = () => {
       <Route path="/remote-pathway" element={<RemotePathway />} />
       <Route path="/stories" element={<LearnerStories />} />
       <Route path="/contact" element={<Contact />} />
+      {/* Tamu Connections: public introduction; members sign in inside the page. */}
+      <Route path="/connections/*" element={<Connections />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/partnership-inquiry" element={<PartnershipInquiry />} />
       {/* Retired routes — redirects */}

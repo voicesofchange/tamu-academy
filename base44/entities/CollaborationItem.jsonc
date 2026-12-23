@@ -1,0 +1,76 @@
+{
+  "name": "CollaborationItem",
+  "type": "object",
+  "properties": {
+    "collaboration_id": {
+      "type": "string",
+      "title": "Collaboration ID"
+    },
+    "kind": {
+      "type": "string",
+      "title": "Kind",
+      "enum": [
+        "meeting",
+        "milestone",
+        "resource",
+        "work",
+        "reflection"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "body": {
+      "type": "string",
+      "title": "Notes",
+      "format": "textarea"
+    },
+    "url": {
+      "type": "string",
+      "title": "Link"
+    },
+    "due_date": {
+      "type": "string",
+      "title": "Date",
+      "format": "date-time"
+    },
+    "done": {
+      "type": "boolean",
+      "title": "Done",
+      "default": false
+    },
+    "author_id": {
+      "type": "string",
+      "title": "Author ID"
+    }
+  },
+  "required": [
+    "collaboration_id",
+    "kind",
+    "title",
+    "author_id"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

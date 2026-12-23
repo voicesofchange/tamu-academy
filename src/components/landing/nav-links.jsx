@@ -12,7 +12,9 @@ import {
   Info,
   Mail,
   Compass,
+  Users,
 } from 'lucide-react';
+import { CONNECTIONS_ENABLED } from '@/lib/connections-flag';
 
 /**
  * The header's navigation model and shared tab styling.
@@ -32,6 +34,18 @@ export const PUBLIC_LINKS = [
   { key: 'nav.courses', to: '/courses', icon: GraduationCap },
   { key: 'nav.contact', to: '/contact', icon: Mail },
 ];
+
+// Tamu Connections: a standalone tab after Courses. While the feature flag is
+// off it appears for administrators only (see withConnections).
+export const CONNECTIONS_LINK = { key: 'nav.connections', to: '/connections', icon: Users };
+
+/** Inserts the Connections tab after Courses when it should be shown. */
+export function withConnections(links, { isAdmin = false } = {}) {
+  if (!(CONNECTIONS_ENABLED || isAdmin)) return links;
+  const at = links.findIndex((l) => l.to === '/courses');
+  if (at < 0 || links.some((l) => l.to === '/connections')) return links;
+  return [...links.slice(0, at + 1), CONNECTIONS_LINK, ...links.slice(at + 1)];
+}
 
 // Learner-only destinations, shown once signed in.
 export const LEARNER_LINKS = [

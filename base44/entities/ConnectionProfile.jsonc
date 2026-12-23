@@ -1,0 +1,148 @@
+{
+  "name": "ConnectionProfile",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "title": "User ID",
+      "description": "Owner. Set from the session, never from a request."
+    },
+    "display_name": {
+      "type": "string",
+      "title": "Display Name"
+    },
+    "photo_url": {
+      "type": "string",
+      "title": "Photo URL",
+      "description": "Optional. Only Base44 file storage URLs are accepted."
+    },
+    "bio": {
+      "type": "string",
+      "title": "Short Biography",
+      "format": "textarea"
+    },
+    "country": {
+      "type": "string",
+      "title": "Country"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Preferred Languages"
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Interests"
+    },
+    "knowledge_areas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Areas of Knowledge"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Skills"
+    },
+    "experience": {
+      "type": "string",
+      "title": "Professional or Lived Experience",
+      "format": "textarea"
+    },
+    "exploring": {
+      "type": "string",
+      "title": "Currently Exploring",
+      "format": "textarea"
+    },
+    "can_share": {
+      "type": "string",
+      "title": "Can Share With Others",
+      "format": "textarea"
+    },
+    "open_to": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Open To",
+      "description": "Any of: general, thinking_partner, seeking_guidance, guiding."
+    },
+    "visibility": {
+      "type": "string",
+      "title": "Visibility",
+      "enum": [
+        "members",
+        "hidden"
+      ],
+      "default": "members"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "active",
+        "paused",
+        "suspended"
+      ],
+      "default": "active"
+    },
+    "guide_verified": {
+      "type": "boolean",
+      "title": "Verified Guide",
+      "default": false,
+      "description": "Set only by an administrator after a verification process."
+    },
+    "age_confirmed_at": {
+      "type": "string",
+      "title": "Adult Confirmation",
+      "description": "When the member confirmed they are 18 or older.",
+      "format": "date-time"
+    },
+    "principles_accepted_at": {
+      "type": "string",
+      "title": "Community Principles Accepted",
+      "format": "date-time"
+    },
+    "search_text": {
+      "type": "string",
+      "title": "Search Text",
+      "description": "Lower-case text used for directory search. Computed server-side."
+    }
+  },
+  "required": [
+    "user_id",
+    "display_name",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

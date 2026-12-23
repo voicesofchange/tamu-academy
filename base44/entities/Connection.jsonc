@@ -1,0 +1,84 @@
+{
+  "name": "Connection",
+  "type": "object",
+  "properties": {
+    "requester_id": {
+      "type": "string",
+      "title": "Requester ID"
+    },
+    "recipient_id": {
+      "type": "string",
+      "title": "Recipient ID"
+    },
+    "pair_key": {
+      "type": "string",
+      "title": "Pair Key",
+      "description": "The two user IDs, sorted and joined. Computed server-side."
+    },
+    "type": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "general",
+        "thinking_partner",
+        "guidance"
+      ]
+    },
+    "guide_id": {
+      "type": "string",
+      "title": "Guide ID",
+      "description": "For a guidance connection, the member who guides."
+    },
+    "note": {
+      "type": "string",
+      "title": "Introduction Note",
+      "format": "textarea"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "pending",
+        "accepted",
+        "declined",
+        "withdrawn",
+        "removed"
+      ],
+      "default": "pending"
+    },
+    "responded_at": {
+      "type": "string",
+      "title": "Responded At",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "requester_id",
+    "recipient_id",
+    "pair_key",
+    "type",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

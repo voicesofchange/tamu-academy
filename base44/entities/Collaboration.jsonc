@@ -1,0 +1,106 @@
+{
+  "name": "Collaboration",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "question": {
+      "type": "string",
+      "title": "Shared Question, Idea or Objective",
+      "format": "textarea"
+    },
+    "expected_outcome": {
+      "type": "string",
+      "title": "Expected Outcome",
+      "format": "textarea"
+    },
+    "timeframe": {
+      "type": "string",
+      "title": "Timeframe"
+    },
+    "framework": {
+      "type": "string",
+      "title": "Framework",
+      "enum": [
+        "none",
+        "six_week"
+      ],
+      "default": "none"
+    },
+    "created_by": {
+      "type": "string",
+      "title": "Created By"
+    },
+    "member_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Members"
+    },
+    "invited_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Invited Members"
+    },
+    "publish_consent_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Members Who Consent to Publication"
+    },
+    "published": {
+      "type": "boolean",
+      "title": "Published",
+      "default": false,
+      "description": "True only while every member consents."
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "active",
+        "completed",
+        "archived"
+      ],
+      "default": "active"
+    },
+    "reflection_summary": {
+      "type": "string",
+      "title": "Closing Summary",
+      "format": "textarea"
+    }
+  },
+  "required": [
+    "title",
+    "created_by",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

@@ -11,6 +11,7 @@ export default {
     resources: 'Rasilimali',
     remotePathway: 'Njia ya Mbali',
     contact: 'Wasiliana',
+    connections: 'Miunganiko',
     myCourses: 'Kozi Zangu',
     learnersGuide: 'Mwongozo wa Mwanafunzi',
     myProgress: 'Maendeleo Yangu',
