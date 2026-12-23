@@ -82,6 +82,17 @@ export const TAMU_GUIDE_COURSES = [
     format: 'Self-paced, with spreadsheet labs and a reviewed final project',
   },
   {
+    slug: 'energy-green-growth-sustainable-development',
+    title: 'Energy, Green Growth and Sustainable Development',
+    shortDescription:
+      'An eight-module, text-first course on energy economics, sustainable development and public policy, with Kenya as the recurring case: energy systems and markets, renewable energy policy, efficiency, access and clean cooking, green finance, innovation and governance. Listed in Learning Area 02 (Economics and Development) and Learning Area 04 (Public Policy and Governance). Independently developed by Tamu Academy; not affiliated with, sponsored by, or endorsed by the World Bank Group, IEA, IRENA or the African Development Bank.',
+    moduleCount: 8,
+    estimatedTime: 'About 23 hours, plus time to write the capstone strategy',
+    overviewRoute: '/courses/energy-green-growth-sustainable-development',
+    level: 'Beginner to Intermediate',
+    format: 'Self-paced, with data labs and a reviewed capstone strategy',
+  },
+  {
     slug: 'waiyaki-wa-hinga',
     title: 'Waiyaki wa Hinga: Leadership, Resistance and Historical Memory',
     shortDescription:

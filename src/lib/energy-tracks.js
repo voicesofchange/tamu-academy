@@ -27,7 +27,8 @@
  * `published: true`, `enrollmentOpen: true`).
  */
 
-export const ENERGY_COURSE_PUBLISHED = false;
+// Publication approved by the course owner (December 2026).
+export const ENERGY_COURSE_PUBLISHED = true;
 
 export const ENERGY_COURSE = {
   slug: 'energy-green-growth-sustainable-development',

@@ -33,7 +33,10 @@ check('capstone rubric totals 100 points with a pass mark of 70', cap.rubric.red
 check('eight sections matching the required capstone components', cap.sections.length === 8 && cap.sections.every((s) => cap.rubric.some((c) => c.id === s.id)));
 check('capstone opens after Module 8 and the certificate needs an approved capstone', cap.opensAfterModule === 'module-8' && entry.certificate.extraRequirements === 'template-capstone');
 
-// Draft: refused to learners; administrators may read the brief.
+check('registry: released', entry.enrollmentOpen === true && entry.modules.every((m) => m.published === true));
+// Draft behaviour, simulated in memory: refused to learners; administrators may read the brief.
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 let r = await call(getCap, { courseSlug: slug }, learner);
 check('draft: capstone refused to a learner', r.status === 403);
 r = await call(getCap, { courseSlug: slug }, admin);
