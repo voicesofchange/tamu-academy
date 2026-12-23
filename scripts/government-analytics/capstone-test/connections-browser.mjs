@@ -16,12 +16,13 @@ const { chromium } = require('playwright');
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', 'base44');
 const AXE = process.argv[2] && fs.existsSync(process.argv[2]) ? fs.readFileSync(process.argv[2], 'utf8') : null;
 const api = (await import(`${R}/functions/connectionsApi/entry.ts`)).default;
+const { CONNECTIONS_ENABLED } = await import(`${R}/shared/connections.js`);
 const results = [];
 const check = (name, ok, extra = '') => { results.push(!!ok); console.log(`${ok ? 'PASS' : 'FAIL'} ${name}${extra ? ' | ' + extra : ''}`); };
 const AMA = { id: 'U1', role: 'admin', full_name: 'Ama Mensah', email: 'ama@example.com', age_range: '25-34' };
-const BEN = { id: 'U2', role: 'admin', full_name: 'Ben Otieno', email: 'ben@example.com', age_range: '35-44' };
+const BEN = { id: 'U2', role: CONNECTIONS_ENABLED ? 'user' : 'admin', full_name: 'Ben Otieno', email: 'ben@example.com', age_range: '35-44' };
 const LEARNER = { id: 'L9', role: 'user', full_name: 'Lea', email: 'lea@example.com' };
-const CHI = { id: 'U3', role: 'admin', full_name: 'Chi Okafor', email: 'chi@example.com', age_range: '18-24' };
+const CHI = { id: 'U3', role: CONNECTIONS_ENABLED ? 'user' : 'admin', full_name: 'Chi Okafor', email: 'chi@example.com', age_range: '18-24' };
 // How the stubbed Base44 file upload answers: 'credits' (402, as on production now) or 'ok'.
 let uploadMode = 'credits';
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==', 'base64');
@@ -62,18 +63,39 @@ const SHOTS = process.env.SHOTS || '';
 const shot = async (p, name) => { if (SHOTS) await p.screenshot({ path: path.join(SHOTS, `${name}.png`), fullPage: true }); };
 const overflow = (p) => p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 
-// ── Flag off: visitors and learners ──
+// ── Visitors and learners ──
 let s = await open(null, '/');
-check('signed out: no Connections tab while the flag is off', !(await s.p.$('header a[href="/connections"]')));
-await s.p.goto('http://localhost:5173/connections', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(500);
-check('signed out: /connections says it is not available yet', /Not available yet/.test(await text(s.p)));
-await s.ctx.close();
-s = await open(LEARNER, '/my-courses');
-check('learner: no Connections tab while the flag is off', !(await s.p.$('header a[href="/connections"]')));
-await s.p.goto('http://localhost:5173/connections', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(500);
-check('learner: /connections is not available', /Not available yet/.test(await text(s.p)) && !(await s.p.$('form')));
-check('learner: their existing pages still work', s.errors.length === 0);
-await s.ctx.close();
+if (CONNECTIONS_ENABLED) {
+  check('signed out: the Connections tab is in the header after Courses', await s.p.evaluate(() => {
+    const hrefs = [...document.querySelectorAll('header a')].map((a) => a.getAttribute('href'));
+    const i = hrefs.indexOf('/connections'); return i > 0 && hrefs.lastIndexOf('/courses', i) >= 0;
+  }));
+  await s.p.click('header a[href="/connections"]'); await s.p.waitForTimeout(800);
+  const vt = await text(s.p);
+  check('signed out: introduction, safety note and Community Guidelines', /A global community within Tamu Academy/.test(vt) && /adults aged 18 and older/.test(vt) && /Community Guidelines/.test(vt) && !/Administrator preview/.test(vt));
+  check('signed out: sign-in and sign-up return to Connections', !!(await s.p.$('a[href="/login?returnTo=%2Fconnections"]')) && !!(await s.p.$('a[href="/register?returnTo=%2Fconnections"]')));
+  check('signed out: no member data is shown', !(await s.p.$('.tc-tabs')) && !/Discover Members/.test(vt));
+  await axe(s.p, 'Connections introduction');
+  await s.ctx.close();
+  s = await open(LEARNER, '/my-courses');
+  check('learner: Connections tab in the header', !!(await s.p.$('header a[href="/connections"]')));
+  await s.p.goto('http://localhost:5173/connections', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(700);
+  const lt = await text(s.p);
+  check('learner: can activate a profile, with no administrator preview notice', /Create Your Connections Profile/.test(lt) && !/Administrator preview/.test(lt));
+  check('learner: their existing pages still work', s.errors.length === 0);
+  await s.ctx.close();
+} else {
+  check('signed out: no Connections tab while the flag is off', !(await s.p.$('header a[href="/connections"]')));
+  await s.p.goto('http://localhost:5173/connections', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(500);
+  check('signed out: /connections says it is not available yet', /Not available yet/.test(await text(s.p)));
+  await s.ctx.close();
+  s = await open(LEARNER, '/my-courses');
+  check('learner: no Connections tab while the flag is off', !(await s.p.$('header a[href="/connections"]')));
+  await s.p.goto('http://localhost:5173/connections', { waitUntil: 'networkidle' }); await s.p.waitForTimeout(500);
+  check('learner: /connections is not available', /Not available yet/.test(await text(s.p)) && !(await s.p.$('form')));
+  check('learner: their existing pages still work', s.errors.length === 0);
+  await s.ctx.close();
+}
 
 // ── Ama activates a profile ──
 s = await open(AMA, '/');
@@ -83,7 +105,7 @@ check('administrator: Connections tab after Courses in the header', await s.p.ev
 }));
 await s.p.click('header a[href="/connections"]'); await s.p.waitForTimeout(800);
 let t = await text(s.p);
-check('administrator preview notice and activation form', /Administrator preview/.test(t) && /Create Your Connections Profile/.test(t));
+check('activation form (administrator preview notice only while the flag is off)', /Create Your Connections Profile/.test(t) && /Administrator preview/.test(t) === !CONNECTIONS_ENABLED);
 await shot(s.p, '1-activate-profile');
 check('the Community Guidelines are shown before activation, with a Privacy Policy link', /Community Guidelines/.test(t) && /Ubuntu/.test(t) && /Adults only/.test(t) && !!(await s.p.$('a[href="/privacy#connections"]')));
 await s.p.setInputFiles('#tc-p-photo', { name: 'notes.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF') });
@@ -133,6 +155,7 @@ await s.p.getByLabel('I confirm that I am 18 years of age or older.').check();
 await s.p.getByLabel('I have read and accept the Community Guidelines.').check();
 await s.p.getByRole('button', { name: 'Activate My Profile' }).click(); await s.p.waitForTimeout(800);
 check('Ben activates', db.ConnectionProfile.length === 2);
+if (CONNECTIONS_ENABLED) check('a member who is not an administrator has no Moderation tab', !(await s.p.$('a[href="/connections/moderation"]')));
 await s.ctx.close();
 
 // ── Ama discovers Ben and sends a request ──
