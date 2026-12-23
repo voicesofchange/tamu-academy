@@ -35,7 +35,7 @@ const CONTENT = {
     {
       audience: 'Institutions and community programs',
       title: 'Co-designed pilot program',
-      desc: 'Where a course is still in development, we can plan a pilot together, adapting its focus, examples and activities to your curriculum, learners or community. The proposed Ubuntu and the Public Good program is prepared for this kind of collaboration.',
+      desc: 'Where a course is still in development, we can plan a pilot together, adapting its focus, examples and activities to your curriculum, learners or community. Ubuntu and the Public Good, now open as a self-paced course, can also be run with your group as a four-week facilitated program.',
       cta: 'Discuss a Pilot Partnership',
       to: '/contact?type=partnership&programme=ubuntu-and-the-public-good',
     },

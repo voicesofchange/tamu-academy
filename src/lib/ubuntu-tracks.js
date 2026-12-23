@@ -11,12 +11,12 @@
  * graded questions and answer keys live server-side in
  * base44/shared/ubuntu-*.js and reach learners through getTemplateCourseModule.
  *
- * LEARNING AREA AND THE PILOT
- * Learning Area 04 (Public Policy & Governance). The Courses page already
- * shows "Ubuntu and the Public Good" as a proposed four-week partner pilot
- * (src/pages/Courses.jsx, area `extra`) with a partnership enquiry link. That
- * offer is unchanged by this draft; the self-paced course reuses the same
- * slug and can also be facilitated by partners (see the optional guide).
+ * LEARNING AREA AND THE PARTNER PROGRAMME
+ * Learning Area 04 (Public Policy & Governance), listed once as a live course.
+ * The Courses page also describes the optional four-week facilitated version
+ * for institutions (src/pages/Courses.jsx, area `extra`), with a partnership
+ * enquiry link. That is the same course run with a group, not a second
+ * listing or enrollment (see the optional partner facilitator guide).
  *
  * COMPLETION
  * Independent: graded lesson and module checks, four activities and a
@@ -31,7 +31,8 @@
  * `published: true`, `enrollmentOpen: true`).
  */
 
-export const UBUNTU_COURSE_PUBLISHED = false;
+// Publication approved by the course owner (December 2026).
+export const UBUNTU_COURSE_PUBLISHED = true;
 
 export const UBUNTU_COURSE = {
   slug: 'ubuntu-and-the-public-good',

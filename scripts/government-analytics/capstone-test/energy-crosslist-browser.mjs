@@ -16,9 +16,11 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
-// Area 04 also gains Power, Policy and the Public Good once it is published.
+// Area 04 also gains Power, Policy and the Public Good and Ubuntu and the
+// Public Good once each is published.
 const { POWER_POLICY_PUBLISHED } = await import(new URL('../../../src/lib/power-policy-tracks.js', import.meta.url).href);
-const AREA_04_LIVE = POWER_POLICY_PUBLISHED ? 3 : 2;
+const { UBUNTU_COURSE_PUBLISHED } = await import(new URL('../../../src/lib/ubuntu-tracks.js', import.meta.url).href);
+const AREA_04_LIVE = 2 + (POWER_POLICY_PUBLISHED ? 1 : 0) + (UBUNTU_COURSE_PUBLISHED ? 1 : 0);
 const SLUG = 'energy-green-growth-sustainable-development';
 const TITLE = 'Energy, Green Growth and Sustainable Development';
 const results = [];

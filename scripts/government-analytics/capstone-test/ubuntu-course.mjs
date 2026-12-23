@@ -1,6 +1,7 @@
 // Ubuntu and the Public Good: content, fixtures, budget calculator, draft
 // state, grading, independent completion and certificate, through the real
-// handlers on an in-memory database. Publication is simulated in memory only.
+// handlers on an in-memory database. The course is released; the draft state
+// is simulated in memory.
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/ubuntu-course.mjs
 import fs from 'fs';
 import path from 'path';
@@ -45,7 +46,10 @@ const routes = Object.keys(C);
 const pct1 = (a, b) => (a / b * 100).toFixed(1);
 
 // ── Identity, registry and structure ───────────────────────────────────────
-check('registry: draft (enrollment closed, four modules, none published)', entry && entry.enrollmentOpen === false && entry.modules.length === 4 && entry.modules.every((m) => m.published === false));
+check('registry: released (enrollment open, all four modules published)', entry && entry.enrollmentOpen === true && entry.modules.length === 4 && entry.modules.every((m) => m.published === true));
+// Draft behaviour below is simulated in memory.
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 check('registry: modules chained by prerequisite', entry.modules.every((m, i) => m.prerequisite === (i === 0 ? null : `module-${i}`)));
 check('registry: no reviewed capstone; certificate needs modules only', !entry.capstone && entry.certificate.extraRequirements === 'none' && entry.certificate.finalizesEnrollment === true);
 check('certificate statement says the memo was self-assessed, not reviewed', /self-assessed/.test(entry.completionStatement) && /not reviewed or graded/.test(entry.completionStatement) && /not an accredited/.test(entry.completionStatement));
