@@ -79,7 +79,7 @@ export default function MhModule7Lesson({ course, module: mod, lesson }) {
   const moduleSlug = mod.route;
 
   const [refreshTrigger, setRefreshTrigger] = useState(0);
-  const [mediaReviewed, setMediaReviewed] = useState({});
+  const [mediaReviewed, setMediaReviewed] = useState(/** @type {Record<string, boolean>} */ ({}));
   const [mediaAckPending, setMediaAckPending] = useState(false);
   const [mediaAckError, setMediaAckError] = useState(false);
 

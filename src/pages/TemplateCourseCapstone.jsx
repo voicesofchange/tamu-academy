@@ -89,7 +89,7 @@ export default function TemplateCourseCapstone() {
   const [attempt, setAttempt] = useState(0);
   const [pathway, setPathway] = useState('');
   const [title, setTitle] = useState('');
-  const [sections, setSections] = useState({});
+  const [sections, setSections] = useState(/** @type {Record<string, string>} */ ({}));
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState(null);
   const [highlight, setHighlight] = useState([]);

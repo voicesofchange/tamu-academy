@@ -70,7 +70,7 @@ const CONTENT = {
  */
 export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lessonId, questions, completed = undefined, canSave, onResult, mode = 'lesson', submit: submitAnswers = undefined }) {
   const { content: c } = useTranslatedContent('template-lesson-questions', CONTENT);
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState(/** @type {Record<string, string>} */ ({}));
   const [result, setResult] = useState(null);
   const [state, setState] = useState('idle');
   const { preview } = useModulePreview();

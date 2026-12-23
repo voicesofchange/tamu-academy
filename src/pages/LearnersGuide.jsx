@@ -29,7 +29,7 @@ const GUIDE_HOME_STRINGS = {
  */
 export default function LearnersGuide() {
   const { user } = useAuth();
-  const [progressMap, setProgressMap] = useState({});
+  const [progressMap, setProgressMap] = useState(/** @type {Record<string, any>} */ ({}));
   const phases = useTranslatedGuidePhases();
   const summaries = useTranslatedSectionSummaries();
   const { content: homeText } = useTranslatedContent('guide-home', GUIDE_HOME_STRINGS);

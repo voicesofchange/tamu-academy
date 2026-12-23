@@ -233,7 +233,7 @@ export default function MyCourses() {
   };
   const [loading, setLoading] = useState(true);
   const [courses, setCourses] = useState([]);
-  const [pubStatus, setPubStatus] = useState({});
+  const [pubStatus, setPubStatus] = useState(/** @type {Record<string, { isLive?: boolean }>} */ ({}));
 
   useEffect(() => {
     let cancelled = false;

@@ -186,7 +186,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
     honeypot: '',
   });
 
-  const [errors, setErrors] = useState({});
+  const [errors, setErrors] = useState(/** @type {Record<string, string>} */ ({}));
   const [status, setStatus] = useState('idle');
   const successRef = useRef(null);
   const lastSubmitTime = useRef(0);

@@ -39,7 +39,7 @@ const bodyText = {
  */
 export default function WaiyakiAssessment({ assessment, attempt, passRequired, canSave, onGraded }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-waiyaki-waiyakiassessment', UI_TEXT);
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState(/** @type {Record<string, string>} */ ({}));
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState(null);
   const [error, setError] = useState(null);

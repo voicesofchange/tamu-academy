@@ -247,7 +247,7 @@ const eyebrowStyle = (color) => ({ color, fontSize: '11px', fontWeight: 700, let
 export default function Courses() {
   const { content: c } = useTranslatedContent('courses', CONTENT);
   const facts = useCourseFactText();
-  const [pubStatus, setPubStatus] = useState({});
+  const [pubStatus, setPubStatus] = useState(/** @type {Record<string, { isLive?: boolean }>} */ ({}));
 
   useEffect(() => {
     let cancelled = false;

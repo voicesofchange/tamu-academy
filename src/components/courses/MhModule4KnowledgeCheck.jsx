@@ -43,7 +43,7 @@ function findResultForQuestion(feedback, questionId) {
 
 export default function MhModule4KnowledgeCheck({ courseSlug, moduleSlug, quiz, onGraded }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-mhmodule4knowledgecheck', UI_TEXT);
-  const [selections, setSelections] = useState({});
+  const [selections, setSelections] = useState(/** @type {Record<string, number>} */ ({}));
   const [pending, setPending] = useState(false);
   const [result, setResult] = useState(null);
   const [validationError, setValidationError] = useState(null);

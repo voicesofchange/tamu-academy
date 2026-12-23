@@ -52,7 +52,7 @@ function Field({ id, label, prompt, value, onChange, rows = 3 }) {
 
 export default function MhCareDesignLab({ lab }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-mhcaredesignlab', UI_TEXT);
-  const [fields, setFields] = useState({});
+  const [fields, setFields] = useState(/** @type {Record<string, string>} */ ({}));
   const [checks, setChecks] = useState(
     Array.isArray(lab.completionCheck.items) ? new Array(lab.completionCheck.items.length).fill(false) : [],
   );
