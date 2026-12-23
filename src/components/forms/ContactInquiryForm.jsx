@@ -66,6 +66,8 @@ const PROGRAMME_PARAM_MAP = {
 const PROGRAMME_DISPLAY_LABELS = {
   // Published December 2026.
   'Power, Policy and the Public Good (Pathway Under Development)': 'Power, Policy and the Public Good (Course Available Now)',
+  // Published December 2026; an enquiry here is about the facilitated version.
+  'Ubuntu and the Public Good (Proposed Pilot)': 'Ubuntu and the Public Good (Facilitated Partner Program)',
 };
 
 const tpl = (str, vars) => str.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');

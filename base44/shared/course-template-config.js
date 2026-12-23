@@ -274,9 +274,9 @@ export const TEMPLATE_COURSE_REGISTRY = {
   // ── Ubuntu and the Public Good ──────────────────────────────────────────
   // An original Tamu Academy course (Learning Area 04), not affiliated with,
   // sponsored by, accredited or endorsed by any university, court, government
-  // or international organisation. DRAFT: closed to learner enrollment and
-  // every module unpublished until the course owner authorises release;
-  // administrators can preview every module. Content: ubuntu-curriculum.js.
+  // or international organisation. Released with the course owner's approval
+  // (December 2026): enrollment open and every module published. Content:
+  // ubuntu-curriculum.js.
   //
   // Completion is independent: no capstone review. The one-page memo is the
   // Module 4 activity, self-assessed against a public rubric and confirmed by
@@ -289,7 +289,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     track: 'Community, Ethics and Public Decisions',
     completionStatement:
       'This certifies that the learner named below has completed every module of Ubuntu and the Public Good, an independently developed Tamu Academy course: sixteen lessons with graded knowledge questions, four module knowledge checks, four practical activities, and a one-page policy memo that the learner self-assessed against the published rubric. The memo was not reviewed or graded by Tamu Academy. This certificate confirms completion of an educational course and is not an accredited qualification.',
-    enrollmentOpen: false,
+    enrollmentOpen: true,
     certificate: {
       includeEnrollmentId: true,
       verificationCode: true,
@@ -299,10 +299,10 @@ export const TEMPLATE_COURSE_REGISTRY = {
       finalizesEnrollment: true,
     },
     modules: [
-      { route: 'module-1', number: 'Module 1', title: 'Ubuntu, Identity and Collective Responsibility', published: false, prerequisite: null },
-      { route: 'module-2', number: 'Module 2', title: 'Institutions, Governance and Public Trust', published: false, prerequisite: 'module-1' },
-      { route: 'module-3', number: 'Module 3', title: 'Economics of the Common Good', published: false, prerequisite: 'module-2' },
-      { route: 'module-4', number: 'Module 4', title: 'Community Knowledge and Policy Design', published: false, prerequisite: 'module-3' },
+      { route: 'module-1', number: 'Module 1', title: 'Ubuntu, Identity and Collective Responsibility', published: true, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Institutions, Governance and Public Trust', published: true, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Economics of the Common Good', published: true, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Community Knowledge and Policy Design', published: true, prerequisite: 'module-3' },
     ],
   },
 };

@@ -104,6 +104,17 @@ export const TAMU_GUIDE_COURSES = [
     format: 'Self-paced, with practical activities and a reviewed capstone policy brief',
   },
   {
+    slug: 'ubuntu-and-the-public-good',
+    title: 'Ubuntu and the Public Good',
+    shortDescription:
+      'A short, four-module, written-first course on public ethics and public decisions, with Ubuntu as its foundation: dignity, rights and collective responsibility; who decides and who is heard; sharing finite public resources fairly; and turning evidence and community knowledge into a one-page policy memo. Practice uses fictional Nuru District. The memo is self-assessed against a published rubric; no reviewer is needed. Listed in Learning Area 04 (Public Policy and Governance), and available to institutions as an optional four-week facilitated programme. Independently developed by Tamu Academy; not affiliated with or endorsed by any university, court, government or international organisation.',
+    moduleCount: 4,
+    estimatedTime: 'About 6 to 8 hours, including the one-page memo',
+    overviewRoute: '/courses/ubuntu-and-the-public-good',
+    level: 'Beginner',
+    format: 'Self-paced, with practical activities, a budget calculator and a self-assessed memo',
+  },
+  {
     slug: 'waiyaki-wa-hinga',
     title: 'Waiyaki wa Hinga: Leadership, Resistance and Historical Memory',
     shortDescription:

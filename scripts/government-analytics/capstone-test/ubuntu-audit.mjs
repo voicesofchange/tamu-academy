@@ -3,7 +3,8 @@
 // Covers anonymous, unenrolled, two enrolled learners and an administrator;
 // prerequisite bypass through the API; bad identifiers; forged identity and
 // scores; idempotent completion and certificate; payload key exposure for an
-// enrolled learner; and content labelling. Publication is simulated in memory.
+// enrolled learner; and content labelling. The draft state is simulated in
+// memory.
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/ubuntu-audit.mjs
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -42,7 +43,10 @@ const quizRight = (route) => C[route].quiz.questions.map((q) => ({ questionId: q
 const KEY = /correctIndex|"explanation"|"feedback"|correctAnswer/;
 
 // ── Draft: every role ───────────────────────────────────────────────────────
-check('draft flags as committed: closed and unpublished', entry.enrollmentOpen === false && entry.modules.every((m) => !m.published));
+check('registry as committed: released (open, all modules published)', entry.enrollmentOpen === true && entry.modules.every((m) => m.published));
+// The draft checks below simulate the unpublished state in memory.
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 for (const [who, user] of [['anonymous', null], ['learner', ana]]) {
   for (const route of ['module-1', 'module-4']) {
     const r = await call(getModule, { courseSlug: SLUG, moduleRoute: route }, user);
