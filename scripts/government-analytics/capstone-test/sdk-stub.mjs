@@ -16,6 +16,7 @@ const entity = (name) => ({
   list: async () => db[name].map((row) => ({ ...row })),
   create: async (data) => { const row = { id: `${name}-${nextId++}`, created_date: new Date().toISOString(), ...data }; db[name].push(row); return { ...row }; },
   update: async (id, data) => { const row = db[name].find((r) => r.id === id); Object.assign(row, data); return { ...row }; },
+  delete: async (id) => { const i = db[name].findIndex((r) => r.id === id); if (i >= 0) db[name].splice(i, 1); return {}; },
   bulkCreate: async (rows) => rows.map((r) => { const row = { id: `${name}-${nextId++}`, ...r }; db[name].push(row); return row; }),
   bulkUpdate: async () => [],
   deleteMany: async () => {},

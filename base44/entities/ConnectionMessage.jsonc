@@ -1,0 +1,56 @@
+{
+  "name": "ConnectionMessage",
+  "type": "object",
+  "properties": {
+    "pair_key": {
+      "type": "string",
+      "title": "Pair Key"
+    },
+    "sender_id": {
+      "type": "string",
+      "title": "Sender ID"
+    },
+    "recipient_id": {
+      "type": "string",
+      "title": "Recipient ID"
+    },
+    "body": {
+      "type": "string",
+      "title": "Message",
+      "format": "textarea"
+    },
+    "read_at": {
+      "type": "string",
+      "title": "Read At",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "pair_key",
+    "sender_id",
+    "recipient_id",
+    "body"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
