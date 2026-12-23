@@ -1,9 +1,7 @@
 // Power, Policy and the Public Good: accessibility (axe-core,
 // WCAG 2 A and AA) and layout at phone, tablet and desktop widths, for the
 // overview, the Courses and home listings and every module, with the real
-// server functions on the in-memory database. Publication is simulated in
-// this test only (registry flags in memory; ENERGY_COURSE_PUBLISHED rewritten
-// as the module is served).
+// server functions on the in-memory database, with the course released.
 //
 //   npx vite --port 5173   (in another terminal)
 //   npm install --prefix /tmp/axe axe-core@4.10.2   (once; not an app dependency)

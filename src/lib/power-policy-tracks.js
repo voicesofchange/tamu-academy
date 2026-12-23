@@ -25,7 +25,9 @@
  * `published: true`, `enrollmentOpen: true`).
  */
 
-export const POWER_POLICY_PUBLISHED = false;
+// Publication requested by the course owner (December 2026); live once
+// this change is merged and the site is deployed.
+export const POWER_POLICY_PUBLISHED = true;
 
 export const POWER_POLICY_COURSE = {
   slug: 'power-policy-and-the-public-good',

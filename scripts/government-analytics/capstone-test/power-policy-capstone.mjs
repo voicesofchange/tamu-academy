@@ -1,6 +1,6 @@
 // Power, Policy and the Public Good: capstone, course
 // completion and certificate, through the real handlers on an in-memory
-// database. Publication is simulated in memory only.
+// database. The course is released; the draft case is simulated in memory.
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/power-policy-capstone.mjs
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -35,14 +35,16 @@ check('rubric weights 15/20/15/15/15/15/5 as specified', cap.rubric.map((c) => c
 check('two pathways: Amani County and a public-evidence case', cap.pathways.map((p) => p.id).join() === 'amani-county,public-evidence');
 check('capstone opens after Module 5 and the certificate needs an approved capstone', cap.opensAfterModule === 'module-5' && entry.certificate.extraRequirements === 'template-capstone');
 
-check('registry: draft (closed, unpublished)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
-// Draft behaviour: refused to learners; administrators may read the brief.
+check('registry: released', entry.enrollmentOpen === true && entry.modules.every((m) => m.published === true));
+// Draft behaviour, simulated in memory: refused to learners; administrators may read the brief.
+entry.enrollmentOpen = false;
+for (const m of entry.modules) m.published = false;
 let r = await call(getCap, { courseSlug: slug }, learner);
 check('draft: capstone refused to a learner', r.status === 403);
 r = await call(getCap, { courseSlug: slug }, admin);
 check('draft: administrator can read the brief and rubric', r.status === 200 && r.body.capstone.sections.length === 7 && r.body.canSave === false);
 
-// Simulated publication.
+// Released.
 entry.enrollmentOpen = true;
 for (const m of entry.modules) m.published = true;
 await call(enroll, { courseSlug: slug }, learner);
