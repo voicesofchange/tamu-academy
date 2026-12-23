@@ -1,0 +1,42 @@
+MTO SAFI ENERGY ACCESS OPTIONS (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 5 practical exercise
+
+IMPORTANT: HYPOTHETICAL EDUCATIONAL DATA. Mto Safi is a fictional rural
+community in a fictional Kenyan county. Costs, tariffs and outage figures are
+illustrative, chosen to reflect the kinds of trade-offs described in the course.
+They are not quotations, official tariffs or data from any real project.
+
+THE COMMUNITY
+- 420 households in three groups: a trading centre and its surroundings (180
+  households, 35 small businesses, a dispensary and a primary school), a second
+  cluster 2 km away (140 households) and 100 dispersed homesteads spread over
+  about 20 square kilometres.
+- The nearest 11 kV line is 14 km away.
+- Median household income: about KSh 9,000 a month, often irregular (farming,
+  casual work). Most households now use kerosene lamps, phone-charging kiosks
+  and firewood or charcoal for cooking.
+- Businesses include 3 grain mills (two run on diesel), 2 welders, a barber,
+  shops and a small dairy collection point that wants cooling.
+- In consultations, women's groups asked for safe lighting, phone charging and
+  cheaper milling; youth groups asked for power for welding and digital services.
+
+COLUMNS (one row per option)
+option
+households_reached                      households the option would serve
+capital_cost_ksh_million                up-front investment, KSh million
+connection_fee_ksh_per_household        what each household pays to connect
+typical_household_use_kwh_per_month     typical use for a connected household
+typical_household_monthly_payment_ksh   typical monthly bill or instalment
+expected_outage_hours_per_month         expected hours without supply
+service_level_multi_tier_framework      ESMAP Multi-Tier Framework tier (Lesson 1)
+months_to_deliver                       time until households receive power
+supports_productive_use                 whether machinery can be run
+
+USEFUL CALCULATIONS
+Capital cost per household reached = capital cost / households reached
+Energy burden (electricity) = monthly payment / median income (KSh 9,000)
+Cost to the household per kWh = monthly payment / monthly kWh
+
+NOTE: the cheapest option per household is not automatically the best. Ask what
+service each option delivers, how reliable it is, whether households can
+afford it month after month, and whether it supports income-earning uses.
