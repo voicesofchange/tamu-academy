@@ -44,7 +44,8 @@ const results = [];
 const check = (name, ok, extra = '') => { results.push(ok); console.log(`${ok ? 'PASS' : 'FAIL'} ${name}${extra ? ' | ' + extra : ''}`); };
 
 const PAGES = (process.env.ONLY ? [process.env.ONLY] : ['/courses', `/courses/${SLUG}`, ...[1, 2, 3, 4].map((n) => `/courses/${SLUG}/module-${n}`), `/courses/${SLUG}/module-4?lesson=4`, `/courses/${SLUG}/module-2?lesson=3`, `/courses/${SLUG}/module-3?lesson=3`]);
-const VIEWPORTS = [['desktop', { width: 1366, height: 900 }], ['tablet', { width: 820, height: 1180 }], ['phone', { width: 375, height: 812 }]];
+// 'zoom200' is a 1280 x 900 screen at 200% zoom (640 x 450 CSS pixels): content must reflow.
+const VIEWPORTS = [['desktop', { width: 1366, height: 900 }], ['tablet', { width: 820, height: 1180 }], ['phone', { width: 375, height: 812 }], ['phone360', { width: 360, height: 740 }], ['zoom200', { width: 640, height: 450 }]];
 const b = await chromium.launch();
 async function audit(url, vpName, viewport) {
   const ctx = await b.newContext({ viewport });
@@ -126,6 +127,74 @@ for (const url of PAGES) for (const [vpName, viewport] of VIEWPORTS) await audit
   check('calculator: no horizontal overflow at 390 px', !overflow);
   await ctx.close();
 }
+// The certificate page: no capstone or reviewer step is ever offered; before
+// Module 4 is complete it says so, and afterwards it shows the certificate.
+async function certificatePage() {
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
+  await ctx.route(/\/src\/lib\/ubuntu-tracks\.js/, async (r) => { const res = await r.fetch(); await r.fulfill({ response: res, body: (await res.text()).replace('UBUNTU_COURSE_PUBLISHED = false', 'UBUNTU_COURSE_PUBLISHED = true') }); });
+  await ctx.addInitScript(() => { try { localStorage.setItem('base44_access_token', 't'); } catch (e) { /* no storage */ } });
+  await ctx.route(/^https:\/\/([a-z0-9-]+\.)*(base44\.com|youtube\.com|youtube-nocookie\.com|ytimg\.com|vimeo\.com)\//, (r) => r.abort());
+  await ctx.route(/\/api\/apps\//, async (r) => {
+    const req = r.request(); const u = new URL(req.url());
+    const j = (o, st = 200) => r.fulfill({ status: st, contentType: 'application/json', body: JSON.stringify(o) });
+    if (/\/entities\/User\/me/.test(u.pathname)) return j(certLearner);
+    const f = (u.pathname.match(/\/functions\/(\w+)/) || [])[1];
+    if (f) { const h = await handler(f); if (!h) return j({}); session.user = certLearner; const res = await h(new Request('http://x', { method: 'POST', body: req.postData() || '{}' })); return r.fulfill({ status: res.status, contentType: 'application/json', body: await res.text() }); }
+    return j([]);
+  });
+  const p = await ctx.newPage();
+  const errors = []; p.on('pageerror', (e) => errors.push(e.message));
+  await p.goto(`http://localhost:5173/courses/${SLUG}/certificate`, { waitUntil: 'networkidle' }); await p.waitForTimeout(2000);
+  const text = await p.evaluate(() => document.body.innerText.replace(/\s+/g, ' '));
+  const capstoneLink = !!(await p.$('a[href*="/capstone"]'));
+  await p.addScriptTag({ content: AXE });
+  const violations = await p.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa'] })).violations.map((v) => v.id));
+  await ctx.close();
+  return { text, capstoneLink, violations, errors };
+}
+const certLearner = { id: 'C1', role: 'user', full_name: 'Amina Wanjiru', learner_category: 'General Learner' };
+db.User.push({ ...certLearner });
+db.CourseEnrollment.push({ id: 'E-C1', learner_id: 'C1', course_slug: SLUG, status: 'active', enrolled_at: '2026-12-01T00:00:00Z' });
+for (let i = 1; i < 4; i += 1) db.ModuleProgress.push({ id: `C1-${i}`, learner_id: 'C1', course_slug: SLUG, module_slug: `module-${i}`, status: 'completed', completed_at: '2026-12-01T00:00:00Z' });
+let cp = await certificatePage();
+check('certificate page before Module 4: not yet available, no capstone or project link, accessible', /Not Yet Available|Almost There/i.test(cp.text) && !cp.capstoneLink && !/project|reviewer|under review/i.test(cp.text) && cp.violations.length === 0 && cp.errors.length === 0, cp.text.slice(0, 200));
+check('no certificate was issued early', !db.CourseCertificate.some((x) => x.learner_id === 'C1'));
+db.ModuleProgress.push({ id: 'C1-4', learner_id: 'C1', course_slug: SLUG, module_slug: 'module-4', status: 'completed', completed_at: '2026-12-02T00:00:00Z' });
+cp = await certificatePage();
+check('certificate page after all four modules: the certificate shows the course, the learner and a verification code, accessible', /Ubuntu and the Public Good/.test(cp.text) && /Amina Wanjiru/.test(cp.text) && /Verification code/i.test(cp.text) && !/review(ed)? by|graded by|accredited/i.test(cp.text) && cp.violations.length === 0 && cp.errors.length === 0, cp.violations.join(',') + ' ' + cp.text.slice(0, 240));
+cp = await certificatePage();
+check('the stored certificate statement says the memo was self-assessed and not reviewed', /self-assessed/.test((db.CourseCertificate.find((x) => x.learner_id === 'C1') || {}).completion_statement || '') && /not reviewed or graded/.test((db.CourseCertificate.find((x) => x.learner_id === 'C1') || {}).completion_statement || ''));
+check('opening the certificate again does not issue a second one', db.CourseCertificate.filter((x) => x.learner_id === 'C1' && x.course_slug === SLUG).length === 1);
+
+// Kiswahili, Spanish and French: the site chrome switches language, the page
+// declares it, and the course and calculator still work. Machine translation
+// of course text is stubbed in this test, so course text stays English here.
+for (const [code, word] of [['sw', 'Kozi'], ['es', 'Cursos'], ['fr', 'Cours']]) {
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
+  await ctx.route(/\/src\/lib\/ubuntu-tracks\.js/, async (r) => { const res = await r.fetch(); await r.fulfill({ response: res, body: (await res.text()).replace('UBUNTU_COURSE_PUBLISHED = false', 'UBUNTU_COURSE_PUBLISHED = true') }); });
+  await ctx.addInitScript((lang) => { try { localStorage.setItem('base44_access_token', 't'); localStorage.setItem('tamu_language', lang); } catch (e) { /* no storage */ } }, code);
+  await ctx.route(/^https:\/\/([a-z0-9-]+\.)*(base44\.com|youtube\.com|youtube-nocookie\.com|ytimg\.com|vimeo\.com)\//, (r) => r.abort());
+  await ctx.route(/\/api\/apps\//, async (r) => {
+    const req = r.request(); const u = new URL(req.url());
+    const j = (o, st = 200) => r.fulfill({ status: st, contentType: 'application/json', body: JSON.stringify(o) });
+    if (/\/entities\/User\/me/.test(u.pathname)) return j({ ...learner, preferred_language: code });
+    const f = (u.pathname.match(/\/functions\/(\w+)/) || [])[1];
+    if (f) { const h = await handler(f); if (!h) return j({}); session.user = learner; const res = await h(new Request('http://x', { method: 'POST', body: req.postData() || '{}' })); return r.fulfill({ status: res.status, contentType: 'application/json', body: await res.text() }); }
+    return j([]);
+  });
+  const p = await ctx.newPage();
+  const errors = []; p.on('pageerror', (e) => errors.push(e.message));
+  await p.goto(`http://localhost:5173/courses/${SLUG}`, { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+  const lang = await p.evaluate(() => document.documentElement.lang);
+  const nav = await p.evaluate(() => document.body.innerText);
+  await p.goto(`http://localhost:5173/courses/${SLUG}/module-3`, { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
+  const boxes = await p.$$('fieldset input[type="checkbox"]');
+  if (boxes.length) { await boxes[0].check(); await boxes[1].check(); }
+  const status = await p.$eval('[role="status"]', (el) => el.innerText).catch(() => '');
+  check(`${code}: page declares lang="${code}", site navigation reads "${word}", module 3 and the calculator work (A+B gives 110 and 98,000), no errors`, lang === code && nav.toLowerCase().includes(word.toLowerCase()) && /110/.test(status) && /98,000/.test(status) && errors.length === 0, `lang ${lang}, errors ${errors.slice(0, 1)}`);
+  await ctx.close();
+}
+
 console.log(`\n${results.filter(Boolean).length}/${results.length} checks passed`);
 await b.close();
 process.exit(results.every(Boolean) ? 0 : 1);

@@ -5,6 +5,7 @@
  *
  * A portfolio describes indivisible options, each selectable once:
  *   {
+ *     unitSymbol: 'BU',                             never translated
  *     ceilings: { firstYear, recurring },          budget limits
  *     baseline: { areas: [{ id, label, households, served }] },
  *     options:  [{ id, label, upfront, recurring, gains: { [areaId]: n }, temporary }],

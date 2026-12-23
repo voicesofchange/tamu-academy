@@ -20,7 +20,7 @@ const WORKSHEET = `${DIR}activity-3-allocate-the-common-budget-worksheet.txt`;
 export const NURU_PORTFOLIO = {
   title: 'Try the Nuru budget (fictional)',
   intro: 'Tick any combination of the four fictional project packages. Each can be chosen once. The results update as you choose and stay on this page only; nothing is saved or graded.',
-  unit: 'BU',
+  unitSymbol: 'BU',
   ceilings: { firstYear: 100000, recurring: 15000 },
   baseline: {
     areas: [
@@ -253,7 +253,7 @@ export const UBUNTU_MODULE_3 = {
               ['Hills', '20', '80', '25.0%'],
               ['District', '160', '300', '53.3%'],
             ],
-            note: 'Coverage = households with reliable service \u00f7 total households \u00d7 100. Hypothetical data using the course\u2019s own definition of reliable water, not a measure of water quality or of international service levels. The district figure is not the average of the three percentages (which would be 50%).',
+            note: 'Coverage = households with reliable service \u00f7 total households \u00d7 100. Hypothetical data using the course\u2019s own definition of reliable water (the usual source available on at least six of the preceding seven days), not a measure of water quality or of international service levels such as the WHO/UNICEF Joint Monitoring Programme (JMP) service ladder (R16), which you can explore for real data. The district figure is not the average of the three percentages (which would be 50%).',
           },
         },
         {
@@ -325,7 +325,7 @@ export const UBUNTU_MODULE_3 = {
         {
           paragraphs: [
             'Community ownership can give local people a role in maintaining a resource, choosing priorities and sharing benefits. It may improve alignment with local conditions and give residents an incentive to protect the resource. Yet community ownership by itself does not ensure equitable distribution, adequate financing, democratic leadership or environmental protection. The design matters.',
-            'Consider Namibia\u2019s community conservation arrangements. The State of Community Conservation in Namibia: Annual Report 2023, published by the Ministry of Environment, Forestry and Tourism with NACSO, describes governance processes in communal conservancies, including member meetings, financial reporting and benefit planning (R15). It is an administrative and partner reporting product, not a randomised evaluation.',
+            'Consider Namibia\u2019s community conservation arrangements. The State of Community Conservation in Namibia: Annual Report 2023, published by Namibia\u2019s Ministry of Environment, Forestry and Tourism (MEFT) with the Namibian Association of Community-Based Natural Resource Management Support Organisations (NACSO), describes governance processes in communal conservancies, including member meetings, financial reporting and benefit planning (R15). It is an administrative and partner reporting product, not a randomised evaluation.',
           ],
         },
         {
