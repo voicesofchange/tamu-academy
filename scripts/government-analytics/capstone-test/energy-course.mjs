@@ -90,6 +90,46 @@ check('the unofficial mission300.org site is never cited', !JSON.stringify(SRC.E
   check('lesson figures match the file (Kenya, Nigeria renewable shares; Kenya access)', lessonText.includes(`${num('Kenya', 'renewable_share_of_electricity_output_pct')}%`) && lessonText.includes(`${num('Nigeria', 'renewable_share_of_final_energy_pct')}%`) && lessonText.includes(String(num('Kenya', 'access_electricity_total_pct'))));
 }
 
+// ── Module 2 technology costs are recomputed from the file ─────────────────
+if (C['module-2']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/technology_cost_assumptions_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const crf = (r, n) => (r * (1 + r) ** n) / ((1 + r) ** n - 1);
+  const lcoe = (row, r, cf = Number(row[5])) => (Number(row[2]) * crf(r, Number(row[6])) + Number(row[3])) / (cf / 100 * 8.76) + Number(row[4]);
+  const guide = JSON.stringify(C['module-2'].activity.solution);
+  const labels = ['solar', 'wind', 'geothermal', 'diesel or fuel oil'];
+  rows.forEach((row, i) => {
+    const gen = (Number(row[1]) * Number(row[5]) / 100 * 8760 / 1000).toFixed(1);
+    const l8 = lcoe(row, 0.08).toFixed(1); const l12 = lcoe(row, 0.12).toFixed(1);
+    const pct = Math.round((lcoe(row, 0.12) / lcoe(row, 0.08) - 1) * 100);
+    check(`module-2 lab: ${labels[i]} generation ${gen} GWh, LCOE ${l8} and ${l12} (+${pct}%)`, guide.includes(`${gen} GWh`) && guide.includes(`${labels[i]} ${l8}`) && guide.includes(`${l12} (+${pct}%)`));
+  });
+  check('module-2 lab: diesel at 60% and solar at 18% capacity factors', guide.includes(lcoe(rows[3], 0.08, 60).toFixed(1)) && guide.includes(lcoe(rows[0], 0.08, 18).toFixed(1)));
+  const lesson = JSON.stringify(C['module-2'].lessons[3]);
+  check('module-2 lesson 4: worked solar LCOE matches the file (46.7 and 60.7)', lesson.includes(lcoe(rows[0], 0.08).toFixed(1)) && lesson.includes(lcoe(rows[0], 0.12).toFixed(1)));
+}
+
+// ── Module 3 bid scores are recomputed from the published rules ────────────
+if (C['module-3']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/kenya_renewable_bids_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const sc = (b) => {
+    const t = Number(b[4]); const ratio = Number(b[5]) / Number(b[2]);
+    return [t <= 4.5 ? 5 : t <= 5.5 ? 4 : t <= 7 ? 3 : t <= 8 ? 2 : 1,
+      ratio < 0.1 ? 1 : ratio < 0.4 ? 2 : ratio < 0.6 ? 3 : ratio < 0.8 ? 4 : 5,
+      b[6].startsWith('existing') ? 5 : /funded/.test(b[6]) && !/not/.test(b[6]) ? 3 : 1,
+      Number(b[7]) < 2 ? 2 : Number(b[8]) <= 24 ? 5 : 4,
+      b[10] === 'yes' ? 1 : Number(b[9]) <= 50 ? 5 : 3];
+  };
+  const guide = JSON.stringify(C['module-3'].activity.solution);
+  for (const b of rows) {
+    const s = sc(b);
+    const w1 = ((30 * s[0] + 25 * s[1] + 15 * (s[2] + s[3] + s[4])) / 5).toFixed(1);
+    const w2 = ((50 * s[0] + 12.5 * (s[1] + s[2] + s[3] + s[4])) / 5).toFixed(1);
+    const gwh = (Number(b[2]) * Number(b[3]) / 100 * 8.76).toFixed(1);
+    const pay = (Number(b[2]) * Number(b[3]) / 100 * 8.76 * Number(b[4]) / 100).toFixed(2);
+    check(`module-3 lab: Bid ${b[0]} scores ${s.join(', ')}, weighted ${w1} / ${w2}, ${gwh} GWh, USD ${pay} million`, guide.includes(`Bid ${b[0]} ${s.join(', ')}`) && guide.includes(`Bid ${b[0]} ${w1}`) && guide.includes(`Bid ${b[0]} ${w2}`) && guide.includes(`${gwh} GWh, USD ${pay} million`));
+  }
+}
+
 // ── Draft state ────────────────────────────────────────────────────────────
 check('registry: enrollment closed and every module unpublished (draft)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
 let r = await call(enroll, { courseSlug: SLUG }, learner);
