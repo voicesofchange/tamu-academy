@@ -6,17 +6,17 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 /**
  * PartnershipPathway — the educator and institution pathway, in one place.
  *
- * The three ways an educator or an institution can work with Tamu Academy,
+ * The two ways an educator or an institution can work with Tamu Academy,
  * followed by what happens once an inquiry is submitted. Shared by the About
  * and Courses pages so both describe the same pathway in the same words.
  *
- * Each offer links to the contact form carrying the inquiry type (and, for the
- * pilot, the program) that the form already knows how to pre-select.
+ * Each offer links to the contact form carrying the inquiry type that the
+ * form already knows how to pre-select.
  */
 const CONTENT = {
   eyebrow: 'Partnerships',
   heading: 'Learning for Educators and Institutions',
-  intro: 'Tamu Academy works with schools, universities, youth organizations, nonprofits, public institutions and community programs. There are three ways to bring Tamu Academy learning to the people you serve.',
+  intro: 'Tamu Academy works with schools, universities, youth organizations, nonprofits, public institutions and community programs. There are two ways to bring Tamu Academy learning to the people you serve.',
   offers: [
     {
       audience: 'Educators and facilitators',
@@ -32,19 +32,12 @@ const CONTENT = {
       cta: 'Discuss Institutional Access',
       to: '/contact?type=partnership',
     },
-    {
-      audience: 'Institutions and community programs',
-      title: 'Co-designed pilot program',
-      desc: 'Where a course is still in development, we can plan a pilot together, adapting its focus, examples and activities to your curriculum, learners or community.',
-      cta: 'Discuss a Pilot Partnership',
-      to: '/contact?type=partnership',
-    },
   ],
   stepsHeading: 'How a Partnership Begins',
   steps: [
     'Tell us about your learners and what you want them to gain, using the partnership inquiry form.',
     'We review your inquiry and reply using the contact details you provide. If it looks like a good fit, we agree the format together.',
-    'We prepare the materials, enrollment or pilot and confirm what will be delivered before anything begins.',
+    'We prepare the materials or enrollment and confirm what will be delivered before anything begins.',
   ],
   note: 'Tamu Academy is an emerging organization, and partnership inquiries are reviewed as capacity allows. Submitting an inquiry does not guarantee a partnership, admission or funding.',
 };
@@ -96,7 +89,7 @@ export default function PartnershipPathway() {
         {c.intro}
       </p>
 
-      {/* The three ways to partner */}
+      {/* The two ways to partner */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.1rem' }}>
         {c.offers.map((offer, i) => (
           <motion.div
