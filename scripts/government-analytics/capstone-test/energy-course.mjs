@@ -155,6 +155,33 @@ if (C['module-5']) {
   }
 }
 
+// ── Module 6 financing and Module 7 enterprise figures are recomputed ──────
+if (C['module-6']) {
+  const rows = fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/county_solar_financing_options_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(','));
+  const ann = (p, r, n) => p * r * (1 + r) ** n / ((1 + r) ** n - 1);
+  const guide = JSON.stringify(C['module-6'].activity.solution);
+  const f1 = (n) => n.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  for (const r of rows) {
+    const a = ann(Number(r[3]), Number(r[5]) / 100, Number(r[6]));
+    check(`module-6 lab: option ${r[0]} repays KSh ${f1(a)} million a year, ${f1(a * Number(r[6]))} in total`, guide.includes(`KSh ${f1(a)} million`) && guide.includes(`${r[0]} KSh ${f1(a * Number(r[6]))} million`));
+  }
+  const b = rows.find((r) => r[0] === 'B');
+  const ab = ann(Number(b[3]), Number(b[5]) / 100, Number(b[6]));
+  let tot = 0; for (let t = 1; t <= 20; t += 1) tot += ab * 1.05 ** (t - 1);
+  check(`module-6 lab: dollar loan with 5% depreciation, year 10 ${f1(ab * 1.05 ** 9)}, year 20 ${f1(ab * 1.05 ** 19)}, total ${f1(tot)}`, guide.includes(f1(ab * 1.05 ** 9)) && guide.includes(f1(ab * 1.05 ** 19)) && guide.includes(f1(tot)) && JSON.stringify(C['module-6'].lessons[3]).includes(f1(tot)));
+}
+if (C['module-7']) {
+  const v = Object.fromEntries(fs.readFileSync(path.join(ROOT, 'public/downloads/energy-green-growth/solar_cold_room_enterprise_hypothetical.csv'), 'utf8').trim().split('\n').slice(1).map((l) => { const c = l.split(','); return [c[0], Number(c[c.length - 1])]; }));
+  const guide = JSON.stringify(C['module-7'].activity.solution);
+  for (const u of [60, 80, 40]) {
+    const rev = v.crate_capacity * u / 100 * v.fee_ksh_per_crate_per_day * v.operating_days_per_month;
+    const m = rev - v.monthly_operating_cost_ksh;
+    check(`module-7 lab: ${u}% utilisation, margin KSh ${m.toLocaleString('en-US')}, payback ${(v.capital_cost_ksh / m).toFixed(1)} months`, guide.includes(`margin KSh ${m.toLocaleString('en-US')}`) && guide.includes(`payback ${(v.capital_cost_ksh / m).toFixed(1)} months`));
+  }
+  const be = v.monthly_operating_cost_ksh / (v.crate_capacity * v.fee_ksh_per_crate_per_day * v.operating_days_per_month) * 100;
+  check(`module-7 lab: break-even ${be}%`, guide.includes(`${be}%`));
+}
+
 // ── Draft state ────────────────────────────────────────────────────────────
 check('registry: enrollment closed and every module unpublished (draft)', entry.enrollmentOpen === false && entry.modules.every((m) => m.published === false));
 let r = await call(enroll, { courseSlug: SLUG }, learner);

@@ -1,0 +1,8 @@
+parameter,description,value
+capital_cost_ksh,Solar panels, batteries, insulated room and refrigeration unit,3200000
+crate_capacity,Crates the cold room can hold at once,200
+fee_ksh_per_crate_per_day,Price charged to farmers or traders per crate per day,30
+operating_days_per_month,Days open each month,30
+expected_utilisation_pct,Average share of capacity in use (base case),60
+monthly_operating_cost_ksh,Staff, maintenance, insurance, mobile payments,45000
+battery_replacement_ksh_every_8_years,Battery replacement cost,600000

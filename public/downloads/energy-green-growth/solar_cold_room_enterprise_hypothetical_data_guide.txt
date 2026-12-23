@@ -1,0 +1,35 @@
+SOLAR COLD ROOM ENTERPRISE (HYPOTHETICAL): DATA GUIDE
+Energy, Green Growth and Sustainable Development (Tamu Academy), Module 7 practical exercise
+
+IMPORTANT: HYPOTHETICAL EDUCATIONAL DATA. The enterprise, prices and costs are
+invented to practise testing a business idea. They are not market research,
+not a business plan and not investment advice.
+
+THE IDEA
+A solar-powered cold room at a rural market where fish, milk, fruit and
+vegetables spoil quickly. Farmers and traders rent space by the crate per day
+and pay by mobile money. Similar "cooling as a service" models are being
+tested in several African countries.
+
+FILE: parameter, description, value (7 rows)
+capital_cost_ksh                        up-front cost
+crate_capacity                          crates the room holds at once
+fee_ksh_per_crate_per_day               price per crate per day
+operating_days_per_month                days open each month
+expected_utilisation_pct                average share of capacity used (base case)
+monthly_operating_cost_ksh              staff, maintenance, insurance, payments
+battery_replacement_ksh_every_8_years   battery replacement cost
+
+HOW TO CALCULATE
+Monthly revenue  = crate_capacity x utilisation/100 x fee x operating days
+Monthly margin   = revenue - monthly operating cost
+Simple payback   = capital cost / monthly margin (months)
+Break-even utilisation (covers operating costs only)
+                 = monthly operating cost / (crate_capacity x fee x days) x 100
+Battery reserve  = battery replacement / 96 months, if you set money aside
+                   each month for the replacement
+
+TEST THE IDEA
+Change utilisation to 40% and 80%. Ask what evidence would show which is
+realistic: interviews with traders, a trial with a smaller unit, records of
+how much produce spoils today. This is market validation (Lesson 3).
