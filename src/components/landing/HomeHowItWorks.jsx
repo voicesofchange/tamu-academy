@@ -12,10 +12,10 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 const CONTENT = {
   heading: 'How It Works',
   steps: [
-    { title: 'Explore Courses', body: 'Browse six free courses across five learning areas.' },
-    { title: 'Preview Module 1 Free', body: 'Read the first module of any course without an account.' },
-    { title: 'Create a Free Account', body: 'Save your progress, take the knowledge checks and keep your work.' },
-    { title: 'Earn a Verified Certificate', body: 'Finish every module for a certificate anyone can check by QR code.' },
+    { title: 'Explore Courses', body: 'Find a course that interests you.' },
+    { title: 'Preview for Free', body: 'Access the first module without creating an account.' },
+    { title: 'Create a Free Account', body: 'Enrol, save your progress, and learn at your own pace.' },
+    { title: 'Earn a Verified Certificate', body: 'Successfully complete the course requirements to receive a free, QR-verifiable certificate.' },
   ],
 };
 

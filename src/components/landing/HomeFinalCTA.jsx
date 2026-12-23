@@ -2,18 +2,25 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
+import { useAuth } from '@/lib/AuthContext';
 
 const CONTENT = {
-  heading: 'Learn, Contribute, or Build With Us.',
-  paths: [
-    { label: 'Explore Courses', to: '/courses', primary: true },
-    { label: 'Explore Resources', to: '/resources', primary: false },
-    { label: 'Get in Touch', to: '/contact', primary: false },
-  ],
+  heading: 'Your next learning experience starts here.',
+  explore: 'Explore Courses',
+  createAccount: 'Create Free Account',
+  myCourses: 'Continue to My Courses',
 };
 
 export default function HomeFinalCTA() {
-  const { content: c } = useTranslatedContent('home-final-cta', CONTENT);
+  const { content: c } = useTranslatedContent('home-final-cta-v2', CONTENT);
+  const { isAuthenticated } = useAuth();
+  // Signed-in learners continue to their courses instead of signing up.
+  const paths = [
+    { label: c.explore, to: '/courses', primary: true },
+    isAuthenticated
+      ? { label: c.myCourses, to: '/my-courses', primary: false }
+      : { label: c.createAccount, to: '/register', primary: false },
+  ];
 
   return (
     <section
@@ -34,7 +41,7 @@ export default function HomeFinalCTA() {
         </h2>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center' }}>
-          {c.paths.map(({ label, to, primary }) => (
+          {paths.map(({ label, to, primary }) => (
             <Link
               key={label}
               to={to}

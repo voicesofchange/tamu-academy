@@ -5,7 +5,8 @@ import CourseCard from '@/components/courses/shared/CourseCard';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
-import { HOME_COURSES, HOME_LEARNING_AREAS, HOME_STATS, HOME_COURSE_TEXT } from '@/lib/home-course-catalog';
+import { HOME_COURSES, HOME_LEARNING_AREAS, HOME_COURSE_TEXT } from '@/lib/home-course-catalog';
+import { useAuth } from '@/lib/AuthContext';
 
 /**
  * HomeDiscovery — the top of the homepage: a short action hero with a live
@@ -20,14 +21,15 @@ import { HOME_COURSES, HOME_LEARNING_AREAS, HOME_STATS, HOME_COURSE_TEXT } from 
 
 const CONTENT = {
   eyebrow: 'Tamu Academy',
-  headline: 'Learn economics, wellbeing, history and leadership from African and diaspora perspectives.',
-  subtitle: '{count} free, self-paced courses with workbooks and QR-verified certificates.',
+  headline: 'Learn freely. Think globally.',
+  subtitle: 'Explore free, self-paced courses grounded in research, practical knowledge, and African and diaspora perspectives.',
+  createAccount: 'Create Free Account',
   searchLabel: 'Search courses',
   searchPlaceholder: 'What do you want to learn today?',
   clearSearch: 'Clear search',
   browseAll: 'Browse All Courses',
-  coursesHeading: 'Featured Courses',
-  coursesIntro: 'Start any course free: Module 1 opens without an account.',
+  coursesHeading: 'Explore Courses',
+  coursesIntro: 'Start any available course free: Module 1 opens without an account. Courses marked Coming soon are still in development.',
   filterLabel: 'Filter courses by learning area',
   allCourses: 'All Courses',
   resultsCount: '{count} courses shown',
@@ -43,6 +45,7 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
   const { content: upcomingText } = useTranslatedContent('home-upcoming-courses', HOME_COURSE_TEXT);
   const facts = useCourseFactText();
   const [query, setQuery] = useState('');
+  const { isAuthenticated } = useAuth();
 
   const courses = HOME_COURSES.map((course) => {
     const live = course.live ? facts.course(course.slug) : null;
@@ -75,7 +78,7 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
         <div className="hd-hero">
           <p className="font-body hd-eyebrow">{c.eyebrow}</p>
           <h1 id="home-hero-heading" className="font-heading hd-headline">{c.headline}</h1>
-          <p className="font-body hd-subtitle">{fillTemplate(c.subtitle, { count: HOME_STATS.liveCourses })}</p>
+          <p className="font-body hd-subtitle">{c.subtitle}</p>
 
           <form className="hd-search-row" role="search" onSubmit={(e) => e.preventDefault()}>
             <label htmlFor="home-course-search" className="sr-only">{c.searchLabel}</label>
@@ -99,6 +102,9 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
             </div>
             <Link to="/courses" className="font-body hd-browse">{c.browseAll}</Link>
           </form>
+          {!isAuthenticated && (
+            <p className="font-body hd-account"><Link to="/register">{c.createAccount} &rarr;</Link></p>
+          )}
         </div>
       </section>
 
@@ -162,6 +168,9 @@ const DISCOVERY_CSS = `
 .home-discovery { padding: clamp(6.5rem, 10vw, 8.25rem) clamp(1rem, 5vw, 4rem) clamp(2.25rem, 5vw, 3.25rem); max-width: 1240px; margin: 0 auto; }
 .hd-hero { max-width: 900px; }
 .hd-eyebrow { color: #e8b85b; font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; margin: 0 0 0.9rem; }
+.hd-account { margin: 0.9rem 0 0; font-size: 0.9rem; }
+.hd-account a { color: #e8b85b; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.hd-account a:focus-visible { outline: 2px solid #e8b85b; outline-offset: 2px; }
 .hd-headline { color: #f8f0df; font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.75rem; }
 .hd-subtitle { color: rgba(243,234,216,0.78); font-size: clamp(1rem, 1.6vw, 1.12rem); line-height: 1.6; margin: 0 0 1.4rem; }
 .hd-search-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: stretch; }

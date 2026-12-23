@@ -9,8 +9,6 @@ import { fillTemplate } from '@/lib/i18n/fill-template';
 const UI_TEXT = {
   learnerVoices: 'Learner Voices',
   learningThatStaysWithYou: 'Learning that stays with you.',
-  learnerStoriesWillAppearHere: 'Learner stories will appear here as our community grows. Be among the first to share your experience.',
-  shareYourStory: 'Share Your Story →',
   outOf5Stars: '{v0} out of 5 stars',
   readMoreStories: 'Read More Stories →',
 };
@@ -29,13 +27,17 @@ export default function HomeLearnerVoices() {
         }, '-created_date', 3);
         if (!cancelled) setStories(result);
       } catch {
-        // Silent fail — section just renders empty state
+        // Silent fail: the section stays hidden
       } finally {
         if (!cancelled) setLoading(false);
       }
     })();
     return () => { cancelled = true; };
   }, []);
+
+  // Shown only when there are approved learner stories: no empty state,
+  // placeholder or skeleton.
+  if (loading || stories.length === 0) return null;
 
   return (
     <section
@@ -62,55 +64,7 @@ export default function HomeLearnerVoices() {
         </h2>
       </motion.div>
 
-      {loading ? (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.1rem' }}>
-          {[1, 2, 3].map((n) => (
-            <div
-              key={n}
-              style={{
-                padding: '1.75rem',
-                borderRadius: '4px',
-                border: '1px solid rgba(232,184,91,0.1)',
-                backgroundColor: 'rgba(243,234,216,0.015)',
-                minHeight: '180px',
-              }}
-            />
-          ))}
-        </div>
-      ) : stories.length === 0 ? (
-        <div
-          style={{
-            padding: '2.5rem 2rem',
-            borderRadius: '4px',
-            border: '1px solid rgba(232,184,91,0.16)',
-            backgroundColor: 'rgba(243,234,216,0.02)',
-            textAlign: 'center',
-          }}
-        >
-          <p className="font-body" style={{ color: 'rgba(243,234,216,0.62)', fontSize: '0.95rem', lineHeight: 1.75, fontWeight: 300, margin: '0 0 1.25rem' }}>
-            {uiText.learnerStoriesWillAppearHere}
-          </p>
-          <Link
-            to="/stories"
-            className="font-body"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              color: '#e8b85b',
-              fontSize: '0.72rem',
-              letterSpacing: '0.18em',
-              textTransform: 'uppercase',
-              textDecoration: 'none',
-              fontWeight: 500,
-              border: '1px solid rgba(232,184,91,0.4)',
-              borderRadius: '2px',
-              padding: '0.65rem 1.3rem',
-            }}
-          >
-            {uiText.shareYourStory}
-          </Link>
-        </div>
-      ) : (
+      {(
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.1rem' }}>
           {stories.map((story, i) => (
             <motion.blockquote

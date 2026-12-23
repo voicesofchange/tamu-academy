@@ -6,7 +6,6 @@ import HomeProofStats from '@/components/landing/HomeProofStats';
 import HomeHowItWorks from '@/components/landing/HomeHowItWorks';
 import HomeLearningAreas from '@/components/landing/HomeLearningAreas';
 import HomeLearnerVoices from '@/components/landing/HomeLearnerVoices';
-import HomePurpose from '@/components/landing/HomePurpose';
 import HomeFinalCTA from '@/components/landing/HomeFinalCTA';
 import SiteFooter from '@/components/landing/SiteFooter';
 
@@ -47,13 +46,13 @@ export default function Landing() {
       }}
     >
       <PageMeta
-        title="Tamu Academy | Tamu 'Sweet' learning for a connected world"
-        description="Tamu Academy is a global learning community offering expert-led courses in mental health, economics, artificial intelligence, public policy, culture, history, and global affairs."
+        title="Tamu Academy | Free Online Courses"
+        description="Learn freely. Think globally. Explore free, self-paced, research-informed courses in economics, sustainable development, public policy, technology, wellbeing, history and leadership, with QR-verifiable certificates."
         path="/"
       />
       <TopNav />
       <main id="tamu-main" tabIndex={-1} style={{ outline: 'none' }}>
-        {/* 1. Short action hero with search, then the featured course grid
+        {/* 1. Short action hero with search, then the course grid
                with its learning-area filter, on parchment */}
         <HomeDiscovery area={area} onAreaChange={setArea} />
         {/* 2. Live figures */}
@@ -62,11 +61,9 @@ export default function Landing() {
         <HomeHowItWorks />
         {/* 4. The five learning areas; each filters the grid above */}
         <HomeLearningAreas onSelect={showArea} />
-        {/* 5. Learner voices */}
+        {/* 5. Learner voices, only when approved stories exist */}
         <HomeLearnerVoices />
-        {/* 6. Mission, philosophy and cultural framing, near the end */}
-        <HomePurpose />
-        {/* 7. Final call to action */}
+        {/* 6. Final call to action */}
         <HomeFinalCTA />
       </main>
       <SiteFooter />
