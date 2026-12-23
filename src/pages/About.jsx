@@ -1,190 +1,187 @@
 import React from 'react';
 import PageMeta from '@/components/seo/PageMeta';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { BookOpen, Clock, FlaskConical, BadgeCheck, Globe2, Smartphone } from 'lucide-react';
 import PageLayout from '@/components/page/PageLayout';
 import PageHero from '@/components/page/PageHero';
 import PageSection from '@/components/page/PageSection';
 import PageBreadcrumbs from '@/components/page/PageBreadcrumbs';
 import { useTranslation } from '@/lib/i18n';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
-import PartnershipPathway from '@/components/partnerships/PartnershipPathway';
+import { fillTemplate } from '@/lib/i18n/fill-template';
+import { LEARNING_AREAS, getLiveCourseSlugsForArea } from '@/lib/course-facts';
 
+/**
+ * About — a short, learner-focused introduction to Tamu Academy: what it is,
+ * what you can study (learning areas and live course availability, read from
+ * the course registry in course-facts.js, never typed in by hand), why learn
+ * here, who it is for, learning for organizations, and where to start.
+ *
+ * Only features the platform has are described: free self-paced courses,
+ * research-informed lessons with practical activities and assessments, and
+ * QR-verifiable certificates. Nothing here claims accreditation, academic
+ * credit, partnerships or outcomes.
+ */
 const CONTENT = {
   heroEyebrow: 'About Tamu Academy',
-  heroHeading: 'Learning Should Help Us Understand the World and One Another.',
-  heroSubheading: 'Tamu Academy is a diaspora-rooted online learning platform that develops expert-led courses with subject-matter experts, educators, researchers, and knowledge holders.',
-  whyHeading: 'Why Tamu Academy Exists',
-  whyP1: 'Tamu Academy is a diaspora-rooted online learning platform. It develops courses with subject-matter experts and knowledge holders, providing instructional design, editorial review, production, accessibility, publishing, and distribution so that expert knowledge reaches learners wherever they are.',
-  whyP2: 'Serious conversations about public policy, economics, governance, culture, wellbeing, and global affairs are often concentrated in universities, professional institutions, and exclusive networks. Tamu Academy works to change that — making these conversations more accessible to learners from different educational, cultural, and socioeconomic backgrounds.',
-  whyP3: 'Courses may serve individuals, facilitated cohorts, universities, institutions, and community organizations. Free open learning resources provide an entry point for anyone ready to begin.',
-  pillarsHeading: 'Three Pillars of Learning',
-  pillarsIntro: "Tamu Academy organizes its learning around three interconnected areas that reflect what young people most need to understand in order to navigate and shape the world around them.",
-  pillars: [
-    { name: 'Mind and Wellbeing', desc: 'Understanding ourselves — mental health, identity, achievement, and what it means to live and learn well.' },
-    { name: 'Power and Policy', desc: 'Understanding how public decisions are made, whose interests they serve, and how communities can influence change.' },
-    { name: 'World and Culture', desc: 'Understanding global systems, cultural diversity, and the forces that connect and divide people across the world.' },
+  heroHeading: 'Learn without barriers. Build knowledge that matters.',
+  heroSubheading: 'Tamu Academy is an online learning platform offering free, self-paced courses across economics, sustainable development, public policy, technology, wellbeing, history and leadership.',
+  heroBody: 'Our courses combine academic research, practical applications and African and diaspora perspectives to help learners develop knowledge and skills relevant to today\u2019s world.',
+  exploreCourses: 'Explore Courses',
+  createAccount: 'Create Free Account',
+
+  areasHeading: 'Explore Our Learning Areas',
+  areasIntro: 'Courses are organized into learning areas. A course that belongs to more than one area keeps a single course page.',
+  areaDescriptions: {
+    'mind-and-wellbeing': 'Mental health, identity and wellbeing, understood through community and culture.',
+    'economics-and-development': 'How economies work, from markets and enterprise to remittances, energy and sustainable development.',
+    'ai-technology-and-digital-futures': 'Artificial intelligence, digital technology and their place in society.',
+    'public-policy-and-governance': 'How public decisions are made, implemented and held to account, with evidence and ethics.',
+    'waiyaki-wa-hinga': 'History, leadership and memory through the life and legacy of Waiyaki wa Hinga.',
+  },
+  areaNames: {
+    'mind-and-wellbeing': 'Mind and Wellbeing',
+    'economics-and-development': 'Economics and Development',
+    'ai-technology-and-digital-futures': 'AI, Technology and Digital Futures',
+    'public-policy-and-governance': 'Public Policy and Governance',
+    'waiyaki-wa-hinga': 'Waiyaki wa Hinga Heritage and Leadership Collection',
+  },
+  availableOne: '1 course available',
+  availableMany: '{count} courses available',
+  inDevelopment: 'Courses in development',
+  viewArea: 'View courses',
+  viewAreaLabel: 'View courses in {area}',
+
+  whyHeading: 'Why Learn With Tamu Academy?',
+  benefits: [
+    { title: 'Free Education', body: 'Access available courses without tuition fees.' },
+    { title: 'Learn at Your Own Pace', body: 'Study around your schedule and progress at a comfortable pace.' },
+    { title: 'Research-Informed Curriculum', body: 'Explore academic research, credible publications, documented case studies and practical learning activities.' },
+    { title: 'Verified Certificates', body: 'Earn QR-verifiable certificates upon successfully meeting course completion requirements.' },
+    { title: 'Global Perspectives', body: 'Explore global issues through African, diaspora and diverse international perspectives.' },
+    { title: 'Accessible Learning', body: 'Learn across supported devices through an accessible and flexible digital learning experience.' },
   ],
-  pillarsOutro: "These pillars are reflected in Tamu Academy's current video collection, developing courses, and the expert-led learning experiences under preparation.",
-  missionEyebrow: 'Mission',
-  missionQuote: 'Tamu Academy expands access to interdisciplinary learning that helps young people think critically, communicate across differences, and lead responsibly in their communities and the wider world.',
-  visionEyebrow: 'Vision',
-  visionQuote: 'A world in which young people from every background can access the knowledge, relationships, and confidence needed to help shape a more peaceful, inclusive, and sustainable future.',
-  principlesHeading: 'Guiding Principles',
-  principles: [
-    { title: 'Human Dignity', desc: 'Every learner deserves to be seen, heard, and respected regardless of background, identity, or prior education.' },
-    { title: 'Intellectual Curiosity', desc: 'We encourage asking difficult questions, sitting with complexity, and resisting easy answers.' },
-    { title: 'Intercultural Understanding', desc: 'We learn from the perspectives of people whose experiences, languages, and contexts differ from our own.' },
-    { title: 'Responsible Leadership', desc: 'Knowledge carries a responsibility to act thoughtfully, ethically, and with awareness of impact.' },
-    { title: 'Accessible Learning', desc: 'Serious ideas should not be confined to exclusive institutions. We work to lower the barriers to quality learning.' },
-    { title: 'Community Application', desc: 'What we learn should connect to the communities we live in and the challenges people actually face.' },
-    { title: 'Ethical Use of Technology', desc: 'We examine the human dimensions of technology — its power, its risks, and its relationship to dignity and justice.' },
+
+  whoHeading: 'Who Can Learn With Us?',
+  whoIntro: 'Tamu Academy is open to anyone who wants to learn, including:',
+  audiences: [
+    'Students and recent graduates',
+    'Working professionals',
+    'Entrepreneurs',
+    'Educators',
+    'Community leaders',
+    'Lifelong learners',
   ],
-  approachHeading: 'Our Approach to Learning',
-  approachIntro: "Tamu Academy's learning model draws on a range of methods that emphasise participation, dialogue, and real-world relevance. Learning may include:",
-  approachMethods: [
-    'Facilitated dialogue', 'Interactive workshops', 'Case studies',
-    'Research and reflection', 'Storytelling', 'Cross-cultural exchange',
-    'Collaborative projects', 'Community application',
-  ],
-  diasporaHeading: 'Diaspora Roots and Global Perspective',
-  diasporaP1: 'Tamu Academy is rooted in a diaspora understanding of community, knowledge, responsibility, and connection. The name Tamu — meaning sweet in Swahili — reflects a belief that learning should be nourishing, not punishing; that knowledge should serve communities, not merely credentialise individuals.',
-  diasporaP2: 'The diaspora is not a single culture. It is a global community of extraordinary cultural, linguistic, geographic, and intellectual diversity — home to thousands of languages, communities, and traditions of knowledge and governance. Tamu Academy draws inspiration from that diversity while engaging with learners and issues from across the world.',
-  diasporaP3: 'We approach global issues through lenses that are often underrepresented in mainstream educational spaces — and we believe that doing so produces richer, more honest, and more useful learning for everyone.',
-  currentHeading: 'What Is Currently Available',
-  currentP2: 'Ten expert-led courses are open now, free and self-paced, with enrollment and certificates available: Mental Health, Community and Culture; Understanding African Economies and the Global System; Building Wealth Together: Money, Enterprise and Community Leadership; Sauti za Soko: Markets, Climate and Community Power; The Diaspora Remittance Economy; Waiyaki wa Hinga: Leadership, Resistance and Historical Memory; and, in public policy and governance, Government Analytics: Using Data to Improve Public Services; Energy, Green Growth and Sustainable Development; Power, Policy and the Public Good; and Ubuntu and the Public Good. Courses in AI and digital futures are in development.',
-  ctaExplore: 'Explore Courses →',
-  currentStageLabel: 'Current Stage',
-  currentStageP: 'Tamu Academy has opened expert-led courses across mind and wellbeing, economics and development, public policy and governance, and the Waiyaki wa Hinga Heritage and Leadership Collection. Courses in AI and digital futures are in development, and Ubuntu and the Public Good is also available to educational and community institutions as a four-week facilitated program.',
-  ctaPartnership: 'Discuss a Partnership →',
-  ctaGetInTouch: 'Get in Touch →',
+
+  orgHeading: 'Learning for Organizations',
+  orgBody: 'Tamu Academy offers flexible learning opportunities for individuals and organizations. Schools, universities, educators and community organizations can explore incorporating our courses into their educational programs.',
+  orgCta: 'Contact Us About Your Organization',
+
+  startHeading: 'Your next learning experience starts here.',
+  startBody: 'Browse the catalog, open a free preview and start learning at your own pace.',
+
+  metaTitle: 'About Tamu Academy | Free Online Courses',
+  metaDescription: 'Tamu Academy is an online learning platform offering free, self-paced, research-informed courses in economics, sustainable development, public policy, technology, wellbeing, history and leadership, with QR-verifiable certificates.',
 };
 
-const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '1rem', lineHeight: 1.85, fontWeight: 300, margin: '0 0 1.25rem' };
-const bodyTextClass = 'font-body';
+const ICONS = [BookOpen, Clock, FlaskConical, BadgeCheck, Globe2, Smartphone];
+
+const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '1rem', lineHeight: 1.8, fontWeight: 300, margin: '0 0 1.25rem' };
+const card = { padding: '1.4rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '6px', backgroundColor: 'rgba(243,234,216,0.02)' };
+const cardTitle = { color: '#f8f0df', fontSize: '1.1rem', fontWeight: 500, lineHeight: 1.3, margin: '0 0 0.5rem' };
+const cardBody = { color: 'rgba(243,234,216,0.72)', fontSize: '0.92rem', lineHeight: 1.7, fontWeight: 300, margin: 0 };
+const primaryBtn = { display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0.7rem 1.4rem', borderRadius: '3px', background: '#e8b85b', color: '#24150f', fontSize: '0.78rem', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 600, textDecoration: 'none' };
+const secondaryBtn = { ...primaryBtn, background: 'transparent', color: '#e8b85b', border: '1px solid rgba(232,184,91,0.6)' };
+const grid = (min) => ({ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(${min}, 1fr))`, gap: '1rem', margin: 0, padding: 0, listStyle: 'none' });
 
 export default function About() {
   const { t } = useTranslation();
   const { content: c } = useTranslatedContent('about', CONTENT);
 
+  const availability = (count) => {
+    if (count === 0) return c.inDevelopment;
+    if (count === 1) return c.availableOne;
+    return fillTemplate(c.availableMany, { count });
+  };
+
   return (
     <PageLayout>
-      <PageMeta
-        title="About Tamu Academy | Diaspora-Rooted Online Learning Platform"
-        description="Tamu Academy is a diaspora-rooted online learning platform that develops expert-led courses with subject-matter experts and knowledge holders across mental health, economics, AI, and public policy."
-        path="/about"
-      />
+      <PageMeta title={c.metaTitle} description={c.metaDescription} path="/about" />
       <PageBreadcrumbs items={[{ label: t('nav.home'), to: '/' }, { label: t('nav.about') }]} />
 
-      <PageHero
-        eyebrow={c.heroEyebrow}
-        heading={c.heroHeading}
-        subheading={c.heroSubheading}
-      />
+      {/* 1. About Tamu Academy */}
+      <PageHero eyebrow={c.heroEyebrow} heading={c.heroHeading} subheading={c.heroSubheading} />
+      <PageSection>
+        <p className="font-body" style={bodyText}>{c.heroBody}</p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem' }}>
+          <Link to="/courses" className="font-body" style={primaryBtn}>{c.exploreCourses}</Link>
+          <Link to="/register" className="font-body" style={secondaryBtn}>{c.createAccount}</Link>
+        </div>
+      </PageSection>
 
-      {/* Why Tamu Exists */}
+      {/* 2. Learning areas, with availability from the course registry */}
+      <PageSection heading={c.areasHeading} tone="tinted">
+        <p className="font-body" style={bodyText}>{c.areasIntro}</p>
+        <ul style={grid('240px')}>
+          {LEARNING_AREAS.map((area) => {
+            const name = (c.areaNames && c.areaNames[area.id]) || area.label;
+            const count = getLiveCourseSlugsForArea(area.id).length;
+            return (
+              <li key={area.id} style={{ ...card, display: 'flex', flexDirection: 'column' }}>
+                <h3 className="font-heading" style={cardTitle}>{name}</h3>
+                <p className="font-body" style={{ ...cardBody, flexGrow: 1 }}>{c.areaDescriptions && c.areaDescriptions[area.id]}</p>
+                <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.8rem', fontWeight: 500, margin: '0.9rem 0 0.6rem' }}>{availability(count)}</p>
+                <Link
+                  to={`/courses#${area.id}`}
+                  aria-label={fillTemplate(c.viewAreaLabel, { area: name })}
+                  className="font-body"
+                  style={{ color: '#f3e7cf', fontSize: '0.88rem', textDecoration: 'underline', textUnderlineOffset: '3px', alignSelf: 'flex-start' }}
+                >
+                  {c.viewArea} &rarr;
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </PageSection>
+
+      {/* 3. Why learn with Tamu Academy */}
       <PageSection heading={c.whyHeading}>
-        <p className={bodyTextClass} style={bodyText}>{c.whyP1}</p>
-        <p className={bodyTextClass} style={bodyText}>{c.whyP2}</p>
-        <p className={bodyTextClass} style={bodyText}>{c.whyP3}</p>
+        <ul style={grid('250px')}>
+          {(c.benefits || []).map((b, i) => {
+            const Icon = ICONS[i] || BookOpen;
+            return (
+              <li key={b.title} style={card}>
+                <Icon size={22} aria-hidden="true" style={{ color: '#e8b85b', marginBottom: '0.6rem' }} />
+                <h3 className="font-heading" style={cardTitle}>{b.title}</h3>
+                <p className="font-body" style={cardBody}>{b.body}</p>
+              </li>
+            );
+          })}
+        </ul>
       </PageSection>
 
-      {/* Three Pillars */}
-      <PageSection heading={c.pillarsHeading} tone="tinted">
-        <p className={bodyTextClass} style={bodyText}>{c.pillarsIntro}</p>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', margin: '1.5rem 0 1.5rem' }}>
-          {c.pillars.map((pillar) => (
-            <div key={pillar.name} style={{ padding: '1.5rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' }}>
-              <span className="font-heading" style={{ color: '#E2B652', fontSize: '1.1rem', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>{pillar.name}</span>
-              <span className={bodyTextClass} style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.93rem', fontWeight: 300, lineHeight: 1.7 }}>{pillar.desc}</span>
-            </div>
+      {/* 4. Who can learn */}
+      <PageSection heading={c.whoHeading} tone="tinted">
+        <p className="font-body" style={bodyText}>{c.whoIntro}</p>
+        <ul style={grid('200px')}>
+          {(c.audiences || []).map((a) => (
+            <li key={a} className="font-body" style={{ ...card, color: '#f3e7cf', fontSize: '0.98rem', padding: '1rem 1.2rem' }}>{a}</li>
           ))}
-        </div>
-        <p className={bodyTextClass} style={bodyText}>{c.pillarsOutro}</p>
+        </ul>
       </PageSection>
 
-      {/* Mission */}
-      <PageSection eyebrow={c.missionEyebrow}>
-        <blockquote style={{ borderLeft: '2px solid rgba(232,184,91,0.45)', paddingLeft: '1.5rem', margin: '0' }}>
-          <p className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.2vw, 1.35rem)', fontWeight: 400, fontStyle: 'italic', lineHeight: 1.7, margin: 0 }}>
-            "{c.missionQuote}"
-          </p>
-        </blockquote>
+      {/* 5. Learning for organizations */}
+      <PageSection heading={c.orgHeading} id="partnerships">
+        <p className="font-body" style={bodyText}>{c.orgBody}</p>
+        <Link to="/contact?type=partnership" className="font-body" style={secondaryBtn}>{c.orgCta}</Link>
       </PageSection>
 
-      {/* Vision */}
-      <PageSection eyebrow={c.visionEyebrow} tone="tinted">
-        <blockquote style={{ borderLeft: '2px solid rgba(232,184,91,0.45)', paddingLeft: '1.5rem', margin: '0' }}>
-          <p className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.2vw, 1.35rem)', fontWeight: 400, fontStyle: 'italic', lineHeight: 1.7, margin: 0 }}>
-            "{c.visionQuote}"
-          </p>
-        </blockquote>
+      {/* 6. Start learning */}
+      <PageSection heading={c.startHeading} tone="tinted">
+        <p className="font-body" style={bodyText}>{c.startBody}</p>
+        <Link to="/courses" className="font-body" style={primaryBtn}>{c.exploreCourses}</Link>
       </PageSection>
-
-      {/* Guiding Principles */}
-      <PageSection heading={c.principlesHeading}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.1rem' }}>
-          {c.principles.map(({ title, desc }, i) => (
-            <motion.div
-              key={title}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.5, ease: 'easeOut', delay: i * 0.06 }}
-              style={{ padding: '1.5rem', border: '1px solid rgba(232,184,91,0.14)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' }}
-            >
-              <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: '1.15rem', fontWeight: 500, margin: '0 0 0.6rem', lineHeight: 1.3 }}>{title}</h3>
-              <p className={bodyTextClass} style={{ color: 'rgba(243,234,216,0.68)', fontSize: '0.88rem', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>{desc}</p>
-            </motion.div>
-          ))}
-        </div>
-      </PageSection>
-
-      {/* Our Approach */}
-      <PageSection heading={c.approachHeading} tone="tinted">
-        <p className={bodyTextClass} style={bodyText}>{c.approachIntro}</p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginTop: '0.5rem' }}>
-          {c.approachMethods.map((m) => (
-            <span key={m} className={bodyTextClass} style={{ color: 'rgba(243,234,216,0.78)', fontSize: '0.82rem', letterSpacing: '0.06em', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '2px', padding: '0.35rem 0.85rem', fontWeight: 400 }}>{m}</span>
-          ))}
-        </div>
-      </PageSection>
-
-      {/* Diaspora Roots */}
-      <PageSection heading={c.diasporaHeading}>
-        <p className={bodyTextClass} style={bodyText}>{c.diasporaP1}</p>
-        <p className={bodyTextClass} style={bodyText}>{c.diasporaP2}</p>
-        <p className={bodyTextClass} style={bodyText}>{c.diasporaP3}</p>
-      </PageSection>
-
-      {/* Current Learning */}
-      <PageSection heading={c.currentHeading} tone="tinted">
-        <p className={bodyTextClass} style={{ ...bodyText, marginBottom: '1.25rem' }}>{c.currentP2}</p>
-        <Link to="/courses" style={{ display: 'inline-flex', alignItems: 'center', color: 'rgba(243,234,216,0.6)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>{c.ctaExplore}</Link>
-      </PageSection>
-
-      {/* Partnerships — educators and institutions */}
-      <PageSection id="partnerships">
-        <PartnershipPathway />
-      </PageSection>
-
-      {/* Current Stage */}
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-40px' }}
-        transition={{ duration: 0.6, ease: 'easeOut' }}
-        style={{ padding: '2rem 2.25rem', border: '1px solid rgba(232,184,91,0.2)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.03)', marginBottom: '2rem' }}
-      >
-        <span className={bodyTextClass} style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{c.currentStageLabel}</span>
-        <p className={bodyTextClass} style={{ color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.8, fontWeight: 300, margin: '0 0 1.25rem' }}>
-          {c.currentStageP}
-        </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
-          <Link to="/contact?type=partnership" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>{c.ctaPartnership}</Link>
-          <Link to="/contact" style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>{c.ctaGetInTouch}</Link>
-        </div>
-      </motion.div>
     </PageLayout>
   );
 }
