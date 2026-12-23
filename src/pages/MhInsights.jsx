@@ -156,7 +156,7 @@ export default function MhInsights() {
   const course = useLocalizedCourse(MENTAL_HEALTH_COURSE);
   const [loading, setLoading] = useState(true);
   const [completion, setCompletion] = useState(null);
-  const [sectionMap, setSectionMap] = useState({});
+  const [sectionMap, setSectionMap] = useState(/** @type {Record<string, any>} */ ({}));
   const [error, setError] = useState(false);
 
   useEffect(() => {

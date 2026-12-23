@@ -39,7 +39,7 @@ const buttonStyle = {
  */
 export default function SokoActionPlanActivity({ courseSlug, moduleRoute, activity, canSave, onSaved }) {
   const labels = useSokoLabels();
-  const [responses, setResponses] = useState({});
+  const [responses, setResponses] = useState(/** @type {Record<string, string>} */ ({}));
   // In the free preview there is no saved work to read.
   const { preview } = useModulePreview();
   const [loading, setLoading] = useState(true);

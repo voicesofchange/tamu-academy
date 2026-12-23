@@ -203,10 +203,10 @@ function optionLabel(i) {
 export default function MhTumainiScenario({ courseSlug, moduleSlug, scenario }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-mhtumainiscenario', UI_TEXT);
   const [activeStep, setActiveStep] = useState(0);
-  const [selections, setSelections] = useState({});
-  const [feedbacks, setFeedbacks] = useState({});
-  const [pendingDecisions, setPendingDecisions] = useState({});
-  const [decisionErrors, setDecisionErrors] = useState({});
+  const [selections, setSelections] = useState(/** @type {Record<string, number>} */ ({}));
+  const [feedbacks, setFeedbacks] = useState(/** @type {Record<string, any>} */ ({}));
+  const [pendingDecisions, setPendingDecisions] = useState(/** @type {Record<string, boolean>} */ ({}));
+  const [decisionErrors, setDecisionErrors] = useState(/** @type {Record<string, string>} */ ({}));
   const [completed, setCompleted] = useState(false);
   const [completionPending, setCompletionPending] = useState(false);
   const [completionError, setCompletionError] = useState(false);

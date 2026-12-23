@@ -50,7 +50,7 @@ export default function LaunchLanding() {
   const [email, setEmail] = useState('');
   const [consent, setConsent] = useState(false);
   const [honeypot, setHoneypot] = useState('');
-  const [errors, setErrors] = useState({});
+  const [errors, setErrors] = useState(/** @type {Record<string, string>} */ ({}));
   const [status, setStatus] = useState('idle');
   const successRef = useRef(null);
   const lastSubmit = useRef(0);

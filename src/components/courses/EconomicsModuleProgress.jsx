@@ -122,7 +122,7 @@ export default function EconomicsModuleProgress({
   const [savingKey, setSavingKey] = useState(null);
   const [completionPending, setCompletionPending] = useState(false);
   const [statusMessage, setStatusMessage] = useState(null);
-  const [modes, setModes] = useState({});
+  const [modes, setModes] = useState(/** @type {Record<string, string>} */ ({}));
 
   useEffect(() => {
     let cancelled = false;

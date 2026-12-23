@@ -64,7 +64,7 @@ const CONTENT = {
 export default function TemplateCourseQuiz({ courseSlug, moduleRoute, quiz, onPassed }) {
   const { content: c } = useTranslatedContent('template-course-quiz', CONTENT);
   const questions = (quiz && quiz.questions) || [];
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState(/** @type {Record<string, string>} */ ({}));
   const [result, setResult] = useState(null);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState(false);

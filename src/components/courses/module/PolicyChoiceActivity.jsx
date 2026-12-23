@@ -40,7 +40,7 @@ const bodyText = {
  */
 export default function PolicyChoiceActivity({ policyActivity }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-module-policychoiceactivity', UI_TEXT);
-  const [selections, setSelections] = useState({});
+  const [selections, setSelections] = useState(/** @type {Record<string, number>} */ ({}));
   const [submitted, setSubmitted] = useState(false);
 
   const {

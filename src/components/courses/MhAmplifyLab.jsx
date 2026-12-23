@@ -26,7 +26,7 @@ function Field({ id, label, prompt, value, onChange, rows = 3 }) {
 
 export default function MhAmplifyLab({ lab }) {
   const { t } = useTranslation();
-  const [fields, setFields] = useState({});
+  const [fields, setFields] = useState(/** @type {Record<string, string>} */ ({}));
   const [checks, setChecks] = useState(Array.isArray(lab.completionChecklist.items) ? new Array(lab.completionChecklist.items.length).fill(false) : []);
   const [confirmClear, setConfirmClear] = useState(false);
 

@@ -64,7 +64,7 @@ const submitStyle = {
 export default function WealthConceptCheck({ quiz, courseSlug, moduleRoute, onPassed }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-wealth-wealthconceptcheck', UI_TEXT);
   const questions = (quiz && quiz.questions) || [];
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState(/** @type {Record<string, string>} */ ({}));
   const [result, setResult] = useState(null);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState(null);

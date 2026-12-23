@@ -47,7 +47,7 @@ const quietButton = {
 
 export default function CertificateCorrection() {
   const [certificates, setCertificates] = useState(null);
-  const [userMap, setUserMap] = useState({});
+  const [userMap, setUserMap] = useState(/** @type {Record<string, any>} */ ({}));
   const [openId, setOpenId] = useState(null);
   const [newName, setNewName] = useState('');
   const [confirmed, setConfirmed] = useState(false);

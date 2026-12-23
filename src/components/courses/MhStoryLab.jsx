@@ -41,8 +41,8 @@ function SectionBox({ heading, children }) {
 export default function MhStoryLab({ courseSlug, moduleRoute, lab, onCompleted }) {
   const { content: uiText } = useTranslatedContent('ui-components-courses-mhstorylab', UI_TEXT);
   const { t } = useTranslation();
-  const [fields, setFields] = useState({});
-  const [checklist, setChecklist] = useState({});
+  const [fields, setFields] = useState(/** @type {Record<string, string>} */ ({}));
+  const [checklist, setChecklist] = useState(/** @type {Record<string, boolean>} */ ({}));
   const [showClearConfirm, setShowClearConfirm] = useState(false);
   const [ackPending, setAckPending] = useState(false);
   const [ackError, setAckError] = useState(null);
