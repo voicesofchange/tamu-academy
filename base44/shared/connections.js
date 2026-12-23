@@ -257,11 +257,14 @@ export function matchesFilters(profile, filters) {
   return true;
 }
 
-/** Publication needs every current member's consent. */
+/**
+ * Publication needs every current member's consent, and at least two
+ * members: a collaboration whose invitees have not joined yet stays private.
+ */
 export function isPublishable(collab) {
   const members = collab.member_ids || [];
   const consent = new Set(collab.publish_consent_ids || []);
-  return members.length > 0 && members.every((id) => consent.has(id));
+  return members.length >= 2 && members.every((id) => consent.has(id));
 }
 
 export function collaborationSummary(collab) {

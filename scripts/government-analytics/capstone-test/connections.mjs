@@ -34,6 +34,9 @@ for (const name of ['ConnectionProfile', 'Connection', 'ConnectionMessage', 'Con
 const clientFlag = fs.readFileSync(path.join(ROOT, 'src/lib/connections-flag.js'), 'utf8').match(/CONNECTIONS_ENABLED\s*=\s*(true|false)/)[1] === 'true';
 check('client flag mirrors the server flag', clientFlag === S.CONNECTIONS_ENABLED, `server ${S.CONNECTIONS_ENABLED}`);
 
+const REC = await import(path.join(ROOT, 'src/lib/recording-privacy.js'));
+check('Connections pages (profiles, messages, workspaces) are kept out of session recordings', ['/connections', '/connections/messages/U2', '/connections/collaborations/x', '/connections/member/U1'].every((p) => REC.isRecordingSensitivePath(p)));
+
 // ── Flag off: members locked out, admin can preview ──
 let r = await call(AMA, 'status');
 check('flag off: a member sees enabled=false', S.CONNECTIONS_ENABLED || (r.status === 200 && r.body.enabled === false));
@@ -137,6 +140,9 @@ r = await call(ben, 'getCollaboration', { collaborationId: colId });
 check('an invitee sees the summary only, without the workspace', r.status === 200 && r.body.collaboration.isInvited && !('items' in r.body.collaboration));
 r = await call(eve, 'getCollaboration', { collaborationId: colId });
 check('others cannot open the collaboration', r.status === 404);
+r = await call(ama, 'setPublishConsent', { collaborationId: colId, consent: true });
+check('a collaboration whose invitees have not joined cannot be published', r.body.published === false);
+await call(ama, 'setPublishConsent', { collaborationId: colId, consent: false });
 r = await call(ben, 'respondCollaboration', { collaborationId: colId, accept: true });
 check('Ben joins', r.body.joined === true && db.Collaboration[0].member_ids.join() === 'U1,U2');
 r = await call(ama, 'scheduleMeetings', { collaborationId: colId, startDate: '2027-01-04', titles: ['M1', 'M2', 'M3'] });

@@ -190,8 +190,6 @@ const AuthenticatedApp = () => {
         <Route path="/courses/mental-health-community-and-culture/module-7" element={<MhModule7 />} />
         <Route path="/courses/sauti-za-soko/:moduleRoute" element={<SokoLabelsProvider><SokoModule /></SokoLabelsProvider>} />
         <Route path="/courses/waiyaki-wa-hinga/:moduleRoute" element={<WaiyakiModule />} />
-        {/* Tamu Connections: public introduction; members sign in inside the page. */}
-        <Route path="/connections/*" element={<Connections />} />
       </Route>
       {/* Protected Routes — login required for progress, completion and certificates */}
       <Route element={<ProtectedRoute />}>
@@ -250,6 +248,8 @@ const AuthenticatedApp = () => {
       <Route path="/remote-pathway" element={<RemotePathway />} />
       <Route path="/stories" element={<LearnerStories />} />
       <Route path="/contact" element={<Contact />} />
+      {/* Tamu Connections: public introduction; members sign in inside the page. */}
+      <Route path="/connections/*" element={<Connections />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/partnership-inquiry" element={<PartnershipInquiry />} />
       {/* Retired routes — redirects */}

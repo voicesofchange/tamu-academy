@@ -5,7 +5,7 @@
  * recordings). Its recorder already masks every form input and email address,
  * but it would otherwise capture the text shown on the page. Lessons,
  * assessments, private reflections, certificates, the learner dashboard,
- * profile, account and contact pages show personal or sensitive information
+ * profile, account, contact and Tamu Connections pages show personal or sensitive information
  * (including Mental Health course material and a learner's own answers), so
  * on those pages the content is wrapped in the recorder's block marker
  * (`session-record-block`): the recording keeps only a blank placeholder.
@@ -34,6 +34,8 @@ const SENSITIVE_PREFIXES = [
   '/reset-password',
   '/email-preferences',
   '/programmes/intercultural-ai-leadership-lab',
+  // Tamu Connections: member profiles, private messages and collaborations.
+  '/connections',
 ];
 
 /** True when a page's content must not appear in session recordings. */
