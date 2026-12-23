@@ -66,7 +66,6 @@ const CONTENT = {
           },
         },
       ],
-      extra: null,
     },
     {
       id: 'economics-and-development',
@@ -137,7 +136,6 @@ const CONTENT = {
           },
         },
       ],
-      extra: null,
     },
     {
       id: 'ai-technology-and-digital-futures',
@@ -158,7 +156,6 @@ const CONTENT = {
           },
         },
       ],
-      extra: null,
     },
     {
       id: 'public-policy-and-governance',
@@ -182,22 +179,6 @@ const CONTENT = {
           },
         },
       ],
-      extra: {
-        eyebrow: 'For Institutions and Partners',
-        title: 'Ubuntu and the Public Good',
-        badge: 'Facilitated Partner Program',
-        content:
-          'Ubuntu and the Public Good is open now as a free self-paced course. Schools, universities and community organizations can also run it with a group as a four-week facilitated program, using the same lessons. Participants develop a one-page community-centered policy memo as their final project.',
-        details: [
-          ['Intended audience', 'Young adults ages 18–30'],
-          ['Format', 'Four weekly facilitated sessions'],
-          ['Delivery', 'Online or partner-hosted'],
-          ['Final learner product', 'One-page policy memo'],
-          ['Current status', 'Self-paced course available now; facilitated program available on request'],
-        ],
-        ctaLabel: 'Discuss a Partner Program',
-        ctaTo: '/contact?type=partnership&programme=ubuntu-and-the-public-good',
-      },
     },
     {
       id: 'waiyaki-wa-hinga',
@@ -221,7 +202,6 @@ const CONTENT = {
           },
         },
       ],
-      extra: null,
     },
   ],
   courseComponents: [
@@ -367,25 +347,6 @@ export default function Courses() {
                     return <div key={track.slug} style={{ marginBottom: '1.25rem' }}><JourneyTrackCard track={{ ...track, status: trackStatus }} /></div>;
                   })}
                 </div>
-              )}
-              {area.extra && (
-                <motion.div {...rise()} className="tamu-course-card" style={{ marginTop: '2rem', padding: '28px', background: 'rgba(255,255,255,0.5)', border: '1px solid #dac7ab', borderRadius: '4px' }}>
-                  <span className="font-body" style={{ color: '#85561a', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{area.extra.eyebrow}</span>
-                  <div style={{ marginBottom: '0.85rem' }}>
-                    <span className="font-body" style={{ color: '#9b5d1d', border: '1px solid #d7b57c', borderRadius: '20px', padding: '6px 10px', fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase' }}>{area.extra.badge}</span>
-                  </div>
-                  <h4 className="font-heading" style={{ color: '#39251b', fontSize: '24px', fontWeight: 400, lineHeight: 1.3, margin: '0 0 0.85rem' }}>{area.extra.title}</h4>
-                  <p className="font-body" style={{ color: '#796552', fontSize: '14px', lineHeight: 1.7, marginBottom: '1.25rem' }}>{area.extra.content}</p>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px,1fr))', gap: '0.65rem', marginBottom: '1.5rem' }}>
-                    {area.extra.details.map(([label, value], di) => (
-                      <div key={di} style={{ padding: '14px 18px', border: '1px solid #dcc8a8', borderRadius: '4px', background: '#fffaf1' }}>
-                        <span className="font-body" style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>{label}</span>
-                        <span className="font-body" style={{ color: '#725a46', fontSize: '13px', lineHeight: 1.6 }}>{value}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <Link to={area.extra.ctaTo} className="font-body" style={{ display: 'inline-flex', alignItems: 'center', color: '#9b5d1d', fontSize: '11px', letterSpacing: '0.13em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, borderBottom: '1px solid #c18a36', paddingBottom: '2px', transition: 'color 0.25s ease' }}>{area.extra.ctaLabel} →</Link>
-                </motion.div>
               )}
             </div>
           ))}

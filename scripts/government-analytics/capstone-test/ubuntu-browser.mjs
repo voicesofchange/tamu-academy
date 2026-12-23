@@ -2,10 +2,10 @@
 // (npx vite --port 5173). Both states are served by rewriting
 // UBUNTU_COURSE_PUBLISHED as the module is served (no file changes):
 // 1. Draft: the course has no catalog card or link anywhere; the existing
-//    partner-pilot offer in Learning Area 04 is unchanged; the overview page is
+//    former partner-program block in Learning Area 04 stays removed; the overview page is
 //    "not found" to learners and a draft preview to administrators.
 // 2. Published: exactly ONE live card links to the course in Area 04, the
-//    partner-pilot offer is still there, and the overview opens for learners.
+//    course is a regular listing only, and the overview opens for learners.
 //   node scripts/government-analytics/capstone-test/ubuntu-browser.mjs
 import { createRequire } from 'module';
 
@@ -57,7 +57,7 @@ let s = await session(false);
 await s.go('/courses');
 let a = await area(s.p);
 check('draft: no card or link to the course in Area 04', a.cards === 0 && a.links === 0);
-check('draft: the partner-program offer is shown (badge, details, enquiry link)', /Facilitated Partner Program/i.test(a.text) && /Four weekly facilitated sessions/.test(a.text) && a.pilotLink);
+check('draft: no separate partner-program block in Area 04', !/Facilitated Partner Program|Four weekly facilitated sessions|For Institutions and Partners/i.test(a.text) && !a.pilotLink);
 check('draft: no link to the course anywhere on /courses', !(await s.p.$(`a[href^="/courses/${SLUG}"]`)));
 const liveDraft = await liveCount(s.p);
 await s.go('/');
@@ -85,7 +85,7 @@ s = await session(true, { enrolled: true });
 await s.go('/courses');
 a = await area(s.p);
 check('published: exactly one live card links to the course in Area 04', a.cards === 1, `cards ${a.cards}`);
-check('published: the partner-program offer is still there, describing the self-paced course as available', /Facilitated Partner Program/i.test(a.text) && /Self-paced course available now/i.test(a.text) && !/Under development/i.test(a.text) && a.pilotLink);
+check('published: listed only as a regular course (no partner-program block, pilot link or development wording)', !/Facilitated Partner Program|four-week|For Institutions and Partners|Under development/i.test(a.text) && !a.pilotLink);
 check('published: the card gives the 6\u20138 hour estimate', /6\s*(\u2013|-|to)\s*8 hours/i.test(a.text), (a.text.match(/.{0,40}hours.{0,40}/g) || []).join(' | ').slice(0, 200));
 const livePub = await liveCount(s.p);
 check(`published: Area 04 live count rises by one (${liveDraft} \u2192 ${livePub})`, livePub === liveDraft + 1);
