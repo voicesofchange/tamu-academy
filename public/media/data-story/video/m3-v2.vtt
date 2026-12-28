@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.968
+Averages hide people.
+
+2
+00:00:02.138 --> 00:00:06.254
+Distribution and relationship charts show
+what an average cannot.
+
+3
+00:00:06.654 --> 00:00:10.770
+Watch individual households drop into bins
+of five thousand.
+
+4
+00:00:10.940 --> 00:00:13.014
+These are synthetic teaching data.
+
+5
+00:00:13.184 --> 00:00:14.861
+The bars are simply counts.
+
+6
+00:00:15.031 --> 00:00:20.107
+Most households cluster at modest incomes,
+and a long tail stretches to the right.
+
+7
+00:00:20.277 --> 00:00:22.164
+That shape is called right skew.
+
+8
+00:00:22.564 --> 00:00:27.387
+In the full synthetic dataset of two
+thousand one hundred households, the median
+
+9
+00:00:27.387 --> 00:00:32.693
+is about nineteen thousand six hundred, but
+the mean is about twenty-five thousand seven
+
+10
+00:00:32.693 --> 00:00:33.175
+hundred.
+
+11
+00:00:33.345 --> 00:00:35.750
+A few very high incomes pull the mean up.
+
+12
+00:00:35.920 --> 00:00:37.850
+The histogram makes that visible.
+
+13
+00:00:38.250 --> 00:00:43.518
+To compare distributions across groups, a
+box plot shows the median, the middle half,
+
+14
+00:00:43.518 --> 00:00:44.386
+and the range.
+
+15
+00:00:44.556 --> 00:00:49.902
+Here is electricity access by UN sub-region
+in 2023.
+
+16
+00:00:50.072 --> 00:00:53.371
+The dots show every country, because some
+groups are small.
+
+17
+00:00:53.771 --> 00:00:57.684
+Violin plots show the full shape of each
+distribution, mirrored.
+
+18
+00:00:57.854 --> 00:01:03.302
+In the synthetic data, Coastal has higher
+typical incomes than Lakeside, and a much
+
+19
+00:01:03.302 --> 00:01:04.090
+longer tail.
+
+20
+00:01:04.490 --> 00:01:06.899
+A beeswarm shows every value as a dot.
+
+21
+00:01:07.069 --> 00:01:12.883
+Here are fifty-four countries’ life
+expectancy in 2023, grouped by sub-region.
+
+22
+00:01:13.053 --> 00:01:14.290
+Nothing is hidden.
+
+23
+00:01:14.690 --> 00:01:20.384
+For relationships, start with a scatter
+plot: one dot per country, with GDP per
+
+24
+00:01:20.384 --> 00:01:23.050
+capita across and life expectancy up.
+
+25
+00:01:23.220 --> 00:01:29.430
+Higher incomes tend to go with longer lives,
+but with wide variation, and association is
+
+26
+00:01:29.430 --> 00:01:30.136
+not cause.
+
+27
+00:01:30.536 --> 00:01:33.473
+A connected scatter joins the dots in time
+order.
+
+28
+00:01:33.643 --> 00:01:40.105
+Here is Kenya’s path from 2000 to 2024
+through income and electricity access.
+
+29
+00:01:40.275 --> 00:01:44.152
+Label the years, so readers can follow the
+direction of travel.
+
+30
+00:01:44.552 --> 00:01:49.742
+And with thousands of observations, a
+binscatter plots the average within each
+
+31
+00:01:49.742 --> 00:01:55.266
+bin, here synthetic income by household
+size, to summarise the relationship without
+
+32
+00:01:55.266 --> 00:01:57.262
+a cloud of overlapping points.
+
+33
+00:01:57.662 --> 00:01:59.154
+Look beyond the average.
+
+34
+00:01:59.324 --> 00:02:03.512
+Then explore how bin width changes a
+histogram in the bin explorer.
+

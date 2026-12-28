@@ -1,0 +1,220 @@
+CHART SELECTION REFERENCE GUIDE
+Data That Tells a Story: From Numbers to Meaningful Insights (Tamu Academy)
+
+Start with the question, not the chart. Ask: am I comparing categories, showing change over time,
+showing a distribution, a relationship, parts of a whole, geography or a flow? Then pick from that family.
+
+QUICK CHOOSER
+  Compare a few categories ............ bar chart (long names) or column chart (few, short names)
+  Show a trend over time .............. line chart; area chart for one total or a composition
+  Relate two numeric variables ........ scatter plot; binscatter for very many points;
+                                        connected scatter to show two variables moving over time
+  Show how values are spread .......... histogram; box plot, violin or beeswarm to compare groups
+  Show parts of a whole ............... stacked bar or treemap; pie or donut only for 2-5 parts
+  Show flows between stages or places . Sankey diagram (one direction) or chord diagram (two-way)
+  Show values by place ................ choropleth map (rates, not counts)
+  Show a grid of values ............... heatmap (e.g. countries by years)
+
+Examples in the course use World Bank World Development Indicators unless marked SYNTHETIC.
+
+==============================================================================
+COMPARING CATEGORIES
+==============================================================================
+
+1. BAR CHART
+   What it shows: Values for categories, shown as the length of horizontal bars from a zero baseline.
+   When to use it: Comparing a value across many categories, especially with long names such as countries.
+   Data it needs: One categorical variable and one numerical value per category.
+   Strengths: Length is the most accurately judged visual encoding; long labels fit.
+   Limitations: Not for showing trends over many periods.
+   A frequent mistake: Starting the axis above zero, or leaving bars in random order instead of sorting.
+   Development example: Electricity access in 2023 for selected African countries, sorted from Egypt (100%) to Chad (12%).
+
+2. COLUMN CHART
+   What it shows: Values as vertical bars, often for a few time periods or ordered categories.
+   When to use it: Comparing a handful of periods or short category names.
+   Data it needs: A short categorical or time variable and one numerical value.
+   Strengths: Familiar and easy to read for a few periods.
+   Limitations: Crowded with many categories; long labels must be rotated.
+   A frequent mistake: Using columns for 25 years when a line would show the trend more clearly.
+   Development example: Kenya’s urban population share in 2000, 2010, 2020 and 2024.
+
+==============================================================================
+CHANGE OVER TIME
+==============================================================================
+
+3. LINE CHART
+   What it shows: Change in a continuous measure over ordered time.
+   When to use it: Showing trends, turning points and comparisons of a few series over many periods.
+   Data it needs: A time variable and one or more numerical series.
+   Strengths: Shows direction and speed of change clearly.
+   Limitations: More than four or five lines become a tangle.
+   A frequent mistake: Joining points across missing years as if values were known.
+   Development example: Kenya’s access to electricity, 2000–2024 (World Bank).
+
+4. AREA CHART
+   What it shows: A quantity over time with the area under the line filled; stacked areas show how a total divides.
+   When to use it: Emphasising volume over time, or the composition of a total over time.
+   Data it needs: A time variable and one or more additive numerical series.
+   Strengths: Conveys magnitude and composition together.
+   Limitations: Upper layers in a stack are hard to read precisely.
+   A frequent mistake: Stacking series that do not add up to a meaningful total, such as percentages of different bases.
+   Development example: Kenyans with and without electricity access, 2000–2024 (population × access share).
+
+==============================================================================
+RELATIONSHIPS
+==============================================================================
+
+5. SCATTER PLOT
+   What it shows: Each observation as a point positioned by two numerical variables.
+   When to use it: Exploring whether two variables move together, and spotting outliers.
+   Data it needs: Two numerical variables per observation.
+   Strengths: Shows direction, strength and exceptions of a relationship.
+   Limitations: Points overlap with very large datasets; shows association, not cause.
+   A frequent mistake: Drawing a straight trend line through a clearly curved relationship, or implying causation.
+   Development example: GDP per capita and life expectancy for 52 African countries in 2023.
+
+6. CONNECTED SCATTER PLOT
+   What it shows: A scatter whose points are joined in time order, showing how two variables evolved together.
+   When to use it: Telling how one place moved through two dimensions over time.
+   Data it needs: Two numerical variables and a time order for one or a few units.
+   Strengths: Reveals paths, loops and turning points.
+   Limitations: Unfamiliar to many readers; needs year labels and a clear start and end.
+   A frequent mistake: Leaving out year labels, so the reader cannot tell the direction of travel.
+   Development example: Kenya’s GDP per capita and electricity access, 2000–2024.
+
+7. BINSCATTER PLOT
+   What it shows: The average of one variable within bins of another, plotted as points.
+   When to use it: Summarising a relationship in thousands of observations without overplotting.
+   Data it needs: Two numerical variables with many observations.
+   Strengths: Clean summary of the average relationship in large data.
+   Limitations: Hides the spread within each bin.
+   A frequent mistake: Presenting bin averages as if they were individual observations.
+   Development example: Average synthetic household income by household size (2,100 households).
+
+==============================================================================
+DISTRIBUTIONS
+==============================================================================
+
+8. HISTOGRAM
+   What it shows: How many observations fall into each interval (bin) of a numerical variable.
+   When to use it: Seeing the shape of a distribution: centre, spread, skew, gaps.
+   Data it needs: One numerical variable with many observations.
+   Strengths: Shows skew and clusters that a single average hides.
+   Limitations: The picture changes with bin width; compare groups with care.
+   A frequent mistake: Leaving gaps between bars (it is not a bar chart of categories) or choosing bins that hide the shape.
+   Development example: Synthetic monthly incomes of 2,100 households: the mean (25,683) is well above the median (19,640).
+
+9. BOX AND WHISKER PLOT
+   What it shows: The median, quartiles and range (or outliers) of a distribution.
+   When to use it: Comparing distributions across several groups compactly.
+   Data it needs: One numerical variable and a grouping variable.
+   Strengths: Compact comparison of centre and spread.
+   Limitations: Hides the number of observations and the shape within the box.
+   A frequent mistake: Using box plots for very small groups (Southern Africa has only five countries) without showing the points.
+   Development example: Electricity access in 2023 by UN sub-region: Northern Africa’s median is 100%, Middle Africa’s 51.3%.
+
+10. VIOLIN PLOT
+   What it shows: A mirrored density curve showing the full shape of a distribution for each group.
+   When to use it: Comparing distribution shapes across groups with enough observations.
+   Data it needs: One numerical variable, a grouping variable and many observations per group.
+   Strengths: Shows multiple peaks and skew that a box plot hides.
+   Limitations: Smoothing can suggest values where there are none; unfamiliar to some audiences.
+   A frequent mistake: Drawing violins for a handful of observations.
+   Development example: Synthetic monthly incomes in Lakeside, Highland and Coastal (700 households each).
+
+11. BEESWARM PLOT
+   What it shows: Every observation as a dot, nudged sideways so dots do not overlap.
+   When to use it: Showing every value and the distribution at once, for dozens to a few hundred observations.
+   Data it needs: One numerical variable, optionally a grouping variable.
+   Strengths: No information is hidden; individual countries can be labelled.
+   Limitations: Does not scale to thousands of points.
+   A frequent mistake: Reading horizontal position within a group as meaningful (it is only spacing).
+   Development example: Life expectancy for each of the 54 African countries in 2023, by sub-region.
+
+==============================================================================
+PARTS OF A WHOLE
+==============================================================================
+
+12. PIE CHART
+   What it shows: Shares of one whole as slices of a circle.
+   When to use it: Two to five parts that add up to 100%, when the message is “this part is about half”.
+   Data it needs: A categorical variable and non-negative values that sum to a meaningful total.
+   Strengths: Instantly says “parts of a whole”.
+   Limitations: Angles are hard to compare precisely; useless with many slices.
+   A frequent mistake: Using slices that do not sum to a whole, or more than five or six slices.
+   Development example: Share of Africa’s people without electricity by sub-region, 2023.
+
+13. DONUT CHART
+   What it shows: A pie with the centre removed, leaving room for a label.
+   When to use it: The same cases as a pie, often for one key share.
+   Data it needs: As for a pie.
+   Strengths: The centre can hold the headline number.
+   Limitations: Arc lengths are even harder to compare than angles.
+   A frequent mistake: Decorative 3D donuts that distort the shares.
+   Development example: Kenya’s population in 2023: 31.6% urban and 68.4% rural.
+
+14. TREEMAP
+   What it shows: Parts of a whole as nested rectangles whose areas are proportional to values.
+   When to use it: Many parts, or a hierarchy such as countries within regions.
+   Data it needs: Non-negative values, optionally grouped into a hierarchy.
+   Strengths: Fits many parts in a small space and shows hierarchy.
+   Limitations: Areas are hard to compare precisely; small parts get no labels.
+   A frequent mistake: Using a treemap for values that can be negative or that do not add up.
+   Development example: Africa’s population in 2023 by country (Nigeria 15.4%, Ethiopia 8.7%, Egypt 7.7%).
+
+15. STACKED BAR CHART
+   What it shows: Bars divided into segments that show the composition of each total.
+   When to use it: Comparing totals and their composition across a few groups.
+   Data it needs: A categorical variable and two or more additive parts.
+   Strengths: Shows the total and its parts together.
+   Limitations: Only the first segment shares a common baseline; middle segments are hard to compare.
+   A frequent mistake: Too many segments, or stacking percentages from different bases.
+   Development example: People with and without electricity in each UN sub-region, 2023.
+
+==============================================================================
+FLOWS AND CONNECTIONS
+==============================================================================
+
+16. SANKEY DIAGRAM
+   What it shows: Flows between stages as bands whose widths are proportional to quantities.
+   When to use it: Showing how a quantity moves from sources to destinations through stages.
+   Data it needs: A list of flows: source, destination and an additive amount.
+   Strengths: Makes the largest flows and losses obvious.
+   Limitations: Cluttered with many small flows; exact values need labels.
+   A frequent mistake: Inputs and outputs that do not balance, so bands appear or vanish.
+   Development example: A SYNTHETIC county development budget of 10 billion shillings flowing from three sources to five sectors.
+
+17. CHORD DIAGRAM
+   What it shows: Two-way flows among a set of groups as ribbons around a circle.
+   When to use it: Showing exchanges among a handful of groups, such as migration or trade between regions.
+   Data it needs: A square matrix of flows from each group to each other group.
+   Strengths: Shows all pairwise exchanges in one view.
+   Limitations: Hard to read precisely; overwhelming with many groups.
+   A frequent mistake: Using it when a simple table or a few bars would say the same thing more clearly.
+   Development example: SYNTHETIC student exchange visits among five invented universities.
+
+==============================================================================
+GEOGRAPHY AND PATTERNS
+==============================================================================
+
+18. CHOROPLETH MAP
+   What it shows: Areas shaded by the value of a variable.
+   When to use it: Showing geographic patterns of rates, shares or per-person values.
+   Data it needs: A value per area and a geographic identifier that matches the map (such as ISO3 codes).
+   Strengths: Reveals regional patterns at a glance.
+   Limitations: Large, sparsely populated areas dominate visually; small countries and islands are hard to see.
+   A frequent mistake: Mapping totals (such as number of people) instead of rates, so big countries look worse simply because they are big.
+   Development example: Electricity access by country in 2023 (World Bank), shown in the Equal Earth projection.
+
+19. HEATMAP
+   What it shows: A grid of cells coloured by value, across two categorical or ordered dimensions.
+   When to use it: Spotting patterns across many combinations, such as country by year.
+   Data it needs: A value for each pair of categories.
+   Strengths: Packs a lot of data into a small space; trends and gaps stand out.
+   Limitations: Colour is less precise than position; needs a clear legend.
+   A frequent mistake: Using a rainbow colour scale, which creates false boundaries and fails for colour-blind readers.
+   Development example: Electricity access for eight East African countries, 2000–2024.
+
+------------------------------------------------------------------------------
+Independently developed by Tamu Academy. Not affiliated with or endorsed by the World Bank.

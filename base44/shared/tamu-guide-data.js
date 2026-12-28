@@ -115,6 +115,17 @@ export const TAMU_GUIDE_COURSES = [
     format: 'Self-paced, with practical activities, a budget calculator and a self-assessed memo',
   },
   {
+    slug: 'data-that-tells-a-story',
+    title: 'Data That Tells a Story: From Numbers to Meaningful Insights',
+    shortDescription:
+      'A six-module, multimedia course in data literacy, visualization and storytelling: thinking with data, preparing and merging datasets, choosing among nineteen chart types, designing clear and trustworthy charts, maps, dashboards and infographics, and data storytelling for public impact. Uses real World Bank data on the 54 African countries (with a focus on Kenya), narrated videos with captions, interactive demonstrations and downloadable datasets. Ends with a self-assessed capstone data story; no reviewer is needed. Listed in Learning Area 02 (Economics and Development). Independently developed by Tamu Academy; not affiliated with or endorsed by the World Bank, the United Nations or any other institution.',
+    moduleCount: 6,
+    estimatedTime: 'About 8 hours of lessons, videos and checks, plus activities and the capstone project',
+    overviewRoute: '/courses/data-that-tells-a-story',
+    level: 'Beginner to intermediate',
+    format: 'Self-paced, with narrated videos, interactive demonstrations, datasets and a self-assessed capstone',
+  },
+  {
     slug: 'waiyaki-wa-hinga',
     title: 'Waiyaki wa Hinga: Leadership, Resistance and Historical Memory',
     shortDescription:

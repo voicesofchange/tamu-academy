@@ -1,0 +1,173 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.283
+An effective chart is built from parts, and
+each part has a job.
+
+2
+00:00:04.683 --> 00:00:09.536
+The title states the finding: youth
+unemployment in Kenya more than doubled.
+
+3
+00:00:09.706 --> 00:00:12.707
+The subtitle defines exactly what is
+measured.
+
+4
+00:00:12.877 --> 00:00:14.909
+The axis title gives the unit.
+
+5
+00:00:15.079 --> 00:00:17.179
+Direct labels replace a legend.
+
+6
+00:00:17.349 --> 00:00:19.752
+One highlight colour focuses attention.
+
+7
+00:00:19.922 --> 00:00:21.944
+An annotation points to the change.
+
+8
+00:00:22.114 --> 00:00:26.859
+And the source line gives the indicator
+code, the retrieval date, and a caveat.
+
+9
+00:00:27.259 --> 00:00:29.847
+A label title only names the topic.
+
+10
+00:00:30.017 --> 00:00:34.201
+An insight title states the finding, so
+readers know what to look for.
+
+11
+00:00:34.371 --> 00:00:39.191
+Put the precise definition in the subtitle,
+and always check that the chart truly
+
+12
+00:00:39.191 --> 00:00:41.095
+supports the claim in the title.
+
+13
+00:00:41.495 --> 00:00:49.043
+Here is the claim tested: from seven point
+three percent in 2014 to fifteen point five
+
+14
+00:00:49.043 --> 00:00:50.447
+percent in 2024.
+
+15
+00:00:50.617 --> 00:00:52.000
+That is more than double.
+
+16
+00:00:52.400 --> 00:00:55.299
+Here is the finished chart with every
+element in place.
+
+17
+00:00:55.469 --> 00:01:01.302
+Kenya is highlighted in gold, while
+Ethiopia, Rwanda, Tanzania and Uganda remain
+
+18
+00:01:01.302 --> 00:01:02.760
+in grey for context.
+
+19
+00:01:02.930 --> 00:01:06.572
+Each line is labelled at its end, so no
+legend is needed.
+
+20
+00:01:06.742 --> 00:01:11.702
+Values are rounded to one decimal place,
+because the data do not support more
+
+21
+00:01:11.702 --> 00:01:12.346
+precision.
+
+22
+00:01:12.746 --> 00:01:18.017
+And here is what a complete source line
+contains: the organisation, the indicator
+
+23
+00:01:18.017 --> 00:01:23.743
+name and code, the years shown, the date you
+retrieved the data, and any caveat, such as
+
+24
+00:01:23.743 --> 00:01:27.517
+these being modelled estimates that are
+revised over time.
+
+25
+00:01:27.687 --> 00:01:31.342
+With that line, any reader can find and
+check your exact series.
+
+26
+00:01:31.742 --> 00:01:33.622
+Check your own charts the same way.
+
+27
+00:01:33.792 --> 00:01:36.395
+Could a stranger tell exactly what is
+measured?
+
+28
+00:01:36.565 --> 00:01:38.168
+Is every unit stated?
+
+29
+00:01:38.338 --> 00:01:41.325
+Does the title match what the chart actually
+shows?
+
+30
+00:01:41.495 --> 00:01:44.488
+And could they find the same data again from
+your source line?
+
+31
+00:01:44.888 --> 00:01:48.570
+One more element is easy to forget:
+alternative text.
+
+32
+00:01:48.740 --> 00:01:52.689
+Readers who use a screen reader cannot see
+the chart, so describe it.
+
+33
+00:01:52.859 --> 00:01:58.213
+Name the chart type, state the main message,
+give the key values and years, and say where
+
+34
+00:01:58.213 --> 00:01:59.838
+the full data can be found.
+
+35
+00:02:00.008 --> 00:02:05.003
+Good alternative text is a short version of
+your insight title and source line.
+
+36
+00:02:05.403 --> 00:02:08.613
+A complete source lets any reader check
+every claim.
+
+37
+00:02:08.783 --> 00:02:11.389
+Next: how bad design distorts data.
+

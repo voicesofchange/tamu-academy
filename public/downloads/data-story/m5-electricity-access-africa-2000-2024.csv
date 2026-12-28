@@ -1,0 +1,1351 @@
+iso3,country,un_m49_subregion,year,electricity_access_pct,electricity_access_urban_pct,electricity_access_rural_pct,population
+AGO,Angola,Middle Africa,2000,24.2,44.9,3.5,16194869
+AGO,Angola,Middle Africa,2001,20,30,9.5,16747208
+AGO,Angola,Middle Africa,2002,26.3,47.7,2.8,17327699
+AGO,Angola,Middle Africa,2003,27.4,49,2.3,17943712
+AGO,Angola,Middle Africa,2004,28.4,50.4,1.7,18600423
+AGO,Angola,Middle Africa,2005,29.4,51.8,1,19291161
+AGO,Angola,Middle Africa,2006,30.5,53.3,0.7,20015279
+AGO,Angola,Middle Africa,2007,37.5,66.1,,20778561
+AGO,Angola,Middle Africa,2008,38.5,61.3,6.6,21578655
+AGO,Angola,Middle Africa,2009,33.8,57.7,,22414773
+AGO,Angola,Middle Africa,2010,35,73.6,,23294825
+AGO,Angola,Middle Africa,2011,34.6,82.5,,24218352
+AGO,Angola,Middle Africa,2012,37.3,70.3,,25177394
+AGO,Angola,Middle Africa,2013,38.4,68.6,,26165620
+AGO,Angola,Middle Africa,2014,32,51,,27160769
+AGO,Angola,Middle Africa,2015,42,64,3.8,28157798
+AGO,Angola,Middle Africa,2016,41.8,67.9,,29183070
+AGO,Angola,Middle Africa,2017,42.9,69.4,,30234839
+AGO,Angola,Middle Africa,2018,45.3,65.3,7.3,31297155
+AGO,Angola,Middle Africa,2019,45.6,72.2,,32375632
+AGO,Angola,Middle Africa,2020,47,73.6,,33451132
+AGO,Angola,Middle Africa,2021,48.2,75,,34532429
+AGO,Angola,Middle Africa,2022,48.5,76.2,,35635029
+AGO,Angola,Middle Africa,2023,51.1,77.9,,36749906
+AGO,Angola,Middle Africa,2024,55.5,78,1.3,37885849
+BDI,Burundi,Eastern Africa,2000,2.5,49.6,,6470194
+BDI,Burundi,Eastern Africa,2001,2.8,49.9,,6634365
+BDI,Burundi,Eastern Africa,2002,3.1,50.2,,6824132
+BDI,Burundi,Eastern Africa,2003,3.4,50.5,,7043154
+BDI,Burundi,Eastern Africa,2004,3.7,50.8,,7310656
+BDI,Burundi,Eastern Africa,2005,3.2,45,,7587299
+BDI,Burundi,Eastern Africa,2006,2.7,51.5,,7865547
+BDI,Burundi,Eastern Africa,2007,4.7,51.8,,8161874
+BDI,Burundi,Eastern Africa,2008,4.8,39.6,0.9,8505637
+BDI,Burundi,Eastern Africa,2009,5.4,52.6,,8947646
+BDI,Burundi,Eastern Africa,2010,5.3,49,,9376444
+BDI,Burundi,Eastern Africa,2011,6.2,53.4,,9717978
+BDI,Burundi,Eastern Africa,2012,6.5,58.5,,10071028
+BDI,Burundi,Eastern Africa,2013,6.9,52.4,1,10439341
+BDI,Burundi,Eastern Africa,2014,7,52.1,1,10799785
+BDI,Burundi,Eastern Africa,2015,7.9,56.5,1.2,11047580
+BDI,Burundi,Eastern Africa,2016,8.5,57.6,1.5,11239451
+BDI,Burundi,Eastern Africa,2017,9.3,61.8,1.7,11506762
+BDI,Burundi,Eastern Africa,2018,9.5,59.8,2,11859446
+BDI,Burundi,Eastern Africa,2019,9.8,60.8,2,12255336
+BDI,Burundi,Eastern Africa,2020,9.1,60.5,0.9,12617036
+BDI,Burundi,Eastern Africa,2021,10.2,62.8,1.6,12965481
+BDI,Burundi,Eastern Africa,2022,10.3,64,1.7,13321097
+BDI,Burundi,Eastern Africa,2023,11.6,65,2.3,13689450
+BDI,Burundi,Eastern Africa,2024,20.1,70,3.6,14047786
+BEN,Benin,Western Africa,2000,21.5,47.5,5.4,7221619
+BEN,Benin,Western Africa,2001,21.9,49.6,4.4,7445596
+BEN,Benin,Western Africa,2002,23.4,49.2,6.8,7675426
+BEN,Benin,Western Africa,2003,24.3,50.1,7.4,7913070
+BEN,Benin,Western Africa,2004,25.2,51,7.9,8159094
+BEN,Benin,Western Africa,2005,26.1,51.9,8.5,8426144
+BEN,Benin,Western Africa,2006,27.9,56.6,7.9,8693242
+BEN,Benin,Western Africa,2007,28,53.8,9.7,8953969
+BEN,Benin,Western Africa,2008,29,54.7,10.3,9228466
+BEN,Benin,Western Africa,2009,30,55.7,10.9,9509423
+BEN,Benin,Western Africa,2010,34.2,65.4,10.6,9797484
+BEN,Benin,Western Africa,2011,36.9,67,13.6,10093623
+BEN,Benin,Western Africa,2012,38.4,68.6,14.6,10397657
+BEN,Benin,Western Africa,2013,34.7,61,13.4,10708834
+BEN,Benin,Western Africa,2014,34.1,55.8,16.2,11030004
+BEN,Benin,Western Africa,2015,29.6,51.7,11.1,11360681
+BEN,Benin,Western Africa,2016,37,62.5,15.2,11697842
+BEN,Benin,Western Africa,2017,34.5,54.2,17.2,12039780
+BEN,Benin,Western Africa,2018,39,64.3,16.3,12383347
+BEN,Benin,Western Africa,2019,40,65.2,16.9,12726755
+BEN,Benin,Western Africa,2020,41,66.1,17.4,13070169
+BEN,Benin,Western Africa,2021,42,67,18,13413417
+BEN,Benin,Western Africa,2022,56.5,71.1,45.5,13759501
+BEN,Benin,Western Africa,2023,57,70.3,43.7,14111034
+BEN,Benin,Western Africa,2024,59,71.6,45,14462724
+BFA,Burkina Faso,Western Africa,2000,9.1,40.4,2.3,11925546
+BFA,Burkina Faso,Western Africa,2001,9.5,41.5,2.2,12295001
+BFA,Burkina Faso,Western Africa,2002,9.9,42.6,2.1,12680897
+BFA,Burkina Faso,Western Africa,2003,11.4,52.4,1.2,13082532
+BFA,Burkina Faso,Western Africa,2004,10.7,44.8,1.8,13500533
+BFA,Burkina Faso,Western Africa,2005,11.1,45.9,1.6,13932123
+BFA,Burkina Faso,Western Africa,2006,11.6,47,1.4,14373707
+BFA,Burkina Faso,Western Africa,2007,12,48.2,1.2,14816307
+BFA,Burkina Faso,Western Africa,2008,12.5,49.4,1.2,15258093
+BFA,Burkina Faso,Western Africa,2009,12.6,44.4,2.6,15710066
+BFA,Burkina Faso,Western Africa,2010,13.1,48.5,1.5,16176498
+BFA,Burkina Faso,Western Africa,2011,14.8,53.1,1.9,16661908
+BFA,Burkina Faso,Western Africa,2012,15.1,54.3,1.5,17172287
+BFA,Burkina Faso,Western Africa,2013,15.4,55.5,1,17695409
+BFA,Burkina Faso,Western Africa,2014,19.2,58.4,4.7,18229461
+BFA,Burkina Faso,Western Africa,2015,16.2,58.2,,18777487
+BFA,Burkina Faso,Western Africa,2016,16.6,59.7,,19334856
+BFA,Burkina Faso,Western Africa,2017,17,61.4,,19894407
+BFA,Burkina Faso,Western Africa,2018,14.4,62.3,,20438288
+BFA,Burkina Faso,Western Africa,2019,17.6,64.6,,20961952
+BFA,Burkina Faso,Western Africa,2020,18.5,66.1,,21478690
+BFA,Burkina Faso,Western Africa,2021,19,67.6,,21995243
+BFA,Burkina Faso,Western Africa,2022,19.5,60.5,3.4,22509038
+BFA,Burkina Faso,Western Africa,2023,21.7,62.6,2,23025776
+BFA,Burkina Faso,Western Africa,2024,34,87.8,12.7,23548781
+BWA,Botswana,Southern Africa,2000,26.5,39.2,12.1,1677382
+BWA,Botswana,Southern Africa,2001,24.8,37,10.4,1712254
+BWA,Botswana,Southern Africa,2002,27,44.2,6.4,1744763
+BWA,Botswana,Southern Africa,2003,33.1,46.7,16.4,1775736
+BWA,Botswana,Southern Africa,2004,35.3,49.2,17.9,1807146
+BWA,Botswana,Southern Africa,2005,37.5,51.7,19.3,1839877
+BWA,Botswana,Southern Africa,2006,39.7,54.3,20.7,1874516
+BWA,Botswana,Southern Africa,2007,41.9,56.9,21.3,1911201
+BWA,Botswana,Southern Africa,2008,44.5,60.1,21.6,1949970
+BWA,Botswana,Southern Africa,2009,43.4,60.8,16.2,1990673
+BWA,Botswana,Southern Africa,2010,52,68.2,25.2,2033111
+BWA,Botswana,Southern Africa,2011,53.2,69.1,25.2,2073535
+BWA,Botswana,Southern Africa,2012,56,72.6,25.3,2108617
+BWA,Botswana,Southern Africa,2013,58,74.8,25.9,2140682
+BWA,Botswana,Southern Africa,2014,60,76.8,26.8,2172044
+BWA,Botswana,Southern Africa,2015,62.1,79.6,26.5,2203273
+BWA,Botswana,Southern Africa,2016,64.2,80.9,28.8,2234776
+BWA,Botswana,Southern Africa,2017,67.4,84,31,2266747
+BWA,Botswana,Southern Africa,2018,68.3,85.5,29.1,2299141
+BWA,Botswana,Southern Africa,2019,70.1,88,27.9,2332083
+BWA,Botswana,Southern Africa,2020,71.8,90.6,26.2,2365894
+BWA,Botswana,Southern Africa,2021,73.7,93.1,25,2401441
+BWA,Botswana,Southern Africa,2022,75.9,95.5,25,2439892
+BWA,Botswana,Southern Africa,2023,76,97.7,25,2480244
+BWA,Botswana,Southern Africa,2024,80.2,96.7,45.9,2521139
+CAF,Central African Republic,Middle Africa,2000,6,15.6,,3833416
+CAF,Central African Republic,Middle Africa,2001,5.7,13.9,0.8,3919487
+CAF,Central African Republic,Middle Africa,2002,6.1,14.8,0.9,4006077
+CAF,Central African Republic,Middle Africa,2003,6.6,15.7,1,4103086
+CAF,Central African Republic,Middle Africa,2004,7,16.6,1.1,4192826
+CAF,Central African Republic,Middle Africa,2005,7.4,17.6,1.2,4288810
+CAF,Central African Republic,Middle Africa,2006,7.8,20.3,,4377579
+CAF,Central African Republic,Middle Africa,2007,8.4,19.6,1.4,4462770
+CAF,Central African Republic,Middle Africa,2008,7.5,11.9,4.7,4558984
+CAF,Central African Republic,Middle Africa,2009,9.4,21.6,1.7,4529047
+CAF,Central African Republic,Middle Africa,2010,9.8,24.9,,4492995
+CAF,Central African Republic,Middle Africa,2011,10.4,26.1,,4565021
+CAF,Central African Republic,Middle Africa,2012,11,27.1,0.5,4610848
+CAF,Central African Republic,Middle Africa,2013,11.5,28,0.7,4642419
+CAF,Central African Republic,Middle Africa,2014,12,28.8,0.8,4623182
+CAF,Central African Republic,Middle Africa,2015,12.7,29.7,1.3,4629320
+CAF,Central African Republic,Middle Africa,2016,13.4,30.5,1.7,4713663
+CAF,Central African Republic,Middle Africa,2017,14.1,31.4,2.1,4793511
+CAF,Central African Republic,Middle Africa,2018,14.6,32.2,2.2,4878657
+CAF,Central African Republic,Middle Africa,2019,14.3,32.1,1.5,4944703
+CAF,Central African Republic,Middle Africa,2020,15.4,33.9,1.9,5026628
+CAF,Central African Republic,Middle Africa,2021,15.7,34.7,1.6,5112100
+CAF,Central African Republic,Middle Africa,2022,15.7,34.7,1.6,5098039
+CAF,Central African Republic,Middle Africa,2023,17.6,37.4,2.3,5152421
+CAF,Central African Republic,Middle Africa,2024,18.2,38.8,2,5330690
+CIV,Cote d'Ivoire,Western Africa,2000,48.7,81.6,23.8,17699004
+CIV,Cote d'Ivoire,Western Africa,2001,49.7,82.1,24.6,18178913
+CIV,Cote d'Ivoire,Western Africa,2002,51.4,82.7,26.8,18654771
+CIV,Cote d'Ivoire,Western Africa,2003,51.5,83.3,26.1,19125542
+CIV,Cote d'Ivoire,Western Africa,2004,52.4,83.9,26.9,19595000
+CIV,Cote d'Ivoire,Western Africa,2005,58.9,86.4,36.2,20068458
+CIV,Cote d'Ivoire,Western Africa,2006,60.2,91.2,34.1,20546802
+CIV,Cote d'Ivoire,Western Africa,2007,55.3,85.8,29.3,21030558
+CIV,Cote d'Ivoire,Western Africa,2008,60.3,88.8,35.6,21514439
+CIV,Cote d'Ivoire,Western Africa,2009,57.3,87.2,31,21997940
+CIV,Cote d'Ivoire,Western Africa,2010,58.4,87.9,31.9,22488065
+CIV,Cote d'Ivoire,Western Africa,2011,55.8,88.1,26.3,22982000
+CIV,Cote d'Ivoire,Western Africa,2012,55.8,88.1,25.8,23467078
+CIV,Cote d'Ivoire,Western Africa,2013,61.5,89.9,34.5,23939775
+CIV,Cote d'Ivoire,Western Africa,2014,61.9,90.6,34.3,24527395
+CIV,Cote d'Ivoire,Western Africa,2015,62.6,86.5,39.2,25246342
+CIV,Cote d'Ivoire,Western Africa,2016,64.3,92,36.7,25989405
+CIV,Cote d'Ivoire,Western Africa,2017,65.6,92.5,38.4,26733372
+CIV,Cote d'Ivoire,Western Africa,2018,67.1,93.1,40.4,27464173
+CIV,Cote d'Ivoire,Western Africa,2019,68.6,93.7,42.1,28193009
+CIV,Cote d'Ivoire,Western Africa,2020,69.9,94.3,43.7,28915449
+CIV,Cote d'Ivoire,Western Africa,2021,71.1,94.9,45.2,29639736
+CIV,Cote d'Ivoire,Western Africa,2022,70.4,95,45.3,30395002
+CIV,Cote d'Ivoire,Western Africa,2023,72.4,93.9,48,31165654
+CIV,Cote d'Ivoire,Western Africa,2024,72.9,94.3,47.7,31934230
+CMR,Cameroon,Middle Africa,2000,41,79,9.2,14912631
+CMR,Cameroon,Middle Africa,2001,46.2,84,13.9,15309490
+CMR,Cameroon,Middle Africa,2002,44,78.5,13.8,15725528
+CMR,Cameroon,Middle Africa,2003,45.1,79.3,14.3,16160340
+CMR,Cameroon,Middle Africa,2004,47.1,77.1,19.5,16610487
+CMR,Cameroon,Middle Africa,2005,47.2,80.9,15.4,17074594
+CMR,Cameroon,Middle Africa,2006,49,73,25.8,17550407
+CMR,Cameroon,Middle Africa,2007,48.2,90.4,6.4,18049896
+CMR,Cameroon,Middle Africa,2008,50.6,83.5,17.1,18574056
+CMR,Cameroon,Middle Africa,2009,51.7,84.4,17.7,19113974
+CMR,Cameroon,Middle Africa,2010,52.8,87.4,16.1,19668066
+CMR,Cameroon,Middle Africa,2011,53.7,87.5,16.8,20232304
+CMR,Cameroon,Middle Africa,2012,55.2,88.2,18.3,20809529
+CMR,Cameroon,Middle Africa,2013,56.3,88.5,19.5,21402376
+CMR,Cameroon,Middle Africa,2014,56.8,89.2,18.8,22059893
+CMR,Cameroon,Middle Africa,2015,58.6,89.8,21.2,22763414
+CMR,Cameroon,Middle Africa,2016,59.8,90.6,21.8,23454161
+CMR,Cameroon,Middle Africa,2017,60.9,91.4,22.4,24128601
+CMR,Cameroon,Middle Africa,2018,62.2,90,26.3,24806383
+CMR,Cameroon,Middle Africa,2019,63.2,93.1,23.6,25506095
+CMR,Cameroon,Middle Africa,2020,64.3,93.9,24.2,26210558
+CMR,Cameroon,Middle Africa,2021,65.4,94.7,24.8,26915758
+CMR,Cameroon,Middle Africa,2022,71,94,25,27632771
+CMR,Cameroon,Middle Africa,2023,72,95.8,26,28372687
+CMR,Cameroon,Middle Africa,2024,72,95.6,42.7,29123744
+COD,"Congo, Dem. Rep.",Middle Africa,2000,6.7,20,,50507442
+COD,"Congo, Dem. Rep.",Middle Africa,2001,7.1,23.9,,52132646
+COD,"Congo, Dem. Rep.",Middle Africa,2002,7.7,25.4,,53750524
+COD,"Congo, Dem. Rep.",Middle Africa,2003,8.3,26.9,,55343867
+COD,"Congo, Dem. Rep.",Middle Africa,2004,9,28.4,,56997741
+COD,"Congo, Dem. Rep.",Middle Africa,2005,6,30,,58775724
+COD,"Congo, Dem. Rep.",Middle Africa,2006,10.2,31.4,,60615908
+COD,"Congo, Dem. Rep.",Middle Africa,2007,15.2,36.6,1.8,62477752
+COD,"Congo, Dem. Rep.",Middle Africa,2008,11.6,34.6,,64390664
+COD,"Congo, Dem. Rep.",Middle Africa,2009,12.3,36.2,,66412044
+COD,"Congo, Dem. Rep.",Middle Africa,2010,13,37.8,,68563038
+COD,"Congo, Dem. Rep.",Middle Africa,2011,13.7,39.4,,70849311
+COD,"Congo, Dem. Rep.",Middle Africa,2012,15.4,40.8,,73254618
+COD,"Congo, Dem. Rep.",Middle Africa,2013,15.2,42.5,,75789395
+COD,"Congo, Dem. Rep.",Middle Africa,2014,13.5,42,,78403242
+COD,"Congo, Dem. Rep.",Middle Africa,2015,16.6,37.5,1,81035531
+COD,"Congo, Dem. Rep.",Middle Africa,2016,17.3,38.6,1,83956415
+COD,"Congo, Dem. Rep.",Middle Africa,2017,18,39.7,1,87083398
+COD,"Congo, Dem. Rep.",Middle Africa,2018,18.7,40.8,1,90047644
+COD,"Congo, Dem. Rep.",Middle Africa,2019,19.1,41.2,1,92947442
+COD,"Congo, Dem. Rep.",Middle Africa,2020,20.1,42.8,1,95989998
+COD,"Congo, Dem. Rep.",Middle Africa,2021,20.8,43.8,1,99148932
+COD,"Congo, Dem. Rep.",Middle Africa,2022,21.5,45.3,1,102396968
+COD,"Congo, Dem. Rep.",Middle Africa,2023,22.1,55.6,1,105789731
+COD,"Congo, Dem. Rep.",Middle Africa,2024,22.5,55,1,109276265
+COG,"Congo, Rep.",Middle Africa,2000,29.4,46.2,5.6,3151345
+COG,"Congo, Rep.",Middle Africa,2001,30.3,47.1,6,3272537
+COG,"Congo, Rep.",Middle Africa,2002,31.2,48,6.4,3350771
+COG,"Congo, Rep.",Middle Africa,2003,32.1,49,6.8,3445753
+COG,"Congo, Rep.",Middle Africa,2004,33,49.9,7.2,3565554
+COG,"Congo, Rep.",Middle Africa,2005,33.8,50.8,7.2,3696393
+COG,"Congo, Rep.",Middle Africa,2006,34.9,51.8,7.9,3837409
+COG,"Congo, Rep.",Middle Africa,2007,35.8,52.8,8.2,3980430
+COG,"Congo, Rep.",Middle Africa,2008,36.8,53.8,8.6,4113517
+COG,"Congo, Rep.",Middle Africa,2009,37.1,53.6,9.2,4281219
+COG,"Congo, Rep.",Middle Africa,2010,40,57.1,10.7,4462290
+COG,"Congo, Rep.",Middle Africa,2011,40.8,58.1,10.5,4609724
+COG,"Congo, Rep.",Middle Africa,2012,41.6,58.9,10.6,4740450
+COG,"Congo, Rep.",Middle Africa,2013,42.5,60.1,10.4,4857099
+COG,"Congo, Rep.",Middle Africa,2014,43.4,61,10.7,4975880
+COG,"Congo, Rep.",Middle Africa,2015,44.3,61.8,11.1,5097581
+COG,"Congo, Rep.",Middle Africa,2016,45.3,62.7,11.6,5222536
+COG,"Congo, Rep.",Middle Africa,2017,46.2,63.6,11.8,5351011
+COG,"Congo, Rep.",Middle Africa,2018,47,64.5,11.8,5483118
+COG,"Congo, Rep.",Middle Africa,2019,47.7,65.3,11.4,5616661
+COG,"Congo, Rep.",Middle Africa,2020,48.7,66.2,11.8,5752791
+COG,"Congo, Rep.",Middle Africa,2021,49.7,67,12.4,5892183
+COG,"Congo, Rep.",Middle Africa,2022,50.6,67.5,13,6035104
+COG,"Congo, Rep.",Middle Africa,2023,51.3,69.4,10.8,6182885
+COG,"Congo, Rep.",Middle Africa,2024,53,72,19.4,6332961
+COM,Comoros,Eastern Africa,2000,39.8,64.4,30.2,536080
+COM,Comoros,Eastern Africa,2001,42,66,32.7,547220
+COM,Comoros,Eastern Africa,2002,44.8,74.6,33.2,558923
+COM,Comoros,Eastern Africa,2003,46.5,69.4,37.6,569798
+COM,Comoros,Eastern Africa,2004,48.7,71.1,40.1,580704
+COM,Comoros,Eastern Africa,2005,51,72.8,42.5,592677
+COM,Comoros,Eastern Africa,2006,53.2,74.5,45,604753
+COM,Comoros,Eastern Africa,2007,55.5,76.3,47.5,616927
+COM,Comoros,Eastern Africa,2008,57.8,78,50,629307
+COM,Comoros,Eastern Africa,2009,60.1,79.8,52.5,641947
+COM,Comoros,Eastern Africa,2010,69.7,85,63.7,654836
+COM,Comoros,Eastern Africa,2011,69.3,84.9,63.3,668056
+COM,Comoros,Eastern Africa,2012,69.3,85.1,63.1,681630
+COM,Comoros,Eastern Africa,2013,69.4,87,62.5,696192
+COM,Comoros,Eastern Africa,2014,71.8,88.7,65,711503
+COM,Comoros,Eastern Africa,2015,74.1,90.5,67.6,726682
+COM,Comoros,Eastern Africa,2016,76.4,92.2,70.1,741741
+COM,Comoros,Eastern Africa,2017,78.7,93.9,72.6,756669
+COM,Comoros,Eastern Africa,2018,81,95.6,75.1,771590
+COM,Comoros,Eastern Africa,2019,83.3,97.3,77.6,786578
+COM,Comoros,Eastern Africa,2020,85.6,99,80.1,802163
+COM,Comoros,Eastern Africa,2021,87.9,100,82.9,818174
+COM,Comoros,Eastern Africa,2022,89.9,100,85.7,834188
+COM,Comoros,Eastern Africa,2023,89.8,98.3,86.1,850387
+COM,Comoros,Eastern Africa,2024,91.7,98.5,88.2,866628
+CPV,Cabo Verde,Western Africa,2000,58.6,81.9,31.8,453317
+CPV,Cabo Verde,Western Africa,2001,60.3,82.5,33.9,460293
+CPV,Cabo Verde,Western Africa,2002,58.6,81.3,30.7,467046
+CPV,Cabo Verde,Western Africa,2003,63.7,83.6,38.3,473383
+CPV,Cabo Verde,Western Africa,2004,65.4,84.2,40.6,479370
+CPV,Cabo Verde,Western Africa,2005,67,85,42.5,485115
+CPV,Cabo Verde,Western Africa,2006,68.8,85.4,45.4,490728
+CPV,Cabo Verde,Western Africa,2007,70.5,86,48,496190
+CPV,Cabo Verde,Western Africa,2008,72.3,86.7,50.6,501355
+CPV,Cabo Verde,Western Africa,2009,74.1,87.3,53.4,506141
+CPV,Cabo Verde,Western Africa,2010,81.1,90.6,65.7,509784
+CPV,Cabo Verde,Western Africa,2011,82.3,91,67.8,511447
+CPV,Cabo Verde,Western Africa,2012,83.2,91.4,69.5,511955
+CPV,Cabo Verde,Western Africa,2013,84.3,91.7,71.5,512225
+CPV,Cabo Verde,Western Africa,2014,85.3,91.9,73.8,512326
+CPV,Cabo Verde,Western Africa,2015,86.4,92.1,76.2,512394
+CPV,Cabo Verde,Western Africa,2016,87.5,92.3,78.8,512554
+CPV,Cabo Verde,Western Africa,2017,88.6,92.5,81.2,512893
+CPV,Cabo Verde,Western Africa,2018,90.2,93.1,84.6,513415
+CPV,Cabo Verde,Western Africa,2019,91.4,93.5,87.3,514104
+CPV,Cabo Verde,Western Africa,2020,93.7,94.3,92.7,514679
+CPV,Cabo Verde,Western Africa,2021,95.5,94.9,96.9,516649
+CPV,Cabo Verde,Western Africa,2022,97.1,95.3,97.4,519741
+CPV,Cabo Verde,Western Africa,2023,98.6,96.5,96.9,522331
+CPV,Cabo Verde,Western Africa,2024,98.4,98.6,97.7,524877
+DJI,Djibouti,Eastern Africa,2000,56,56.5,54,747318
+DJI,Djibouti,Eastern Africa,2001,56.1,57.2,52.5,771313
+DJI,Djibouti,Eastern Africa,2002,49.7,56.9,26.1,795574
+DJI,Djibouti,Eastern Africa,2003,56.4,58.6,49.2,813519
+DJI,Djibouti,Eastern Africa,2004,56.6,59.3,47.6,826124
+DJI,Djibouti,Eastern Africa,2005,56.8,60,45.9,839167
+DJI,Djibouti,Eastern Africa,2006,55.5,62.4,32.6,855764
+DJI,Djibouti,Eastern Africa,2007,57.2,61.5,42.6,874528
+DJI,Djibouti,Eastern Africa,2008,57.4,62.3,40.9,892734
+DJI,Djibouti,Eastern Africa,2009,57.6,63.1,39.2,911527
+DJI,Djibouti,Eastern Africa,2010,57.9,64,37.5,930251
+DJI,Djibouti,Eastern Africa,2011,58.1,64.8,35.8,948558
+DJI,Djibouti,Eastern Africa,2012,54.6,64.2,22.1,966747
+DJI,Djibouti,Eastern Africa,2013,58.6,66.4,32.5,984824
+DJI,Djibouti,Eastern Africa,2014,58.9,67.1,30.8,1002717
+DJI,Djibouti,Eastern Africa,2015,59.1,67.9,29.1,1020313
+DJI,Djibouti,Eastern Africa,2016,59.8,68.6,29.5,1037653
+DJI,Djibouti,Eastern Africa,2017,60.2,70,,1054841
+DJI,Djibouti,Eastern Africa,2018,62.4,70.6,33.6,1071882
+DJI,Djibouti,Eastern Africa,2019,64.7,71.6,40.3,1088709
+DJI,Djibouti,Eastern Africa,2020,64.5,72.6,35.8,1105188
+DJI,Djibouti,Eastern Africa,2021,65.4,73.5,36.6,1121248
+DJI,Djibouti,Eastern Africa,2022,65,72.8,37.3,1137096
+DJI,Djibouti,Eastern Africa,2023,65.2,74.6,37,1152944
+DJI,Djibouti,Eastern Africa,2024,69.2,74.9,53.9,1168722
+DZA,Algeria,Northern Africa,2000,98.6,99.5,97.4,30903893
+DZA,Algeria,Northern Africa,2001,98.6,99.4,97.4,31331221
+DZA,Algeria,Northern Africa,2002,98.6,99.4,97.4,31750835
+DZA,Algeria,Northern Africa,2003,98.6,99.3,97.4,32175818
+DZA,Algeria,Northern Africa,2004,98.6,99.3,97.4,32628286
+DZA,Algeria,Northern Africa,2005,98.6,99.3,97.4,33109249
+DZA,Algeria,Northern Africa,2006,98.7,99.4,97.4,33623506
+DZA,Algeria,Northern Africa,2007,98.7,99.4,97.4,34189416
+DZA,Algeria,Northern Africa,2008,99.3,100,97.9,34816961
+DZA,Algeria,Northern Africa,2009,98.8,99.5,97.4,35490445
+DZA,Algeria,Northern Africa,2010,98.9,99.6,97.5,36188236
+DZA,Algeria,Northern Africa,2011,99,99.7,97.6,36903376
+DZA,Algeria,Northern Africa,2012,98.8,99.3,97.7,37646166
+DZA,Algeria,Northern Africa,2013,99.2,99.8,97.8,38414171
+DZA,Algeria,Northern Africa,2014,99.3,99.9,97.9,39205031
+DZA,Algeria,Northern Africa,2015,99.4,99.9,98.1,40019529
+DZA,Algeria,Northern Africa,2016,99.4,99.9,98.3,40850721
+DZA,Algeria,Northern Africa,2017,99.5,99.9,98.6,41689299
+DZA,Algeria,Northern Africa,2018,99.6,99.9,98.9,42505035
+DZA,Algeria,Northern Africa,2019,99.5,99.8,98.7,43294546
+DZA,Algeria,Northern Africa,2020,99.7,99.9,99.1,44042091
+DZA,Algeria,Northern Africa,2021,99.8,100,99.3,44761099
+DZA,Algeria,Northern Africa,2022,100,100,99.3,45477389
+DZA,Algeria,Northern Africa,2023,100,100,100,46164219
+DZA,Algeria,Northern Africa,2024,100,100,100,46814308
+EGY,"Egypt, Arab Rep.",Northern Africa,2000,97.7,99.5,96.4,73083284
+EGY,"Egypt, Arab Rep.",Northern Africa,2001,97.4,99.3,95.9,74652029
+EGY,"Egypt, Arab Rep.",Northern Africa,2002,97.5,99.3,96.2,76239137
+EGY,"Egypt, Arab Rep.",Northern Africa,2003,98.8,99.7,98.1,77853548
+EGY,"Egypt, Arab Rep.",Northern Africa,2004,97.8,99.8,96.4,79477443
+EGY,"Egypt, Arab Rep.",Northern Africa,2005,99.4,99.8,99.1,81101004
+EGY,"Egypt, Arab Rep.",Northern Africa,2006,99,99.3,98.8,82700403
+EGY,"Egypt, Arab Rep.",Northern Africa,2007,98.4,99.4,97.7,84276225
+EGY,"Egypt, Arab Rep.",Northern Africa,2008,99.8,99.9,99.7,85864789
+EGY,"Egypt, Arab Rep.",Northern Africa,2009,98.9,99.5,98.4,87501636
+EGY,"Egypt, Arab Rep.",Northern Africa,2010,99.4,99.7,99.1,89196072
+EGY,"Egypt, Arab Rep.",Northern Africa,2011,99.4,99.7,99.2,91093059
+EGY,"Egypt, Arab Rep.",Northern Africa,2012,99.7,99.5,99.8,93161001
+EGY,"Egypt, Arab Rep.",Northern Africa,2013,99.9,99.9,99.9,95333553
+EGY,"Egypt, Arab Rep.",Northern Africa,2014,99.8,99.9,99.7,97528654
+EGY,"Egypt, Arab Rep.",Northern Africa,2015,99.3,99.1,99.4,99597342
+EGY,"Egypt, Arab Rep.",Northern Africa,2016,100,100,100,101644589
+EGY,"Egypt, Arab Rep.",Northern Africa,2017,100,100,100,103696057
+EGY,"Egypt, Arab Rep.",Northern Africa,2018,100,100,100,105682094
+EGY,"Egypt, Arab Rep.",Northern Africa,2019,100,100,100,107553158
+EGY,"Egypt, Arab Rep.",Northern Africa,2020,100,100,100,109315124
+EGY,"Egypt, Arab Rep.",Northern Africa,2021,100,100,100,110957008
+EGY,"Egypt, Arab Rep.",Northern Africa,2022,100,100,100,112618250
+EGY,"Egypt, Arab Rep.",Northern Africa,2023,100,100,100,114535772
+EGY,"Egypt, Arab Rep.",Northern Africa,2024,100,100,100,116538258
+ERI,Eritrea,Eastern Africa,2000,29.3,79.2,11.2,2247031
+ERI,Eritrea,Eastern Africa,2001,30.3,78.9,11.9,2312079
+ERI,Eritrea,Eastern Africa,2002,32.2,78.3,14,2392978
+ERI,Eritrea,Eastern Africa,2003,32.4,78.5,13.3,2493903
+ERI,Eritrea,Eastern Africa,2004,33.4,78.3,14.1,2598284
+ERI,Eritrea,Eastern Africa,2005,34.5,78.1,14.8,2661215
+ERI,Eritrea,Eastern Africa,2006,35.6,77.9,15.6,2703502
+ERI,Eritrea,Eastern Africa,2007,36.7,77.8,16.4,2743222
+ERI,Eritrea,Eastern Africa,2008,37.8,77.7,17.2,2816327
+ERI,Eritrea,Eastern Africa,2009,38.9,77.6,18.5,2887885
+ERI,Eritrea,Eastern Africa,2010,40.1,77.5,19.8,2945186
+ERI,Eritrea,Eastern Africa,2011,41.2,77.3,21.1,2998485
+ERI,Eritrea,Eastern Africa,2012,42.3,77.2,22.4,3036988
+ERI,Eritrea,Eastern Africa,2013,43.5,77.1,23.8,3074360
+ERI,Eritrea,Eastern Africa,2014,44.6,77,25.1,3095173
+ERI,Eritrea,Eastern Africa,2015,45.8,76.8,26.6,3105546
+ERI,Eritrea,Eastern Africa,2016,46.9,76.7,28,3124698
+ERI,Eritrea,Eastern Africa,2017,48,76.5,29.5,3150347
+ERI,Eritrea,Eastern Africa,2018,49.1,76.3,31,3192760
+ERI,Eritrea,Eastern Africa,2019,50.3,76.1,32.5,3240194
+ERI,Eritrea,Eastern Africa,2020,51.4,75.9,34.1,3291271
+ERI,Eritrea,Eastern Africa,2021,52.5,75.7,35.7,3350183
+ERI,Eritrea,Eastern Africa,2022,55.4,75.5,36,3409447
+ERI,Eritrea,Eastern Africa,2023,54.4,77.1,37.1,3470390
+ERI,Eritrea,Eastern Africa,2024,55.3,78.1,43.2,3535603
+ETH,Ethiopia,Eastern Africa,2000,12.7,76.2,1.7,67411494
+ETH,Ethiopia,Eastern Africa,2001,10.2,79.3,,69487762
+ETH,Ethiopia,Eastern Africa,2002,11.9,79.9,,71635517
+ETH,Ethiopia,Eastern Africa,2003,13.5,80.6,1.4,73832663
+ETH,Ethiopia,Eastern Africa,2004,15.2,81.2,3.1,76077206
+ETH,Ethiopia,Eastern Africa,2005,14,85.7,0.6,78367470
+ETH,Ethiopia,Eastern Africa,2006,18.6,82.6,6.5,80703490
+ETH,Ethiopia,Eastern Africa,2007,20.3,83.3,8.2,83103217
+ETH,Ethiopia,Eastern Africa,2008,22,84,9.7,85543668
+ETH,Ethiopia,Eastern Africa,2009,23.7,84.8,11.3,88007636
+ETH,Ethiopia,Eastern Africa,2010,25.5,85.6,12.9,90538514
+ETH,Ethiopia,Eastern Africa,2011,23,85.2,9.6,93149970
+ETH,Ethiopia,Eastern Africa,2012,29,87.1,16.1,95798767
+ETH,Ethiopia,Eastern Africa,2013,30.8,87.8,17.8,98438751
+ETH,Ethiopia,Eastern Africa,2014,27.2,92,12,101115610
+ETH,Ethiopia,Eastern Africa,2015,29,85,15.5,103867135
+ETH,Ethiopia,Eastern Africa,2016,42.9,85.4,32.4,106718162
+ETH,Ethiopia,Eastern Africa,2017,44.3,96.6,31,109666481
+ETH,Ethiopia,Eastern Africa,2018,44.8,91.8,32.5,112664152
+ETH,Ethiopia,Eastern Africa,2019,48,92.7,36,115737383
+ETH,Ethiopia,Eastern Africa,2020,51.1,93.5,39.4,118917671
+ETH,Ethiopia,Eastern Africa,2021,54.2,94.3,42.8,122138588
+ETH,Ethiopia,Eastern Africa,2022,55,94,43,125384287
+ETH,Ethiopia,Eastern Africa,2023,55.4,94.7,43.6,128691692
+ETH,Ethiopia,Eastern Africa,2024,56.6,95.1,44.8,132059767
+GAB,Gabon,Middle Africa,2000,73.6,90.2,11.6,1275572
+GAB,Gabon,Middle Africa,2001,77.2,91.4,21.5,1309589
+GAB,Gabon,Middle Africa,2002,77.8,91.7,21,1345135
+GAB,Gabon,Middle Africa,2003,78.5,92,20.6,1382350
+GAB,Gabon,Middle Africa,2004,79.2,92.3,20.1,1421609
+GAB,Gabon,Middle Africa,2005,81.6,93.2,27.1,1463495
+GAB,Gabon,Middle Africa,2006,80.5,93,19.2,1508337
+GAB,Gabon,Middle Africa,2007,81.3,93.4,18.7,1556237
+GAB,Gabon,Middle Africa,2008,82,93.8,18.3,1607175
+GAB,Gabon,Middle Africa,2009,82.7,94.2,17.9,1661556
+GAB,Gabon,Middle Africa,2010,89.3,96,50,1719879
+GAB,Gabon,Middle Africa,2011,88.7,96.2,42.4,1781985
+GAB,Gabon,Middle Africa,2012,89.3,98.1,32.3,1846889
+GAB,Gabon,Middle Africa,2013,86.4,94.3,32.8,1913059
+GAB,Gabon,Middle Africa,2014,87.1,96.6,19.8,1978399
+GAB,Gabon,Middle Africa,2015,87.3,96.7,18.1,2040989
+GAB,Gabon,Middle Africa,2016,88.1,97,18.9,2100306
+GAB,Gabon,Middle Africa,2017,86.3,97.8,,2156900
+GAB,Gabon,Middle Africa,2018,89.6,97.7,21.3,2212318
+GAB,Gabon,Middle Africa,2019,90.3,98,22.8,2267706
+GAB,Gabon,Middle Africa,2020,91.1,98.4,24.7,2322539
+GAB,Gabon,Middle Africa,2021,91.8,98.7,26.8,2376722
+GAB,Gabon,Middle Africa,2022,93.5,98.5,29,2430747
+GAB,Gabon,Middle Africa,2023,94.1,99.2,29,2484789
+GAB,Gabon,Middle Africa,2024,95.1,99,51.3,2538952
+GHA,Ghana,Western Africa,2000,43.7,80.5,14.9,19637087
+GHA,Ghana,Western Africa,2001,44.8,78.9,17.4,20167069
+GHA,Ghana,Western Africa,2002,46.8,79.5,19.8,20729388
+GHA,Ghana,Western Africa,2003,48.3,76.9,24,21296705
+GHA,Ghana,Western Africa,2004,50.8,80.7,24.7,21868298
+GHA,Ghana,Western Africa,2005,41.2,78.4,7.9,22449438
+GHA,Ghana,Western Africa,2006,55.1,80.7,31.4,23040702
+GHA,Ghana,Western Africa,2007,56.9,82.7,32.4,23642279
+GHA,Ghana,Western Africa,2008,60.5,84.8,36.8,24249946
+GHA,Ghana,Western Africa,2009,61.1,84.2,37.9,24862664
+GHA,Ghana,Western Africa,2010,64.2,72.8,55.4,25474995
+GHA,Ghana,Western Africa,2011,64.1,85,42,26095088
+GHA,Ghana,Western Africa,2012,56.5,86.8,23.6,26734268
+GHA,Ghana,Western Africa,2013,70.7,88.5,50.8,27386193
+GHA,Ghana,Western Africa,2014,78.3,90.8,64,28041592
+GHA,Ghana,Western Africa,2015,74,88.4,57,28696068
+GHA,Ghana,Western Africa,2016,79.3,89.8,66.6,29356742
+GHA,Ghana,Western Africa,2017,79,90,65.3,30008354
+GHA,Ghana,Western Africa,2018,80.4,89.9,68.3,30637585
+GHA,Ghana,Western Africa,2019,83.5,93.8,70,31258945
+GHA,Ghana,Western Africa,2020,85.4,94.6,73.1,31887809
+GHA,Ghana,Western Africa,2021,86.3,95.2,74,32518665
+GHA,Ghana,Western Africa,2022,85.1,95,71.6,33149152
+GHA,Ghana,Western Africa,2023,89.5,97.5,77.8,33787914
+GHA,Ghana,Western Africa,2024,91.9,98.6,82.6,34427414
+GIN,Guinea,Western Africa,2000,15.2,55.9,,8428832
+GIN,Guinea,Western Africa,2001,16.4,57.5,,8539960
+GIN,Guinea,Western Africa,2002,17.7,59,,8674066
+GIN,Guinea,Western Africa,2003,18.9,60.6,,8870781
+GIN,Guinea,Western Africa,2004,20.2,62.1,,9062726
+GIN,Guinea,Western Africa,2005,20.2,63.8,,9245844
+GIN,Guinea,Western Africa,2006,22.8,65.3,2.2,9441171
+GIN,Guinea,Western Africa,2007,24.1,66.9,3.1,9662281
+GIN,Guinea,Western Africa,2008,25.4,68.5,4,9898870
+GIN,Guinea,Western Africa,2009,26.7,70.2,5,10143534
+GIN,Guinea,Western Africa,2010,28.1,71.9,5.9,10396086
+GIN,Guinea,Western Africa,2011,29.5,73.5,6.8,10656810
+GIN,Guinea,Western Africa,2012,26.2,74.2,1.2,10921581
+GIN,Guinea,Western Africa,2013,32.2,76.9,8.6,11191873
+GIN,Guinea,Western Africa,2014,33.5,78.6,9.5,11472924
+GIN,Guinea,Western Africa,2015,34.9,80.1,10.4,11767070
+GIN,Guinea,Western Africa,2016,33.5,82.2,6.7,12073030
+GIN,Guinea,Western Africa,2017,35.4,83.4,8.6,12385659
+GIN,Guinea,Western Africa,2018,45,86.7,21.4,12704774
+GIN,Guinea,Western Africa,2019,42.2,86,17,13034346
+GIN,Guinea,Western Africa,2020,44.7,88.3,19.3,13371183
+GIN,Guinea,Western Africa,2021,46.8,89.8,21.3,13710513
+GIN,Guinea,Western Africa,2022,47.7,91,21.3,14055137
+GIN,Guinea,Western Africa,2023,51.1,92.5,25.7,14405468
+GIN,Guinea,Western Africa,2024,53.8,93.6,29.4,14754785
+GMB,"Gambia, The",Western Africa,2000,34.3,51.2,18.8,1455084
+GMB,"Gambia, The",Western Africa,2001,29.9,51.1,9.8,1495011
+GMB,"Gambia, The",Western Africa,2002,31.5,52.5,10.8,1535691
+GMB,"Gambia, The",Western Africa,2003,27.8,54,1,1577611
+GMB,"Gambia, The",Western Africa,2004,34.8,55.4,13,1621312
+GMB,"Gambia, The",Western Africa,2005,30.5,54.4,4.5,1667037
+GMB,"Gambia, The",Western Africa,2006,38.1,58.4,15.3,1715275
+GMB,"Gambia, The",Western Africa,2007,39.8,60,16.5,1765774
+GMB,"Gambia, The",Western Africa,2008,41.5,61.5,17.7,1817852
+GMB,"Gambia, The",Western Africa,2009,43.2,63.1,18.8,1871422
+GMB,"Gambia, The",Western Africa,2010,46.8,64.7,24.3,1926630
+GMB,"Gambia, The",Western Africa,2011,48.3,66.3,25.1,1983784
+GMB,"Gambia, The",Western Africa,2012,49.9,67.8,25.9,2043094
+GMB,"Gambia, The",Western Africa,2013,51.5,67,30.3,2103820
+GMB,"Gambia, The",Western Africa,2014,53,70.9,27.8,2164528
+GMB,"Gambia, The",Western Africa,2015,54.7,72.5,28.9,2224529
+GMB,"Gambia, The",Western Africa,2016,56.4,74,30,2283769
+GMB,"Gambia, The",Western Africa,2017,56.2,79.4,20.5,2342189
+GMB,"Gambia, The",Western Africa,2018,60.3,76.4,,2399632
+GMB,"Gambia, The",Western Africa,2019,62.1,78.6,,2456844
+GMB,"Gambia, The",Western Africa,2020,62.2,80.9,31,2515733
+GMB,"Gambia, The",Western Africa,2021,63.7,82.6,31.2,2576010
+GMB,"Gambia, The",Western Africa,2022,65.4,82.8,31.5,2636470
+GMB,"Gambia, The",Western Africa,2023,66.9,85.3,35.3,2697845
+GMB,"Gambia, The",Western Africa,2024,69,85.6,39.2,2759988
+GNB,Guinea-Bissau,Western Africa,2000,,23.8,,1234741
+GNB,Guinea-Bissau,Western Africa,2001,,24,,1261273
+GNB,Guinea-Bissau,Western Africa,2002,1.3,24.3,,1289307
+GNB,Guinea-Bissau,Western Africa,2003,2.6,24.6,,1318806
+GNB,Guinea-Bissau,Western Africa,2004,3.9,24.9,,1349563
+GNB,Guinea-Bissau,Western Africa,2005,5.2,25.2,,1381585
+GNB,Guinea-Bissau,Western Africa,2006,14.5,34.4,2.1,1415303
+GNB,Guinea-Bissau,Western Africa,2007,7.9,25.9,,1450986
+GNB,Guinea-Bissau,Western Africa,2008,9.3,26.3,,1488054
+GNB,Guinea-Bissau,Western Africa,2009,4.7,26.7,,1526377
+GNB,Guinea-Bissau,Western Africa,2010,6,11.8,2.1,1566347
+GNB,Guinea-Bissau,Western Africa,2011,13.5,27.5,4,1608076
+GNB,Guinea-Bissau,Western Africa,2012,14.9,27.9,6,1651417
+GNB,Guinea-Bissau,Western Africa,2013,16.3,28.3,8,1695973
+GNB,Guinea-Bissau,Western Africa,2014,17.2,33.1,5.8,1741122
+GNB,Guinea-Bissau,Western Africa,2015,20.1,35.5,8.9,1786457
+GNB,Guinea-Bissau,Western Africa,2016,22.9,39.7,10.5,1831893
+GNB,Guinea-Bissau,Western Africa,2017,26,43.9,12.5,1877072
+GNB,Guinea-Bissau,Western Africa,2018,28.4,48.1,13.3,1922168
+GNB,Guinea-Bissau,Western Africa,2019,30.9,52.3,14.3,1967696
+GNB,Guinea-Bissau,Western Africa,2020,33.4,56.4,15.1,2013255
+GNB,Guinea-Bissau,Western Africa,2021,35.8,60.5,15.8,2058841
+GNB,Guinea-Bissau,Western Africa,2022,37.4,61,17,2105529
+GNB,Guinea-Bissau,Western Africa,2023,40.5,64.3,20.7,2153339
+GNB,Guinea-Bissau,Western Africa,2024,43.7,65.6,24.9,2201352
+GNQ,Equatorial Guinea,Middle Africa,2000,64.8,94.5,36.2,703279
+GNQ,Equatorial Guinea,Middle Africa,2001,64.9,94.3,34.5,749836
+GNQ,Equatorial Guinea,Middle Africa,2002,64.9,94,32.6,797957
+GNQ,Equatorial Guinea,Middle Africa,2003,64.9,93.8,30.6,847862
+GNQ,Equatorial Guinea,Middle Africa,2004,64.9,93.5,28.6,899917
+GNQ,Equatorial Guinea,Middle Africa,2005,65,93.3,26.3,947367
+GNQ,Equatorial Guinea,Middle Africa,2006,65.1,93.1,24,990343
+GNQ,Equatorial Guinea,Middle Africa,2007,65.1,92.9,21.5,1036044
+GNQ,Equatorial Guinea,Middle Africa,2008,65.2,92.7,18.9,1084530
+GNQ,Equatorial Guinea,Middle Africa,2009,65.4,92.6,16.2,1135673
+GNQ,Equatorial Guinea,Middle Africa,2010,66.1,93.2,13.8,1189085
+GNQ,Equatorial Guinea,Middle Africa,2011,66.1,93.1,10.1,1241835
+GNQ,Equatorial Guinea,Middle Africa,2012,65.7,92.2,6.8,1293483
+GNQ,Equatorial Guinea,Middle Africa,2013,65.9,92,6.2,1346218
+GNQ,Equatorial Guinea,Middle Africa,2014,66,91.8,5.5,1399828
+GNQ,Equatorial Guinea,Middle Africa,2015,66.1,91.7,4.8,1453923
+GNQ,Equatorial Guinea,Middle Africa,2016,66.2,91.4,4.1,1508186
+GNQ,Equatorial Guinea,Middle Africa,2017,66.4,91.2,3.5,1562396
+GNQ,Equatorial Guinea,Middle Africa,2018,66.5,91,2.9,1616422
+GNQ,Equatorial Guinea,Middle Africa,2019,66.6,90.8,2.4,1670177
+GNQ,Equatorial Guinea,Middle Africa,2020,66.7,90.5,1.8,1716468
+GNQ,Equatorial Guinea,Middle Africa,2021,66.8,90.3,1.4,1758786
+GNQ,Equatorial Guinea,Middle Africa,2022,67,89.8,1.4,1803545
+GNQ,Equatorial Guinea,Middle Africa,2023,66.9,89,2.4,1847549
+GNQ,Equatorial Guinea,Middle Africa,2024,65.1,89.3,5.1,1892516
+KEN,Kenya,Eastern Africa,2000,15.2,49.9,6.6,30642890
+KEN,Kenya,Eastern Africa,2001,17,51.6,8.3,31619170
+KEN,Kenya,Eastern Africa,2002,18.9,53.3,10,32629808
+KEN,Kenya,Eastern Africa,2003,16,50.2,6.9,33652223
+KEN,Kenya,Eastern Africa,2004,22.6,56.7,13.4,34713455
+KEN,Kenya,Eastern Africa,2005,24.5,58.5,15.1,35796484
+KEN,Kenya,Eastern Africa,2006,26.4,60.2,16.9,36904008
+KEN,Kenya,Eastern Africa,2007,28.3,62,18.6,38036349
+KEN,Kenya,Eastern Africa,2008,30.3,63.8,20.4,39206351
+KEN,Kenya,Eastern Africa,2009,23,65.6,10.1,40408891
+KEN,Kenya,Eastern Africa,2010,19.2,58.2,7.2,41598567
+KEN,Kenya,Eastern Africa,2011,36.2,69.3,25.7,42758461
+KEN,Kenya,Eastern Africa,2012,38.1,71.1,27.5,43888303
+KEN,Kenya,Eastern Africa,2013,40.1,73,29.3,44986791
+KEN,Kenya,Eastern Africa,2014,36,68.4,25.1,46051440
+KEN,Kenya,Eastern Africa,2015,41.6,78.1,29,47088526
+KEN,Kenya,Eastern Africa,2016,53.1,84.3,42.1,48139687
+KEN,Kenya,Eastern Africa,2017,55.8,83.6,45.8,49197766
+KEN,Kenya,Eastern Africa,2018,61.2,87.2,51.6,50207107
+KEN,Kenya,Eastern Africa,2019,69.7,90.8,61.7,51202827
+KEN,Kenya,Eastern Africa,2020,71.5,94.1,62.7,52217334
+KEN,Kenya,Eastern Africa,2021,76.5,97.5,68.2,53219166
+KEN,Kenya,Eastern Africa,2022,76,98,68.4,54252461
+KEN,Kenya,Eastern Africa,2023,76.2,96,67.9,55339003
+KEN,Kenya,Eastern Africa,2024,77,98.1,67.1,56432944
+LBR,Liberia,Western Africa,2000,,,,2928117
+LBR,Liberia,Western Africa,2001,,,,3015338
+LBR,Liberia,Western Africa,2002,,,,3094782
+LBR,Liberia,Western Africa,2003,,,,3119532
+LBR,Liberia,Western Africa,2004,,,,3156892
+LBR,Liberia,Western Africa,2005,,,,3301015
+LBR,Liberia,Western Africa,2006,,,,3490787
+LBR,Liberia,Western Africa,2007,3,6.9,,3669050
+LBR,Liberia,Western Africa,2008,1.3,3.6,,3821003
+LBR,Liberia,Western Africa,2009,1.9,3.5,,3943028
+LBR,Liberia,Western Africa,2010,5.3,9.9,1,4058890
+LBR,Liberia,Western Africa,2011,4.1,7.2,1.2,4221178
+LBR,Liberia,Western Africa,2012,9.3,16.1,2.8,4373043
+LBR,Liberia,Western Africa,2013,9.8,16.4,3.5,4470239
+LBR,Liberia,Western Africa,2014,9.4,14.8,4.1,4564293
+LBR,Liberia,Western Africa,2015,15.2,25.4,5.2,4659431
+LBR,Liberia,Western Africa,2016,17.7,31.2,4.1,4755608
+LBR,Liberia,Western Africa,2017,24.2,40.5,7.4,4848925
+LBR,Liberia,Western Africa,2018,22.8,37.2,7.7,4944726
+LBR,Liberia,Western Africa,2019,23.1,37,8.3,5043721
+LBR,Liberia,Western Africa,2020,27.6,45.4,8.1,5149463
+LBR,Liberia,Western Africa,2021,29.8,49.5,8.1,5259323
+LBR,Liberia,Western Africa,2022,31.8,53.7,14.9,5373294
+LBR,Liberia,Western Africa,2023,32.5,52.7,9.3,5493031
+LBR,Liberia,Western Africa,2024,34.9,55.5,9.2,5612817
+LBY,Libya,Northern Africa,2000,99.8,100,99.2,5305021
+LBY,Libya,Northern Africa,2001,96.9,99.9,87.3,5403639
+LBY,Libya,Northern Africa,2002,95.2,99.9,79.8,5508410
+LBY,Libya,Northern Africa,2003,93.5,100,72.2,5619398
+LBY,Libya,Northern Africa,2004,91.8,100,64.5,5736693
+LBY,Libya,Northern Africa,2005,90.1,100,56.9,5858798
+LBY,Libya,Northern Africa,2006,88.4,100,49.2,5980211
+LBY,Libya,Northern Africa,2007,86.8,100,41.4,6104380
+LBY,Libya,Northern Africa,2008,85.1,100,33.6,6235430
+LBY,Libya,Northern Africa,2009,83.5,100,25.6,6366686
+LBY,Libya,Northern Africa,2010,81.9,100,17.5,6497839
+LBY,Libya,Northern Africa,2011,80.3,100,9.3,6343203
+LBY,Libya,Northern Africa,2012,78.7,100,0.8,6179328
+LBY,Libya,Northern Africa,2013,77.1,100,,6304628
+LBY,Libya,Northern Africa,2014,75.5,100,,6427252
+LBY,Libya,Northern Africa,2015,73.8,100,,6531819
+LBY,Libya,Northern Africa,2016,72.2,100,,6632126
+LBY,Libya,Northern Africa,2017,70.6,100,,6738770
+LBY,Libya,Northern Africa,2018,67,100,,6849055
+LBY,Libya,Northern Africa,2019,68.5,100,,6951033
+LBY,Libya,Northern Africa,2020,69.4,100,,7045399
+LBY,Libya,Northern Africa,2021,70.2,100,,7135175
+LBY,Libya,Northern Africa,2022,70,100,,7223805
+LBY,Libya,Northern Africa,2023,73.2,100,,7305659
+LBY,Libya,Northern Africa,2024,77.4,100,,7381023
+LSO,Lesotho,Southern Africa,2000,4.3,13.6,2,2003913
+LSO,Lesotho,Southern Africa,2001,1.3,18.1,,2000853
+LSO,Lesotho,Southern Africa,2002,3.4,21.2,,1994679
+LSO,Lesotho,Southern Africa,2003,5.4,24.3,,1985059
+LSO,Lesotho,Southern Africa,2004,6.8,26.2,1.4,1971129
+LSO,Lesotho,Southern Africa,2005,9.6,30.4,3.7,1953076
+LSO,Lesotho,Southern Africa,2006,9.7,33.6,2.6,1945063
+LSO,Lesotho,Southern Africa,2007,13.9,36.7,6.9,1953268
+LSO,Lesotho,Southern Africa,2008,16,39.9,8.6,1966541
+LSO,Lesotho,Southern Africa,2009,17,43.2,8.6,1980883
+LSO,Lesotho,Southern Africa,2010,17,55.2,4.4,1996251
+LSO,Lesotho,Southern Africa,2011,22.5,57.2,10.8,2014009
+LSO,Lesotho,Southern Africa,2012,20.6,59.1,7.2,2034354
+LSO,Lesotho,Southern Africa,2013,26.9,61,14.8,2056504
+LSO,Lesotho,Southern Africa,2014,27.8,61.5,15.6,2080089
+LSO,Lesotho,Southern Africa,2015,31.8,64.6,19.7,2104611
+LSO,Lesotho,Southern Africa,2016,35.1,66.4,23.3,2130422
+LSO,Lesotho,Southern Africa,2017,33.7,68.8,20.2,2157110
+LSO,Lesotho,Southern Africa,2018,47,70.7,,2183603
+LSO,Lesotho,Southern Africa,2019,44.6,74.4,32.6,2209405
+LSO,Lesotho,Southern Africa,2020,47.5,77.5,35.2,2235727
+LSO,Lesotho,Southern Africa,2021,50.4,80.6,37.7,2261542
+LSO,Lesotho,Southern Africa,2022,50,83.6,38,2286110
+LSO,Lesotho,Southern Africa,2023,57.3,85,45.2,2311472
+LSO,Lesotho,Southern Africa,2024,60.6,85.2,41.4,2337423
+MAR,Morocco,Northern Africa,2000,69.8,92.1,44.4,28423435
+MAR,Morocco,Northern Africa,2001,71.6,92.5,47.3,28814643
+MAR,Morocco,Northern Africa,2002,73.3,92.9,50.3,29198142
+MAR,Morocco,Northern Africa,2003,75.1,93.4,53.4,29571415
+MAR,Morocco,Northern Africa,2004,78.2,94.6,58.4,29953018
+MAR,Morocco,Northern Africa,2005,78.6,94.3,59.3,30358144
+MAR,Morocco,Northern Africa,2006,96.5,99.3,93,30771178
+MAR,Morocco,Northern Africa,2007,82.2,95.3,65.4,31186468
+MAR,Morocco,Northern Africa,2008,84.1,95.9,68.5,31606767
+MAR,Morocco,Northern Africa,2009,85.9,96.4,71.7,32030778
+MAR,Morocco,Northern Africa,2010,95.7,97.7,92.9,32467016
+MAR,Morocco,Northern Africa,2011,96.1,98.1,93.2,32912588
+MAR,Morocco,Northern Africa,2012,96.4,98.4,93.6,33355241
+MAR,Morocco,Northern Africa,2013,97.2,98.7,95,33787571
+MAR,Morocco,Northern Africa,2014,97.3,99.2,94.4,34204780
+MAR,Morocco,Northern Africa,2015,97.3,99.7,93.6,34607588
+MAR,Morocco,Northern Africa,2016,97.8,99.3,95.4,35023457
+MAR,Morocco,Northern Africa,2017,100,100,100,35446392
+MAR,Morocco,Northern Africa,2018,98.1,99.3,96.1,35839760
+MAR,Morocco,Northern Africa,2019,99.6,100,98.9,36210898
+MAR,Morocco,Northern Africa,2020,100,100,100,36584208
+MAR,Morocco,Northern Africa,2021,100,100,100,36954442
+MAR,Morocco,Northern Africa,2022,100,100,100,37329064
+MAR,Morocco,Northern Africa,2023,100,100,100,37712505
+MAR,Morocco,Northern Africa,2024,100,100,100,38081173
+MDG,Madagascar,Eastern Africa,2000,12.6,47.9,,16516338
+MDG,Madagascar,Eastern Africa,2001,14.8,42.1,4.5,17032939
+MDG,Madagascar,Eastern Africa,2002,14,50,,17549913
+MDG,Madagascar,Eastern Africa,2003,20.3,52.7,7.7,18071854
+MDG,Madagascar,Eastern Africa,2004,15.3,52,0.9,18606608
+MDG,Madagascar,Eastern Africa,2005,16,53.1,1,19159707
+MDG,Madagascar,Eastern Africa,2006,16.8,54.2,1.2,19730909
+MDG,Madagascar,Eastern Africa,2007,17.5,55.3,1.3,20318583
+MDG,Madagascar,Eastern Africa,2008,18.3,56.4,1.4,20923840
+MDG,Madagascar,Eastern Africa,2009,17.4,68.6,,21547280
+MDG,Madagascar,Eastern Africa,2010,12.3,39.1,,22183340
+MDG,Madagascar,Eastern Africa,2011,14.3,61.5,,22822300
+MDG,Madagascar,Eastern Africa,2012,18.7,72.8,,23462438
+MDG,Madagascar,Eastern Africa,2013,12.9,60.7,,24109290
+MDG,Madagascar,Eastern Africa,2014,23,63.2,1.7,24764348
+MDG,Madagascar,Eastern Africa,2015,23.8,64.3,1.7,25426702
+MDG,Madagascar,Eastern Africa,2016,22.9,67.3,,26099952
+MDG,Madagascar,Eastern Africa,2017,24.1,66.6,,26788375
+MDG,Madagascar,Eastern Africa,2018,36.5,71.2,16,27494926
+MDG,Madagascar,Eastern Africa,2019,31,60.7,13,28219554
+MDG,Madagascar,Eastern Africa,2020,32,72.4,6.7,28953556
+MDG,Madagascar,Eastern Africa,2021,35.1,72.6,10.9,29691083
+MDG,Madagascar,Eastern Africa,2022,36.1,71.6,11.1,30437261
+MDG,Madagascar,Eastern Africa,2023,39.4,75.6,14.6,31195932
+MDG,Madagascar,Eastern Africa,2024,42.5,75.9,26.5,31964956
+MLI,Mali,Western Africa,2000,9.6,33.8,,11559290
+MLI,Mali,Western Africa,2001,10.8,37,,11912158
+MLI,Mali,Western Africa,2002,13,39.7,1.7,12288050
+MLI,Mali,Western Africa,2003,14.7,42.6,2.5,12684955
+MLI,Mali,Western Africa,2004,16.4,45.6,3.2,13102409
+MLI,Mali,Western Africa,2005,18.2,48.6,3.8,13538647
+MLI,Mali,Western Africa,2006,16.6,47.4,1.5,13990139
+MLI,Mali,Western Africa,2007,21.7,54.6,5,14457775
+MLI,Mali,Western Africa,2008,23.4,57.6,5.5,14940782
+MLI,Mali,Western Africa,2009,24,57.9,5.7,15435539
+MLI,Mali,Western Africa,2010,27,74.4,,15945198
+MLI,Mali,Western Africa,2011,28.8,75.9,1.4,16469049
+MLI,Mali,Western Africa,2012,25.6,76,,16957033
+MLI,Mali,Western Africa,2013,32.4,78.9,3.4,17459615
+MLI,Mali,Western Africa,2014,34.2,80.3,4.5,18020267
+MLI,Mali,Western Africa,2015,37.6,83.1,7.3,18593022
+MLI,Mali,Western Africa,2016,38.8,83,8.4,19191289
+MLI,Mali,Western Africa,2017,34.8,85,,19813011
+MLI,Mali,Western Africa,2018,50.9,85.6,25.4,20442030
+MLI,Mali,Western Africa,2019,47.9,90.9,15.2,21068405
+MLI,Mali,Western Africa,2020,50.6,93.9,16.8,21713836
+MLI,Mali,Western Africa,2021,53.4,96.9,18.3,22388630
+MLI,Mali,Western Africa,2022,53,99.7,19.7,23072640
+MLI,Mali,Western Africa,2023,54.5,91.5,22.7,23769127
+MLI,Mali,Western Africa,2024,49.5,88.6,31.4,24478595
+MOZ,Mozambique,Eastern Africa,2000,6.1,23.3,,18129653
+MOZ,Mozambique,Eastern Africa,2001,5.7,20.1,,18537729
+MOZ,Mozambique,Eastern Africa,2002,8.4,28.3,,18958338
+MOZ,Mozambique,Eastern Africa,2003,8.1,25,1,19392475
+MOZ,Mozambique,Eastern Africa,2004,10.7,33.4,1,19840313
+MOZ,Mozambique,Eastern Africa,2005,11.8,35.9,1.5,20304569
+MOZ,Mozambique,Eastern Africa,2006,13,38.5,2,20787087
+MOZ,Mozambique,Eastern Africa,2007,12.4,37.5,1.5,21287635
+MOZ,Mozambique,Eastern Africa,2008,13.6,38.9,2.3,21819036
+MOZ,Mozambique,Eastern Africa,2009,15,43.1,2.2,22391745
+MOZ,Mozambique,Eastern Africa,2010,18.9,56.5,1.4,22999235
+MOZ,Mozambique,Eastern Africa,2011,20.2,54.5,3.8,23649039
+MOZ,Mozambique,Eastern Africa,2012,21.2,59.9,2.3,24337846
+MOZ,Mozambique,Eastern Africa,2013,22.4,61.6,2.8,25051611
+MOZ,Mozambique,Eastern Africa,2014,24.8,68,2.7,25788475
+MOZ,Mozambique,Eastern Africa,2015,24,68,0.9,26547572
+MOZ,Mozambique,Eastern Africa,2016,26.2,66.2,4.7,27337105
+MOZ,Mozambique,Eastern Africa,2017,24.3,60.5,4.4,28166393
+MOZ,Mozambique,Eastern Africa,2018,31.1,72.2,8,29018644
+MOZ,Mozambique,Eastern Africa,2019,29.7,72.3,5.2,29884380
+MOZ,Mozambique,Eastern Africa,2020,30.6,74.8,4.6,30783688
+MOZ,Mozambique,Eastern Africa,2021,31.5,77.4,3.8,31707800
+MOZ,Mozambique,Eastern Africa,2022,33.2,79.4,5,32656246
+MOZ,Mozambique,Eastern Africa,2023,36,78.9,8.9,33635160
+MOZ,Mozambique,Eastern Africa,2024,36.9,79.8,12.3,34631766
+MRT,Mauritania,Western Africa,2000,19.1,45.3,3,2613441
+MRT,Mauritania,Western Africa,2001,22.2,49.7,4.9,2678760
+MRT,Mauritania,Western Africa,2002,21.7,49.4,3.7,2738655
+MRT,Mauritania,Western Africa,2003,23,51.5,3.8,2802046
+MRT,Mauritania,Western Africa,2004,24.3,53.5,3.8,2868664
+MRT,Mauritania,Western Africa,2005,18.2,41.6,1.2,2939059
+MRT,Mauritania,Western Africa,2006,27,57.7,3.8,3013660
+MRT,Mauritania,Western Africa,2007,33,70.4,3.8,3093059
+MRT,Mauritania,Western Africa,2008,30,62,4,3183269
+MRT,Mauritania,Western Africa,2009,31.1,64.2,3.2,3284448
+MRT,Mauritania,Western Africa,2010,34.2,71,2.1,3390965
+MRT,Mauritania,Western Africa,2011,35.3,72.7,1.5,3502811
+MRT,Mauritania,Western Africa,2012,36.4,74.4,0.8,3619034
+MRT,Mauritania,Western Africa,2013,37.6,76,,3734318
+MRT,Mauritania,Western Africa,2014,38.8,76.9,,3848514
+MRT,Mauritania,Western Africa,2015,39.5,79,,3965959
+MRT,Mauritania,Western Africa,2016,41.2,80.5,,4086657
+MRT,Mauritania,Western Africa,2017,42.9,82,,4210600
+MRT,Mauritania,Western Africa,2018,43.6,83.6,,4337685
+MRT,Mauritania,Western Africa,2019,44.9,85.5,,4467708
+MRT,Mauritania,Western Africa,2020,45.4,87.5,,4600131
+MRT,Mauritania,Western Africa,2021,47.7,89.7,,4734874
+MRT,Mauritania,Western Africa,2022,49,91.6,,4875637
+MRT,Mauritania,Western Africa,2023,50.3,93.5,,5022441
+MRT,Mauritania,Western Africa,2024,52.2,94.2,,5169395
+MUS,Mauritius,Eastern Africa,2000,99,100,98.3,1186873
+MUS,Mauritius,Eastern Africa,2001,99.2,99.9,98.7,1196287
+MUS,Mauritius,Eastern Africa,2002,99.4,100,99,1204621
+MUS,Mauritius,Eastern Africa,2003,99.1,99.7,98.6,1213370
+MUS,Mauritius,Eastern Africa,2004,99,99.6,98.6,1221003
+MUS,Mauritius,Eastern Africa,2005,99,99.6,98.6,1228254
+MUS,Mauritius,Eastern Africa,2006,99,99.5,98.6,1233996
+MUS,Mauritius,Eastern Africa,2007,99,99.5,98.6,1239630
+MUS,Mauritius,Eastern Africa,2008,99,99.5,98.6,1244121
+MUS,Mauritius,Eastern Africa,2009,99,99.5,98.7,1247429
+MUS,Mauritius,Eastern Africa,2010,99.4,99.6,99.3,1250400
+MUS,Mauritius,Eastern Africa,2011,99.6,99.8,99.5,1252404
+MUS,Mauritius,Eastern Africa,2012,99.4,99.7,99.1,1255882
+MUS,Mauritius,Eastern Africa,2013,99.4,99.8,99.1,1258927
+MUS,Mauritius,Eastern Africa,2014,99.5,99.7,99.3,1261208
+MUS,Mauritius,Eastern Africa,2015,99.6,99.6,99.5,1262879
+MUS,Mauritius,Eastern Africa,2016,99.7,99.6,99.8,1263747
+MUS,Mauritius,Eastern Africa,2017,99.6,99.6,99.6,1264887
+MUS,Mauritius,Eastern Africa,2018,99.8,99.5,100,1265577
+MUS,Mauritius,Eastern Africa,2019,100,100,100,1265985
+MUS,Mauritius,Eastern Africa,2020,99.5,99.4,99.5,1266014
+MUS,Mauritius,Eastern Africa,2021,99.6,99.3,99.8,1266334
+MUS,Mauritius,Eastern Africa,2022,100,99,100,1262523
+MUS,Mauritius,Eastern Africa,2023,100,100,100,1248647
+MUS,Mauritius,Eastern Africa,2024,100,100,100,1245779
+MWI,Malawi,Eastern Africa,2000,4.8,28.7,0.7,11315942
+MWI,Malawi,Eastern Africa,2001,5.2,27.8,1.3,11593058
+MWI,Malawi,Eastern Africa,2002,5.6,28.9,1.5,11880440
+MWI,Malawi,Eastern Africa,2003,6.2,37.1,0.8,12181574
+MWI,Malawi,Eastern Africa,2004,6.9,30.2,2.8,12500737
+MWI,Malawi,Eastern Africa,2005,6.6,32.1,2.1,12840031
+MWI,Malawi,Eastern Africa,2006,3.7,23.6,,13198701
+MWI,Malawi,Eastern Africa,2007,7.4,34.3,2.6,13576343
+MWI,Malawi,Eastern Africa,2008,7.8,35.5,2.8,13976417
+MWI,Malawi,Eastern Africa,2009,8.3,36.7,3.1,14395788
+MWI,Malawi,Eastern Africa,2010,8.7,34.7,3.9,14826463
+MWI,Malawi,Eastern Africa,2011,7.6,32.6,3,15265022
+MWI,Malawi,Eastern Africa,2012,7.4,37.1,1.8,15709577
+MWI,Malawi,Eastern Africa,2013,9,36.6,3.8,16161816
+MWI,Malawi,Eastern Africa,2014,11.9,46.1,5.3,16621538
+MWI,Malawi,Eastern Africa,2015,10.8,48.7,3.4,17085587
+MWI,Malawi,Eastern Africa,2016,11,42,4.9,17557739
+MWI,Malawi,Eastern Africa,2017,12.7,57.5,3.7,18039715
+MWI,Malawi,Eastern Africa,2018,18,49,11.7,18528081
+MWI,Malawi,Eastern Africa,2019,11.2,45.5,4.1,19025752
+MWI,Malawi,Eastern Africa,2020,11.5,49.6,3.5,19533888
+MWI,Malawi,Eastern Africa,2021,14.2,54.2,5.6,20047258
+MWI,Malawi,Eastern Africa,2022,14,54,5.8,20568728
+MWI,Malawi,Eastern Africa,2023,15.6,57.8,6.1,21104482
+MWI,Malawi,Eastern Africa,2024,15.6,59.5,6.4,21655286
+NAM,Namibia,Southern Africa,2000,36.5,73.2,18.9,1818647
+NAM,Namibia,Southern Africa,2001,36,71.6,18.5,1857048
+NAM,Namibia,Southern Africa,2002,36.9,71.7,19.1,1889970
+NAM,Namibia,Southern Africa,2003,37.8,71.8,19.7,1917464
+NAM,Namibia,Southern Africa,2004,38.7,71.9,20.2,1942082
+NAM,Namibia,Southern Africa,2005,39.6,72.1,20.8,1966582
+NAM,Namibia,Southern Africa,2006,40.5,72.2,21.4,1991888
+NAM,Namibia,Southern Africa,2007,43.7,77.6,22.4,2018600
+NAM,Namibia,Southern Africa,2008,42.4,72.6,22.7,2047056
+NAM,Namibia,Southern Africa,2009,44.1,78.4,20.7,2077394
+NAM,Namibia,Southern Africa,2010,44.4,73,24,2109811
+NAM,Namibia,Southern Africa,2011,42.3,70.1,21.6,2146325
+NAM,Namibia,Southern Africa,2012,46.4,73.4,25.4,2194654
+NAM,Namibia,Southern Africa,2013,47.4,72.2,27.3,2252508
+NAM,Namibia,Southern Africa,2014,48.4,73.8,26.9,2312139
+NAM,Namibia,Southern Africa,2015,51.6,74.6,31.3,2374300
+NAM,Namibia,Southern Africa,2016,49.7,69.3,31.6,2439213
+NAM,Namibia,Southern Africa,2017,52.5,74.3,31.6,2506853
+NAM,Namibia,Southern Africa,2018,52.3,74.4,30.2,2577327
+NAM,Namibia,Southern Africa,2019,53.3,74.5,31.2,2650494
+NAM,Namibia,Southern Africa,2020,52.3,74.7,,2728762
+NAM,Namibia,Southern Africa,2021,55.2,74.7,33.2,2810548
+NAM,Namibia,Southern Africa,2022,56.2,74.8,33.4,2889662
+NAM,Namibia,Southern Africa,2023,56.7,75,34.1,2963095
+NAM,Namibia,Southern Africa,2024,59.3,77.2,41.1,3030131
+NER,Niger,Western Africa,2000,6.5,40.7,,11509630
+NER,Niger,Western Africa,2001,8.4,41.1,2,11920647
+NER,Niger,Western Africa,2002,8.8,42.3,2.3,12349144
+NER,Niger,Western Africa,2003,9.3,43.4,2.7,12796984
+NER,Niger,Western Africa,2004,9.7,44.5,3,13265836
+NER,Niger,Western Africa,2005,7.1,45.7,,13756192
+NER,Niger,Western Africa,2006,9.3,47.2,2,14268581
+NER,Niger,Western Africa,2007,11.2,48.1,4.1,14803610
+NER,Niger,Western Africa,2008,11.8,49.3,4.5,15361915
+NER,Niger,Western Africa,2009,12.3,50.6,4.9,15943675
+NER,Niger,Western Africa,2010,13.6,59.1,4.8,16548835
+NER,Niger,Western Africa,2011,14.3,59.9,5.5,17176283
+NER,Niger,Western Africa,2012,14.4,61.8,5.2,17836769
+NER,Niger,Western Africa,2013,15.2,59.4,6.6,18519898
+NER,Niger,Western Africa,2014,15.7,59.3,7.3,19215909
+NER,Niger,Western Africa,2015,16.6,60.2,8.1,19939498
+NER,Niger,Western Africa,2016,17,59.2,8.8,20685753
+NER,Niger,Western Africa,2017,17.6,60.4,9.2,21435446
+NER,Niger,Western Africa,2018,17.6,47.6,11.7,22188069
+NER,Niger,Western Africa,2019,18.5,62.7,9.7,22947757
+NER,Niger,Western Africa,2020,18.7,63.8,9.7,23717613
+NER,Niger,Western Africa,2021,18.6,65.9,9.1,24502140
+NER,Niger,Western Africa,2022,19.5,66.1,7.7,25311973
+NER,Niger,Western Africa,2023,20.1,67.4,10.4,26159867
+NER,Niger,Western Africa,2024,21.3,69.1,10.8,27032412
+NGA,Nigeria,Western Africa,2000,43.2,83.8,21.5,126382494
+NGA,Nigeria,Western Africa,2001,43.9,83.8,21.8,129862595
+NGA,Nigeria,Western Africa,2002,44.6,83.8,22.1,133471989
+NGA,Nigeria,Western Africa,2003,52.2,84.9,32.7,137202644
+NGA,Nigeria,Western Africa,2004,46.1,83.8,22.8,141057045
+NGA,Nigeria,Western Africa,2005,46.8,83.8,23.1,145017253
+NGA,Nigeria,Western Africa,2006,47.6,83.9,23.5,149077334
+NGA,Nigeria,Western Africa,2007,50.1,86.2,25.3,153267261
+NGA,Nigeria,Western Africa,2008,50.3,84.8,25.6,157595014
+NGA,Nigeria,Western Africa,2009,50,84.1,24.6,162049464
+NGA,Nigeria,Western Africa,2010,48,79.8,23.5,166642886
+NGA,Nigeria,Western Africa,2011,55.9,87.1,31,171379598
+NGA,Nigeria,Western Africa,2012,53,84.5,27,176200625
+NGA,Nigeria,Western Africa,2013,55.6,83.6,31.6,181049443
+NGA,Nigeria,Western Africa,2014,54.2,84.7,27.1,185896915
+NGA,Nigeria,Western Africa,2015,52.5,81.5,25.9,190671878
+NGA,Nigeria,Western Africa,2016,59.3,86,34,195443700
+NGA,Nigeria,Western Africa,2017,54.4,86.8,22.6,200254579
+NGA,Nigeria,Western Africa,2018,56.5,81.7,31,204938755
+NGA,Nigeria,Western Africa,2019,55.4,83.9,25.5,209485641
+NGA,Nigeria,Western Africa,2020,55.4,83.9,24.6,213996181
+NGA,Nigeria,Western Africa,2021,59.5,89.2,26.3,218529286
+NGA,Nigeria,Western Africa,2022,60.5,89,27,223150896
+NGA,Nigeria,Western Africa,2023,61.2,85,32.9,227882945
+NGA,Nigeria,Western Africa,2024,62.5,85.5,23.5,232679478
+RWA,Rwanda,Eastern Africa,2000,6.2,38.9,,8213931
+RWA,Rwanda,Eastern Africa,2001,4.7,35.9,,8287094
+RWA,Rwanda,Eastern Africa,2002,6,38.2,,8400180
+RWA,Rwanda,Eastern Africa,2003,7.4,40.5,0.6,8586875
+RWA,Rwanda,Eastern Africa,2004,8.7,42.9,1.8,8816844
+RWA,Rwanda,Eastern Africa,2005,4.8,25.1,0.7,9054528
+RWA,Rwanda,Eastern Africa,2006,11.4,47.6,4,9299246
+RWA,Rwanda,Eastern Africa,2007,12.8,50,5.2,9549933
+RWA,Rwanda,Eastern Africa,2008,6,28.1,1.5,9804269
+RWA,Rwanda,Eastern Africa,2009,15.6,54.9,7.6,10060432
+RWA,Rwanda,Eastern Africa,2010,9.7,44.5,2.6,10317553
+RWA,Rwanda,Eastern Africa,2011,10.8,58.2,1.1,10573733
+RWA,Rwanda,Eastern Africa,2012,17.5,67.6,7.3,10829901
+RWA,Rwanda,Eastern Africa,2013,15.2,61.5,5.8,11093340
+RWA,Rwanda,Eastern Africa,2014,19.8,71.8,9.2,11364757
+RWA,Rwanda,Eastern Africa,2015,22.8,72.9,12.5,11640022
+RWA,Rwanda,Eastern Africa,2016,29.4,80,19,11919183
+RWA,Rwanda,Eastern Africa,2017,34.1,84.8,23.6,12202060
+RWA,Rwanda,Eastern Africa,2018,38,85.8,28,12487996
+RWA,Rwanda,Eastern Africa,2019,46.6,86.4,38.3,12776103
+RWA,Rwanda,Eastern Africa,2020,45.2,93.9,34.9,13065837
+RWA,Rwanda,Eastern Africa,2021,48.7,98,38.2,13355260
+RWA,Rwanda,Eastern Africa,2022,50.6,98,38.2,13651030
+RWA,Rwanda,Eastern Africa,2023,63.9,99.9,57.9,13954471
+RWA,Rwanda,Eastern Africa,2024,72,88,65.2,14256567
+SDN,Sudan,Northern Africa,2000,23,61.6,4.4,27816745
+SDN,Sudan,Northern Africa,2001,29.4,61.6,13.8,28516770
+SDN,Sudan,Northern Africa,2002,29.7,61.7,14.2,29228727
+SDN,Sudan,Northern Africa,2003,29.9,61.7,14.5,29896035
+SDN,Sudan,Northern Africa,2004,30.2,61.7,14.9,30556637
+SDN,Sudan,Northern Africa,2005,30.5,61.8,15.2,31262444
+SDN,Sudan,Northern Africa,2006,30.8,61.8,15.6,31992435
+SDN,Sudan,Northern Africa,2007,31.1,61.9,16,32764135
+SDN,Sudan,Northern Africa,2008,20,45.8,7.3,33623980
+SDN,Sudan,Northern Africa,2009,29,58,14.7,34569113
+SDN,Sudan,Northern Africa,2010,36,72,18.2,35414399
+SDN,Sudan,Northern Africa,2011,38.3,73.3,21,36140806
+SDN,Sudan,Northern Africa,2012,40.7,74.5,23.8,36923178
+SDN,Sudan,Northern Africa,2013,43.1,75.7,26.7,37785849
+SDN,Sudan,Northern Africa,2014,44.9,76.3,28.9,38823318
+SDN,Sudan,Northern Africa,2015,48,77.8,32.7,40024431
+SDN,Sudan,Northern Africa,2016,50.5,78.9,35.8,41259892
+SDN,Sudan,Northern Africa,2017,53,80,38.8,42714306
+SDN,Sudan,Northern Africa,2018,55.3,81.1,41.7,44230596
+SDN,Sudan,Northern Africa,2019,57.6,82.2,44.4,45548175
+SDN,Sudan,Northern Africa,2020,59.7,83.2,46.9,46789231
+SDN,Sudan,Northern Africa,2021,61.8,84.2,49.4,48066924
+SDN,Sudan,Northern Africa,2022,63.2,84,49.5,49383346
+SDN,Sudan,Northern Africa,2023,66,87,54,50042791
+SDN,Sudan,Northern Africa,2024,66,87.9,54.2,50448963
+SEN,Senegal,Western Africa,2000,37.7,74.6,12.8,9968260
+SEN,Senegal,Western Africa,2001,38.9,73.6,15.3,10212942
+SEN,Senegal,Western Africa,2002,36.8,74.2,11.3,10466214
+SEN,Senegal,Western Africa,2003,41.9,75.7,18.6,10721176
+SEN,Senegal,Western Africa,2004,36.8,76.7,8.7,10975704
+SEN,Senegal,Western Africa,2005,47.1,80.4,23.3,11235472
+SEN,Senegal,Western Africa,2006,49.9,83.6,25.4,11500094
+SEN,Senegal,Western Africa,2007,48.1,80,24.5,11770344
+SEN,Senegal,Western Africa,2008,49.7,81.2,26.1,12048959
+SEN,Senegal,Western Africa,2009,53.5,83.4,30.6,12337389
+SEN,Senegal,Western Africa,2010,56.5,84.3,34.9,12635413
+SEN,Senegal,Western Africa,2011,56.5,87.8,31.7,12958897
+SEN,Senegal,Western Africa,2012,56.5,86.3,32.5,13310495
+SEN,Senegal,Western Africa,2013,57,87.8,31.8,13710849
+SEN,Senegal,Western Africa,2014,61,85,41,14152102
+SEN,Senegal,Western Africa,2015,60.5,86.9,38.1,14593331
+SEN,Senegal,Western Africa,2016,64.5,87.7,44.5,15034521
+SEN,Senegal,Western Africa,2017,61.7,91.7,35.4,15475002
+SEN,Senegal,Western Africa,2018,66,93.5,41.4,15914498
+SEN,Senegal,Western Africa,2019,70.4,95.2,47.8,16352922
+SEN,Senegal,Western Africa,2020,64.3,92,38.6,16789219
+SEN,Senegal,Western Africa,2021,68,93.9,43.4,17220867
+SEN,Senegal,Western Africa,2022,67.9,96.6,43.5,17651103
+SEN,Senegal,Western Africa,2023,74.2,96.1,56.5,18077573
+SEN,Senegal,Western Africa,2024,82.9,95.7,67.1,18501984
+SLE,Sierra Leone,Western Africa,2000,7.7,23.6,,4423611
+SLE,Sierra Leone,Western Africa,2001,8.5,25,,4692716
+SLE,Sierra Leone,Western Africa,2002,9.2,26.4,,4971435
+SLE,Sierra Leone,Western Africa,2003,9.9,27.7,,5177687
+SLE,Sierra Leone,Western Africa,2004,16.8,29.1,9.7,5355717
+SLE,Sierra Leone,Western Africa,2005,11.3,35.9,,5501712
+SLE,Sierra Leone,Western Africa,2006,12.2,32,,5624466
+SLE,Sierra Leone,Western Africa,2007,13,33.5,0.6,5749352
+SLE,Sierra Leone,Western Africa,2008,12.1,33.1,,5894722
+SLE,Sierra Leone,Western Africa,2009,14.6,36.5,1,6055646
+SLE,Sierra Leone,Western Africa,2010,11.5,34.3,,6222714
+SLE,Sierra Leone,Western Africa,2011,14.2,35.8,,6387251
+SLE,Sierra Leone,Western Africa,2012,17.2,41,1.5,6551080
+SLE,Sierra Leone,Western Africa,2013,13.5,41.4,,6714051
+SLE,Sierra Leone,Western Africa,2014,18.8,44,1.8,6876385
+SLE,Sierra Leone,Western Africa,2015,19.7,45.4,1.9,7037655
+SLE,Sierra Leone,Western Africa,2016,20.3,46.9,1.6,7205328
+SLE,Sierra Leone,Western Africa,2017,23.4,48.7,5.4,7379299
+SLE,Sierra Leone,Western Africa,2018,26.1,53.2,6.4,7554563
+SLE,Sierra Leone,Western Africa,2019,22.7,51.4,1.5,7731991
+SLE,Sierra Leone,Western Africa,2020,26.3,55,4.7,7912558
+SLE,Sierra Leone,Western Africa,2021,27.5,57,4.9,8094602
+SLE,Sierra Leone,Western Africa,2022,29.4,55.3,5,8276807
+SLE,Sierra Leone,Western Africa,2023,35.5,56.3,19,8460512
+SLE,Sierra Leone,Western Africa,2024,39.2,56.4,24.9,8642022
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2000,2.1,20.5,,8838713
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2001,4.7,23,,9198493
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2002,7.4,22.2,,9550063
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2003,9.8,28,,9909157
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2004,12.4,30.5,2.4,10280998
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2005,15,33.1,4.7,10644228
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2006,15.2,38.1,1.7,10975502
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2007,20.2,38.2,10.8,11322582
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2008,22.9,40.8,12.7,11663084
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2009,25.5,43.4,14.7,11961201
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2010,52.3,66.3,43.2,12261756
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2011,52,66.9,41.7,12348830
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2012,51.8,67.4,40.7,12461160
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2013,51.5,67.8,39.7,12869594
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2014,51.4,68.2,38.9,13339491
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2015,51.2,68.5,38.1,13806963
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2016,51.1,68.9,37.3,14348740
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2017,52.1,69.3,38.4,14916629
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2018,50.7,69.7,35.3,15452487
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2019,49.2,69.9,,16030971
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2020,49.9,70.3,32.3,16651191
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2021,49.3,70.6,30.6,17271431
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2022,48.9,76.7,30.7,17801897
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2023,50.3,79,23.9,18358615
+SOM,"Somalia, Fed. Rep.",Eastern Africa,2024,54.4,73.4,24.4,19009151
+SSD,South Sudan,Eastern Africa,2000,,8.1,,6032267
+SSD,South Sudan,Eastern Africa,2001,,8.3,,6308391
+SSD,South Sudan,Eastern Africa,2002,,8.4,,6596806
+SSD,South Sudan,Eastern Africa,2003,,8.6,,6903127
+SSD,South Sudan,Eastern Africa,2004,,8.8,,7233041
+SSD,South Sudan,Eastern Africa,2005,,9,,7590143
+SSD,South Sudan,Eastern Africa,2006,,9.3,,7976526
+SSD,South Sudan,Eastern Africa,2007,0.8,9.5,,8388788
+SSD,South Sudan,Eastern Africa,2008,1.3,9.8,,8817647
+SSD,South Sudan,Eastern Africa,2009,3,16.6,,9243556
+SSD,South Sudan,Eastern Africa,2010,1.5,4,1,9745953
+SSD,South Sudan,Eastern Africa,2011,2.8,10.8,1,10288109
+SSD,South Sudan,Eastern Africa,2012,3.3,11.1,1.6,10756240
+SSD,South Sudan,Eastern Africa,2013,3.8,11.3,2.1,11166275
+SSD,South Sudan,Eastern Africa,2014,4.3,11.6,2.6,11235073
+SSD,South Sudan,Eastern Africa,2015,4.8,11.9,3.2,11107561
+SSD,South Sudan,Eastern Africa,2016,5.3,12.1,3.7,10830102
+SSD,South Sudan,Eastern Africa,2017,4.2,9.6,2.9,10259154
+SSD,South Sudan,Eastern Africa,2018,6.3,12.6,4.8,10122977
+SSD,South Sudan,Eastern Africa,2019,6.8,13.6,5.1,10423384
+SSD,South Sudan,Eastern Africa,2020,7.3,14.6,5.4,10698467
+SSD,South Sudan,Eastern Africa,2021,7.7,15.6,5.7,10865780
+SSD,South Sudan,Eastern Africa,2022,8.4,15,1.7,11021177
+SSD,South Sudan,Eastern Africa,2023,5.4,19.1,1.8,11483374
+SSD,South Sudan,Eastern Africa,2024,5.4,22.8,0.7,11943408
+STP,Sao Tome and Principe,Middle Africa,2000,52.9,64.1,40.1,144018
+STP,Sao Tome and Principe,Middle Africa,2001,51.5,64,36.5,146375
+STP,Sao Tome and Principe,Middle Africa,2002,52.5,64.6,37.4,149922
+STP,Sao Tome and Principe,Middle Africa,2003,53.6,65.2,38.4,153814
+STP,Sao Tome and Principe,Middle Africa,2004,54.7,65.7,39.4,157705
+STP,Sao Tome and Principe,Middle Africa,2005,55.8,66.4,40.4,161639
+STP,Sao Tome and Principe,Middle Africa,2006,56.9,67,41.4,165638
+STP,Sao Tome and Principe,Middle Africa,2007,58,67.6,42.5,169700
+STP,Sao Tome and Principe,Middle Africa,2008,59.1,68.3,43.7,173793
+STP,Sao Tome and Principe,Middle Africa,2009,56.9,69.8,34.1,177853
+STP,Sao Tome and Principe,Middle Africa,2010,61.4,69.7,46.2,181802
+STP,Sao Tome and Principe,Middle Africa,2011,62.6,70.4,47.5,185649
+STP,Sao Tome and Principe,Middle Africa,2012,57.9,65.3,42.8,189439
+STP,Sao Tome and Principe,Middle Africa,2013,65,71.8,50.4,193148
+STP,Sao Tome and Principe,Middle Africa,2014,68.6,75.8,52.4,196767
+STP,Sao Tome and Principe,Middle Africa,2015,67.3,73,53.8,200291
+STP,Sao Tome and Principe,Middle Africa,2016,69.4,73.7,58.6,203689
+STP,Sao Tome and Principe,Middle Africa,2017,74.3,73.5,76.2,206970
+STP,Sao Tome and Principe,Middle Africa,2018,71,76.7,55.7,210187
+STP,Sao Tome and Principe,Middle Africa,2019,75.1,77.6,68.2,213392
+STP,Sao Tome and Principe,Middle Africa,2020,76.8,78.8,71,217435
+STP,Sao Tome and Principe,Middle Africa,2021,78.5,80,73.7,221961
+STP,Sao Tome and Principe,Middle Africa,2022,78,80,76.4,226305
+STP,Sao Tome and Principe,Middle Africa,2023,81.3,81.9,69.6,230871
+STP,Sao Tome and Principe,Middle Africa,2024,77.7,78.9,75.1,235536
+SWZ,Eswatini,Southern Africa,2000,20.4,54.8,10.4,1041414
+SWZ,Eswatini,Southern Africa,2001,26.9,56.4,18.3,1051064
+SWZ,Eswatini,Southern Africa,2002,25.9,58,16.7,1059441
+SWZ,Eswatini,Southern Africa,2003,28.7,59.6,19.8,1066700
+SWZ,Eswatini,Southern Africa,2004,31.4,61.2,23,1073159
+SWZ,Eswatini,Southern Africa,2005,34.2,62.9,26.1,1079022
+SWZ,Eswatini,Southern Africa,2006,35.2,63.4,27.3,1084436
+SWZ,Eswatini,Southern Africa,2007,39.8,66.3,32.4,1090705
+SWZ,Eswatini,Southern Africa,2008,42.6,68,35.5,1098091
+SWZ,Eswatini,Southern Africa,2009,38.6,72.6,28.9,1105153
+SWZ,Eswatini,Southern Africa,2010,45.6,65.4,39.8,1111650
+SWZ,Eswatini,Southern Africa,2011,51.2,73.2,44.7,1117833
+SWZ,Eswatini,Southern Africa,2012,54.3,74.9,48.2,1123863
+SWZ,Eswatini,Southern Africa,2013,57.5,76.7,51.8,1129990
+SWZ,Eswatini,Southern Africa,2014,65,84,59.3,1136299
+SWZ,Eswatini,Southern Africa,2015,64.1,80.6,59.1,1142813
+SWZ,Eswatini,Southern Africa,2016,63.4,81,58.1,1149507
+SWZ,Eswatini,Southern Africa,2017,73.5,85.3,69.8,1158195
+SWZ,Eswatini,Southern Africa,2018,74,87.7,69.7,1168929
+SWZ,Eswatini,Southern Africa,2019,77,90,72.9,1179874
+SWZ,Eswatini,Southern Africa,2020,80,92.3,76.1,1192729
+SWZ,Eswatini,Southern Africa,2021,82.9,94.6,79.1,1206593
+SWZ,Eswatini,Southern Africa,2022,82.3,86.1,81.6,1218917
+SWZ,Eswatini,Southern Africa,2023,86.4,91,84.9,1230506
+SWZ,Eswatini,Southern Africa,2024,89.3,92.1,88.3,1242822
+SYC,Seychelles,Eastern Africa,2000,94.1,98.7,89.5,81131
+SYC,Seychelles,Eastern Africa,2001,94.4,98.7,90,81202
+SYC,Seychelles,Eastern Africa,2002,96.1,98.7,93.4,83723
+SYC,Seychelles,Eastern Africa,2003,94.9,98.7,91,82781
+SYC,Seychelles,Eastern Africa,2004,95.2,98.7,91.5,82475
+SYC,Seychelles,Eastern Africa,2005,95.5,98.7,92.1,82858
+SYC,Seychelles,Eastern Africa,2006,99,98.8,99.2,84600
+SYC,Seychelles,Eastern Africa,2007,96.1,98.9,93.1,85033
+SYC,Seychelles,Eastern Africa,2008,96.5,99,93.7,86956
+SYC,Seychelles,Eastern Africa,2009,96.8,99.1,94.3,87298
+SYC,Seychelles,Eastern Africa,2010,97,99.3,94.4,89770
+SYC,Seychelles,Eastern Africa,2011,98.1,99.5,96.4,87441
+SYC,Seychelles,Eastern Africa,2012,98.3,99.7,96.7,88303
+SYC,Seychelles,Eastern Africa,2013,98,99.5,96.2,89949
+SYC,Seychelles,Eastern Africa,2014,100,100,100,91359
+SYC,Seychelles,Eastern Africa,2015,100,100,100,93419
+SYC,Seychelles,Eastern Africa,2016,100,100,100,94677
+SYC,Seychelles,Eastern Africa,2017,100,100,100,95843
+SYC,Seychelles,Eastern Africa,2018,100,100,100,96762
+SYC,Seychelles,Eastern Africa,2019,100,100,100,97625
+SYC,Seychelles,Eastern Africa,2020,100,100,100,98462
+SYC,Seychelles,Eastern Africa,2021,100,100,100,99258
+SYC,Seychelles,Eastern Africa,2022,100,100,100,119878
+SYC,Seychelles,Eastern Africa,2023,100,100,100,119773
+SYC,Seychelles,Eastern Africa,2024,100,100,100,121354
+TCD,Chad,Middle Africa,2000,3.1,10.1,1.2,8512093
+TCD,Chad,Middle Africa,2001,3.4,11.2,1.3,8804124
+TCD,Chad,Middle Africa,2002,3.8,12.4,1.4,9116192
+TCD,Chad,Middle Africa,2003,4.1,13.5,1.5,9487833
+TCD,Chad,Middle Africa,2004,3.5,16.4,,9920036
+TCD,Chad,Middle Africa,2005,4.8,15.9,1.6,10328092
+TCD,Chad,Middle Africa,2006,5.1,17.1,1.8,10706424
+TCD,Chad,Middle Africa,2007,5.5,18.4,1.9,11081660
+TCD,Chad,Middle Africa,2008,5.9,19.6,2,11476296
+TCD,Chad,Middle Africa,2009,6.3,20.9,2.2,11893754
+TCD,Chad,Middle Africa,2010,6.4,18.3,3,12312575
+TCD,Chad,Middle Africa,2011,9,13.6,7.7,12754997
+TCD,Chad,Middle Africa,2012,7.8,24.7,3,13210998
+TCD,Chad,Middle Africa,2013,8.1,26,3,13691079
+TCD,Chad,Middle Africa,2014,8.4,27.2,3,14188678
+TCD,Chad,Middle Africa,2015,7.7,32.4,0.5,14647621
+TCD,Chad,Middle Africa,2016,9.2,31.1,2.8,15114655
+TCD,Chad,Middle Africa,2017,10.9,33.6,4.2,15622759
+TCD,Chad,Middle Africa,2018,10.1,36,2.3,16156531
+TCD,Chad,Middle Africa,2019,8.4,36.7,,16685223
+TCD,Chad,Middle Africa,2020,10.9,40.8,1.6,17224679
+TCD,Chad,Middle Africa,2021,11.3,43.2,1.3,17828273
+TCD,Chad,Middle Africa,2022,11.7,46.3,1.3,18455316
+TCD,Chad,Middle Africa,2023,12,48.1,0.4,19319064
+TCD,Chad,Middle Africa,2024,13.4,51,100,20299123
+TGO,Togo,Western Africa,2000,17,38.5,6.4,4783722
+TGO,Togo,Western Africa,2001,19.6,47.9,5.4,4904144
+TGO,Togo,Western Africa,2002,21.3,50.2,6.5,5027130
+TGO,Togo,Western Africa,2003,23,52.6,7.6,5154112
+TGO,Togo,Western Africa,2004,24.8,55,8.7,5281320
+TGO,Togo,Western Africa,2005,26.5,57.4,9.8,5413154
+TGO,Togo,Western Africa,2006,27.9,64.9,7.4,5569664
+TGO,Togo,Western Africa,2007,30,62.2,11.8,5748443
+TGO,Togo,Western Africa,2008,31.8,64.7,12.9,5936138
+TGO,Togo,Western Africa,2009,33.7,67.2,13.9,6130946
+TGO,Togo,Western Africa,2010,30.8,66.5,9.3,6325788
+TGO,Togo,Western Africa,2011,39.7,77.9,16.3,6500582
+TGO,Togo,Western Africa,2012,39.1,76.3,15.8,6653718
+TGO,Togo,Western Africa,2013,41,78.1,17.1,6798848
+TGO,Togo,Western Africa,2014,45.7,83.2,21.1,6937644
+TGO,Togo,Western Africa,2015,44.7,82,19.8,7071502
+TGO,Togo,Western Africa,2016,46.8,84.4,21,7200884
+TGO,Togo,Western Africa,2017,48,88.8,19.5,7324386
+TGO,Togo,Western Africa,2018,50,83.1,26.3,7458206
+TGO,Togo,Western Africa,2019,52.5,91.6,23.9,7619925
+TGO,Togo,Western Africa,2020,54.1,94,24.3,7788054
+TGO,Togo,Western Africa,2021,55.7,96.3,24.7,7936176
+TGO,Togo,Western Africa,2022,57.2,96.5,25.9,8068616
+TGO,Togo,Western Africa,2023,59.2,95,30.5,8223850
+TGO,Togo,Western Africa,2024,61.1,96,33.9,8406558
+TUN,Tunisia,Northern Africa,2000,94.8,99.4,86.8,9764935
+TUN,Tunisia,Northern Africa,2001,97.3,99.4,93.6,9869677
+TUN,Tunisia,Northern Africa,2002,97.8,99.7,94.4,9971515
+TUN,Tunisia,Northern Africa,2003,98.4,99.7,96,10071632
+TUN,Tunisia,Northern Africa,2004,99,99.7,97.7,10166163
+TUN,Tunisia,Northern Africa,2005,99.2,99.7,98.3,10255472
+TUN,Tunisia,Northern Africa,2006,99.4,99.7,98.8,10346410
+TUN,Tunisia,Northern Africa,2007,99.4,99.7,98.8,10441702
+TUN,Tunisia,Northern Africa,2008,99.4,99.7,98.8,10542635
+TUN,Tunisia,Northern Africa,2009,99.5,99.7,99.1,10650681
+TUN,Tunisia,Northern Africa,2010,99.5,99.9,98.6,10765980
+TUN,Tunisia,Northern Africa,2011,99.5,99.8,98.9,10886035
+TUN,Tunisia,Northern Africa,2012,99.5,100,98.5,11009647
+TUN,Tunisia,Northern Africa,2013,99.7,100,99.1,11141361
+TUN,Tunisia,Northern Africa,2014,99.8,100,99.4,11274288
+TUN,Tunisia,Northern Africa,2015,99.9,99.9,99.9,11402264
+TUN,Tunisia,Northern Africa,2016,100,100,100,11528674
+TUN,Tunisia,Northern Africa,2017,100,100,100,11650498
+TUN,Tunisia,Northern Africa,2018,99.8,99.9,99.6,11765514
+TUN,Tunisia,Northern Africa,2019,100,100,100,11875081
+TUN,Tunisia,Northern Africa,2020,99.9,100,99.7,11974057
+TUN,Tunisia,Northern Africa,2021,99.9,100,99.7,12048622
+TUN,Tunisia,Northern Africa,2022,100,100,100,12119334
+TUN,Tunisia,Northern Africa,2023,100,100,100,12200431
+TUN,Tunisia,Northern Africa,2024,100,100,100,12277109
+TZA,Tanzania,Eastern Africa,2000,8.7,32.7,1.7,34260139
+TZA,Tanzania,Eastern Africa,2001,9.7,34.3,2.5,35198299
+TZA,Tanzania,Eastern Africa,2002,10.7,35.9,3.2,36121304
+TZA,Tanzania,Eastern Africa,2003,11.1,36.5,3.2,37089555
+TZA,Tanzania,Eastern Africa,2004,11.4,38.9,2.6,38109668
+TZA,Tanzania,Eastern Africa,2005,13.8,40.6,4.9,39182076
+TZA,Tanzania,Eastern Africa,2006,14.9,42.3,5.5,40294902
+TZA,Tanzania,Eastern Africa,2007,15.9,44,6,41435512
+TZA,Tanzania,Eastern Africa,2008,11.5,40.1,1,42570728
+TZA,Tanzania,Eastern Africa,2009,11.2,43.5,,43633982
+TZA,Tanzania,Eastern Africa,2010,14.8,46.2,2.5,44758488
+TZA,Tanzania,Eastern Africa,2011,14.2,42.9,2.6,46029367
+TZA,Tanzania,Eastern Africa,2012,15.3,46.4,2.3,47374260
+TZA,Tanzania,Eastern Africa,2013,16.4,50.3,1.7,48824128
+TZA,Tanzania,Eastern Africa,2014,23.5,53.6,10,50351512
+TZA,Tanzania,Eastern Africa,2015,26.2,58.4,11.3,52020962
+TZA,Tanzania,Eastern Africa,2016,32.8,65.3,17.3,53824013
+TZA,Tanzania,Eastern Africa,2017,32.1,64.8,16,55652890
+TZA,Tanzania,Eastern Africa,2018,34.9,67.9,18.1,57437145
+TZA,Tanzania,Eastern Africa,2019,37.7,73.2,19,59174891
+TZA,Tanzania,Eastern Africa,2020,39.9,72.9,22,60972798
+TZA,Tanzania,Eastern Africa,2021,42.7,77.3,23.3,62830412
+TZA,Tanzania,Eastern Africa,2022,45.8,74.7,36,64711821
+TZA,Tanzania,Eastern Africa,2023,48.3,82.4,27.9,66617606
+TZA,Tanzania,Eastern Africa,2024,52.4,85.2,33.7,68560157
+UGA,Uganda,Eastern Africa,2000,7.4,41,1.6,24000150
+UGA,Uganda,Eastern Africa,2001,8.6,43.9,2.3,24745676
+UGA,Uganda,Eastern Africa,2002,7.8,39.3,2,25532870
+UGA,Uganda,Eastern Africa,2003,10.5,44.2,4.1,26352124
+UGA,Uganda,Eastern Africa,2004,11.6,45.3,4.9,27154515
+UGA,Uganda,Eastern Africa,2005,8.9,49,0.7,27963289
+UGA,Uganda,Eastern Africa,2006,9,41.8,2.1,28794003
+UGA,Uganda,Eastern Africa,2007,14.8,48.7,7.4,29653430
+UGA,Uganda,Eastern Africa,2008,15.9,49.9,8.3,30539553
+UGA,Uganda,Eastern Africa,2009,10,45,1.9,31451151
+UGA,Uganda,Eastern Africa,2010,12.1,48,3.5,32390802
+UGA,Uganda,Eastern Africa,2011,14.6,55.4,4.5,33354543
+UGA,Uganda,Eastern Africa,2012,20.5,54.6,11.7,34337438
+UGA,Uganda,Eastern Africa,2013,13.9,55.8,2.8,35337042
+UGA,Uganda,Eastern Africa,2014,20.4,51.4,11.9,36395539
+UGA,Uganda,Eastern Africa,2015,18.5,51.9,9,37531446
+UGA,Uganda,Eastern Africa,2016,26.7,57.5,17.7,38799152
+UGA,Uganda,Eastern Africa,2017,32.4,63.4,23,40177388
+UGA,Uganda,Eastern Africa,2018,41.9,72,32.5,41565831
+UGA,Uganda,Eastern Africa,2019,41.3,70.8,31.8,42999637
+UGA,Uganda,Eastern Africa,2020,42.1,70.1,32.8,44457152
+UGA,Uganda,Eastern Africa,2021,45.2,72.3,35.9,45910930
+UGA,Uganda,Eastern Africa,2022,47.1,72,35.9,47312719
+UGA,Uganda,Eastern Africa,2023,51.5,76.4,42.4,48656601
+UGA,Uganda,Eastern Africa,2024,55.3,78.3,44.8,50015092
+ZAF,South Africa,Southern Africa,2000,72.4,85.6,54.9,47159719
+ZAF,South Africa,Southern Africa,2001,70.2,85.7,49.4,47566800
+ZAF,South Africa,Southern Africa,2002,76.7,85.7,64.3,48019415
+ZAF,South Africa,Southern Africa,2003,78.8,87.7,66.3,48500348
+ZAF,South Africa,Southern Africa,2004,80.6,85.7,73.2,48991421
+ZAF,South Africa,Southern Africa,2005,80.8,85.8,73.4,49490033
+ZAF,South Africa,Southern Africa,2006,80.7,85.9,72.9,49998277
+ZAF,South Africa,Southern Africa,2007,82,86,75.9,50528584
+ZAF,South Africa,Southern Africa,2008,81.9,86.1,75.3,51114599
+ZAF,South Africa,Southern Africa,2009,82.6,86.3,76.7,51728516
+ZAF,South Africa,Southern Africa,2010,82.8,86.4,76.9,52344051
+ZAF,South Africa,Southern Africa,2011,83.6,86.5,78.6,52995205
+ZAF,South Africa,Southern Africa,2012,85.2,86.7,82.6,53782567
+ZAF,South Africa,Southern Africa,2013,85.2,86.8,82.4,54678791
+ZAF,South Africa,Southern Africa,2014,85.9,86.9,84.1,55594838
+ZAF,South Africa,Southern Africa,2015,85.3,87,82.1,56723537
+ZAF,South Africa,Southern Africa,2016,83.9,87.1,77.9,57259551
+ZAF,South Africa,Southern Africa,2017,84.4,87.2,79.1,57635162
+ZAF,South Africa,Southern Africa,2018,84.7,87.2,79.7,58613001
+ZAF,South Africa,Southern Africa,2019,85,87.3,80.4,59587885
+ZAF,South Africa,Southern Africa,2020,90,87.3,95.5,60562381
+ZAF,South Africa,Southern Africa,2021,89.3,87.4,93.4,61502603
+ZAF,South Africa,Southern Africa,2022,86.5,87.1,93.4,62378410
+ZAF,South Africa,Southern Africa,2023,87.7,96,94,63212384
+ZAF,South Africa,Southern Africa,2024,90.2,92.4,86.3,64007187
+ZMB,Zambia,Eastern Africa,2000,16.7,44.1,2.1,10017631
+ZMB,Zambia,Eastern Africa,2001,20.2,47,5.8,10325185
+ZMB,Zambia,Eastern Africa,2002,17.4,45.1,2.2,10647949
+ZMB,Zambia,Eastern Africa,2003,18.5,48,1.9,10983595
+ZMB,Zambia,Eastern Africa,2004,20.3,47.6,4.7,11338198
+ZMB,Zambia,Eastern Africa,2005,23.3,51.6,6.7,11718819
+ZMB,Zambia,Eastern Africa,2006,24.1,52.7,7,12129553
+ZMB,Zambia,Eastern Africa,2007,18.5,47.8,0.6,12565085
+ZMB,Zambia,Eastern Africa,2008,25.7,55.2,7.4,13021324
+ZMB,Zambia,Eastern Africa,2009,26.6,56.4,7.6,13490389
+ZMB,Zambia,Eastern Africa,2010,22,49.8,4,13965594
+ZMB,Zambia,Eastern Africa,2011,28.3,58.9,8.1,14437796
+ZMB,Zambia,Eastern Africa,2012,29.2,60.1,8.2,14913629
+ZMB,Zambia,Eastern Africa,2013,30.1,61.4,8.4,15398997
+ZMB,Zambia,Eastern Africa,2014,27.9,61.5,4.2,15895315
+ZMB,Zambia,Eastern Africa,2015,31.1,67.7,4.7,16399089
+ZMB,Zambia,Eastern Africa,2016,35.4,69.9,9.9,16914423
+ZMB,Zambia,Eastern Africa,2017,40.3,75.2,14,17441320
+ZMB,Zambia,Eastern Africa,2018,40.2,76.3,12.4,17973569
+ZMB,Zambia,Eastern Africa,2019,43,79.5,14.2,18513839
+ZMB,Zambia,Eastern Africa,2020,44.6,82.6,14,19059395
+ZMB,Zambia,Eastern Africa,2021,46.7,85.7,14.5,19603607
+ZMB,Zambia,Eastern Africa,2022,47.8,87,15,20152938
+ZMB,Zambia,Eastern Africa,2023,51.1,89.9,17.6,20723965
+ZMB,Zambia,Eastern Africa,2024,53.6,80.3,31.3,21314956
+ZWE,Zimbabwe,Eastern Africa,2000,33.7,85.4,7.3,11892055
+ZWE,Zimbabwe,Eastern Africa,2001,34.2,85.3,7.6,11971901
+ZWE,Zimbabwe,Eastern Africa,2002,34.2,85.3,7.2,12087653
+ZWE,Zimbabwe,Eastern Africa,2003,35.1,85.2,8.8,12232323
+ZWE,Zimbabwe,Eastern Africa,2004,35.6,85.2,9.8,12365896
+ZWE,Zimbabwe,Eastern Africa,2005,36.1,85.1,10.7,12483432
+ZWE,Zimbabwe,Eastern Africa,2006,37.2,91.4,9.4,12636445
+ZWE,Zimbabwe,Eastern Africa,2007,37.2,85.2,12.7,12804058
+ZWE,Zimbabwe,Eastern Africa,2008,37.7,85.2,13.8,12959149
+ZWE,Zimbabwe,Eastern Africa,2009,43.4,90.9,19.6,13142790
+ZWE,Zimbabwe,Eastern Africa,2010,38.9,85.3,15.8,13356548
+ZWE,Zimbabwe,Eastern Africa,2011,36.9,83.2,14.1,13595424
+ZWE,Zimbabwe,Eastern Africa,2012,44,85.4,23.8,13817887
+ZWE,Zimbabwe,Eastern Africa,2013,40.6,85.5,18.9,14013808
+ZWE,Zimbabwe,Eastern Africa,2014,32.3,83.4,7.7,14207359
+ZWE,Zimbabwe,Eastern Africa,2015,33.7,81.2,10.9,14399013
+ZWE,Zimbabwe,Eastern Africa,2016,42.5,85.5,21.9,14600294
+ZWE,Zimbabwe,Eastern Africa,2017,44,85.5,24.2,14812482
+ZWE,Zimbabwe,Eastern Africa,2018,45.4,85.4,26.4,15034452
+ZWE,Zimbabwe,Eastern Africa,2019,46.7,85.4,28.3,15271368
+ZWE,Zimbabwe,Eastern Africa,2020,52.7,85.7,37.1,15526888
+ZWE,Zimbabwe,Eastern Africa,2021,49,85.3,31.6,15797210
+ZWE,Zimbabwe,Eastern Africa,2022,50.1,89,33.7,16069056
+ZWE,Zimbabwe,Eastern Africa,2023,62,84,51.4,16340822
+ZWE,Zimbabwe,Eastern Africa,2024,62,85.1,46.6,16634373

@@ -16,6 +16,7 @@ import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/l
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
+import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from '@/lib/data-story-tracks';
 import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -50,6 +51,7 @@ const COURSE_META = {
   ...(ENERGY_COURSE_PUBLISHED ? { [ENERGY_COURSE.slug]: ENERGY_COURSE } : {}),
   ...(POWER_POLICY_PUBLISHED ? { [POWER_POLICY_COURSE.slug]: POWER_POLICY_COURSE } : {}),
   ...(UBUNTU_COURSE_PUBLISHED ? { [UBUNTU_COURSE.slug]: UBUNTU_COURSE } : {}),
+  ...(DATA_STORY_COURSE_PUBLISHED ? { [DATA_STORY_COURSE.slug]: DATA_STORY_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -63,6 +65,7 @@ const ALL_COURSES = [
   ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
   ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
+  ...(DATA_STORY_COURSE_PUBLISHED ? [DATA_STORY_COURSE] : []),
 ];
 
 /**
@@ -136,6 +139,15 @@ const COURSE_VISUALS = {
     accent: 'rgba(122,90,56,0.30)',
     meta: [
       { icon: 'Layers', label: '8 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner to intermediate' },
+    ],
+  },
+  'data-that-tells-a-story': {
+    icon: 'BarChart',
+    accent: 'rgba(79,179,181,0.30)',
+    meta: [
+      { icon: 'Layers', label: '6 modules' },
       { icon: 'Clock', label: 'Self-paced' },
       { icon: 'BarChart', label: 'Beginner to intermediate' },
     ],

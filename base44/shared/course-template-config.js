@@ -305,6 +305,35 @@ export const TEMPLATE_COURSE_REGISTRY = {
       { route: 'module-4', number: 'Module 4', title: 'Community Knowledge and Policy Design', published: true, prerequisite: 'module-3' },
     ],
   },
+
+  // Data That Tells a Story (Learning Area 02: Economics and Development).
+  // Independent completion: graded lessons and module checks, six practical
+  // activities, and a capstone data story the learner self-assesses against
+  // the published rubric in the Module 6 activity and reflection. No reviewer.
+  'data-that-tells-a-story': {
+    slug: 'data-that-tells-a-story',
+    title: 'Data That Tells a Story: From Numbers to Meaningful Insights',
+    pillar: 'Economics and Development',
+    track: 'Data Literacy and Visualization',
+    completionStatement:
+      'This certifies that the learner named below has completed every module of Data That Tells a Story: From Numbers to Meaningful Insights, an independently developed Tamu Academy course: twenty-four lessons with graded knowledge questions, six module knowledge checks, six practical activities, and a capstone data story that the learner self-assessed against the published rubric. The capstone was not reviewed or graded by Tamu Academy. This certificate confirms completion of an educational course and is not an accredited qualification.',
+    enrollmentOpen: true,
+    certificate: {
+      includeEnrollmentId: true,
+      verificationCode: true,
+      requiresCompletedEnrollment: false,
+      extraRequirements: 'none',
+      finalizesEnrollment: true,
+    },
+    modules: [
+      { route: 'module-1', number: 'Module 1', title: 'Thinking with Data', published: true, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Preparing and Understanding Your Data', published: true, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Choosing the Right Visualization', published: true, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Designing Clear and Trustworthy Visualizations', published: true, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Maps, Dashboards and Infographics', published: true, prerequisite: 'module-4' },
+      { route: 'module-6', number: 'Module 6', title: 'Data Storytelling for Public Impact', published: true, prerequisite: 'module-5' },
+    ],
+  },
 };
 
 export function templateCourseExists(courseSlug) {

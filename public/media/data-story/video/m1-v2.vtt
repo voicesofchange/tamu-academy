@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:01.908
+Why draw data at all?
+
+2
+00:00:02.078 --> 00:00:06.879
+Because our eyes find patterns in shapes far
+faster than in columns of numbers.
+
+3
+00:00:07.279 --> 00:00:10.752
+Here are five real values for 2023.
+
+4
+00:00:10.922 --> 00:00:13.312
+In a table, comparing them takes effort.
+
+5
+00:00:13.482 --> 00:00:18.590
+Turned into bars that start at zero and are
+sorted from highest to lowest, the ranking
+
+6
+00:00:18.590 --> 00:00:20.490
+and the gaps appear at a glance.
+
+7
+00:00:20.660 --> 00:00:25.184
+Kenya leads, followed by Rwanda, Ethiopia,
+Uganda and Tanzania.
+
+8
+00:00:25.584 --> 00:00:28.071
+Visualizations do two different jobs.
+
+9
+00:00:28.241 --> 00:00:32.273
+Exploratory charts help you search the data
+and find what matters.
+
+10
+00:00:32.443 --> 00:00:36.367
+Explanatory charts communicate one finding
+to someone else.
+
+11
+00:00:36.537 --> 00:00:39.119
+Most good work moves from the first to the
+second.
+
+12
+00:00:39.519 --> 00:00:45.762
+This scatter plot explores two variables for
+fifty-two African countries in 2023.
+
+13
+00:00:45.932 --> 00:00:47.492
+Each dot is a country.
+
+14
+00:00:47.662 --> 00:00:52.829
+Countries with higher income per person tend
+to have higher electricity access.
+
+15
+00:00:52.999 --> 00:00:56.558
+The correlation is strong, about zero point
+seven eight.
+
+16
+00:00:56.958 --> 00:01:00.773
+But a strong association does not tell us
+which causes which.
+
+17
+00:01:00.943 --> 00:01:03.442
+Electricity can raise productivity.
+
+18
+00:01:03.612 --> 00:01:06.166
+Richer economies can afford more grid.
+
+19
+00:01:06.336 --> 00:01:10.179
+And urbanisation, geography or policy can
+drive both.
+
+20
+00:01:10.349 --> 00:01:12.538
+A chart shows that things move together.
+
+21
+00:01:12.708 --> 00:01:15.686
+Establishing cause needs a research design.
+
+22
+00:01:16.086 --> 00:01:18.468
+Finally, every chart is for someone.
+
+23
+00:01:18.638 --> 00:01:23.540
+Before you draw, ask who the reader is, what
+they already know, what they should notice
+
+24
+00:01:23.540 --> 00:01:25.681
+or decide, and where they will see it.
+
+25
+00:01:25.851 --> 00:01:30.849
+A chart for a minister and a chart for a
+community meeting may show the same data
+
+26
+00:01:30.849 --> 00:01:31.898
+very differently.
+
+27
+00:01:32.298 --> 00:01:35.599
+Here is how one comparison can challenge an
+assumption.
+
+28
+00:01:35.769 --> 00:01:41.599
+Nigeria has higher GDP per capita than
+Ghana, yet Ghana’s electricity access,
+
+29
+00:01:41.599 --> 00:01:47.278
+eighty-nine point five percent, is far above
+Nigeria’s sixty-one point two.
+
+30
+00:01:47.448 --> 00:01:49.971
+Income alone does not explain access.
+
+31
+00:01:50.141 --> 00:01:54.996
+Policy, investment history and how people
+are spread across the land all matter.
+
+32
+00:01:55.166 --> 00:01:58.402
+A good chart invites exactly this kind of
+question.
+
+33
+00:01:58.802 --> 00:02:01.964
+Think about how one finding changes with its
+audience.
+
+34
+00:02:02.134 --> 00:02:06.750
+For a ministry briefing, give precise
+values, the source and the decision at
+
+35
+00:02:06.750 --> 00:02:07.115
+stake.
+
+36
+00:02:07.285 --> 00:02:12.108
+For a community meeting, use local place
+names and familiar units, such as about
+
+37
+00:02:12.108 --> 00:02:17.293
+three households in four have power, printed
+large enough to read from the back of the
+
+38
+00:02:17.293 --> 00:02:17.594
+room.
+
+39
+00:02:17.994 --> 00:02:19.992
+Purpose and audience come first.
+
+40
+00:02:20.162 --> 00:02:24.083
+In the next video, we will look at how true
+numbers can still mislead.
+

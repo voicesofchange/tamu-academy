@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { stepAnchorId } from '@/components/courses/player/step-anchors';
+import InteractiveBlock, { INTERACTIVE_KEYS } from '@/components/courses/template/interactive/InteractiveBlock';
+import ChartGuide from '@/components/courses/template/ChartGuide';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
 const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
@@ -33,6 +35,11 @@ const LABELS = {
   watchOnSite: 'Watch on the original site',
   readTranscript: 'Read the transcript',
   duration: 'Length: {time}',
+  videoLesson: 'Video lesson',
+  videoNote: 'Narrated video with English captions and a full transcript. The written lesson covers the same ideas.',
+  playVideo: 'Play the video ({time})',
+  figureLabel: 'Illustration',
+  openFullSize: 'Open the full-size image',
 };
 
 /** The block labels, translated: for components outside this file that render LessonBlock. */
@@ -173,6 +180,59 @@ function FlowDiagram({ diagram, labels }) {
 }
 
 const isHttps = (value) => typeof value === 'string' && /^https:\/\//.test(value);
+// Media files served by the site itself (public/media/…).
+const isHosted = (value) => typeof value === 'string' && /^\/media\/[a-z0-9/_.-]+$/i.test(value);
+
+/**
+ * A narrated video hosted with the site: nothing downloads until the learner
+ * presses play (the poster is a small still image), spoken audio never
+ * autoplays, English captions are on by default, and the full transcript is
+ * one click away.
+ */
+function HostedVideo({ media, labels }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <aside style={{ ...panel, borderColor: 'rgba(243,234,216,0.2)', background: 'rgba(243,234,216,0.03)', margin: '0 0 1.5rem' }}>
+      <span className="font-body" style={eyebrow}>{labels.videoLesson}</span>
+      {media.title && <p className="font-body" style={{ color: '#f8f0df', fontWeight: 500, margin: '0 0 0.35rem' }}>{media.title}</p>}
+      <p className="font-body" style={{ ...bodyText, fontSize: '0.86rem', margin: '0 0 0.75rem' }}>
+        {labels.videoNote}{media.duration ? ` ${fillTemplate(labels.duration, { time: media.duration })}` : ''}
+      </p>
+      {open ? (
+        <video
+          controls
+          autoPlay
+          preload="metadata"
+          playsInline
+          poster={isHosted(media.poster) ? media.poster : undefined}
+          style={{ width: '100%', aspectRatio: '16 / 9', background: '#000', borderRadius: '4px', marginBottom: '0.75rem' }}
+          aria-label={media.title}
+        >
+          <source src={media.src} type="video/mp4" />
+          {isHosted(media.captions) && <track kind="captions" src={media.captions} srcLang="en" label="English" default />}
+        </video>
+      ) : (
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          className="font-body"
+          style={{ display: 'block', width: '100%', padding: 0, border: '1px solid rgba(232,184,91,0.45)', borderRadius: '4px', background: '#000', cursor: 'pointer', marginBottom: '0.75rem', position: 'relative' }}
+        >
+          {isHosted(media.poster) && <img src={media.poster} alt="" loading="lazy" style={{ display: 'block', width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', opacity: 0.75, borderRadius: '4px' }} />}
+          <span style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%, -50%)', background: '#e8b85b', color: '#24150f', borderRadius: '999px', padding: '0.65rem 1.2rem', fontWeight: 600, fontSize: '0.9rem', whiteSpace: 'nowrap' }}>
+            <span aria-hidden="true">{'\u25B6'} </span>{fillTemplate(labels.playVideo, { time: media.duration || '' })}
+          </span>
+        </button>
+      )}
+      {media.transcript && (
+        <details>
+          <summary className="font-body" style={summaryStyle}>{labels.readTranscript}</summary>
+          <p className="font-body" style={{ ...bodyText, margin: '0.6rem 0 0', whiteSpace: 'pre-line' }}>{media.transcript}</p>
+        </details>
+      )}
+    </aside>
+  );
+}
 
 /**
  * A lesson's optional media slot. It renders nothing unless the lesson's
@@ -184,6 +244,7 @@ const isHttps = (value) => typeof value === 'string' && /^https:\/\//.test(value
  */
 export function LessonMedia({ media, labels }) {
   const [loaded, setLoaded] = useState(false);
+  if (media && isHosted(media.src)) return <HostedVideo media={media} labels={labels} />;
   if (!media || (!isHttps(media.embedUrl) && !isHttps(media.watchUrl))) return null;
   return (
     <aside style={{ ...panel, borderColor: 'rgba(243,234,216,0.2)', background: 'rgba(243,234,216,0.03)', margin: '0 0 1.5rem' }}>
@@ -220,6 +281,26 @@ export function LessonMedia({ media, labels }) {
         </details>
       )}
     </aside>
+  );
+}
+
+/**
+ * An original illustration hosted with the site, with its text alternative.
+ * It loads lazily and opens at full size in a new tab for small screens.
+ *   figure: { src: '/media/…png', alt, caption? }
+ */
+function LessonFigure({ figure, labels }) {
+  if (!isHosted(figure.src)) return null;
+  return (
+    <figure style={{ margin: '1.25rem 0' }}>
+      <a href={figure.src} target="_blank" rel="noopener noreferrer" aria-label={`${labels.openFullSize}: ${figure.alt}`}>
+        <img src={figure.src} alt={figure.alt} loading="lazy" width="1600" height="900"
+          style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '4px', border: '1px solid rgba(243,234,216,0.12)' }} />
+      </a>
+      <figcaption className="font-body" style={{ ...bodyText, fontSize: '0.82rem', marginTop: '0.4rem' }}>
+        {figure.caption ? `${figure.caption} ` : ''}<a href={figure.src} target="_blank" rel="noopener noreferrer" style={{ color: '#e8b85b' }}>{labels.openFullSize}</a>
+      </figcaption>
+    </figure>
   );
 }
 
@@ -274,6 +355,9 @@ export function LessonBlock({ block, labels }) {
           {block.example.result && <p className="font-body" style={{ ...bodyText, color: '#f8f0df', margin: 0 }}>{block.example.result}</p>}
         </aside>
       )}
+      {block.figure && <LessonFigure figure={block.figure} labels={labels} />}
+      {block.chartGuide && <ChartGuide guide={block.chartGuide} />}
+      {INTERACTIVE_KEYS.some((k) => block[k]) && <InteractiveBlock block={block} />}
       {block.chart && <BarChart chart={block.chart} labels={labels} />}
       {block.diagram && <FlowDiagram diagram={block.diagram} labels={labels} />}
       {block.callout && (

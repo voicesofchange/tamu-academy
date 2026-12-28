@@ -1,0 +1,39 @@
+CAPSTONE SELF-ASSESSMENT RUBRIC (100 points)
+Data That Tells a Story: From Numbers to Meaningful Insights (Tamu Academy)
+
+Score each criterion: strong = full points; developing = about half; missing = 0.
+Aim for at least 70. This rubric is for your own self-assessment; Tamu Academy does not
+review or grade capstones, and the course certificate is not an accredited qualification.
+
+1. RESEARCH QUESTION (10)
+   Strong: specific about who, what, where and when; answerable with the data you have.
+   Developing: a topic rather than a question, or too broad to answer with the data.
+
+2. DATA SOURCE AND CREDIBILITY (10)
+   Strong: a credible source cited with indicator definitions, years, units, licence and
+   retrieval date. Developing: source named but definitions, years or licence missing.
+
+3. PREPARATION AND DOCUMENTATION (15)
+   Strong: cleaning, reshaping and joins recorded so another person could reproduce the
+   dataset; row counts before and after joins. Developing: steps described loosely.
+
+4. VISUALIZATION CHOICE (15)
+   Strong: at least three charts, each suited to its question (comparison, change,
+   distribution, relationship, part of a whole, geography or flow).
+   Developing: fewer than three, or a chart type that hides the pattern.
+
+5. DESIGN AND INTEGRITY (15)
+   Strong: insight titles, units, honest scales (bars from zero), accessible colour,
+   direct labels and source notes. Developing: some of these missing.
+
+6. PATTERNS AND INTERPRETATION (15)
+   Strong: patterns described precisely with numbers, years and units; association not
+   confused with causation. Developing: vague or overstated claims.
+
+7. INFOGRAPHIC OR DASHBOARD (10)
+   Strong: one clear message, consistent design, accessible (alt text or a text summary).
+   Developing: several competing messages, or decoration that distracts.
+
+8. LIMITATIONS AND ETHICS (10)
+   Strong: honest limitations (measurement, coverage, missing data, comparability) and
+   respectful framing of people and places. Developing: limitations listed but generic.

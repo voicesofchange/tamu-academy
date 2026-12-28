@@ -1,0 +1,191 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.827
+Let us take a deliberately poor chart and
+fix it, one decision at a time.
+
+2
+00:00:05.227 --> 00:00:06.171
+Here it is.
+
+3
+00:00:06.341 --> 00:00:11.976
+Fifty-five columns, rainbow colours, a
+legend, heavy gridlines, a baseline cut at
+
+4
+00:00:11.976 --> 00:00:17.125
+two percent, values to four decimal places,
+and a title that says nothing.
+
+5
+00:00:17.295 --> 00:00:18.916
+No units, no source.
+
+6
+00:00:19.316 --> 00:00:20.518
+Fix it in order.
+
+7
+00:00:20.688 --> 00:00:24.291
+Change over eleven years calls for lines,
+not columns.
+
+8
+00:00:24.461 --> 00:00:26.665
+Start at zero and label the unit.
+
+9
+00:00:26.835 --> 00:00:29.921
+Use one highlight colour and grey for
+context.
+
+10
+00:00:30.091 --> 00:00:33.401
+Label lines directly instead of using a
+legend.
+
+11
+00:00:33.571 --> 00:00:37.298
+And write a title that states the finding,
+with the source underneath.
+
+12
+00:00:37.698 --> 00:00:39.353
+Watch the transformation.
+
+13
+00:00:39.523 --> 00:00:44.920
+The same data, now readable in seconds:
+Kenya highlighted, the other four countries
+
+14
+00:00:44.920 --> 00:00:48.041
+for context, and every line labelled at its
+end.
+
+15
+00:00:48.441 --> 00:00:54.208
+Use colour with care: sequential scales for
+ordered values, diverging scales around a
+
+16
+00:00:54.208 --> 00:00:57.194
+midpoint, distinct hues only for categories.
+
+17
+00:00:57.364 --> 00:01:01.232
+Avoid red and green pairs, and never rely on
+colour alone.
+
+18
+00:01:01.632 --> 00:01:07.016
+When many series would tangle, use small
+multiples: one small chart per country, all
+
+19
+00:01:07.016 --> 00:01:08.234
+with the same axes.
+
+20
+00:01:08.404 --> 00:01:10.310
+The eye compares shapes easily.
+
+21
+00:01:10.710 --> 00:01:12.681
+Here is a decluttering checklist.
+
+22
+00:01:12.851 --> 00:01:16.037
+Remove three-D effects, shadows and heavy
+borders.
+
+23
+00:01:16.207 --> 00:01:18.152
+Lighten or remove gridlines.
+
+24
+00:01:18.322 --> 00:01:21.413
+Drop the legend when direct labels do the
+job.
+
+25
+00:01:21.583 --> 00:01:24.461
+Round numbers to the precision the data
+support.
+
+26
+00:01:24.631 --> 00:01:30.083
+And sort categories by value, unless they
+have a natural order such as years or age
+
+27
+00:01:30.083 --> 00:01:30.543
+groups.
+
+28
+00:01:30.943 --> 00:01:33.397
+Good design also shows uncertainty.
+
+29
+00:01:33.567 --> 00:01:38.815
+In this illustrative example, two districts’
+survey estimates are forty-five and
+
+30
+00:01:38.815 --> 00:01:42.094
+forty-one percent, each plus or minus five
+points.
+
+31
+00:01:42.264 --> 00:01:46.638
+The ranges overlap, so the survey cannot say
+which district is higher.
+
+32
+00:01:46.808 --> 00:01:49.869
+Error bars and shaded bands show that
+honestly.
+
+33
+00:01:50.269 --> 00:01:52.225
+Compare the two versions once more.
+
+34
+00:01:52.395 --> 00:01:56.764
+Five competing colours became one highlight,
+with grey for context.
+
+35
+00:01:56.934 --> 00:01:59.215
+The legend became direct labels.
+
+36
+00:01:59.385 --> 00:02:01.535
+Heavy gridlines became light ones.
+
+37
+00:02:01.705 --> 00:02:07.426
+And a title that only named the topic became
+a title that states the finding, with a full
+
+38
+00:02:07.426 --> 00:02:08.197
+source line.
+
+39
+00:02:08.367 --> 00:02:11.748
+The data did not change at all; only the
+design did.
+
+40
+00:02:12.148 --> 00:02:15.695
+Highlight one thing, and remove everything
+that does not help.
+
+41
+00:02:15.865 --> 00:02:19.015
+Then try the before-and-after chart editor
+yourself.
+

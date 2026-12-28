@@ -90,6 +90,19 @@ const STRUCTURAL_KEYS = new Set([
   // and unit symbols shown beside numbers.
   'ids',
   'unitSymbol',
+  // Data That Tells a Story: identifiers and file paths inside lesson media,
+  // figures and interactive demonstrations.
+  'key',
+  'answerId',
+  'captions',
+  'poster',
+  'dataHref',
+  'mapHref',
+  'valueColumn',
+  'groupColumn',
+  'defaultIndicator',
+  'defaultCountry',
+  'highlightIndex',
 ]);
 
 /**

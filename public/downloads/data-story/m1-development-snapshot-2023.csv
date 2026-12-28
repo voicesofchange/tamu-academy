@@ -1,0 +1,55 @@
+iso3,country,un_m49_subregion,wb_income_group,population_2023,gdp_per_capita_usd2015_2023,electricity_access_pct_2023,life_expectancy_years_2023,urban_population_pct_2023
+AGO,Angola,Middle Africa,Lower middle income,36749906,2749,51.1,64.6,69.9
+BDI,Burundi,Eastern Africa,Low income,13689450,265,11.6,63.7,23.6
+BEN,Benin,Western Africa,Lower middle income,14111034,1512,57,60.8,51.7
+BFA,Burkina Faso,Western Africa,Low income,23025776,745,21.7,61.1,27.8
+BWA,Botswana,Southern Africa,Upper middle income,2480244,7269,76,69.2,67
+CAF,Central African Republic,Middle Africa,Low income,5152421,610,17.6,57.4,43.7
+CIV,Cote d'Ivoire,Western Africa,Lower middle income,31165654,2315,72.4,61.9,53.4
+CMR,Cameroon,Middle Africa,Lower middle income,28372687,1469,72,63.7,55.1
+COD,"Congo, Dem. Rep.",Middle Africa,Low income,105789731,539,22.1,61.9,44.4
+COG,"Congo, Rep.",Middle Africa,Lower middle income,6182885,1677,51.3,65.8,63.7
+COM,Comoros,Eastern Africa,Lower middle income,850387,1382,89.8,66.8,33.2
+CPV,Cabo Verde,Western Africa,Upper middle income,522331,4169,98.6,76.1,75.9
+DJI,Djibouti,Eastern Africa,Lower middle income,1152944,3113,65.2,66,72.8
+DZA,Algeria,Northern Africa,Upper middle income,46164219,4660,100,76.3,74.7
+EGY,"Egypt, Arab Rep.",Northern Africa,Lower middle income,114535772,4111,100,71.6,42.7
+ERI,Eritrea,Eastern Africa,Low income,3470390,,54.4,68.6,34.7
+ETH,Ethiopia,Eastern Africa,Low income,128691692,842,55.4,67.3,23.1
+GAB,Gabon,Middle Africa,Upper middle income,2484789,6541,94.1,68.3,91.6
+GHA,Ghana,Western Africa,Lower middle income,33787914,2092,89.5,65.5,57.8
+GIN,Guinea,Western Africa,Lower middle income,14405468,1668,51.1,60.7,37.6
+GMB,"Gambia, The",Western Africa,Low income,2697845,736,66.9,65.9,63.8
+GNB,Guinea-Bissau,Western Africa,Low income,2153339,771,40.5,64.1,45.6
+GNQ,Equatorial Guinea,Middle Africa,Upper middle income,1847549,4992,66.9,63.7,71.1
+KEN,Kenya,Eastern Africa,Lower middle income,55339003,1811,76.2,63.6,31.6
+LBR,Liberia,Western Africa,Low income,5493031,653,32.5,62.2,55
+LBY,Libya,Northern Africa,Upper middle income,7305659,7565,73.2,69.3,87.9
+LSO,Lesotho,Southern Africa,Lower middle income,2311472,973,57.3,57.4,42.7
+MAR,Morocco,Northern Africa,Lower middle income,37712505,3426,100,75.3,62.7
+MDG,Madagascar,Eastern Africa,Low income,31195932,446,39.4,63.6,32
+MLI,Mali,Western Africa,Low income,23769127,893,54.5,60.4,31
+MOZ,Mozambique,Eastern Africa,Low income,33635160,610,36,63.6,35.7
+MRT,Mauritania,Western Africa,Lower middle income,5022441,1639,50.3,68.5,59.7
+MUS,Mauritius,Eastern Africa,Upper middle income,1248647,11737,100,73.4,39
+MWI,Malawi,Eastern Africa,Low income,21104482,557,15.6,67.4,17
+NAM,Namibia,Southern Africa,Lower middle income,2963095,3973,56.7,67.4,50
+NER,Niger,Western Africa,Low income,26159867,562,20.1,61.2,17.8
+NGA,Nigeria,Western Africa,Lower middle income,227882945,2281,61.2,54.5,62.2
+RWA,Rwanda,Eastern Africa,Low income,13954471,994,63.9,67.8,28.9
+SDN,Sudan,Northern Africa,Low income,50042791,678,66,66.3,34.8
+SEN,Senegal,Western Africa,Lower middle income,18077573,1751,74.2,68.7,54.7
+SLE,Sierra Leone,Western Africa,Low income,8460512,1114,35.5,61.8,44.8
+SOM,"Somalia, Fed. Rep.",Eastern Africa,Low income,18358615,446,50.3,58.8,54.1
+SSD,South Sudan,Eastern Africa,Low income,11483374,,5.4,57.6,21.1
+STP,Sao Tome and Principe,Middle Africa,Lower middle income,230871,1381,81.3,69.7,68.6
+SWZ,Eswatini,Southern Africa,Lower middle income,1230506,3789,86.4,64.1,25.8
+SYC,Seychelles,Eastern Africa,High income,119773,16287,100,75.4,45.1
+TCD,Chad,Middle Africa,Low income,19319064,857,12,55.1,26.3
+TGO,Togo,Western Africa,Lower middle income,8223850,1011,59.2,62.7,43.2
+TUN,Tunisia,Northern Africa,Lower middle income,12200431,3967,100,76.5,70
+TZA,Tanzania,Eastern Africa,Lower middle income,66617606,1093,48.3,67,35.5
+UGA,Uganda,Eastern Africa,Low income,48656601,956,51.5,68.3,30.6
+ZAF,South Africa,Southern Africa,Upper middle income,63212384,5686,87.7,66.1,63.6
+ZMB,Zambia,Eastern Africa,Lower middle income,20723965,1331,51.1,66.3,45
+ZWE,Zimbabwe,Eastern Africa,Lower middle income,16340822,1418,62,62.8,39.3

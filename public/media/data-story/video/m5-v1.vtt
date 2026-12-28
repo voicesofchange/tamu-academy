@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.604
+Maps are powerful because geography is
+familiar.
+
+2
+00:00:03.774 --> 00:00:05.811
+That is also why they can mislead.
+
+3
+00:00:06.211 --> 00:00:09.218
+A choropleth map shades each area by a
+value.
+
+4
+00:00:09.388 --> 00:00:15.476
+Watch the countries fill in with electricity
+access in 2023, from dark for under twenty
+
+5
+00:00:15.476 --> 00:00:18.625
+percent to light for eighty percent and
+over.
+
+6
+00:00:18.795 --> 00:00:24.201
+Western Sahara, with no World Bank data,
+gets its own hatched no-data style, never
+
+7
+00:00:24.201 --> 00:00:25.453
+the colour of zero.
+
+8
+00:00:25.853 --> 00:00:26.887
+Three rules.
+
+9
+00:00:27.057 --> 00:00:30.434
+Join your data to the map shapes on codes,
+not names.
+
+10
+00:00:30.604 --> 00:00:32.552
+Shade by rates, not totals.
+
+11
+00:00:32.722 --> 00:00:34.943
+And use an equal-area projection.
+
+12
+00:00:35.343 --> 00:00:37.361
+Every projection distorts something.
+
+13
+00:00:37.531 --> 00:00:42.141
+Mercator enlarges areas far from the
+equator, which makes Africa look much
+
+14
+00:00:42.141 --> 00:00:44.260
+smaller than it is next to Europe.
+
+15
+00:00:44.430 --> 00:00:50.258
+The Equal Earth projection, published in
+2018, is equal-area and keeps continents
+
+16
+00:00:50.258 --> 00:00:51.481
+looking familiar.
+
+17
+00:00:51.651 --> 00:00:52.829
+Our maps use it.
+
+18
+00:00:53.229 --> 00:00:55.695
+For totals, use proportional symbols.
+
+19
+00:00:55.865 --> 00:00:58.775
+Circle areas show people without
+electricity.
+
+20
+00:00:58.945 --> 00:01:04.396
+Nigeria had about eighty-eight million, the
+Democratic Republic of the Congo about
+
+21
+00:01:04.396 --> 00:01:08.319
+eighty-two million, and Ethiopia about
+fifty-seven million.
+
+22
+00:01:08.719 --> 00:01:11.646
+Before you publish a map, run through this
+checklist.
+
+23
+00:01:11.816 --> 00:01:13.642
+Join on codes, not names.
+
+24
+00:01:13.812 --> 00:01:17.248
+Use one sequential colour scale with a few
+clear steps.
+
+25
+00:01:17.418 --> 00:01:19.843
+Give no data its own neutral style.
+
+26
+00:01:20.013 --> 00:01:22.363
+Include a legend with units and the year.
+
+27
+00:01:22.533 --> 00:01:25.990
+And credit your data source, your projection
+and your map file.
+
+28
+00:01:26.390 --> 00:01:32.210
+A third kind of map, the geographic heatmap,
+shows the density of many point events, such
+
+29
+00:01:32.210 --> 00:01:36.002
+as clinics, power outages or markets, as
+colour intensity.
+
+30
+00:01:36.172 --> 00:01:38.876
+It is not suited to values tied to borders.
+
+31
+00:01:39.046 --> 00:01:44.723
+And when points represent people or homes,
+protect their privacy: aggregate before you
+
+32
+00:01:44.723 --> 00:01:44.987
+map.
+
+33
+00:01:45.387 --> 00:01:47.497
+Class breaks also change the story.
+
+34
+00:01:47.667 --> 00:01:53.275
+Equal intervals, such as zero to twenty and
+twenty to forty percent, keep the scale easy
+
+35
+00:01:53.275 --> 00:01:53.785
+to read.
+
+36
+00:01:53.955 --> 00:01:57.215
+Quantiles put the same number of countries
+in each class.
+
+37
+00:01:57.385 --> 00:02:00.242
+The same data can look very different under
+each.
+
+38
+00:02:00.412 --> 00:02:05.180
+Whatever you choose, show the breaks in the
+legend and keep them fixed when you compare
+
+39
+00:02:05.180 --> 00:02:05.509
+years.
+
+40
+00:02:05.909 --> 00:02:09.618
+The lowest rates and the largest totals are
+in different countries.
+
+41
+00:02:09.788 --> 00:02:11.292
+Both stories are true.
+
+42
+00:02:11.462 --> 00:02:16.244
+Show rates on a choropleth and totals as
+symbols, and always say which one you are
+
+43
+00:02:16.244 --> 00:02:16.710
+showing.
+
