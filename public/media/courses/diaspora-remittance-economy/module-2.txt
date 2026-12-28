@@ -1,0 +1,19 @@
+Module 2: The Cost of Sending
+Tamu Academy · The Diaspora Remittance Economy
+
+Module 2 of The Diaspora Remittance Economy: The Cost of Sending.
+
+By the end of this module, you should be able to break the price of a transfer into its fee and its exchange-rate margin; express the total cost of a transfer as a share of the amount sent; explain why prices differ between corridors and between providers on one corridor; describe the international target for transfer costs and why it has been hard to reach.
+
+Two charges make one price. A transfer usually carries two charges. The first is explicit: a flat fee, a percentage, or both. The second is quieter. The exchange rate a provider offers is rarely the rate you would find on a market screen, and the difference is a margin the provider keeps. A sender who compares only the fee is comparing half the price. The honest measure is what the recipient actually receives. If a sender pays two hundred units in total, including the fee, and the recipient receives the equivalent of one hundred and ninety, the transfer cost ten units.
+
+Transfer fee. The explicit charge a provider makes for sending the money.
+
+Why the cheapest corridor is not the nearest one. Prices vary widely between routes. A corridor with many competing providers, high volumes and good payment infrastructure is usually cheap. A corridor with few providers, low volumes and a long cash-out chain is usually expensive. Distance explains less than competition does. Exclusivity arrangements can keep a corridor thin. Where a single provider holds the agreement with the paying bank, the post office or the dominant agent network, the sender has no real alternative and the price reflects that. Interoperability, the ability of one service to pay into another, has the opposite effect: it turns every provider in a corridor into a possible competitor.
+
+Exchange-rate margin. The difference between the market rate and the rate the provider applies, which the provider keeps.
+
+The three per cent target. The international community has set a target, under the sustainable development goals, of reducing the cost of remittances to less than three per cent of the amount sent, and of removing corridors that cost more than five per cent. Global averages have fallen over the past decade, but slowly, and in the latest World Bank estimates they remain roughly twice the target. The instruments that move the number are unglamorous: transparent pricing, more providers in a corridor, digital rails that settle directly, and rules that stop one company from owning both ends of a route.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

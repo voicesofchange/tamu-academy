@@ -1,0 +1,35 @@
+Module 3: Working with Administrative Data
+Tamu Academy · Government Analytics
+
+Module 3 of Government Analytics: Working with Administrative Data.
+
+By the end of this module, you should be able to describe the main administrative data sources a county holds: payroll, procurement, budget and service records; identify the unit of observation, observations and variables in a dataset; find missing values, duplicates and inconsistencies, and decide which are problems; sort, filter, count and average records in a spreadsheet.
+
+The module has 5 lessons: Common administrative data sources, Understanding datasets, observations and variables, Data quality, missing records and inconsistencies, Introductory spreadsheet analysis, and Privacy, confidentiality and responsible data use.
+
+Dataset. A structured collection of records, usually arranged as a table.
+
+A cleaning routine you can repeat. Step 1: Keep the original. Save an untouched copy; work on a second one. Step 2: Find problems. Duplicates, inconsistent labels, impossible values, unit errors, unexpected blanks. Step 3: Write a rule. Decide how each problem is handled, in words someone else could apply. Step 4: Apply and flag. Fix what the rule allows; flag what remains uncertain. Step 5: Report. Say what you found, what you changed and what is still open.
+
+Tenders requested by each department, Mwangaza County 2024/25. The highest value shown is Agriculture and Livestock, at 26 tenders; the lowest is Health Services, at 16 tenders. The 120 unique tenders in the fictional register, after duplicate rows are removed and department names are standardised.
+
+Unit of observation. What one row describes: one application, one tender, one office in one month.
+
+Observation. One row of the dataset: one instance of the unit of observation.
+
+Variable. One column: a characteristic recorded for every observation, such as department or contract value.
+
+Data dictionary. A document that defines every variable, its format and its allowed values.
+
+Duplicate. A record that appears more than once.
+
+Expected blank. A blank that is correct by definition, such as no final payment for an ongoing contract.
+
+Data cleaning rule. A written, repeatable instruction for handling a data problem.
+
+De-identification. Removing or replacing information that identifies a person or business.
+
+Payroll, procurement, budget and service records each answer different questions; procurement leaves an especially detailed, dated trail.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

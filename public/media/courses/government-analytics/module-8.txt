@@ -1,0 +1,25 @@
+Module 8: Applied Government Analytics Project
+Tamu Academy · Government Analytics
+
+Module 8 of Government Analytics: Applied Government Analytics Project.
+
+By the end of this module, you should be able to select a practical governance problem and frame one analytical question; choose and assess data sources, and construct useful indicators; interpret findings honestly, including their limitations; design an actionable intervention with an implementation and evaluation plan.
+
+The module has 8 lessons: Selecting a practical analytical problem, Defining a research question, Identifying and evaluating data sources, Constructing useful indicators, Interpreting findings and limitations, and Developing an actionable intervention.
+
+Analytical question. The one precise question a project’s analysis answers.
+
+From finding to an evaluated intervention. Step 1: Finding. What your data shows, with its base. Step 2: Likely cause. To verify with records, staff or users. Step 3: Intervention. A change that addresses the cause. Step 4: Indicators. A balanced set: speed and quality. Step 5: Evaluation. A baseline, a pilot and a comparison group.
+
+Pathway B: mean days to resolve a service request, by ward, January to June 2025. The highest value shown is Mto Safi, at 27.5 days; the lowest is Kati, at 13 days. Resolved requests only (136 of 150) from the fictional service request log.
+
+Absorption rate. The share of a budget, or of funds released, that was actually spent.
+
+Pilot. A small, time-limited trial of a change, measured so that its effect can be estimated.
+
+Rubric. The criteria and points used to assess the proposal.
+
+Pick a problem that matters, can be measured, can be acted on, and is narrow enough to analyse well.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

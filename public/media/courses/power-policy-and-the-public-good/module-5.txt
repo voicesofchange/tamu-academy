@@ -1,0 +1,37 @@
+Module 5: Public Service Innovation & Digital Transformation
+Tamu Academy · Power, Policy and the Public Good
+
+Module 5 of Power, Policy and the Public Good: Public Service Innovation & Digital Transformation.
+
+By the end of this module, you should be able to apply human-centred design to map and improve a public service from the user’s point of view; explain what digital government and digital public infrastructure involve, and how they are measured; assess the use of data analytics and AI in public services against equity, privacy and accountability criteria; design a pilot with accessibility, offline options, safeguards, indicators and a stop rule.
+
+The module has 4 lessons: Human-centred service design, Digital government and public infrastructure, Government analytics, AI and responsible innovation, and Design, test and scale a reform.
+
+Digital government. Using digital technology to redesign how government delivers services, operates internally and engages the public.
+
+Digital public infrastructure. Shared, reusable digital systems, such as digital identity, payments and data exchange, on which many services can be built.
+
+Interoperability. The ability of different systems to exchange and use information.
+
+Assisted digital. Help from a person, at a counter, by phone or through an agent, for users who cannot use a digital service alone.
+
+Human-centred design. Designing services from users’ needs and experiences.
+
+Service blueprint. A stage-by-stage map of what users do and see and what happens behind the scenes.
+
+Friction point. A place in a service where users face delay, confusion, extra cost or exclusion.
+
+Data minimisation. Collecting and keeping only the data needed for a stated purpose.
+
+Human review. A trained official checking automated outputs that affect people’s rights or benefits.
+
+Pilot. A small, time-limited test designed to learn before wider commitment.
+
+Stop rule. A condition, set in advance, under which a pilot is paused or ended.
+
+Executive decision brief. A short document that leads with the decision requested and the recommendation.
+
+Human-centred design organises services around people’s lives rather than government structure. Blueprints expose back-stage causes of front-stage friction, and testing with users at the margins improves services for everyone.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

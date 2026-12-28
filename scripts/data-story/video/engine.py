@@ -57,6 +57,11 @@ SAY = [
     (r'\bi\.e\.', 'that is'), (r'%', ' percent'), (r'\bUS\$', 'US dollars '), (r'\bvs\.?\b', 'versus'),
     (r'\bKSh\b', 'Kenya shillings'), (r'\bPivotTables?\b', lambda m: m.group(0).replace('Pivot', 'Pivot ')),
     (r'\bXLOOKUP\b', 'X lookup'), (r'—', ', '), (r'–', ' to '),
+    # Used by the module videos of other courses.
+    (r'\bSDGs\b', 'S D Gs'), (r'\bSDG\b', 'S D G'), (r'\bNGOs\b', 'N G Os'), (r'\bNGO\b', 'N G O'),
+    (r'\bKES\b', 'Kenya shillings'), (r'\bCO2\b', 'C O two'), (r'\bkWh\b', 'kilowatt hours'),
+    (r'\bMW\b', 'megawatts'), (r'\bGW\b', 'gigawatts'), (r'\bKNBS\b', 'K N B S'), (r'&', ' and '),
+    (r'\bIMF\b', 'I M F'), (r'\bAU\b', 'A U'), (r'\bWHO\b', 'W H O'),
 ]
 
 
@@ -136,7 +141,8 @@ def render_video(video, draw_scene, verbose=True):
     work = os.path.join(WORK, vid)
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work)
-    os.makedirs(OUT, exist_ok=True)
+    out_dir = video.get('outDir') or OUT
+    os.makedirs(out_dir, exist_ok=True)
 
     sr = 24000
     audio = []
@@ -199,24 +205,24 @@ def render_video(video, draw_scene, verbose=True):
             f.write(f"file '{path}'\nduration {d:.4f}\n")
         f.write(f"file '{concat[-1][0]}'\n")
 
-    mp4 = os.path.join(OUT, f'{vid}.mp4')
+    mp4 = os.path.join(out_dir, f'{vid}.mp4')
     subprocess.run([
         'ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', wav,
-        '-vf', f'fps={FPS},format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '27', '-tune', 'animation',
+        '-vf', f'fps={FPS},format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', str(video.get('crf', 27)), '-tune', 'animation',
         '-c:a', 'aac', '-b:a', '64k', '-ac', '1', '-shortest', '-movflags', '+faststart', mp4,
     ], check=True)
 
     # Poster: the first scene's final frame.
     first_scene_last = [c for c in concat][max(0, int(round(float(video['scenes'][0].get('anim', 1.6)) * FPS)) - 1)][0]
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', first_scene_last, '-vf', 'scale=960:-2', '-q:v', '4',
-                    os.path.join(OUT, f'{vid}-poster.jpg')], check=True)
+                    os.path.join(out_dir, f'{vid}-poster.jpg')], check=True)
 
     # Captions and transcript.
     cues = []
     for scene, s0, s1, spans in timeline:
         for sentence, a, b in spans:
             cues.extend(caption_cues(sentence, a, b + 0.15))
-    with open(os.path.join(OUT, f'{vid}.vtt'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(out_dir, f'{vid}.vtt'), 'w', encoding='utf-8') as f:
         f.write('WEBVTT\n\n')
         for i, (a, b, text) in enumerate(cues, 1):
             f.write(f'{i}\n{vtt_time(a)} --> {vtt_time(b)}\n{text}\n\n')

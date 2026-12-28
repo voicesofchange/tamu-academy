@@ -91,6 +91,7 @@ export default function MhModuleShell({ course, module: mod }) {
       />
 
       <ModuleHero
+        showModuleVideo={false}
         courseSlug={course.slug}
         eyebrow={`${mod.number} · ${course.title}`}
         title={mod.title}

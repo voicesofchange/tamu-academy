@@ -1,0 +1,37 @@
+Module 3: Renewable Energy Policy Instruments
+Tamu Academy · Energy, Green Growth and Sustainable Development
+
+Module 3 of Energy, Green Growth and Sustainable Development: Renewable Energy Policy Instruments.
+
+By the end of this module, you should be able to explain how targets, licensing, grid standards and environmental safeguards shape renewable investment; compare feed-in tariffs, renewable portfolio standards, certificates and fiscal incentives; explain how competitive auctions and power purchase agreements allocate cost and risk; describe the technical and institutional challenges of integrating variable renewable electricity.
+
+The module has 4 lessons: Regulations and standards, Renewable energy market instruments, Auctions and electricity procurement, and Integrating renewable energy.
+
+Variable renewable energy (VRE). Solar and wind, whose output depends on sunshine and wind at each moment. It can be forecast, increasingly accurately, but not switched on at will.
+
+Dispatchable generation. Plants whose output the operator can raise or lower on demand: hydropower with reservoirs, thermal plants and, to a large extent, geothermal (although geothermal is usually run steadily at full output).
+
+Flexibility. The ability of the whole system to follow changes in demand and in variable supply, using flexible plants, storage, interconnections and demand response.
+
+Feed-in tariff. A guaranteed long-term price per kWh for renewable generators.
+
+Renewable portfolio standard. An obligation on suppliers to source a minimum share of electricity from renewables.
+
+Renewable energy certificate. A tradable record that 1 MWh was generated from a renewable source.
+
+Auction. A competitive process in which developers bid the price at which they will supply renewable electricity.
+
+Independent power producer. A private company that generates and sells electricity to a utility.
+
+Power purchase agreement. A long-term contract setting the terms on which a generator sells electricity to a buyer.
+
+Deemed energy. A contract term requiring the buyer to pay for energy that could have been delivered but was not because of the buyer’s side.
+
+Variable renewable energy. Solar and wind, whose output depends on the weather at each moment.
+
+Curtailment. Deliberately reducing output from a plant that could produce more, because the system cannot use the energy.
+
+Targets, licensing, grid codes, safeguards and enforcement form the foundation of renewable energy policy. Clear, fair, enforced rules lower risk and therefore lower the cost of clean electricity.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

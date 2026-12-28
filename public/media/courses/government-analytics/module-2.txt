@@ -1,0 +1,33 @@
+Module 2: Understanding Government Performance
+Tamu Academy · Government Analytics
+
+Module 2 of Government Analytics: Understanding Government Performance.
+
+By the end of this module, you should be able to distinguish inputs, processes and management practices, outputs and outcomes; explain how organisational culture and employee behaviour shape performance; classify administrative variables by where they sit in the chain from resources to results; define efficiency and effectiveness and calculate a simple measure of each.
+
+The module has 5 lessons: Understanding government resources and inputs, Administrative processes and management practices, Organisational culture and employee behaviour, Government outputs and public outcomes, and Understanding efficiency and effectiveness.
+
+Input. A resource an organisation uses to do its work: staff, money, buildings, equipment, information systems and time.
+
+The results chain. Step 1: Inputs. Staff, money, systems and time. Step 2: Processes and practices. How the work is organised and managed. Step 3: Outputs. What the office directly produces. Step 4: Outcomes. Changes in people’s lives that the outputs aim for.
+
+Average processing days, January to June 2025 (mean of the six monthly averages). The highest value shown is Ziwani Service Office, at 14.4 days; the lowest is Kati Service Office, at 7.5 days. From the fictional file mwangaza_service_offices_jan_jun_2025.csv.
+
+Process. The sequence of steps through which work moves: receiving an application, checking documents, inspecting premises, approving, issuing.
+
+Management practices. How managers organise and oversee the work: setting targets, tracking cases, allocating tasks, training staff, reviewing performance and solving problems.
+
+Organisational culture. The shared norms, expectations and habits that shape how people in an organisation behave, often without being written down.
+
+Output. What an organisation directly produces: permits issued, contracts awarded, patients treated, roads graded.
+
+Outcome. The change in people’s lives or conditions that the outputs are meant to bring about: businesses operating legally and growing, safer roads, healthier communities.
+
+Results chain. The sequence from inputs, through processes and outputs, to outcomes.
+
+Efficiency. How much output is produced from a given input, or how much input each unit of output costs. For example, applications completed per staff member, or budget per completed application.
+
+Inputs are what an organisation has; they are easy to measure but say little on their own about what it achieves.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

@@ -1,0 +1,37 @@
+Module 6: Evaluating Government Programs
+Tamu Academy · Government Analytics
+
+Module 6 of Government Analytics: Evaluating Government Programs.
+
+By the end of this module, you should be able to distinguish correlation from causation in government data; use counterfactual reasoning to define a programme’s impact; explain treatment and comparison groups, and why randomisation helps; calculate and interpret a simple difference-in-differences estimate.
+
+The module has 6 lessons: Correlation versus causation, Counterfactual reasoning, Treatment and comparison groups, Introduction to randomized controlled trials, Common evaluation challenges, and Interpreting evaluation findings responsibly.
+
+Correlation. Two things tend to move together: when one is higher, the other tends to be higher (or lower).
+
+Difference-in-differences in four steps. Step 1: Change in the treatment group. Ziwani: after minus before. Step 2: Change in the comparison group. Kati: after minus before, over the same months. Step 3: Subtract. Treatment change minus comparison change. Step 4: Check the assumption. Did the two move in parallel before the programme?
+
+Average monthly processing days, before and after the pilot (fictional). The highest value shown is Ziwani, January to June, at 14.38 days; the lowest is Kati, July to December (no change), at 6.83 days. Both offices improved; Ziwani improved more.
+
+Causation. A change in one thing produces a change in the other.
+
+Confounder. A third factor that affects both things and makes them move together without one causing the other.
+
+Impact. The difference between what happened with a programme and what would have happened without it.
+
+Counterfactual. What would have happened without the programme. It can never be observed directly, so it must be estimated.
+
+Treatment group. The units that receive the programme: here, Ziwani Service Office.
+
+Comparison group. Similar units that do not receive it, used to estimate the counterfactual: here, Kati Service Office.
+
+Difference-in-differences. An estimate of impact: the change in the treatment group minus the change in the comparison group over the same period.
+
+Selection bias. The treatment group differs from the comparison group in ways that affect the outcome, because of how units were chosen or chose themselves.
+
+Regression to the mean. Units chosen because they had unusually extreme results tend to move back towards average later, even without any programme.
+
+A correlation is a starting point; before claiming a cause, rule out confounding, reverse causation and chance.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

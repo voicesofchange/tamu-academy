@@ -1,0 +1,232 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.953
+Module 3 of Government Analytics: Working
+with Administrative Data.
+
+2
+00:00:05.353 --> 00:00:10.517
+By the end of this module, you should be
+able to describe the main administrative
+
+3
+00:00:10.517 --> 00:00:15.490
+data sources a county holds: payroll,
+procurement, budget and service records;
+
+4
+00:00:15.490 --> 00:00:20.208
+identify the unit of observation,
+observations and variables in a dataset;
+
+5
+00:00:20.208 --> 00:00:24.862
+find missing values, duplicates and
+inconsistencies, and decide which are
+
+6
+00:00:24.862 --> 00:00:29.134
+problems; sort, filter, count and average
+records in a spreadsheet.
+
+7
+00:00:29.534 --> 00:00:34.923
+The module has 5 lessons: Common
+administrative data sources, Understanding
+
+8
+00:00:34.923 --> 00:00:40.025
+datasets, observations and variables, Data
+quality, missing records and
+
+9
+00:00:40.025 --> 00:00:46.062
+inconsistencies, Introductory spreadsheet
+analysis, and Privacy, confidentiality and
+
+10
+00:00:46.062 --> 00:00:47.571
+responsible data use.
+
+11
+00:00:47.971 --> 00:00:48.966
+Dataset.
+
+12
+00:00:49.136 --> 00:00:52.998
+A structured collection of records, usually
+arranged as a table.
+
+13
+00:00:53.398 --> 00:00:55.474
+A cleaning routine you can repeat.
+
+14
+00:00:55.644 --> 00:00:57.582
+Step 1: Keep the original.
+
+15
+00:00:57.752 --> 00:01:00.684
+Save an untouched copy; work on a second
+one.
+
+16
+00:01:00.854 --> 00:01:02.767
+Step 2: Find problems.
+
+17
+00:01:02.937 --> 00:01:08.678
+Duplicates, inconsistent labels, impossible
+values, unit errors, unexpected blanks.
+
+18
+00:01:08.848 --> 00:01:10.437
+Step 3: Write a rule.
+
+19
+00:01:10.607 --> 00:01:14.764
+Decide how each problem is handled, in words
+someone else could apply.
+
+20
+00:01:14.934 --> 00:01:16.929
+Step 4: Apply and flag.
+
+21
+00:01:17.099 --> 00:01:20.543
+Fix what the rule allows; flag what remains
+uncertain.
+
+22
+00:01:20.713 --> 00:01:22.304
+Step 5: Report.
+
+23
+00:01:22.474 --> 00:01:26.014
+Say what you found, what you changed and
+what is still open.
+
+24
+00:01:26.414 --> 00:01:33.049
+Tenders requested by each department,
+Mwangaza County 2024/25.
+
+25
+00:01:33.219 --> 00:01:39.393
+The highest value shown is Agriculture and
+Livestock, at 26 tenders; the lowest is
+
+26
+00:01:39.393 --> 00:01:41.726
+Health Services, at 16 tenders.
+
+27
+00:01:41.896 --> 00:01:47.709
+The 120 unique tenders in the fictional
+register, after duplicate rows are removed
+
+28
+00:01:47.709 --> 00:01:50.403
+and department names are standardised.
+
+29
+00:01:50.803 --> 00:01:52.345
+Unit of observation.
+
+30
+00:01:52.515 --> 00:01:57.628
+What one row describes: one application, one
+tender, one office in one month.
+
+31
+00:01:58.028 --> 00:01:59.150
+Observation.
+
+32
+00:01:59.320 --> 00:02:03.858
+One row of the dataset: one instance of the
+unit of observation.
+
+33
+00:02:04.258 --> 00:02:05.116
+Variable.
+
+34
+00:02:05.286 --> 00:02:11.013
+One column: a characteristic recorded for
+every observation, such as department or
+
+35
+00:02:11.013 --> 00:02:12.061
+contract value.
+
+36
+00:02:12.461 --> 00:02:13.729
+Data dictionary.
+
+37
+00:02:13.899 --> 00:02:18.843
+A document that defines every variable, its
+format and its allowed values.
+
+38
+00:02:19.243 --> 00:02:20.273
+Duplicate.
+
+39
+00:02:20.443 --> 00:02:22.546
+A record that appears more than once.
+
+40
+00:02:22.946 --> 00:02:24.236
+Expected blank.
+
+41
+00:02:24.406 --> 00:02:30.135
+A blank that is correct by definition, such
+as no final payment for an ongoing contract.
+
+42
+00:02:30.535 --> 00:02:31.887
+Data cleaning rule.
+
+43
+00:02:32.057 --> 00:02:35.965
+A written, repeatable instruction for
+handling a data problem.
+
+44
+00:02:36.365 --> 00:02:37.797
+De-identification.
+
+45
+00:02:37.967 --> 00:02:42.937
+Removing or replacing information that
+identifies a person or business.
+
+46
+00:02:43.337 --> 00:02:48.642
+Payroll, procurement, budget and service
+records each answer different questions;
+
+47
+00:02:48.642 --> 00:02:52.244
+procurement leaves an especially detailed,
+dated trail.
+
+48
+00:02:52.644 --> 00:02:57.658
+Now work through the written module, which
+covers each of these ideas in full, then
+
+49
+00:02:57.658 --> 00:03:01.404
+complete the activity, the reflection and
+the knowledge check.
+
+50
+00:03:01.574 --> 00:03:05.250
+A full transcript of this video is available
+below the player.
+

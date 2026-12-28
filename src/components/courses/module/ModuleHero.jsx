@@ -6,6 +6,10 @@ import { fillTemplate } from '@/lib/i18n/fill-template';
 import { useTranslation } from '@/lib/i18n';
 import { useTranslatedLabel } from '@/lib/i18n/useTranslatedLabel';
 import { localizeModuleNumbers } from '@/lib/i18n/module-number';
+import { useLocation } from 'react-router-dom';
+import ModuleVideo from '@/components/courses/media/ModuleVideo';
+import ModuleExplorer from '@/components/courses/media/ModuleExplorer';
+import { moduleRouteFromPath } from '@/lib/course-module-videos';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -32,7 +36,9 @@ const COURSE_IMAGES = {
 
 const DEFAULT_IMAGE = 'https://media.base44.com/images/public/6a3c91b4c28c3d06e2889307/43088212a_generated_88d7dc5c.jpg';
 
-export default function ModuleHero({ courseSlug, eyebrow, title, subheading, status = undefined, metaItems = [], progress = undefined }) {
+export default function ModuleHero({ courseSlug, eyebrow, title, subheading, status = undefined, metaItems = [], progress = undefined, showModuleVideo = true }) {
+  // The module's narrated video (if it has one) follows the header.
+  const moduleRoute = moduleRouteFromPath(useLocation().pathname, courseSlug);
   const { content: uiText } = useTranslatedContent('ui-components-courses-module-modulehero', UI_TEXT);
   const { language } = useTranslation();
   // The module's status comes from course data in English; its label is
@@ -43,6 +49,7 @@ export default function ModuleHero({ courseSlug, eyebrow, title, subheading, sta
   const pct = progress && progress.total ? Math.round((progress.current / progress.total) * 100) : 0;
 
   return (
+    <>
     <section
       style={{
         position: 'relative',
@@ -158,5 +165,8 @@ export default function ModuleHero({ courseSlug, eyebrow, title, subheading, sta
         )}
       </div>
     </section>
+    {showModuleVideo && moduleRoute && <ModuleVideo courseSlug={courseSlug} moduleRoute={moduleRoute} />}
+    {showModuleVideo && moduleRoute && <ModuleExplorer courseSlug={courseSlug} moduleRoute={moduleRoute} />}
+    </>
   );
 }

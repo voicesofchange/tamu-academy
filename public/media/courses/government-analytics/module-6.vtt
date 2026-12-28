@@ -1,0 +1,250 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.060
+Module 6 of Government Analytics: Evaluating
+Government Programs.
+
+2
+00:00:05.460 --> 00:00:10.248
+By the end of this module, you should be
+able to distinguish correlation from
+
+3
+00:00:10.248 --> 00:00:14.602
+causation in government data; use
+counterfactual reasoning to define a
+
+4
+00:00:14.602 --> 00:00:19.701
+programme’s impact; explain treatment and
+comparison groups, and why randomisation
+
+5
+00:00:19.701 --> 00:00:24.366
+helps; calculate and interpret a simple
+difference-in-differences estimate.
+
+6
+00:00:24.766 --> 00:00:30.376
+The module has 6 lessons: Correlation versus
+causation, Counterfactual reasoning,
+
+7
+00:00:30.376 --> 00:00:35.224
+Treatment and comparison groups,
+Introduction to randomized controlled
+
+8
+00:00:35.224 --> 00:00:40.349
+trials, Common evaluation challenges, and
+Interpreting evaluation findings
+
+9
+00:00:40.349 --> 00:00:41.180
+responsibly.
+
+10
+00:00:41.580 --> 00:00:42.610
+Correlation.
+
+11
+00:00:42.780 --> 00:00:47.901
+Two things tend to move together: when one
+is higher, the other tends to be higher (or
+
+12
+00:00:47.901 --> 00:00:48.318
+lower).
+
+13
+00:00:48.718 --> 00:00:50.907
+Difference-in-differences in four steps.
+
+14
+00:00:51.077 --> 00:00:53.447
+Step 1: Change in the treatment group.
+
+15
+00:00:53.617 --> 00:00:55.766
+Ziwani: after minus before.
+
+16
+00:00:55.936 --> 00:00:58.572
+Step 2: Change in the comparison group.
+
+17
+00:00:58.742 --> 00:01:01.809
+Kati: after minus before, over the same
+months.
+
+18
+00:01:01.979 --> 00:01:03.676
+Step 3: Subtract.
+
+19
+00:01:03.846 --> 00:01:06.655
+Treatment change minus comparison change.
+
+20
+00:01:06.825 --> 00:01:08.727
+Step 4: Check the assumption.
+
+21
+00:01:08.897 --> 00:01:11.535
+Did the two move in parallel before the
+programme?
+
+22
+00:01:11.935 --> 00:01:16.288
+Average monthly processing days, before and
+after the pilot (fictional).
+
+23
+00:01:16.458 --> 00:01:24.078
+The highest value shown is Ziwani, January
+to June, at 14.38 days; the lowest is Kati,
+
+24
+00:01:24.078 --> 00:01:27.888
+July to December (no change), at 6.83 days.
+
+25
+00:01:28.058 --> 00:01:31.208
+Both offices improved; Ziwani improved more.
+
+26
+00:01:31.608 --> 00:01:32.568
+Causation.
+
+27
+00:01:32.738 --> 00:01:36.027
+A change in one thing produces a change in
+the other.
+
+28
+00:01:36.427 --> 00:01:37.382
+Confounder.
+
+29
+00:01:37.552 --> 00:01:42.597
+A third factor that affects both things and
+makes them move together without one causing
+
+30
+00:01:42.597 --> 00:01:43.171
+the other.
+
+31
+00:01:43.571 --> 00:01:44.439
+Impact.
+
+32
+00:01:44.609 --> 00:01:48.498
+The difference between what happened with a
+programme and what would have happened
+
+33
+00:01:48.498 --> 00:01:49.020
+without it.
+
+34
+00:01:49.420 --> 00:01:50.617
+Counterfactual.
+
+35
+00:01:50.787 --> 00:01:52.806
+What would have happened without the
+programme.
+
+36
+00:01:52.976 --> 00:01:56.557
+It can never be observed directly, so it
+must be estimated.
+
+37
+00:01:56.957 --> 00:01:58.066
+Treatment group.
+
+38
+00:01:58.236 --> 00:02:02.370
+The units that receive the programme: here,
+Ziwani Service Office.
+
+39
+00:02:02.770 --> 00:02:04.055
+Comparison group.
+
+40
+00:02:04.225 --> 00:02:10.051
+Similar units that do not receive it, used
+to estimate the counterfactual: here, Kati
+
+41
+00:02:10.051 --> 00:02:11.079
+Service Office.
+
+42
+00:02:11.479 --> 00:02:12.971
+Difference-in-differences.
+
+43
+00:02:13.141 --> 00:02:18.044
+An estimate of impact: the change in the
+treatment group minus the change in the
+
+44
+00:02:18.044 --> 00:02:20.372
+comparison group over the same period.
+
+45
+00:02:20.772 --> 00:02:22.056
+Selection bias.
+
+46
+00:02:22.226 --> 00:02:26.822
+The treatment group differs from the
+comparison group in ways that affect the
+
+47
+00:02:26.822 --> 00:02:30.523
+outcome, because of how units were chosen or
+chose themselves.
+
+48
+00:02:30.923 --> 00:02:32.338
+Regression to the mean.
+
+49
+00:02:32.508 --> 00:02:37.951
+Units chosen because they had unusually
+extreme results tend to move back towards
+
+50
+00:02:37.951 --> 00:02:40.773
+average later, even without any programme.
+
+51
+00:02:41.173 --> 00:02:46.302
+A correlation is a starting point; before
+claiming a cause, rule out confounding,
+
+52
+00:02:46.302 --> 00:02:48.138
+reverse causation and chance.
+
+53
+00:02:48.538 --> 00:02:53.553
+Now work through the written module, which
+covers each of these ideas in full, then
+
+54
+00:02:53.553 --> 00:02:57.298
+complete the activity, the reflection and
+the knowledge check.
+
+55
+00:02:57.468 --> 00:03:01.144
+A full transcript of this video is available
+below the player.
+
