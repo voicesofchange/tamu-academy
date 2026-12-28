@@ -34,7 +34,7 @@ const UI_TEXT = {
   r4: 'Obtain consent for coordination.', r5: 'Identify an available and accessible destination.', r6: 'Make the connection through a named contact, appointment, transport, or accompanied handoff when wanted.',
   r7: 'Share only necessary information.', r8: 'Follow up on whether the connection worked.', r9: 'Use the urgent response pathway immediately when delay creates danger.',
   checked: '{n} of 9 steps ticked for the fictional situation you are planning. Nothing is saved.',
-  disclaimer: 'This course provides general educational information. It does not provide diagnosis, therapy, spiritual direction, traditional medicine advice, medical treatment, or emergency support. If someone is in immediate danger, use the established local emergency and safeguarding pathway.',
+  disclaimer: 'This course provides general educational information. It does not provide diagnosis, therapy, spiritual direction, traditional medicine advice, medical treatment, or emergency support. It does not decide whether any spiritual belief is true or false. If someone is in immediate danger, use the established local emergency and safeguarding pathway.',
 };
 const TYPES = ['sequential', 'concurrent', 'disconnected', 'coordinated'];
 const ROLES = ['faith', 'traditional', 'clinician', 'advisor'];
