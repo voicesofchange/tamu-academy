@@ -1,0 +1,947 @@
+{
+ "building-wealth-together--module-1": {
+  "seconds": 173.8,
+  "mb": 2.2,
+  "wer": 0.019,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-2": {
+  "seconds": 163.2,
+  "mb": 2.24,
+  "wer": 0.022,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-3": {
+  "seconds": 171.7,
+  "mb": 2.23,
+  "wer": 0.026,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-4": {
+  "seconds": 152.5,
+  "mb": 2.04,
+  "wer": 0.0,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-5": {
+  "seconds": 150.1,
+  "mb": 1.93,
+  "wer": 0.024,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-6": {
+  "seconds": 143.3,
+  "mb": 1.86,
+  "wer": 0.01,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-7": {
+  "seconds": 183.9,
+  "mb": 2.54,
+  "wer": 0.019,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-8": {
+  "seconds": 197.2,
+  "mb": 2.63,
+  "wer": 0.021,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "building-wealth-together--module-9": {
+  "seconds": 154.6,
+  "mb": 2.14,
+  "wer": 0.01,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "diaspora-remittance-economy--module-1": {
+  "seconds": 172.0,
+  "mb": 2.32,
+  "wer": 0.016,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "diaspora-remittance-economy--module-2": {
+  "seconds": 178.8,
+  "mb": 2.4,
+  "wer": 0.009,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "diaspora-remittance-economy--module-3": {
+  "seconds": 181.8,
+  "mb": 2.47,
+  "wer": 0.0,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-1": {
+  "seconds": 201.5,
+  "mb": 3.23,
+  "wer": 0.024,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-2": {
+  "seconds": 179.4,
+  "mb": 2.8,
+  "wer": 0.042,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-3": {
+  "seconds": 183.7,
+  "mb": 2.88,
+  "wer": 0.023,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-4": {
+  "seconds": 188.2,
+  "mb": 3.07,
+  "wer": 0.015,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-5": {
+  "seconds": 186.8,
+  "mb": 2.91,
+  "wer": 0.03,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-6": {
+  "seconds": 192.6,
+  "mb": 3.01,
+  "wer": 0.017,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-7": {
+  "seconds": 196.8,
+  "mb": 3.25,
+  "wer": 0.012,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "energy-green-growth-sustainable-development--module-8": {
+  "seconds": 173.3,
+  "mb": 2.68,
+  "wer": 0.024,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-1": {
+  "seconds": 189.4,
+  "mb": 2.95,
+  "wer": 0.031,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-2": {
+  "seconds": 194.9,
+  "mb": 2.98,
+  "wer": 0.052,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-3": {
+  "seconds": 186.4,
+  "mb": 2.93,
+  "wer": 0.032,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-4": {
+  "seconds": 187.4,
+  "mb": 2.93,
+  "wer": 0.028,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-5": {
+  "seconds": 192.7,
+  "mb": 2.89,
+  "wer": 0.038,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-6": {
+  "seconds": 182.3,
+  "mb": 2.78,
+  "wer": 0.04,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-7": {
+  "seconds": 149.9,
+  "mb": 2.23,
+  "wer": 0.027,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "government-analytics--module-8": {
+  "seconds": 136.4,
+  "mb": 2.07,
+  "wer": 0.022,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-1": {
+  "seconds": 154.2,
+  "mb": 2.34,
+  "wer": 0.02,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-2": {
+  "seconds": 203.8,
+  "mb": 2.81,
+  "wer": 0.005,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-3": {
+  "seconds": 192.2,
+  "mb": 2.72,
+  "wer": 0.002,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-4": {
+  "seconds": 225.6,
+  "mb": 3.2,
+  "wer": 0.019,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-5": {
+  "seconds": 237.2,
+  "mb": 3.4,
+  "wer": 0.006,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-6": {
+  "seconds": 260.7,
+  "mb": 3.58,
+  "wer": 0.088,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "mental-health-community-and-culture--module-7": {
+  "seconds": 273.5,
+  "mb": 3.83,
+  "wer": 0.09,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "power-policy-and-the-public-good--module-1": {
+  "seconds": 185.3,
+  "mb": 2.89,
+  "wer": 0.039,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "power-policy-and-the-public-good--module-2": {
+  "seconds": 192.4,
+  "mb": 3.0,
+  "wer": 0.051,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "power-policy-and-the-public-good--module-3": {
+  "seconds": 176.1,
+  "mb": 2.72,
+  "wer": 0.024,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "power-policy-and-the-public-good--module-4": {
+  "seconds": 197.6,
+  "mb": 3.05,
+  "wer": 0.036,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "power-policy-and-the-public-good--module-5": {
+  "seconds": 166.9,
+  "mb": 2.56,
+  "wer": 0.019,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-1": {
+  "seconds": 185.9,
+  "mb": 2.83,
+  "wer": 0.042,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-2": {
+  "seconds": 167.4,
+  "mb": 2.54,
+  "wer": 0.04,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-3": {
+  "seconds": 169.3,
+  "mb": 2.6,
+  "wer": 0.024,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-4": {
+  "seconds": 162.0,
+  "mb": 2.46,
+  "wer": 0.044,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-5": {
+  "seconds": 181.7,
+  "mb": 2.83,
+  "wer": 0.045,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-6": {
+  "seconds": 183.1,
+  "mb": 2.79,
+  "wer": 0.03,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-7": {
+  "seconds": 148.3,
+  "mb": 2.24,
+  "wer": 0.013,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "sauti-za-soko--module-8": {
+  "seconds": 168.0,
+  "mb": 2.51,
+  "wer": 0.017,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "ubuntu-and-the-public-good--module-1": {
+  "seconds": 165.2,
+  "mb": 2.53,
+  "wer": 0.012,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "ubuntu-and-the-public-good--module-2": {
+  "seconds": 139.4,
+  "mb": 2.05,
+  "wer": 0.032,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "ubuntu-and-the-public-good--module-3": {
+  "seconds": 120.0,
+  "mb": 1.79,
+  "wer": 0.03,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "ubuntu-and-the-public-good--module-4": {
+  "seconds": 167.1,
+  "mb": 2.55,
+  "wer": 0.008,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-1": {
+  "seconds": 172.1,
+  "mb": 2.66,
+  "wer": 0.023,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-2": {
+  "seconds": 213.5,
+  "mb": 3.56,
+  "wer": 0.017,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-3": {
+  "seconds": 193.8,
+  "mb": 2.94,
+  "wer": 0.009,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-4": {
+  "seconds": 184.2,
+  "mb": 3.13,
+  "wer": 0.013,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-5": {
+  "seconds": 211.3,
+  "mb": 3.47,
+  "wer": 0.01,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "understanding-african-economies-and-the-global-system--module-6": {
+  "seconds": 211.3,
+  "mb": 3.56,
+  "wer": 0.0,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "waiyaki-wa-hinga--module-1": {
+  "seconds": 127.4,
+  "mb": 1.7,
+  "wer": 0.125,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "waiyaki-wa-hinga--module-2": {
+  "seconds": 194.2,
+  "mb": 2.5,
+  "wer": 0.114,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "waiyaki-wa-hinga--module-3": {
+  "seconds": 190.0,
+  "mb": 2.5,
+  "wer": 0.113,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "waiyaki-wa-hinga--module-4": {
+  "seconds": 130.8,
+  "mb": 1.79,
+  "wer": 0.081,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ },
+ "waiyaki-wa-hinga--module-5": {
+  "seconds": 150.4,
+  "mb": 2.0,
+  "wer": 0.048,
+  "checks": {
+   "h264_1080p": true,
+   "aac_audio": true,
+   "length_2_to_6_min": true,
+   "captions_cover_narration": true,
+   "poster": true,
+   "transcript": true,
+   "intelligible": true
+  },
+  "ok": true
+ }
+}

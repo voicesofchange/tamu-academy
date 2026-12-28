@@ -1,0 +1,37 @@
+Module 4: Measuring Public Service Delivery
+Tamu Academy · Government Analytics
+
+Module 4 of Government Analytics: Measuring Public Service Delivery.
+
+By the end of this module, you should be able to explain why well-defined performance indicators matter for management and accountability; distinguish counts, rates and percentages, and state a numerator, denominator and valid observations; calculate efficiency and procurement indicators from administrative records; interpret indicators across departments and procurement methods.
+
+The module has 6 lessons: Why government performance indicators matter, Distinguishing counts, rates and percentages, Measuring administrative efficiency, Measuring procurement performance, Interpreting government performance indicators, and Understanding limitations and misleading comparisons.
+
+Performance indicator. A precisely defined measure, tracked over time or across units, that shows how well part of government is working.
+
+Building a rate you can defend. Step 1: Ask the question. What exactly do you want to know? Step 2: Choose the denominator. All the cases that could have had the characteristic. Step 3: Keep valid observations. Drop cases that do not meet the definition or lack the data. Step 4: Count the numerator. The valid cases that have the characteristic. Step 5: Divide and report. Give the result with its numerator and denominator.
+
+Mean days from requisition to award, by procurement method, 2024/25. The highest value shown is Open tender, at 91.5 days; the lowest is Direct procurement, at 12.8 days. Valid processing times only, from the fictional cleaned register.
+
+Count. A number of things: 9 single-bidder tenders.
+
+Rate. A count divided by a relevant base: 9 single-bidder tenders out of 90 competitive tenders with a recorded bid count.
+
+Percentage. A rate multiplied by 100: 10.0%.
+
+Numerator. The top of the fraction: the cases with the characteristic you are measuring.
+
+Denominator. The bottom of the fraction: all the cases that could have had it.
+
+Valid observations. The records that meet the indicator’s definition and have the data needed to calculate it.
+
+Numerator and denominator. The cases with the characteristic measured, and all the cases that could have had it.
+
+Single-bidder rate. The share of competitive tenders that attracted only one bid.
+
+Cost overrun rate. The share of completed contracts whose final payment exceeded the contract value.
+
+Indicators turn anecdote into comparable evidence, provided they are relevant, precisely defined, measurable and hard to game.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

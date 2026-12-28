@@ -1,0 +1,25 @@
+Module 1: Foundations of Energy and Green Growth
+Tamu Academy · Energy, Green Growth and Sustainable Development
+
+Module 1 of Energy, Green Growth and Sustainable Development: Foundations of Energy and Green Growth.
+
+By the end of this module, you should be able to describe how energy moves from primary resources to the services people use; distinguish electricity access, installed capacity, generation and final energy consumption; explain why energy matters for production, welfare and enterprise, and what energy productivity measures; define green growth, externalities, natural capital and relative and absolute decoupling.
+
+The module has 4 lessons: Understanding energy systems, Energy and economic development, Understanding green growth, and Global energy transitions.
+
+Generation. Power plants convert a primary source into electricity. In Kenya most generation comes from geothermal plants in the Rift Valley, hydropower on the Tana River, wind farms such as Lake Turkana, solar plants and diesel or heavy fuel oil (thermal) plants.
+
+The energy chain. Step 1: Primary resources. Geothermal steam, water, wind, sunlight, wood, oil, gas, coal. Step 2: Conversion. Power stations, refineries, charcoal kilns: secondary energy is produced, with losses. Step 3: Transport. Transmission lines, distribution networks, pipelines, trucks and cylinders. Step 4: Final use. Homes, farms, factories, offices, vehicles: energy at the point of use. Step 5: Services. Light, cooking, cooling, motion, communication: what people actually value.
+
+Kenya: share of the population with access to electricity, 2015 to 2024. The highest value shown is 2021, at 76.5 % of population; the lowest is 2015, at 41.6 % of population. Source: World Bank, World Development Indicators, EG.ELC.ACCS.ZS (SDG 7.1.1 electrification dataset), retrieved 23 December 2026.
+
+Transmission. High-voltage lines carry bulk power over long distances, from where it is generated to where it is needed. High voltage reduces losses over distance.
+
+Distribution. Lower-voltage networks deliver power from substations to homes and businesses. In Kenya, Kenya Power and Lighting Company (KPLC) is the main distributor and retailer.
+
+Consumption. Customers use electricity through appliances and machines. Some electricity is lost along the way as technical losses (heat in lines and transformers) and commercial losses (theft, faulty meters, unbilled supply).
+
+Keep the layers apart: primary and secondary energy, capacity and generation, electricity and total final energy. Most misleading energy claims mix two of them.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

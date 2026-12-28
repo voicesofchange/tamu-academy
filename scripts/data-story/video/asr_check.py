@@ -54,14 +54,17 @@ def transcribe(mp4):
         subprocess.run(['ffmpeg', '-v', 'error', '-i', str(mp4), '-ac', '1', '-ar', '16000', str(wav)], check=True)
         with wave.open(str(wav)) as w:
             audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
-    # Cut at quiet points about every 20 s (Whisper takes up to 30 s).
+    # Cut at quiet points about every 15 s (Whisper takes up to 30 s; shorter chunks avoid runaway repetition).
     sr, out, start = 16000, [], 0
     while start < len(audio):
-        end = min(len(audio), start + 20 * sr)
+        end = min(len(audio), start + 15 * sr)
         if end < len(audio):
             win = audio[end:end + 8 * sr]
             frames = np.abs(win[: len(win) // 1600 * 1600]).reshape(-1, 1600).mean(axis=1)
-            end += int(np.argmin(frames)) * 1600 + 800
+            if len(frames):
+                end += int(np.argmin(frames)) * 1600 + 800
+            else:
+                end = len(audio)
         s = rec.create_stream()
         s.accept_waveform(sr, audio[start:end])
         rec.decode_stream(s)

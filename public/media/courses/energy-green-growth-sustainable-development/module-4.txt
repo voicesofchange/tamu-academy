@@ -1,0 +1,27 @@
+Module 4: Energy Efficiency and Demand Management
+Tamu Academy · Energy, Green Growth and Sustainable Development
+
+Module 4 of Energy, Green Growth and Sustainable Development: Energy Efficiency and Demand Management.
+
+By the end of this module, you should be able to distinguish energy efficiency from conservation, and explain energy intensity, productivity and rebound effects; identify efficiency opportunities in buildings, public infrastructure, industry and transport; explain demand-side management tools: smart meters, time-of-use pricing, demand response and energy service companies; compare the Republic of Korea’s efficiency policies with options for African economies.
+
+The module has 4 lessons: Understanding energy efficiency, Buildings and public infrastructure, Industrial and transportation efficiency, and Demand-side management and the Republic of Korea.
+
+Energy efficiency. Getting the same service with less energy: an LED lamp gives the same light as a fluorescent tube using about half the electricity; an efficient motor does the same work with lower losses.
+
+Energy conservation. Using less of a service: switching off lights in empty rooms, setting air conditioners to a higher temperature, driving less.
+
+Smart meters. Meters that record consumption at short intervals and communicate with the utility. They allow time-based pricing, remote reading and faster detection of faults and theft. Kenya’s widespread prepaid ("token") meters already give customers immediate feedback on spending.
+
+Time-of-use (ToU) pricing. Different prices at different times of day: higher at the peak, lower off-peak. EPRA reports that eligible commercial and industrial customers in Kenya get a 50% discount on the base energy charge for off-peak consumption once thresholds are met, and that these discounts saved customers KSh 1.88 billion in the year to June 2026, up from KSh 1.44 billion the year before.
+
+Demand response. Payments or agreements under which large customers reduce or shift use when the system is under stress, for example by pausing water pumping or cold storage for an hour at the peak.
+
+Digital energy management. Sensors, building management systems and software that automatically control lighting, cooling and equipment, increasingly using forecasting and artificial intelligence.
+
+Rebound effect. Additional use that follows when efficiency makes a service cheaper, reducing net savings.
+
+Efficiency delivers the same service with less energy; conservation uses less of the service. Intensity data must be read alongside economic structure, and rebound effects reduce but rarely cancel savings.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

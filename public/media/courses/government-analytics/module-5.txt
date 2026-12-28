@@ -1,0 +1,37 @@
+Module 5: Understanding Public Servants
+Tamu Academy · Government Analytics
+
+Module 5 of Government Analytics: Understanding Public Servants.
+
+By the end of this module, you should be able to explain why public servants’ experiences matter for performance; compare what administrative data and survey evidence can each show; write clear, neutral survey questions and avoid common design errors; describe sampling, response rates and confidentiality safeguards for staff surveys.
+
+The module has 6 lessons: Why public servant experiences matter, Administrative data versus survey evidence, Designing clear and neutral survey questions, Survey sampling and confidentiality, Understanding response bias, and Interpreting survey findings.
+
+Population. Everyone the survey is meant to describe: here, all 64 county staff who handle procurement.
+
+Writing a survey statement. Step 1: One thing. Ask about a single experience. Step 2: Neutral words. Suggest no answer and assume no problem. Step 3: Within their knowledge. Ask only about what respondents do or see. Step 4: Balanced scale. Equal positive and negative options, same direction throughout. Step 5: Test it. Try it with a few people from each group and revise.
+
+Survey response rates, August 2025. The highest value shown is Supply chain officers (19 of 22), at 86.4%; the lowest is Department requisitioning officers (29 of 42), at 69%. From the fictional file mwangaza_procurement_staff_survey_2025.csv.
+
+Sample. The people actually invited or selected. Mwangaza invited all 64 (a census of the population).
+
+Response rate. Responses received divided by people invited. Mwangaza received 48 of 64: 75.0%.
+
+Non-response bias. Results are distorted because people who did not respond differ from those who did.
+
+Social desirability bias. Respondents give the answer they think is expected or acceptable rather than the true one.
+
+Acquiescence bias. A tendency to agree with statements regardless of their content.
+
+Fear of consequences. Respondents soften criticism because they worry answers could be traced back to them.
+
+Recall bias. Respondents remember past events inaccurately, often overweighting recent or dramatic ones.
+
+Leading question. A question worded to push respondents towards a particular answer.
+
+Double-barrelled question. A question that asks about two things at once.
+
+Public servants see where processes break down; asking them systematically turns anecdote into evidence and builds support for change.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

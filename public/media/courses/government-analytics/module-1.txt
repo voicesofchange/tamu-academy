@@ -1,0 +1,29 @@
+Module 1: Understanding Government Analytics
+Tamu Academy · Government Analytics
+
+Module 1 of Government Analytics: Understanding Government Analytics.
+
+By the end of this module, you should be able to explain what government analytics is and the kinds of decisions it supports; distinguish data, information and evidence, and say what turns one into the next; name the main places where a county government generates administrative data; describe how analytics can improve public administration, and where it cannot help.
+
+The module has 5 lessons: Introduction to government analytics, The difference between data, information and evidence, Where governments generate administrative data, How analytics can improve public administration, and What government data can and cannot tell us.
+
+Data. Recorded facts or observations, usually without interpretation: an application date, a fee paid, a number of days.
+
+From data to a decision. Step 1: Data. Recorded facts, such as one row for each permit application. Step 2: Information. Data organised or summarised: counts, averages, comparisons. Step 3: Evidence. Information tested against a specific question for relevance, reliability and sufficiency. Step 4: Decision. Someone with authority acts on the evidence, and keeps checking whether it helped.
+
+Mwangaza County business permit applications received each month, January to March 2025. The highest value shown is February 2025, at 19 applications; the lowest is March 2025, at 9 applications. Counted from the date_received column of the fictional file mwangaza_permit_applications_q1_2025.csv (40 applications).
+
+Information. Data that has been organised or summarised so it means something to a reader: "the average permit took 13.6 days to decide".
+
+Evidence. Information used to support or test a specific claim or decision: "walk-in permits take about twice as long as online permits, so expanding online applications could reduce delays".
+
+Administrative data. Records that a government creates while running its programmes and services, rather than for research. Examples include payroll, procurement, budget and case records.
+
+Government analytics. Using records and other evidence about how government works to understand and improve public administration.
+
+Indicator. A defined measure used to track performance, such as average days to a permit decision.
+
+Government analytics uses the records and evidence a government already produces to understand how well it delivers services, why, and what would improve them.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

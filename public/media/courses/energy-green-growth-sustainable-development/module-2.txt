@@ -1,0 +1,27 @@
+Module 2: Energy Economics, Markets and Development
+Tamu Academy · Energy, Green Growth and Sustainable Development
+
+Module 2 of Energy, Green Growth and Sustainable Development: Energy Economics, Markets and Development.
+
+By the end of this module, you should be able to explain how supply, demand and price elasticity shape electricity markets; identify the market failures that justify public intervention in energy; analyse tariffs, subsidies, cross-subsidies and lifeline tariffs for cost recovery and fairness; calculate and interpret a levelised cost of electricity, a capacity factor and a simple payback period.
+
+The module has 4 lessons: Supply and demand in energy markets, Market failures and government intervention, Energy pricing and affordability, and Evaluating energy technologies.
+
+Inelastic demand. Elasticity between 0 and −1: quantity changes proportionately less than price. Essential uses with few substitutes, such as lighting, tend to be inelastic, especially in the short run.
+
+Elastic demand. Elasticity beyond −1: quantity changes proportionately more than price.
+
+Illustrative daily load curve for a grid like Kenya’s (hypothetical shape, share of the evening peak). The highest value shown is 20:00, at 100 % of peak demand; the lowest is 03:00, at 55 % of peak demand. Hypothetical values that illustrate the typical shape: a night-time trough, a daytime plateau driven by business and industry, and an evening peak driven by households.
+
+Short run and long run. In the short run people can only use appliances less. In the long run they can buy efficient appliances, install solar or switch fuels, so demand usually becomes more responsive over time.
+
+General (universal) subsidy. A price below cost for everyone. Simple, but most of the money goes to the largest users, who are usually better-off.
+
+Targeted subsidy. Support aimed at defined groups, such as low-income households or connection fees in rural areas. Cheaper and fairer, but needs good targeting data.
+
+Cross-subsidy. One group of customers pays more than its cost so another can pay less, for example commercial users subsidising small households, or urban customers subsidising rural ones.
+
+Electricity demand follows income, prices, access and daily routines, and is usually inelastic in the short run. Because supply must meet demand instantly and networks are natural monopolies, electricity markets need careful design and regulation.
+
+Now work through the written module, which covers each of these ideas in full, then complete the activity, the reflection and the knowledge check. A full transcript of this video is available below the player.
+

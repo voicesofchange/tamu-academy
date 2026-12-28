@@ -62,7 +62,7 @@ def seg(t, a, b):
 def frame(fig, video, s):
     fig.patch.set_facecolor(BG)
     if s.get('kind') != 'title':
-        fig.text(0.045, 0.028, 'Tamu Academy  ·  Data That Tells a Story', fontsize=17, color=FAINT, family=BODY)
+        fig.text(0.045, 0.028, video.get('brand', 'Tamu Academy  ·  Data That Tells a Story'), fontsize=17, color=FAINT, family=BODY)
         if video.get('short'):
             fig.text(0.955, 0.028, video['short'], fontsize=17, color=FAINT, family=BODY, ha='right')
 
@@ -94,11 +94,12 @@ def source_note(fig, text):
 
 def draw_title(fig, s, t, video):
     a = seg(t, 0, 0.7)
-    fig.text(0.07, 0.62, s.get('eyebrow', 'DATA THAT TELLS A STORY').upper(), fontsize=24, color=GOLD, family=BODY_M, alpha=a)
-    fig.text(0.07, 0.50, s['title'], fontsize=74, color=INK, family=HEAD, alpha=a, va='center', wrap=True)
+    extra = 0.075 * s['title'].count('\n')  # room for a title set on two lines
+    fig.text(0.07, 0.62 + extra, s.get('eyebrow', 'DATA THAT TELLS A STORY').upper(), fontsize=24, color=GOLD, family=BODY_M, alpha=a)
+    fig.text(0.07, 0.50 + extra / 2, s['title'], fontsize=74, color=INK, family=HEAD, alpha=a, va='center', wrap=True)
     if s.get('subtitle'):
-        fig.text(0.07, 0.385, s['subtitle'], fontsize=30, color=MUTED, family=BODY, alpha=seg(t, 0.3, 1))
-    fig.add_artist(Rectangle((0.07, 0.30), 0.12 * seg(t, 0.2, 1), 0.006, transform=fig.transFigure, color=GOLD))
+        fig.text(0.07, 0.385 - extra / 2, s['subtitle'], fontsize=30, color=MUTED, family=BODY, alpha=seg(t, 0.3, 1))
+    fig.add_artist(Rectangle((0.07, 0.30 - extra / 2), 0.12 * seg(t, 0.2, 1), 0.006, transform=fig.transFigure, color=GOLD))
     fig.text(0.07, 0.12, 'Tamu Academy', fontsize=26, color=MUTED, family=HEAD)
 
 
@@ -122,7 +123,10 @@ def draw_statement(fig, s, t, video):
     if s.get('eyebrow'):
         fig.text(0.07, 0.70, s['eyebrow'].upper(), fontsize=22, color=GOLD, family=BODY_M, alpha=a)
     fig.text(0.07, 0.55, s['text'], fontsize=s.get('size', 52), color=INK, family=HEAD, alpha=a, va='center', wrap=True)
-    if s.get('note'):
+    if s.get('note') and s.get('noteTop'):
+        # A multi-line note set below the statement, reading downwards.
+        fig.text(0.07, 0.44, s['note'], fontsize=26, color=MUTED, family=BODY, alpha=seg(t, 0.4, 1), va='top', linespacing=1.5)
+    elif s.get('note'):
         fig.text(0.07, 0.34, s['note'], fontsize=26, color=MUTED, family=BODY, alpha=seg(t, 0.4, 1))
 
 
