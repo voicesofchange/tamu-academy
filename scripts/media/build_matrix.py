@@ -27,7 +27,7 @@ TOOLS_BUILT = {
     ('waiyaki-wa-hinga', 'module-3'): 'Annotated timeline 1890\u20131892 with evidence labels, and the map of the places in the story',
     ('waiyaki-wa-hinga', 'module-2'): 'Map of the places in the story from OpenStreetMap and GeoNames (also on Modules 3 and 4)',
     ('waiyaki-wa-hinga', 'module-4'): 'Map of the places in the story (Kibwezi and the 2020 Manyani claim)',
-    ('mental-health-community-and-culture', 'module-5'): 'Care-pathway and roles explorer with warm-referral checklist (module text only)',
+    ('mental-health-community-and-culture', 'module-5'): 'Care-pathway and roles explorer with warm-referral checklist (module text only; reviewed, confirmed by the course owner 28 December 2026; educational-purposes notice)',
     ('diaspora-remittance-economy', 'module-2'): 'Full transfer-cost calculator (fee + exchange-rate margin) against the 3% target',
     ('government-analytics', 'module-6'): 'Difference-in-differences explainer with counterfactual chart',
     ('power-policy-and-the-public-good', 'module-3'): 'Weighted-matrix sensitivity tool (the module\u2019s coherence and trade-off method)',
@@ -37,7 +37,6 @@ TOOLS_BUILT = {
 # Still proposed: not built, with the reason.
 PROPOSED = {
     'waiyaki-wa-hinga': {'module-2': 'Kihumo and the Githunguri of 1892 on the map: no source locates Kihumo, and several places share the name Githunguri'},
-    'mental-health-community-and-culture': {'module-5': 'Review of the care-pathway explorer by a mental health professional (it restates reviewed module text)'},
 }
 
 

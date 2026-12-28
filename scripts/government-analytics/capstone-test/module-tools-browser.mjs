@@ -39,7 +39,7 @@ const COURSES = [
 ];
 for (const slug of [...COURSES, 'data-that-tells-a-story']) {
   db.CourseEnrollment.push({ id: `E-${slug}`, learner_id: 'L1', course_slug: slug, status: 'active', enrolled_at: '2026-12-01T00:00:00Z' });
-  for (let i = 1; i < 6; i += 1) db.ModuleProgress.push({ id: `P-${slug}-${i}`, learner_id: 'L1', course_slug: slug, module_slug: `module-${i}`, status: 'completed', completed_at: '2026-12-01T00:00:00Z' });
+  for (let i = 1; i < 8; i += 1) db.ModuleProgress.push({ id: `P-${slug}-${i}`, learner_id: 'L1', course_slug: slug, module_slug: `module-${i}`, status: 'completed', completed_at: '2026-12-01T00:00:00Z' });
 }
 const matches = (row, q) => Object.entries(q || {}).every(([k, v]) => (v && typeof v === 'object' && '$in' in v ? v.$in.includes(row[k]) : row[k] === v));
 const results = [];
@@ -128,6 +128,12 @@ for (const [slug, route, expected, field, value, after] of TOOLS) {
     await tool.getByLabel('Obtain consent for coordination.').check();
     text = (await tool.innerText()).replace(/\s+/g, ' ');
     check(`${url}: pathway types and the referral checklist respond; disclaimer shown`, /do not know what the others are doing/.test(text) && /1 of 9 steps/.test(text) && /does not provide diagnosis/.test(text));
+    const order = await tool.evaluate((el) => {
+      const note = el.querySelector('[role="note"]'); const svg = el.querySelector('svg[role="img"]');
+      return { note: note ? note.innerText : '', before: !!(note && svg && (note.compareDocumentPosition(svg) & Node.DOCUMENT_POSITION_FOLLOWING)) };
+    });
+    check(`${url}: "For educational purposes only" notice shown before the diagram`, /For educational purposes only/.test(order.note) && /does not diagnose, treat, or replace professional care/.test(order.note) && order.before);
+    check(`${url}: the module's full disclaimer remains at the foot`, /It does not decide whether any spiritual belief is true or false\./.test(text));
   }
   // Let entrance animations finish so colours are measured at full opacity (as the other a11y tests do).
   await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } await new Promise((r) => setTimeout(r, 1200)); window.scrollTo(0, 0); await new Promise((r) => setTimeout(r, 400)); });
@@ -143,6 +149,26 @@ for (const [slug, route, expected, field, value, after] of TOOLS) {
   const overflow = await m.p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
   check(`${url} at 375 px with the tool open: no horizontal overflow`, !overflow);
   await m.ctx.close();
+}
+
+// Mental Health module videos: a visible educational-purposes notice before playing.
+for (const n of [1, 2, 3, 4, 5, 6, 7]) {
+  const url = `/courses/mental-health-community-and-culture/module-${n}`;
+  const { p, ctx } = await page({ width: 1366, height: 900 });
+  await go(p, url);
+  const panel = p.locator('aside[aria-label="Module video"]');
+  const r = await panel.evaluate((el) => {
+    const note = el.querySelector('[role="note"]'); const play = el.querySelector('button');
+    return { note: note ? note.innerText : '', before: !!(note && play && (note.compareDocumentPosition(play) & Node.DOCUMENT_POSITION_FOLLOWING)) };
+  }).catch(() => ({ note: '', before: false }));
+  check(`${url}: video panel shows "For educational purposes only" before the play button`, /For educational purposes only/.test(r.note) && /does not provide diagnosis, therapy, medical treatment, or emergency support/.test(r.note) && r.before);
+  await ctx.close();
+}
+{
+  const { p, ctx } = await page({ width: 1366, height: 900 });
+  await go(p, '/courses/sauti-za-soko/module-1');
+  check('other courses: no mental health notice on their video panels', (await p.locator('aside[aria-label="Module video"] [role="note"]').count()) === 0 && (await p.locator('aside[aria-label="Module video"]').count()) === 1);
+  await ctx.close();
 }
 
 // The Waiyaki map on modules 2, 3 and 4.

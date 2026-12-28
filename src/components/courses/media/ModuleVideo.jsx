@@ -2,6 +2,10 @@ import React, { useState } from 'react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { getModuleVideo } from '@/lib/course-module-videos';
+import EducationalNotice from '@/components/courses/media/EducationalNotice';
+
+// Courses whose module videos carry a visible educational-purposes notice.
+const EDUCATIONAL_NOTICE_COURSES = new Set(['mental-health-community-and-culture']);
 
 const UI_TEXT = {
   eyebrow: 'Module video',
@@ -12,6 +16,8 @@ const UI_TEXT = {
   loadingTranscript: 'Loading the transcript…',
   transcriptFailed: 'The transcript could not be loaded. The written module covers the same material.',
   videoFailed: 'The video could not be played on this connection. The transcript and the written module cover the same material.',
+  educationalTitle: 'For educational purposes only',
+  educationalNotice: 'This video shares general educational information. It does not provide diagnosis, therapy, medical treatment, or emergency support, and it does not replace professional care. If someone is in immediate danger, use the established local emergency and safeguarding pathway.',
 };
 
 const panel = { margin: '0 0 2.5rem', padding: '1.1rem 1.35rem', border: '1px solid rgba(243,234,216,0.2)', borderRadius: '6px', background: 'rgba(243,234,216,0.03)' };
@@ -50,6 +56,7 @@ export default function ModuleVideo({ courseSlug, moduleRoute }) {
       <p className="font-body" style={{ ...body, margin: '0 0 0.8rem' }}>
         {c.note} {fillTemplate(c.length, { time: video.duration })}
       </p>
+      {EDUCATIONAL_NOTICE_COURSES.has(courseSlug) && <EducationalNotice title={c.educationalTitle} text={c.educationalNotice} />}
       {open ? (
         <video
           controls
