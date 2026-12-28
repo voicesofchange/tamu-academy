@@ -1,0 +1,42 @@
+dataset,column,description,unit,source
+m1-development-snapshot-2023.csv,iso3,"ISO 3166-1 alpha-3 country code: a unique identifier (categorical, nominal).",,World Bank
+m1-development-snapshot-2023.csv,country,"Country name as published by the World Bank (categorical, nominal).",,World Bank
+m1-development-snapshot-2023.csv,un_m49_subregion,"UN M49 geographic sub-region (categorical, nominal).",,"UN Statistics Division, M49 standard"
+m1-development-snapshot-2023.csv,wb_income_group,"World Bank income group (categorical, ordinal: low < lower-middle < upper-middle < high).",,World Bank
+m1-development-snapshot-2023.csv,population_2023,"Total population, 2023 (numerical, discrete count).",people,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (SP.POP.TOTL)"
+m1-development-snapshot-2023.csv,gdp_per_capita_usd2015_2023,"GDP per capita, 2023 (numerical, continuous). Blank = not published.",constant 2015 US$,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (NY.GDP.PCAP.KD)"
+m1-development-snapshot-2023.csv,electricity_access_pct_2023,"Share of population with access to electricity, 2023 (numerical, continuous).",% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (EG.ELC.ACCS.ZS)"
+m1-development-snapshot-2023.csv,life_expectancy_years_2023,"Life expectancy at birth, 2023 (numerical, continuous).",years,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (SP.DYN.LE00.IN)"
+m1-development-snapshot-2023.csv,urban_population_pct_2023,"Urban population share, 2023 (numerical, continuous).",% of total population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (SP.URB.TOTL.IN.ZS)"
+m2-electricity-access-wide-messy.csv,Country,"Country name as typed by a second source: inconsistent spellings, spaces and capitals are deliberate (teaching copy).",,Formatting introduced for teaching; values are real
+m2-electricity-access-wide-messy.csv,2015 … 2023,"Access to electricity in each year (wide format). Contains deliberate problems to fix: a duplicated Kenya row, ""n/a"" and "".."" missing-value markers, and one value written with a % sign. The numbers themselves are real.",% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (EG.ELC.ACCS.ZS)"
+m2-country-codes.csv,iso3,ISO 3166-1 alpha-3 code: the join key to use.,,World Bank
+m2-country-codes.csv,country,Official World Bank country name.,,World Bank
+m2-un-m49-subregions.csv,iso3,ISO 3166-1 alpha-3 code for all 54 African countries.,,"UN Statistics Division, M49 standard"
+m2-un-m49-subregions.csv,un_m49_subregion,UN M49 sub-region.,,"UN Statistics Division, M49 standard"
+m2-gdp-per-capita-2023.csv,iso3,"ISO 3166-1 alpha-3 code. Countries without a published 2023 value are absent, so an inner join drops them.",,World Bank
+m2-gdp-per-capita-2023.csv,gdp_per_capita_usd2015_2023,"GDP per capita, 2023.",constant 2015 US$,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (NY.GDP.PCAP.KD)"
+m2-solution-merged-long.csv,(all columns),"Worked solution: duplicates removed, names matched to iso3, missing markers turned into blanks, % signs removed, reshaped from wide to long, then left-joined to sub-regions and 2023 GDP per capita. Blank = missing in the source file.",,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28; UN M49"
+m3-indicators-long-2000-2024.csv,indicator,"Indicator name (long format: one row per country, year and indicator). See the indicator list at the end of this dictionary.",,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+m3-indicators-long-2000-2024.csv,value,Indicator value. Rows are omitted when the World Bank publishes no value.,see indicator,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+m3-household-income-SYNTHETIC.csv,(all columns),"SYNTHETIC teaching data: 2,100 invented households in three invented areas, generated from log-normal distributions with a fixed seed. Not official statistics and not about any real place.",local currency units (LCU),Generated for this course
+m4-youth-unemployment-east-africa-2014-2024.csv,youth_unemployment_pct,"Unemployment among people aged 15-24, as a share of the labour force aged 15-24 (ILO modelled estimate). Modelled estimates are revised; compare them with care.",% of labour force ages 15-24,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (SL.UEM.1524.ZS)"
+m5-electricity-access-africa-2000-2024.csv,electricity_access_pct,Access to electricity (total). Blank = no published value for that year.,% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (EG.ELC.ACCS.ZS)"
+m5-electricity-access-africa-2000-2024.csv,electricity_access_urban_pct / _rural_pct,Access to electricity in urban and rural areas.,% of urban / rural population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (EG.ELC.ACCS.UR.ZS, EG.ELC.ACCS.RU.ZS)"
+m5-electricity-access-africa-2000-2024.csv,population,"Total population, used to compute people without access (population x (100 - access) / 100).",people,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28 (SP.POP.TOTL)"
+m6-capstone-starter-panel-2000-2024.csv,(all columns),"Long panel of 15 World Development Indicators for the 54 African countries, 2000-2024, for the capstone. Rows exist only where a value is published. Check each indicator definition before use.",see indicator,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,electricity_access_pct,Access to electricity (World Bank code EG.ELC.ACCS.ZS).,% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,electricity_access_urban_pct,"Access to electricity, urban (World Bank code EG.ELC.ACCS.UR.ZS).",% of urban population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,electricity_access_rural_pct,"Access to electricity, rural (World Bank code EG.ELC.ACCS.RU.ZS).",% of rural population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,gdp_per_capita_usd2015,GDP per capita (World Bank code NY.GDP.PCAP.KD).,constant 2015 US$,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,gdp_growth_pct,GDP growth (World Bank code NY.GDP.MKTP.KD.ZG).,annual %,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,life_expectancy_years,Life expectancy at birth (World Bank code SP.DYN.LE00.IN).,years,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,population,Population (World Bank code SP.POP.TOTL).,people,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,urban_population_pct,Urban population (World Bank code SP.URB.TOTL.IN.ZS).,% of total population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,youth_unemployment_pct,Youth unemployment (ILO modelled estimate) (World Bank code SL.UEM.1524.ZS).,% of labour force ages 15-24,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,under5_mortality_per1000,Under-five mortality (World Bank code SH.DYN.MORT).,"per 1,000 live births","World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,undernourishment_pct,Prevalence of undernourishment (World Bank code SN.ITK.DEFC.ZS).,% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,remittances_pct_gdp,Personal remittances received (World Bank code BX.TRF.PWKR.DT.GD.ZS).,% of GDP,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,internet_users_pct,Individuals using the Internet (World Bank code IT.NET.USER.ZS).,% of population,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,female_labour_participation_pct,Female labour force participation (ILO modelled estimate) (World Bank code SL.TLF.CACT.FE.ZS).,% of female population ages 15+,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
+indicators,primary_completion_pct,Primary completion rate (World Bank code SE.PRM.CMPT.ZS).,% of relevant age group,"World Bank, World Development Indicators (CC BY 4.0), retrieved 2026-12-28"
