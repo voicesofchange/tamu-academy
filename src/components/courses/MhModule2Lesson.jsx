@@ -336,7 +336,7 @@ export default function MhModule2Lesson({ course, module: mod, lesson }) {
           >
             {lesson.coreMedia.primary.officialPageLabel}
           </a>
-          <span style={{ color: 'rgba(243,234,216,0.45)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>
+          <span style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>
             {c.opensInNewTab}
           </span>
         </p>

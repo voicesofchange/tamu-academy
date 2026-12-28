@@ -1,0 +1,1123 @@
+{
+ "Dagoretti": [
+  {
+   "place_id": 38275386,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16362605,
+   "lat": "-1.2835913",
+   "lon": "36.7246656",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.2400725040054932,
+   "addresstype": "city_district",
+   "name": "Dagoretti",
+   "display_name": "Dagoretti, Nairobi, Kenya",
+   "address": {
+    "city_district": "Dagoretti",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-1.3084441",
+    "-1.2586936",
+    "36.6816885",
+    "36.7620091"
+   ]
+  }
+ ],
+ "Kabete": [
+  {
+   "place_id": 38209518,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16011335,
+   "lat": "-1.2183049",
+   "lon": "36.7075751",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.24004500114442662,
+   "addresstype": "county",
+   "name": "Kabete",
+   "display_name": "Kabete, Kiambu, Kenya",
+   "address": {
+    "county": "Kabete",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "political_division": "constituency",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-1.2650482",
+    "-1.1711369",
+    "36.6456849",
+    "36.7853504"
+   ]
+  },
+  {
+   "place_id": 38531692,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9853020843,
+   "lat": "-0.3855027",
+   "lon": "34.9617948",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671166781109327,
+   "addresstype": "village",
+   "name": "KABETE",
+   "display_name": "KABETE, South East Nyakach ward, Nyakach, Kisumu, Kenya",
+   "address": {
+    "village": "KABETE",
+    "city": "South East Nyakach ward",
+    "county": "Nyakach",
+    "state": "Kisumu",
+    "ISO3166-2-lvl4": "KE-17",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-0.4055027",
+    "-0.3655027",
+    "34.9417948",
+    "34.9817948"
+   ]
+  }
+ ],
+ "Fort Smith": [
+  {
+   "place_id": 38382768,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5613189622,
+   "lat": "-1.2464135",
+   "lon": "36.7096606",
+   "class": "historic",
+   "type": "castle",
+   "place_rank": 30,
+   "importance": 4.5001144426596745e-05,
+   "addresstype": "historic",
+   "name": "Fort Smith",
+   "display_name": "Fort Smith, Fortsmith Road, Gitaru ward, Kabete, Kiambu, 29039, Kenya",
+   "address": {
+    "historic": "Fort Smith",
+    "road": "Fortsmith Road",
+    "city": "Gitaru ward",
+    "county": "Kabete",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "postcode": "29039",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-1.2464635",
+    "-1.2463635",
+    "36.7096106",
+    "36.7097106"
+   ]
+  }
+ ],
+ "Fort Smith2": [
+  {
+   "place_id": 38382768,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5613189622,
+   "lat": "-1.2464135",
+   "lon": "36.7096606",
+   "class": "historic",
+   "type": "castle",
+   "place_rank": 30,
+   "importance": 4.5001144426596745e-05,
+   "addresstype": "historic",
+   "name": "Fort Smith",
+   "display_name": "Fort Smith, Fortsmith Road, Gitaru ward, Kabete, Kiambu, 29039, Kenya",
+   "address": {
+    "historic": "Fort Smith",
+    "road": "Fortsmith Road",
+    "city": "Gitaru ward",
+    "county": "Kabete",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "postcode": "29039",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-1.2464635",
+    "-1.2463635",
+    "36.7096106",
+    "36.7097106"
+   ]
+  }
+ ],
+ "Ndumbuini": [
+  {
+   "place_id": 38048277,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12794401358,
+   "lat": "-1.2545942",
+   "lon": "36.7229605",
+   "class": "place",
+   "type": "quarter",
+   "place_rank": 20,
+   "importance": 0.13340583733882655,
+   "addresstype": "quarter",
+   "name": "Ndumbuini",
+   "display_name": "Ndumbuini, Uthiru ward, Kabete, Kiambu, 29039, Kenya",
+   "address": {
+    "quarter": "Ndumbuini",
+    "city": "Uthiru ward",
+    "county": "Kabete",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "postcode": "29039",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-1.2645942",
+    "-1.2445942",
+    "36.7129605",
+    "36.7329605"
+   ]
+  },
+  {
+   "place_id": 38060437,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 895455531,
+   "lat": "-1.2565891",
+   "lon": "36.7240191",
+   "class": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 7.250400549320238e-05,
+   "addresstype": "highway",
+   "name": "Ndumbuini",
+   "display_name": "Ndumbuini, Kapenguria Road, Ndumbuini, Uthiru ward, Kabete, Kiambu, 29039, Kenya",
+   "address": {
+    "highway": "Ndumbuini",
+    "road": "Kapenguria Road",
+    "quarter": "Ndumbuini",
+    "city": "Uthiru ward",
+    "county": "Kabete",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "postcode": "29039",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "bin": "no",
+    "bus": "yes",
+    "lit": "no",
+    "bench": "no",
+    "shelter": "no",
+    "public_transport": "platform"
+   },
+   "boundingbox": [
+    "-1.2566391",
+    "-1.2565391",
+    "36.7239691",
+    "36.7240691"
+   ]
+  }
+ ],
+ "Kihumo": [],
+ "Githunguri": [
+  {
+   "place_id": 38406175,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16075970,
+   "lat": "-1.0521605",
+   "lon": "36.8083343",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.24004500114442662,
+   "addresstype": "county",
+   "name": "Githunguri",
+   "display_name": "Githunguri, Kiambu, Kenya",
+   "address": {
+    "county": "Githunguri",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "political_division": "constituency",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-1.1269632",
+    "-0.9773474",
+    "36.6731753",
+    "36.8974625"
+   ]
+  },
+  {
+   "place_id": 38400838,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 679231779,
+   "lat": "-1.0565221",
+   "lon": "36.7783493",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004500114442663,
+   "addresstype": "town",
+   "name": "Githunguri",
+   "display_name": "Githunguri, Githunguri ward, Githunguri, Kiambu, Kenya",
+   "address": {
+    "town": "Githunguri",
+    "city": "Githunguri ward",
+    "county": "Githunguri",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "wikidata": "Q5565107",
+    "wikipedia": "en:Githunguri",
+    "linked_place": "town"
+   },
+   "boundingbox": [
+    "-1.0664836",
+    "-1.0537721",
+    "36.7648668",
+    "36.7864210"
+   ]
+  },
+  {
+   "place_id": 38557430,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 45002147,
+   "lat": "-0.3666000",
+   "lon": "37.4833000",
+   "class": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670416800183103,
+   "addresstype": "village",
+   "name": "Githunguri",
+   "display_name": "Githunguri, Manyatta, Embu, Kenya",
+   "address": {
+    "village": "Githunguri",
+    "county": "Manyatta",
+    "state": "Embu",
+    "ISO3166-2-lvl4": "KE-06",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-0.3866000",
+    "-0.3466000",
+    "37.4633000",
+    "37.5033000"
+   ]
+  }
+ ],
+ "Machakos": [
+  {
+   "place_id": 430157169,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 3492707,
+   "lat": "-1.2790046",
+   "lon": "37.3952698",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 8,
+   "importance": 0.4551498114694337,
+   "addresstype": "state",
+   "name": "Machakos",
+   "display_name": "Machakos, Kenya",
+   "address": {
+    "state": "Machakos",
+    "ISO3166-2-lvl4": "KE-22",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "ID_": "5438",
+    "OBJECTID": "17",
+    "wikidata": "Q1882639",
+    "wikipedia": "en:Machakos County",
+    "CONSTITUEN": "YATTA",
+    "CONST_CODE": "76",
+    "COUNTY_COD": "16",
+    "COUNTY_NAM": "MACHAKOS",
+    "Shape_Area": "0.49098460969",
+    "Shape_Leng": "5.69857534187",
+    "admin_level": "4"
+   },
+   "boundingbox": [
+    "-1.7801643",
+    "-0.7770515",
+    "36.8789115",
+    "37.8674979"
+   ]
+  },
+  {
+   "place_id": 38020973,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 677837974,
+   "lat": "-1.5212477",
+   "lon": "37.2660878",
+   "class": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.44097408650972797,
+   "addresstype": "town",
+   "name": "Machakos",
+   "display_name": "Machakos, Machakos Town, Machakos, Kenya",
+   "address": {
+    "town": "Machakos",
+    "county": "Machakos Town",
+    "state": "Machakos",
+    "ISO3166-2-lvl4": "KE-22",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "wikidata": "Q693093",
+    "wikipedia": "en:Machakos",
+    "population": "114109",
+    "linked_place": "town"
+   },
+   "boundingbox": [
+    "-1.5456292",
+    "-1.4936449",
+    "37.2488167",
+    "37.2820462"
+   ]
+  }
+ ],
+ "Kibwezi": [
+  {
+   "place_id": 38334127,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 677851929,
+   "lat": "-2.4103430",
+   "lon": "37.9655290",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004346303501943,
+   "addresstype": "town",
+   "name": "Kibwezi",
+   "display_name": "Kibwezi, Kibwezi West, Makueni, Kenya",
+   "address": {
+    "town": "Kibwezi",
+    "county": "Kibwezi West",
+    "state": "Makueni",
+    "ISO3166-2-lvl4": "KE-23",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "wikidata": "Q11228563",
+    "wikipedia": "en:Kibwezi",
+    "linked_place": "town"
+   },
+   "boundingbox": [
+    "-2.4189484",
+    "-2.4041343",
+    "37.9564120",
+    "37.9721834"
+   ]
+  },
+  {
+   "place_id": 420179825,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16056313,
+   "lat": "-2.6424837",
+   "lon": "38.1170494",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.24000999999999997,
+   "addresstype": "county",
+   "name": "Kibwezi East",
+   "display_name": "Kibwezi East, Makueni, 90136, Kenya",
+   "address": {
+    "county": "Kibwezi East",
+    "state": "Makueni",
+    "ISO3166-2-lvl4": "KE-23",
+    "postcode": "90136",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-2.9946464",
+    "-2.2901562",
+    "37.6489477",
+    "38.5205115"
+   ]
+  },
+  {
+   "place_id": 38898505,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16056314,
+   "lat": "-2.1916633",
+   "lon": "37.8897759",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.24000999999999997,
+   "addresstype": "county",
+   "name": "Kibwezi West",
+   "display_name": "Kibwezi West, Makueni, Kenya",
+   "address": {
+    "county": "Kibwezi West",
+    "state": "Makueni",
+    "ISO3166-2-lvl4": "KE-23",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "political_division": "constituency",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-2.4339997",
+    "-1.9502720",
+    "37.4478810",
+    "38.1382281"
+   ]
+  }
+ ],
+ "Manyani": [
+  {
+   "place_id": 38308214,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 299077704,
+   "lat": "-3.0872681",
+   "lon": "38.4946554",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.1600375013351644,
+   "addresstype": "town",
+   "name": "Manyani",
+   "display_name": "Manyani, Voi, Taita Taveta, Kenya",
+   "address": {
+    "town": "Manyani",
+    "county": "Voi",
+    "state": "Taita Taveta",
+    "ISO3166-2-lvl4": "KE-39",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-3.1272681",
+    "-3.0472681",
+    "38.4546554",
+    "38.5346554"
+   ]
+  }
+ ],
+ "Manyani prison": [
+  {
+   "place_id": 38197987,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 500114531,
+   "lat": "-3.0963783",
+   "lon": "38.4904356",
+   "class": "amenity",
+   "type": "prison",
+   "place_rank": 30,
+   "importance": 3.750133516437045e-05,
+   "addresstype": "amenity",
+   "name": "Manyani Medium Security Prison",
+   "display_name": "Manyani Medium Security Prison, Mombasa Road, Wundanyi, Taita Taveta, Kenya",
+   "address": {
+    "amenity": "Manyani Medium Security Prison",
+    "road": "Mombasa Road",
+    "county": "Wundanyi",
+    "state": "Taita Taveta",
+    "ISO3166-2-lvl4": "KE-39",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "operator": "Kenya prisons service",
+    "operator:website": "https://prisons.go.ke/"
+   },
+   "boundingbox": [
+    "-3.0976287",
+    "-3.0949981",
+    "38.4892953",
+    "38.4915484"
+   ]
+  },
+  {
+   "place_id": 38197956,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 513933339,
+   "lat": "-3.0979707",
+   "lon": "38.4904804",
+   "class": "amenity",
+   "type": "prison",
+   "place_rank": 30,
+   "importance": 3.750133516437045e-05,
+   "addresstype": "amenity",
+   "name": "Manyani GK Maximum Security Prison",
+   "display_name": "Manyani GK Maximum Security Prison, Mombasa Road, Wundanyi, Taita Taveta, Kenya",
+   "address": {
+    "amenity": "Manyani GK Maximum Security Prison",
+    "road": "Mombasa Road",
+    "county": "Wundanyi",
+    "state": "Taita Taveta",
+    "ISO3166-2-lvl4": "KE-39",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "website": "https://www.prisons.go.ke/",
+    "operator": "Kenya prisons service",
+    "website:menu": "https://prisons.go.ke/",
+    "operator:type": "government"
+   },
+   "boundingbox": [
+    "-3.0984438",
+    "-3.0975217",
+    "38.4898636",
+    "38.4910993"
+   ]
+  },
+  {
+   "place_id": 38349249,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6232986247,
+   "lat": "-3.0913313",
+   "lon": "38.4923332",
+   "class": "amenity",
+   "type": "prison",
+   "place_rank": 30,
+   "importance": 3.750133516437045e-05,
+   "addresstype": "amenity",
+   "name": "Manyani maximum prison",
+   "display_name": "Manyani maximum prison, Mombasa Road, Manyani, Wundanyi, Taita Taveta, Kenya",
+   "address": {
+    "amenity": "Manyani maximum prison",
+    "road": "Mombasa Road",
+    "town": "Manyani",
+    "county": "Wundanyi",
+    "state": "Taita Taveta",
+    "ISO3166-2-lvl4": "KE-39",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": null,
+   "boundingbox": [
+    "-3.0913813",
+    "-3.0912813",
+    "38.4922832",
+    "38.4923832"
+   ]
+  }
+ ],
+ "Mombasa": [
+  {
+   "place_id": 37407425,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 44927060,
+   "lat": "-4.0505200",
+   "lon": "39.6671690",
+   "class": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.5909872870156682,
+   "addresstype": "city",
+   "name": "Mombasa",
+   "display_name": "Mombasa, Tononoka ward, Mvita, Mombasa, 80100, Kenya",
+   "address": {
+    "city": "Mombasa",
+    "county": "Mvita",
+    "state": "Mombasa",
+    "ISO3166-2-lvl4": "KE-28",
+    "postcode": "80100",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "wikidata": "Q225641",
+    "wikipedia": "en:Mombasa",
+    "population": "1300000"
+   },
+   "boundingbox": [
+    "-4.2105200",
+    "-3.8905200",
+    "39.5071690",
+    "39.8271690"
+   ]
+  },
+  {
+   "place_id": 38047332,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 3495554,
+   "lat": "-4.0386335",
+   "lon": "39.6485476",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 8,
+   "importance": 0.44978731253800786,
+   "addresstype": "state",
+   "name": "Mombasa",
+   "display_name": "Mombasa, Kenya",
+   "address": {
+    "state": "Mombasa",
+    "ISO3166-2-lvl4": "KE-28",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "OBJECTID": "2",
+    "wikidata": "Q1112885",
+    "wikipedia": "en:Mombasa County",
+    "CONSTITUEN": "KISAUNI",
+    "CONST_CODE": "3",
+    "COUNTY_COD": "1",
+    "COUNTY_NAM": "MOMBASA",
+    "Shape_Area": "0.02332510618",
+    "Shape_Leng": "0.88558616055",
+    "admin_level": "4"
+   },
+   "boundingbox": [
+    "-4.1548493",
+    "-3.9226814",
+    "39.5631156",
+    "39.7643053"
+   ]
+  }
+ ],
+ "Waiyaki Way": [
+  {
+   "place_id": 38635792,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 987949120,
+   "lat": "-1.2635817",
+   "lon": "36.7590698",
+   "class": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "trunk",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Kitisuru location, Kitisuru ward, Kangemi division, Westlands, Nairobi, 23546, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Kitisuru location",
+    "neighbourhood": "Kitisuru ward",
+    "suburb": "Kangemi division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "23546",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "foot": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2640547",
+    "-1.2607041",
+    "36.7493098",
+    "36.7682415"
+   ]
+  },
+  {
+   "place_id": 38926889,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 768420460,
+   "lat": "-1.2607821",
+   "lon": "36.7955212",
+   "class": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "trunk",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Parklands location, Parklands/Highridge ward, Highridge division, Westlands, Nairobi, 14806, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Parklands location",
+    "neighbourhood": "Parklands/Highridge ward",
+    "suburb": "Highridge division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "14806",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2624619",
+    "-1.2600505",
+    "36.7902490",
+    "36.8004706"
+   ]
+  },
+  {
+   "place_id": 425400418,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 23754511,
+   "lat": "-1.2605173",
+   "lon": "36.7908945",
+   "class": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "secondary",
+   "name": "Waiyaki way",
+   "display_name": "Waiyaki way, Muthangari sublocation, Kileleshwa location, Kilimani division, Westlands, Nairobi, 14806, Kenya",
+   "address": {
+    "road": "Waiyaki way",
+    "city_block": "Muthangari sublocation",
+    "neighbourhood": "Kileleshwa location",
+    "suburb": "Kilimani division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "14806",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "oneway": "yes"
+   },
+   "boundingbox": [
+    "-1.2612293",
+    "-1.2597558",
+    "36.7863795",
+    "36.7953864"
+   ]
+  },
+  {
+   "place_id": 425400420,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 45763004,
+   "lat": "-1.2630319",
+   "lon": "36.8001635",
+   "class": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "secondary",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Muthangari sublocation, Kileleshwa location, Kilimani division, Westlands, Nairobi, 14806, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Muthangari sublocation",
+    "neighbourhood": "Kileleshwa location",
+    "suburb": "Kilimani division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "14806",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2647452",
+    "-1.2615431",
+    "36.7984149",
+    "36.8017356"
+   ]
+  },
+  {
+   "place_id": 38463176,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1153494909,
+   "lat": "-1.2642351",
+   "lon": "36.7436083",
+   "class": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "trunk",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Kitisuru location, Kitisuru ward, Kangemi division, Westlands, Nairobi, 23318, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Kitisuru location",
+    "neighbourhood": "Kitisuru ward",
+    "suburb": "Kangemi division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "23318",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "foot": "yes",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2643819",
+    "-1.2640379",
+    "36.7379045",
+    "36.7493098"
+   ]
+  },
+  {
+   "place_id": 38455081,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1076361662,
+   "lat": "-1.2595821",
+   "lon": "36.7735952",
+   "class": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "primary",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Kitisuru location, Kitisuru ward, Kangemi division, Westlands, Nairobi, 23546, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Kitisuru location",
+    "neighbourhood": "Kitisuru ward",
+    "suburb": "Kangemi division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "23546",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2600164",
+    "-1.2591236",
+    "36.7719081",
+    "36.7752892"
+   ]
+  },
+  {
+   "place_id": 38427506,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1153364145,
+   "lat": "-1.2635123",
+   "lon": "36.8010774",
+   "class": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "trunk",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Parklands location, Parklands/Highridge ward, Highridge division, Westlands, Nairobi, 97104, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Parklands location",
+    "neighbourhood": "Parklands/Highridge ward",
+    "suburb": "Highridge division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "97104",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2644937",
+    "-1.2626232",
+    "36.8003311",
+    "36.8016665"
+   ]
+  },
+  {
+   "place_id": 38415885,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1076361661,
+   "lat": "-1.2598471",
+   "lon": "36.7736669",
+   "class": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.05340583733882655,
+   "addresstype": "primary",
+   "name": "Waiyaki Way",
+   "display_name": "Waiyaki Way, Muthangari sublocation, Kileleshwa location, Kilimani division, Westlands, Nairobi, 23546, Kenya",
+   "address": {
+    "road": "Waiyaki Way",
+    "city_block": "Muthangari sublocation",
+    "neighbourhood": "Kileleshwa location",
+    "suburb": "Kilimani division",
+    "city_district": "Westlands",
+    "city": "Nairobi",
+    "state": "Nairobi",
+    "ISO3166-2-lvl4": "KE-30",
+    "postcode": "23546",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "foot": "yes",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "boundingbox": [
+    "-1.2601352",
+    "-1.2595185",
+    "36.7719568",
+    "36.7753699"
+   ]
+  }
+ ],
+ "Kikuyu": [
+  {
+   "place_id": 38634310,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 16011339,
+   "lat": "-1.2362919",
+   "lon": "36.5904770",
+   "class": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.24004500114442662,
+   "addresstype": "county",
+   "name": "Kikuyu",
+   "display_name": "Kikuyu, Kiambu, Kenya",
+   "address": {
+    "county": "Kikuyu",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "admin_type:KE": "subcounty",
+    "political_division": "constituency",
+    "admin_level": "6"
+   },
+   "boundingbox": [
+    "-1.3146419",
+    "-1.1577460",
+    "36.4923148",
+    "36.7058860"
+   ]
+  },
+  {
+   "place_id": 38424636,
+   "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6350067090,
+   "lat": "-1.2438129",
+   "lon": "36.6646904",
+   "class": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004500114442663,
+   "addresstype": "town",
+   "name": "Kikuyu",
+   "display_name": "Kikuyu, Kikuyu Township ward, Kikuyu, Kiambu, 00109, Kenya",
+   "address": {
+    "town": "Kikuyu",
+    "city": "Kikuyu Township ward",
+    "county": "Kikuyu",
+    "state": "Kiambu",
+    "ISO3166-2-lvl4": "KE-13",
+    "postcode": "00109",
+    "country": "Kenya",
+    "country_code": "ke"
+   },
+   "extratags": {
+    "wikidata": "Q404253",
+    "wikipedia": "en:Kikuyu"
+   },
+   "boundingbox": [
+    "-1.2838129",
+    "-1.2038129",
+    "36.6246904",
+    "36.7046904"
+   ]
+  }
+ ]
+}

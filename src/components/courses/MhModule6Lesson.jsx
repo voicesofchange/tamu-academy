@@ -101,13 +101,13 @@ function renderMediaItem(item, attributionStatement, explanationSections, c) {
       {item.officialPageUrl && (
         <p className="font-body" style={{ ...bodyText, marginTop: '0.5rem', marginBottom: '0.3rem' }}>
           <a href={item.officialPageUrl} target="_blank" rel="noopener noreferrer" aria-label={fillTemplate(c.opensInNewTabLabel, { label: item.officialPageLabel })} style={externalLinkStyle}>{item.officialPageLabel}</a>
-          <span style={{ color: 'rgba(243,234,216,0.45)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>{c.opensInNewTab}</span>
+          <span style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>{c.opensInNewTab}</span>
         </p>
       )}
       {item.secondaryOfficialPageUrl && (
         <p className="font-body" style={{ ...bodyText, marginTop: '0.3rem', marginBottom: 0 }}>
           <a href={item.secondaryOfficialPageUrl} target="_blank" rel="noopener noreferrer" aria-label={fillTemplate(c.opensInNewTabLabel, { label: item.secondaryOfficialPageLabel })} style={externalLinkStyle}>{item.secondaryOfficialPageLabel}</a>
-          <span style={{ color: 'rgba(243,234,216,0.45)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>{c.opensInNewTab}</span>
+          <span style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.78rem', marginLeft: '0.45rem' }}>{c.opensInNewTab}</span>
         </p>
       )}
       {item.contentNote && (
