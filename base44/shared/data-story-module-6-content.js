@@ -302,7 +302,7 @@ export const DATA_STORY_MODULE_6 = {
           heading: 'Model example: findings and limitations (excerpt)',
           paragraphs: [
             'Kenya\u2019s electricity access rose from 15.2% in 2000 to 77.0% in 2024 (World Bank, EG.ELC.ACCS.ZS). Growth accelerated after 2015. About 13.2 million people still lacked access in 2023 (population 55.3 million \u00d7 23.8%), and rural access (67.9%) remained well below urban access (96.0%); about 12 million of the 13.2 million people without access lived in rural areas.',
-            'Limitations: the national series combines survey and modelled estimates; the 2010 value (19.2%) breaks the trend and is treated as a measurement artefact rather than a real fall. Access means a connection or off-grid source, not reliable or affordable supply. The data are national and rural averages; county-level patterns need Kenya National Bureau of Statistics data.',
+            'Limitations: the national series is compiled from industry data, national surveys and international sources, so individual years can differ in method; the 2010 value (19.2%) breaks the trend and is treated as a measurement artefact rather than a real fall. Access means a connection or off-grid source, not reliable or affordable supply. The data are national and rural averages; county-level patterns need Kenya National Bureau of Statistics data.',
           ],
         },
       ],
@@ -310,11 +310,11 @@ export const DATA_STORY_MODULE_6 = {
   },
 
   resources: [
-    { title: 'Capstone template', description: 'Sections for question, sources, preparation log, charts, findings, limitations and the structured self-assessment.', format: 'Text, 5 KB', href: `${DS_DIR}capstone-template.txt` },
-    { title: 'Capstone rubric', description: 'Eight criteria, 100 points, with descriptions of strong work.', format: 'Text, 3 KB', href: `${DS_DIR}capstone-rubric.txt` },
-    { title: 'Completed model capstone', description: 'Kenya\u2019s electricity access: question, data log, three charts, infographic, findings, limitations and self-assessment.', format: 'Text and PNG, 400 KB', href: `${DS_DIR}capstone-model-example.zip` },
-    { title: 'Capstone starter panel, 2000\u20132024', description: '15 World Bank indicators for 54 African countries in long format.', format: 'CSV, 1.8 MB', href: `${DS_DIR}m6-capstone-starter-panel-2000-2024.csv` },
-    { title: 'Data dictionary', description: 'Definitions, units and sources for every indicator in the starter panel.', format: 'CSV, 9 KB', href: `${DS_DIR}data-dictionary.csv` },
+    { title: 'Capstone template', description: 'Sections for question, sources, preparation log, charts, findings, limitations and the structured self-assessment.', format: 'Text, 4 KB', href: `${DS_DIR}capstone-template.txt` },
+    { title: 'Capstone rubric', description: 'Eight criteria, 100 points, with descriptions of strong work.', format: 'Text, 2 KB', href: `${DS_DIR}capstone-rubric.txt` },
+    { title: 'Completed model capstone', description: 'Kenya\u2019s electricity access: question, data log, three charts, infographic, findings, limitations and self-assessment.', format: 'ZIP: text, CSV and PNG, 277 KB', href: `${DS_DIR}capstone-model-example.zip` },
+    { title: 'Capstone starter panel, 2000\u20132024', description: '15 World Bank indicators for 54 African countries in long format.', format: 'CSV, 1.7 MB', href: `${DS_DIR}m6-capstone-starter-panel-2000-2024.csv` },
+    { title: 'Data dictionary', description: 'Definitions, units and sources for every indicator in the starter panel.', format: 'CSV, 8 KB', href: `${DS_DIR}data-dictionary.csv` },
   ],
 
   keyTerms: [
@@ -322,6 +322,7 @@ export const DATA_STORY_MODULE_6 = {
     { term: 'Cherry-picking', meaning: 'Selecting only the data, periods or places that support a desired conclusion.' },
     { term: 'Limitations', meaning: 'What the data and analysis cannot show, and how confident we can be.' },
     { term: 'Peer review', meaning: 'A colleague checking numbers, charts and claims before publication.' },
+    { term: 'Narrative arc', meaning: 'The order of a data story: context, the problem or tension, the evidence, the insight and what should happen next.' },
   ],
 
   quiz: {

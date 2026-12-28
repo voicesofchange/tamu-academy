@@ -293,7 +293,7 @@ export const DATA_STORY_MODULE_3 = {
                 alt: 'Donut chart of Kenya\u2019s population in 2023: 31.6% urban, 68.4% rural.',
                 represents: 'A pie with the centre removed, leaving room for a label.',
                 whenToUse: 'The same cases as a pie, often for one key share.',
-                dataNeeded: 'As for a pie.',
+                dataNeeded: 'As for a pie chart: one category column and one value column whose parts add up to a meaningful whole.',
                 strengths: 'The centre can hold the headline number.',
                 limitations: 'Arc lengths are even harder to compare than angles.',
                 mistake: 'Decorative 3D donuts that distort the shares.',
@@ -474,9 +474,9 @@ export const DATA_STORY_MODULE_3 = {
   },
 
   resources: [
-    { title: 'Indicators in long format, 2000\u20132024', description: 'Seven World Bank indicators for 54 African countries; one row per country, year and indicator.', format: 'CSV, 570 KB', href: `${DS_DIR}m3-indicators-long-2000-2024.csv` },
+    { title: 'Indicators in long format, 2000\u20132024', description: 'Seven World Bank indicators for 54 African countries; one row per country, year and indicator.', format: 'CSV, 568 KB', href: `${DS_DIR}m3-indicators-long-2000-2024.csv` },
     { title: 'Synthetic household incomes', description: '2,100 invented households in three invented areas, for practising distributions. Not official data.', format: 'CSV, 48 KB', href: `${DS_DIR}m3-household-income-SYNTHETIC.csv` },
-    { title: 'Chart selection reference guide', description: 'All 19 charts: what each shows, when to use it, the data it needs, strengths, limitations and a frequent mistake.', format: 'Text, 6 KB', href: `${DS_DIR}chart-selection-reference-guide.txt` },
+    { title: 'Chart selection reference guide', description: 'All 19 charts: what each shows, when to use it, the data it needs, strengths, limitations and a frequent mistake.', format: 'Text, 14 KB', href: `${DS_DIR}chart-selection-reference-guide.txt` },
   ],
 
   keyTerms: [

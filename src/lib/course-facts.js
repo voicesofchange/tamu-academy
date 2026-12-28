@@ -3,6 +3,7 @@ import { GOVERNMENT_ANALYTICS_PUBLISHED } from '@/lib/government-analytics-track
 import { ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
+import { DATA_STORY_COURSE_PUBLISHED } from '@/lib/data-story-tracks';
 
 /**
  * course-facts — the one place the public site reads a live course's
@@ -88,6 +89,9 @@ const COURSE_PRESENTATION = {
   'ubuntu-and-the-public-good': {
     area: 'public-policy-and-governance', icon: 'Users', accent: 'rgba(160,110,60,0.55)', hours: { min: 6, max: 8, note: 'including the one-page memo' },
   },
+  'data-that-tells-a-story': {
+    area: 'economics-and-development', icon: 'BarChart', accent: 'rgba(79,179,181,0.45)', hours: { min: 8, max: 8, note: 'plus activities and the capstone' },
+  },
 };
 
 /** Live course slugs, in the order the homepage and catalog list them. */
@@ -108,6 +112,7 @@ export const LIVE_COURSE_SLUGS = [
   // Listed only once published (see ubuntu-tracks.js). The partner-pilot
   // offer on the Courses page is separate and stays as it is.
   ...(UBUNTU_COURSE_PUBLISHED ? ['ubuntu-and-the-public-good'] : []),
+  ...(DATA_STORY_COURSE_PUBLISHED ? ['data-that-tells-a-story'] : []),
 ];
 
 function buildFacts(slug) {

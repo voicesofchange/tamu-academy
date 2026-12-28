@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.965
+A dashboard brings several views together so
+readers can monitor or explore.
+
+2
+00:00:05.365 --> 00:00:11.060
+Exploratory dashboards offer many filters
+and views for analysts looking for patterns.
+
+3
+00:00:11.230 --> 00:00:16.548
+Explanatory dashboards track a few agreed
+indicators for decision-makers, with short
+
+4
+00:00:16.548 --> 00:00:17.941
+notes on what changed.
+
+5
+00:00:18.341 --> 00:00:19.569
+Here is a layout.
+
+6
+00:00:19.739 --> 00:00:23.143
+Filters sit across the top, each showing its
+current setting.
+
+7
+00:00:23.313 --> 00:00:25.899
+The headline number comes first, top left.
+
+8
+00:00:26.069 --> 00:00:30.901
+A map and a ranked bar chart compare
+countries, and a trend line shows change.
+
+9
+00:00:31.071 --> 00:00:34.822
+Units, the source and the data year are on
+the dashboard itself.
+
+10
+00:00:35.222 --> 00:00:37.279
+Put the most important view first.
+
+11
+00:00:37.449 --> 00:00:39.573
+Keep units and colours consistent.
+
+12
+00:00:39.743 --> 00:00:41.405
+Show every filter’s setting.
+
+13
+00:00:41.575 --> 00:00:42.911
+Mark missing data.
+
+14
+00:00:43.081 --> 00:00:47.981
+And make every control usable with a
+keyboard and a screen reader, on a phone as
+
+15
+00:00:47.981 --> 00:00:49.023
+well as a laptop.
+
+16
+00:00:49.423 --> 00:00:53.151
+In a spreadsheet, a PivotTable summarises a
+long table.
+
+17
+00:00:53.321 --> 00:00:58.879
+Set the aggregation deliberately: summing
+percentages across countries is meaningless.
+
+18
+00:00:59.049 --> 00:01:02.584
+Add a PivotChart, then a slicer as a
+clickable filter.
+
+19
+00:01:02.984 --> 00:01:08.167
+One warning when you build dashboards from
+PivotTables: spreadsheets default to Sum.
+
+20
+00:01:08.337 --> 00:01:13.620
+Summing percentages across countries
+produces nonsense such as nine hundred and
+
+21
+00:01:13.620 --> 00:01:15.425
+thirty-five percent access.
+
+22
+00:01:15.595 --> 00:01:20.959
+Choose Average, or a population-weighted
+calculation from counts, and label which one
+
+23
+00:01:20.959 --> 00:01:21.527
+you used.
+
+24
+00:01:21.927 --> 00:01:23.718
+Here is what a filter does.
+
+25
+00:01:23.888 --> 00:01:29.993
+Choose the region Eastern Africa, the year
+2023 and the indicator electricity access,
+
+26
+00:01:29.993 --> 00:01:33.943
+and the ranking updates to show the selected
+countries.
+
+27
+00:01:34.113 --> 00:01:38.711
+Change the indicator to under-five
+mortality, and the same layout answers a
+
+28
+00:01:38.711 --> 00:01:39.876
+different question.
+
+29
+00:01:40.046 --> 00:01:44.563
+The filter settings stay visible, so nobody
+mistakes a subset for the whole.
+
+30
+00:01:44.963 --> 00:01:46.387
+Plan before you build.
+
+31
+00:01:46.557 --> 00:01:49.269
+Who will use the dashboard, and what do they
+decide?
+
+32
+00:01:49.439 --> 00:01:52.089
+Which three to five indicators really
+matter?
+
+33
+00:01:52.259 --> 00:01:54.270
+How often are the data updated?
+
+34
+00:01:54.440 --> 00:01:56.515
+And which filters are truly needed?
+
+35
+00:01:56.685 --> 00:02:00.077
+The dashboard planning template walks you
+through these questions.
+
+36
+00:02:00.477 --> 00:02:06.729
+Now explore the working dashboard in this
+lesson: fifty-four countries, seven
+
+37
+00:02:06.729 --> 00:02:09.165
+indicators, from 2000 to 2024.
+

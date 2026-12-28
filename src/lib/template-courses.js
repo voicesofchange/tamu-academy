@@ -3,6 +3,7 @@ import { GOVERNMENT_ANALYTICS_COURSE, GOVERNMENT_ANALYTICS_PUBLISHED } from '@/l
 import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
+import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from '@/lib/data-story-tracks';
 
 /**
  * Courses built with the shared course template. Their progress comes from the
@@ -15,7 +16,7 @@ import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
  * shown to learners.
  */
 export const TEMPLATE_COURSE_DATA = Object.fromEntries(
-  [DIASPORA_REMITTANCE_COURSE, GOVERNMENT_ANALYTICS_COURSE, ENERGY_COURSE, POWER_POLICY_COURSE, UBUNTU_COURSE].map((course) => [course.slug, course]),
+  [DIASPORA_REMITTANCE_COURSE, GOVERNMENT_ANALYTICS_COURSE, ENERGY_COURSE, POWER_POLICY_COURSE, UBUNTU_COURSE, DATA_STORY_COURSE].map((course) => [course.slug, course]),
 );
 
 export const TEMPLATE_COURSES = [
@@ -24,4 +25,5 @@ export const TEMPLATE_COURSES = [
   ...(ENERGY_COURSE_PUBLISHED ? [ENERGY_COURSE] : []),
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
   ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
+  ...(DATA_STORY_COURSE_PUBLISHED ? [DATA_STORY_COURSE] : []),
 ];

@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.178
+Some questions ask what share each part
+holds.
+
+2
+00:00:03.348 --> 00:00:06.382
+Others ask where something comes from and
+where it goes.
+
+3
+00:00:06.782 --> 00:00:13.254
+In 2023, about five hundred and ninety-one
+million people in Africa lacked electricity.
+
+4
+00:00:13.424 --> 00:00:18.926
+Forty-one percent lived in Eastern Africa,
+thirty-one percent in Western Africa, and
+
+5
+00:00:18.926 --> 00:00:21.416
+twenty-three percent in Middle Africa.
+
+6
+00:00:21.586 --> 00:00:26.365
+Five parts of one whole: a pie chart can
+work here, because the parts add up and
+
+7
+00:00:26.365 --> 00:00:27.679
+there are few of them.
+
+8
+00:00:28.079 --> 00:00:31.121
+A donut chart is a pie with room for a
+headline.
+
+9
+00:00:31.291 --> 00:00:37.354
+Kenya’s population in 2023 was about
+thirty-two percent urban and sixty-eight
+
+10
+00:00:37.354 --> 00:00:38.457
+percent rural.
+
+11
+00:00:38.857 --> 00:00:40.817
+With many parts, use a treemap.
+
+12
+00:00:40.987 --> 00:00:44.535
+Each rectangle’s area is proportional to
+population.
+
+13
+00:00:44.705 --> 00:00:50.464
+Nigeria alone holds about fifteen percent of
+Africa’s one point four eight billion
+
+14
+00:00:50.464 --> 00:00:50.956
+people.
+
+15
+00:00:51.356 --> 00:00:56.511
+A stacked bar shows totals and their
+composition side by side: people with and
+
+16
+00:00:56.511 --> 00:00:59.089
+without electricity in each sub-region.
+
+17
+00:00:59.259 --> 00:01:03.578
+Only the first segment shares a common
+baseline, so keep segments few.
+
+18
+00:01:03.978 --> 00:01:09.172
+For flows, a Sankey diagram draws bands
+whose widths are proportional to amounts.
+
+19
+00:01:09.342 --> 00:01:14.619
+Here, an invented county budget of ten
+billion shillings flows from three funding
+
+20
+00:01:14.619 --> 00:01:16.182
+sources to five sectors.
+
+21
+00:01:16.352 --> 00:01:20.159
+Inflows must equal outflows, or bands appear
+from nowhere.
+
+22
+00:01:20.559 --> 00:01:26.043
+A chord diagram shows two-way exchanges
+among a few groups, such as student visits
+
+23
+00:01:26.043 --> 00:01:28.250
+among five invented universities.
+
+24
+00:01:28.420 --> 00:01:31.791
+Use it sparingly: a simple table is often
+clearer.
+
+25
+00:01:32.191 --> 00:01:33.738
+Pies are often misused.
+
+26
+00:01:33.908 --> 00:01:39.533
+Avoid them with more than five or six parts,
+with values that do not add up to a whole,
+
+27
+00:01:39.533 --> 00:01:44.835
+such as unemployment rates for several
+countries, when comparing several pies side
+
+28
+00:01:44.835 --> 00:01:47.745
+by side, or when slices differ only
+slightly.
+
+29
+00:01:47.915 --> 00:01:50.872
+A sorted bar chart is usually more precise.
+
+30
+00:01:51.272 --> 00:01:54.488
+One more chart for many combinations: a
+heatmap.
+
+31
+00:01:54.658 --> 00:02:00.009
+Here, electricity access for eight East
+African countries over twenty-five years.
+
+32
+00:02:00.179 --> 00:02:03.724
+Each cell is a country in a year, darker for
+lower access.
+
+33
+00:02:03.894 --> 00:02:10.125
+You can see Kenya and Rwanda brightening
+after 2015, while Burundi and Malawi stay
+
+34
+00:02:10.125 --> 00:02:10.504
+dark.
+
+35
+00:02:10.674 --> 00:02:14.629
+A sequential colour scale, not a rainbow,
+keeps the reading honest.
+
+36
+00:02:15.029 --> 00:02:18.620
+Remember: parts must make a whole, and flows
+must balance.
+

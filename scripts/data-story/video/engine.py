@@ -34,7 +34,7 @@ FONT_DIR = os.environ.get('DS_FONTS', '/tmp/fonts')
 
 W, H, FPS = 1920, 1080, 24
 VOICE = 'af_heart'
-SPEED = 0.98
+SPEED = 0.94
 SENTENCE_PAUSE = 0.32
 SCENE_TAIL = 0.55
 
@@ -221,7 +221,8 @@ def render_video(video, draw_scene, verbose=True):
         for i, (a, b, text) in enumerate(cues, 1):
             f.write(f'{i}\n{vtt_time(a)} --> {vtt_time(b)}\n{text}\n\n')
     transcript = ' '.join(s['say'].strip() for s in video['scenes'])
-    shutil.rmtree(work, ignore_errors=True) if not os.environ.get('DS_KEEP') else None
+    if not os.environ.get('DS_KEEP'):
+        shutil.rmtree(work, ignore_errors=True)
     info = {'id': vid, 'title': video['title'], 'duration': round(total, 1), 'transcript': transcript,
             'mp4Bytes': os.path.getsize(mp4)}
     if verbose:

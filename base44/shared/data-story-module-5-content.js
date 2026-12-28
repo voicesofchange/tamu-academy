@@ -334,11 +334,11 @@ export const DATA_STORY_MODULE_5 = {
   },
 
   resources: [
-    { title: 'Electricity access workbook, 2000\u20132024', description: 'Excel table, a country drop-down with a linked line chart, instructions and a solution sheet. PivotTables and slicers are built by you, following Lesson 5.2.', format: 'Excel, 150 KB', href: `${DS_DIR}m5-electricity-access-workbook.xlsx` },
-    { title: 'Electricity access, 2000\u20132024 (CSV)', description: 'Access (total, urban, rural) and population for 54 African countries.', format: 'CSV, 77 KB', href: `${DS_DIR}m5-electricity-access-africa-2000-2024.csv` },
-    { title: 'Printable outline map of Africa', description: 'Equal Earth projection with ISO3 labels, for colouring by hand.', format: 'PDF', href: `${DS_DIR}africa-outline-map.pdf` },
-    { title: 'Dashboard planning template', description: 'Audience, decisions, indicators, layout, filters and accessibility checks.', format: 'Text, 3 KB', href: `${DS_DIR}dashboard-planning-template.txt` },
-    { title: 'Infographic planning template', description: 'Message, evidence, order, design and checks.', format: 'Text, 3 KB', href: `${DS_DIR}infographic-planning-template.txt` },
+    { title: 'Electricity access workbook, 2000\u20132024', description: 'Excel table, a country drop-down with a linked line chart, instructions and a solution sheet. PivotTables and slicers are built by you, following Lesson 5.2.', format: 'Excel, 65 KB', href: `${DS_DIR}m5-electricity-access-workbook.xlsx` },
+    { title: 'Electricity access, 2000\u20132024 (CSV)', description: 'Access (total, urban, rural) and population for 54 African countries.', format: 'CSV, 75 KB', href: `${DS_DIR}m5-electricity-access-africa-2000-2024.csv` },
+    { title: 'Printable outline map of Africa', description: 'Equal Earth projection with ISO3 labels, for colouring by hand.', format: 'PDF, 49 KB', href: `${DS_DIR}africa-outline-map.pdf` },
+    { title: 'Dashboard planning template', description: 'Audience, decisions, indicators, layout, filters and accessibility checks.', format: 'Text, 2 KB', href: `${DS_DIR}dashboard-planning-template.txt` },
+    { title: 'Infographic planning template', description: 'Message, evidence, order, design and checks.', format: 'Text, 1 KB', href: `${DS_DIR}infographic-planning-template.txt` },
   ],
 
   keyTerms: [

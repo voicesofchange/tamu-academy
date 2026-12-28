@@ -1,0 +1,40 @@
+DATA CLEANING CHECKLIST
+Data That Tells a Story: From Numbers to Meaningful Insights (Tamu Academy)
+
+Work on a copy. Keep the original file unchanged and record every step you take.
+
+BEFORE YOU START
+[ ] I know who published the data, the indicator definitions, units and years.
+[ ] I have saved the source link, the licence and the date I downloaded the file.
+[ ] I have kept an untouched copy of the original file.
+
+STRUCTURE
+[ ] One row per observation and one column per variable (long format for analysis).
+[ ] Column names are short, unique and without spaces (e.g. electricity_access_pct).
+[ ] Each country, district or household has a unique identifier (e.g. an ISO3 code).
+[ ] Wide tables (one column per year) have been reshaped to long (country, year, value).
+
+VALUES
+[ ] Numbers are stored as numbers: no "%", thousands separators or text such as "n/a".
+[ ] Missing values are blank (or one agreed code), never zero.
+    Codes seen in real files: "..", "n/a", "NA", "-", "na", "#N/A", "" (blank).
+[ ] Units are consistent (all percentages, all US dollars of the same year, all thousands...).
+[ ] Dates and years use one format.
+[ ] Category labels are spelled one way (e.g. "Cote d'Ivoire" vs "Côte d'Ivoire").
+
+DUPLICATES AND OUTLIERS
+[ ] Duplicate rows have been found and removed (and the removal recorded).
+[ ] Extreme or surprising values have been checked against the source, not deleted.
+[ ] Breaks in a series (e.g. a sudden fall and recovery) are flagged and explained.
+
+JOINS
+[ ] Tables are joined on a unique identifier, not on names.
+[ ] I chose the join deliberately (inner, left, right or full) and know which rows it drops.
+[ ] I counted rows before and after the join and explained any difference.
+[ ] Rows with blanks after the join are listed and explained.
+
+CHECKS
+[ ] Counts, minimum, maximum, mean and median look plausible.
+[ ] A few values have been checked by hand against the original source.
+[ ] The data dictionary lists every variable, its definition, unit, source and year range.
+[ ] The cleaning log lists every step, so someone else could repeat it.

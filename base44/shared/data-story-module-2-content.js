@@ -68,7 +68,7 @@ export const DATA_STORY_MODULE_2 = {
           example: {
             title: 'A surprising value: Kenya\u2019s electricity series',
             paragraphs: [
-              'In the World Bank series, Kenya\u2019s electricity access is 30.3% in 2008, then 19.2% in 2010, then 38.1% in 2012. A real collapse and recovery is unlikely. The indicator combines household surveys and modelling, and a single survey-based estimate can differ from its neighbours. Malawi shows a similar jump (18.0% in 2018, 11.2% in 2019).',
+              'In the World Bank series, Kenya\u2019s electricity access is 30.3% in 2008, then 19.2% in 2010, then 38.1% in 2012. A real collapse and recovery is unlikely. The World Bank compiles this indicator from industry data, national household surveys and international sources, and an estimate based on a single survey can differ from its neighbours. Malawi shows a similar jump (18.0% in 2018, 11.2% in 2019).',
             ],
             result: 'When a value breaks the pattern, check the source notes before building a story on it. Say so in your chart\u2019s note if you keep it.',
           },
@@ -431,13 +431,13 @@ export const DATA_STORY_MODULE_2 = {
   },
 
   resources: [
-    { title: 'Merge practice workbook', description: 'Every Module 2 file on its own sheet, with instructions and a worked solution sheet.', format: 'Excel, 30 KB', href: `${DS_DIR}m2-merge-practice.xlsx` },
+    { title: 'Merge practice workbook', description: 'Every Module 2 file on its own sheet, with instructions and a worked solution sheet.', format: 'Excel, 16 KB', href: `${DS_DIR}m2-merge-practice.xlsx` },
     { title: 'Messy electricity access file (wide)', description: 'Real values for 18 countries, 2015\u20132023, with deliberate formatting problems.', format: 'CSV, 1 KB', href: `${DS_DIR}m2-electricity-access-wide-messy.csv` },
     { title: 'Country codes', description: 'ISO3 codes and official names for the 18 countries.', format: 'CSV, 1 KB', href: `${DS_DIR}m2-country-codes.csv` },
     { title: 'UN M49 sub-regions', description: 'All 54 African countries by UN sub-region.', format: 'CSV, 1 KB', href: `${DS_DIR}m2-un-m49-subregions.csv` },
     { title: 'GDP per capita, 2023', description: 'Constant 2015 US$; two countries have no published value.', format: 'CSV, 1 KB', href: `${DS_DIR}m2-gdp-per-capita-2023.csv` },
     { title: 'Worked solution: merged long table', description: '162 rows, cleaned and merged.', format: 'CSV, 7 KB', href: `${DS_DIR}m2-solution-merged-long.csv` },
-    { title: 'Data cleaning checklist', description: 'A printable checklist for preparing any dataset.', format: 'Text, 3 KB', href: `${DS_DIR}data-cleaning-checklist.txt` },
+    { title: 'Data cleaning checklist', description: 'A printable checklist for preparing any dataset.', format: 'Text, 2 KB', href: `${DS_DIR}data-cleaning-checklist.txt` },
   ],
 
   keyTerms: [

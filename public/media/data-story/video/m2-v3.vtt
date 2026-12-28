@@ -1,0 +1,160 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.591
+Analysis often needs variables from
+different files.
+
+2
+00:00:03.761 --> 00:00:06.791
+A join combines them by matching a key
+column.
+
+3
+00:00:07.191 --> 00:00:09.251
+Country names are fragile keys.
+
+4
+00:00:09.421 --> 00:00:10.507
+Congo, Dem.
+
+5
+00:00:10.677 --> 00:00:16.628
+Rep., DR Congo, and Democratic Republic of
+the Congo all describe one country, but a
+
+6
+00:00:16.628 --> 00:00:19.178
+computer sees three different texts.
+
+7
+00:00:19.348 --> 00:00:23.054
+The ISO three code, C O D, is unique and
+stable.
+
+8
+00:00:23.224 --> 00:00:26.013
+Match on codes, and keep names for display.
+
+9
+00:00:26.413 --> 00:00:33.132
+Here is table A, electricity access for six
+countries, and table B, GDP per capita for
+
+10
+00:00:33.132 --> 00:00:33.522
+five.
+
+11
+00:00:33.692 --> 00:00:36.227
+We match rows on the ISO three code.
+
+12
+00:00:36.397 --> 00:00:40.000
+Burundi, Kenya, Rwanda and Uganda find a
+partner.
+
+13
+00:00:40.170 --> 00:00:46.358
+Eritrea and South Sudan have no 2023 GDP
+value, so they get blanks.
+
+14
+00:00:46.528 --> 00:00:49.045
+Tanzania is in B but not in A.
+
+15
+00:00:49.445 --> 00:00:51.814
+Which rows survive depends on the join.
+
+16
+00:00:51.984 --> 00:00:55.894
+An inner join keeps only keys in both
+tables: four rows.
+
+17
+00:00:56.064 --> 00:01:00.088
+A left join keeps every row of A: six rows,
+with two blanks.
+
+18
+00:01:00.258 --> 00:01:03.683
+A right join keeps every row of B: five
+rows.
+
+19
+00:01:03.853 --> 00:01:06.874
+A full join keeps everything: seven rows.
+
+20
+00:01:07.274 --> 00:01:08.811
+Now notice the danger.
+
+21
+00:01:08.981 --> 00:01:14.508
+The inner join silently dropped South Sudan,
+which had the lowest electricity access in
+
+22
+00:01:14.508 --> 00:01:16.732
+the table, five point four percent.
+
+23
+00:01:16.902 --> 00:01:20.844
+Any average computed after that join looks
+better than reality.
+
+24
+00:01:21.244 --> 00:01:26.784
+So after every join, count rows before and
+after, list the keys that failed to match,
+
+25
+00:01:26.784 --> 00:01:31.475
+choose the join that keeps the rows you
+need, and document what you did.
+
+26
+00:01:31.875 --> 00:01:34.580
+Once data are merged, you can calculate.
+
+27
+00:01:34.750 --> 00:01:36.878
+But even an average needs a decision.
+
+28
+00:01:37.048 --> 00:01:43.505
+In Middle Africa in 2023, the simple average
+of nine countries is fifty-two percent.
+
+29
+00:01:43.675 --> 00:01:49.372
+Weighted by population, it is thirty-five
+point three, because the Democratic Republic
+
+30
+00:01:49.372 --> 00:01:54.672
+of the Congo, with about a hundred and six
+million people and twenty-two percent
+
+31
+00:01:54.672 --> 00:01:56.859
+access, is far larger than Gabon.
+
+32
+00:01:57.029 --> 00:01:58.286
+Both are correct.
+
+33
+00:01:58.456 --> 00:02:00.092
+Say which one you report.
+
+34
+00:02:00.492 --> 00:02:02.989
+Join on codes, and count what you lose.
+
+35
+00:02:03.159 --> 00:02:06.921
+Then try every join type yourself in the
+join simulator.
+

@@ -390,8 +390,8 @@ export const DATA_STORY_MODULE_1 = {
 
   resources: [
     { title: 'Module 1 dataset: development snapshot, 2023', description: 'All 54 African countries: sub-region, income group, population, GDP per capita, electricity access, life expectancy and urban share. World Bank WDI, CC BY 4.0.', format: 'CSV, 4 KB', href: `${DS_DIR}m1-development-snapshot-2023.csv` },
-    { title: 'Data dictionary for every course dataset', description: 'Column definitions, units, sources and known limitations.', format: 'CSV, 9 KB', href: `${DS_DIR}data-dictionary.csv` },
-    { title: 'Chart selection reference guide', description: 'A one-page guide to choosing a chart for comparisons, change, distributions, relationships, parts of a whole, geography and flows.', format: 'Text, 6 KB', href: `${DS_DIR}chart-selection-reference-guide.txt` },
+    { title: 'Data dictionary for every course dataset', description: 'Column definitions, units, sources and known limitations.', format: 'CSV, 8 KB', href: `${DS_DIR}data-dictionary.csv` },
+    { title: 'Chart selection reference guide', description: 'A one-page guide to choosing a chart for comparisons, change, distributions, relationships, parts of a whole, geography and flows.', format: 'Text, 14 KB', href: `${DS_DIR}chart-selection-reference-guide.txt` },
   ],
 
   keyTerms: [

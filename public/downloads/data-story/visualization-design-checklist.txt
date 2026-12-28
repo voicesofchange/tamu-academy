@@ -1,0 +1,40 @@
+VISUALIZATION DESIGN CHECKLIST
+Data That Tells a Story: From Numbers to Meaningful Insights (Tamu Academy)
+
+MESSAGE
+[ ] I can say the main message in one sentence.
+[ ] The chart type fits the question (comparison, change, distribution, relationship,
+    part of a whole, geography or flow).
+
+TITLE, LABELS AND SOURCE
+[ ] The title states the insight, not only the topic.
+[ ] A subtitle gives the indicator, unit, place and years.
+[ ] Axes are labelled with units (%, US$, people, years).
+[ ] Data are labelled directly where possible, instead of a separate legend.
+[ ] A source note names the publisher, indicator code and retrieval date.
+[ ] Notes explain missing data, estimates, breaks in a series and any synthetic data.
+
+SCALES
+[ ] Bar and column charts start at zero.
+[ ] Any axis that does not start at zero (line charts) is clearly marked.
+[ ] Dual axes are avoided, or justified and clearly labelled.
+[ ] Percentages and percentage points are not confused.
+[ ] Charts that will be compared use the same scale.
+
+COLOUR AND ACCESSIBILITY
+[ ] Colour is used with purpose: one highlight colour, grey for context.
+[ ] The chart still works for colour-blind readers and in black and white.
+[ ] Text and lines have enough contrast with the background.
+[ ] Text is large enough to read on a phone.
+[ ] Alternative text describes the chart's message and key values.
+
+CLUTTER
+[ ] Heavy gridlines, borders, 3D effects, shadows and decoration have been removed.
+[ ] Numbers are rounded sensibly (usually to 1 decimal place or fewer).
+[ ] Small multiples are used instead of one crowded chart where many series compete.
+
+INTEGRITY
+[ ] Uncertainty is shown or described where it matters (margins of error, ranges).
+[ ] Missing data are shown as missing, not as zero.
+[ ] The chart does not imply causation that the data cannot support.
+[ ] People and places are described with respect, without stereotypes.

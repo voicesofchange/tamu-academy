@@ -1,0 +1,32 @@
+INFOGRAPHIC PLANNING TEMPLATE
+Data That Tells a Story: From Numbers to Meaningful Insights (Tamu Academy)
+
+1. MESSAGE
+   Main message in one sentence (it becomes the headline): ..................
+   Audience: ...............................................................
+   What should the reader think, feel or do afterwards? ....................
+
+2. EVIDENCE (three to five facts that support the message)
+   | Fact | Value, unit and year | Source |
+   |------|----------------------|--------|
+   |      |                      |        |
+   |      |                      |        |
+   |      |                      |        |
+
+3. ORDER (the reading path, top to bottom)
+   Headline -> key number -> supporting chart -> context -> what it means -> source
+   My order: ...............................................................
+
+4. DESIGN
+   [ ] One main chart, not many small decorative ones.
+   [ ] Icons only where they help (and counted icons are to scale).
+   [ ] One highlight colour; the rest neutral.
+   [ ] Large key numbers with units and years.
+   [ ] Plenty of white space; aligned to a simple grid.
+
+5. CHECKS
+   [ ] Every number has a source and year.
+   [ ] No chart distorts proportions (bars start at zero; no 3D).
+   [ ] Text contrast is sufficient and text is readable when printed or on a phone.
+   [ ] An alternative text version (or caption) gives the message and key numbers.
+   [ ] People and places are described with dignity; Africa is not treated as one place.

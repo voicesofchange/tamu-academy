@@ -196,7 +196,7 @@ export const DATA_STORY_MODULE_4 = {
             prompt: 'Start from a cluttered chart of youth unemployment in five East African countries in 2024. Change one setting at a time and read the note that explains each choice.',
             unit: '% of labour force aged 15\u201324',
             source: SOURCE,
-            highlight: 'Kenya',
+            highlightIndex: 1,
             items: [
               { label: 'Ethiopia', value: 5.45 },
               { label: 'Kenya', value: 15.48 },
@@ -349,9 +349,9 @@ export const DATA_STORY_MODULE_4 = {
   },
 
   resources: [
-    { title: 'Youth unemployment, East Africa, 2014\u20132024', description: 'ILO modelled estimates for Ethiopia, Kenya, Rwanda, Tanzania and Uganda (World Bank WDI).', format: 'CSV, 2 KB', href: `${DS_DIR}m4-youth-unemployment-east-africa-2014-2024.csv` },
+    { title: 'Youth unemployment, East Africa, 2014\u20132024', description: 'ILO modelled estimates for Ethiopia, Kenya, Rwanda, Tanzania and Uganda (World Bank WDI).', format: 'CSV, 1 KB', href: `${DS_DIR}m4-youth-unemployment-east-africa-2014-2024.csv` },
     { title: 'The poorly designed chart', description: 'The starting point for the redesign activity.', format: 'PNG image', href: '/media/data-story/figures/redesign-before.png' },
-    { title: 'Visualization design checklist', description: 'A printable checklist for titles, scales, colour, labels, sources and accessibility.', format: 'Text, 3 KB', href: `${DS_DIR}visualization-design-checklist.txt` },
+    { title: 'Visualization design checklist', description: 'A printable checklist for titles, scales, colour, labels, sources and accessibility.', format: 'Text, 2 KB', href: `${DS_DIR}visualization-design-checklist.txt` },
   ],
 
   keyTerms: [

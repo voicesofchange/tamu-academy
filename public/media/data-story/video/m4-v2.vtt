@@ -1,0 +1,168 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.542
+Design choices can quietly change what a
+chart appears to say.
+
+2
+00:00:04.712 --> 00:00:07.075
+Let us look at the most common distortions.
+
+3
+00:00:07.475 --> 00:00:11.318
+Bars encode value by length, so they need a
+zero baseline.
+
+4
+00:00:11.488 --> 00:00:17.020
+Ethiopia, five point five percent, and
+Uganda, four point two, look similar from
+
+5
+00:00:17.020 --> 00:00:17.365
+zero.
+
+6
+00:00:17.535 --> 00:00:22.000
+Start the axis at four, and Ethiopia’s bar
+looks several times longer.
+
+7
+00:00:22.400 --> 00:00:24.343
+Dual axes are another trap.
+
+8
+00:00:24.513 --> 00:00:28.045
+Two series with different units, two scales
+chosen freely.
+
+9
+00:00:28.215 --> 00:00:33.084
+On the left, internet use and GDP per capita
+appear locked together.
+
+10
+00:00:33.254 --> 00:00:38.647
+On the right, each has its own panel and its
+own zero: both rose, but at very different
+
+11
+00:00:38.647 --> 00:00:39.019
+rates.
+
+12
+00:00:39.419 --> 00:00:41.522
+Percentages cause confusion too.
+
+13
+00:00:41.692 --> 00:00:47.342
+Kenya’s youth unemployment estimate went
+from seven point two five percent to fifteen
+
+14
+00:00:47.342 --> 00:00:49.004
+point four eight percent.
+
+15
+00:00:49.174 --> 00:00:54.609
+That is a rise of eight point two percentage
+points, or a relative increase of about one
+
+16
+00:00:54.609 --> 00:00:56.400
+hundred and fourteen percent.
+
+17
+00:00:56.570 --> 00:00:58.148
+Both statements are true.
+
+18
+00:00:58.318 --> 00:01:00.377
+Mixing them up is a serious error.
+
+19
+00:01:00.777 --> 00:01:03.680
+So: bars and columns always start at zero.
+
+20
+00:01:03.850 --> 00:01:07.137
+Lines can use a clearly labelled non-zero
+axis.
+
+21
+00:01:07.306 --> 00:01:09.868
+Charts that will be compared share the same
+scale.
+
+22
+00:01:10.038 --> 00:01:14.927
+And values spanning several orders of
+magnitude may need a labelled logarithmic
+
+23
+00:01:14.927 --> 00:01:15.298
+scale.
+
+24
+00:01:15.698 --> 00:01:19.155
+If you need to compare how fast two series
+grew, index them.
+
+25
+00:01:19.325 --> 00:01:22.335
+Choose a base year and set it equal to one
+hundred.
+
+26
+00:01:22.505 --> 00:01:27.219
+Divide every value by the base-year value
+and multiply by one hundred.
+
+27
+00:01:27.389 --> 00:01:31.910
+Both series now share one honest scale, and
+no second axis is needed.
+
+28
+00:01:32.310 --> 00:01:33.676
+Practise once more.
+
+29
+00:01:33.846 --> 00:01:41.274
+Uganda’s estimate went from three point
+three two percent in 2014 to four point two
+
+30
+00:01:41.274 --> 00:01:42.348
+one in 2024.
+
+31
+00:01:42.518 --> 00:01:47.778
+That is a rise of zero point eight nine
+percentage points, or about twenty-seven
+
+32
+00:01:47.778 --> 00:01:49.487
+percent in relative terms.
+
+33
+00:01:49.657 --> 00:01:56.758
+Rwanda went from sixteen point zero five to
+sixteen point five five between 2019 and
+
+34
+00:01:56.758 --> 00:02:01.322
+2024: half a percentage point, or about
+three percent.
+
+35
+00:02:01.722 --> 00:02:05.282
+Design should reveal the data, not rearrange
+the truth.
+
+36
+00:02:05.452 --> 00:02:08.568
+Next, we turn a basic chart into a
+compelling one.
+

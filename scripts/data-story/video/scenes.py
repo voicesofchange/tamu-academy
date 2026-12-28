@@ -62,9 +62,9 @@ def seg(t, a, b):
 def frame(fig, video, s):
     fig.patch.set_facecolor(BG)
     if s.get('kind') != 'title':
-        fig.text(0.045, 0.045, 'Tamu Academy  ·  Data That Tells a Story', fontsize=17, color=FAINT, family=BODY)
+        fig.text(0.045, 0.028, 'Tamu Academy  ·  Data That Tells a Story', fontsize=17, color=FAINT, family=BODY)
         if video.get('short'):
-            fig.text(0.955, 0.045, video['short'], fontsize=17, color=FAINT, family=BODY, ha='right')
+            fig.text(0.955, 0.028, video['short'], fontsize=17, color=FAINT, family=BODY, ha='right')
 
 
 def heading(fig, text, y=0.885, size=44, sub=None):
@@ -87,7 +87,7 @@ def style_axes(ax, grid='y'):
 
 def source_note(fig, text):
     if text:
-        fig.text(0.07, 0.105, text, fontsize=17, color=MUTED, family=BODY)
+        fig.text(0.07, 0.07, text, fontsize=17, color=MUTED, family=BODY)
 
 
 # ── Scene kinds ─────────────────────────────────────────────────────────────
