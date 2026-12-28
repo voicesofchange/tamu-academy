@@ -60,7 +60,8 @@ replaces it, so a learner without video can still complete every module.
 
 - Module videos appear under the module header on every course's module page (`ModuleHero` → `ModuleVideo`). They are listed in `src/lib/course-module-videos.generated.js` (title and length only).
 - Lesson videos in template courses use the lesson `media` field (`{ mediaType: 'video', src, captions, poster, duration, transcript }`).
-- Interactive demonstrations: template lessons use a block (`misleadingAxis`, `joinSimulator`, `chartChooser`, `binExplorer`, `chartEditor`, `dashboard`). Other module pages can offer the dashboard through `ModuleExplorer`.
+- Interactive demonstrations: template lessons use a block (`misleadingAxis`, `joinSimulator`, `chartChooser`, `binExplorer`, `chartEditor`, `dashboard`).
+- Module tools: any module page can offer tools under its video through `src/lib/module-tools-registry.js` (rendered by `ModuleExplorer`, each behind a disclosure and loaded only when opened). Put the calculation in `src/lib/module-tools-math.js` and test it against the module's own worked example in `module-tools.mjs`; use the example as the tool's default values, label anything illustrative, and save nothing the learner enters.
 - Every visible string goes through translation (`useTranslatedContent` with an object of ≤100 strings). File paths, ids and data columns are listed in `STRUCTURAL_KEYS` so they are never translated.
 - Media never changes completion rules: no video is required to finish a module, and progress, quiz results and certificates are untouched.
 
