@@ -18,6 +18,7 @@ const TOOLS = {
   did: lazy(() => import('./tools/DidTool')),
   matrix: lazy(() => import('./tools/MatrixTool')),
   tariff: lazy(() => import('./tools/TariffTool')),
+  waiyakiMap: lazy(() => import('./tools/WaiyakiMapTool')),
 };
 
 const DATA = '/media/data-story/data/';
@@ -26,6 +27,7 @@ const UI_TEXT = {
   openDashboard: 'Explore the data: interactive dashboard',
   openTool: 'Try it: interactive tool for this module',
   openExplore: 'Explore: interactive guide for this module',
+  openMap: 'Explore: map of the places in Waiyaki’s story',
   loading: 'Loading the interactive tool…',
   economiesTitle: 'How different are Africa’s 54 economies?',
   economiesPrompt: 'Compare GDP per capita, life expectancy, urbanisation, internet use and youth unemployment across countries and years. Notice how widely countries differ, even within one region: no single number describes African economies, and GDP is only one measure among many.',
@@ -42,7 +44,7 @@ function Tool({ entry, c }) {
   const Component = TOOLS[entry.tool];
   if (!Component) return null;
   const dashboard = entry.tool === 'dashboard';
-  const summary = dashboard ? c.openDashboard : ['timeline', 'carePathway'].includes(entry.tool) ? c.openExplore : c.openTool;
+  const summary = dashboard ? c.openDashboard : entry.tool === 'waiyakiMap' ? c.openMap : ['timeline', 'carePathway'].includes(entry.tool) ? c.openExplore : c.openTool;
   return (
     <details
       onToggle={(e) => setOpen(e.currentTarget.open)}
@@ -64,7 +66,7 @@ function Tool({ entry, c }) {
               }}
             />
           ) : <Component />}
-          <p className="font-body" style={{ color: 'rgba(243,234,216,0.7)', fontSize: '0.8rem', margin: '0.5rem 0 0' }}>{dashboard ? c.dashboardNote : c.practiceNote}</p>
+          <p className="font-body" style={{ color: 'rgba(243,234,216,0.7)', fontSize: '0.8rem', margin: '0.5rem 0 0' }}>{dashboard ? c.dashboardNote : entry.tool === 'waiyakiMap' ? null : c.practiceNote}</p>
         </Suspense>
       )}
     </details>

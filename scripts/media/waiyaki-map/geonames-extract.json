@@ -1,0 +1,79 @@
+[
+ {
+  "geonameid": "183987",
+  "name": "Ndumbuini",
+  "feature": "S.MKT",
+  "lat": -1.25,
+  "lon": 36.71667
+ },
+ {
+  "geonameid": "186296",
+  "name": "Mombasa Island",
+  "feature": "T.ISL",
+  "lat": -4.05466,
+  "lon": 39.66359
+ },
+ {
+  "geonameid": "187806",
+  "name": "Manyani",
+  "feature": "S.RSTN",
+  "lat": -3.0907,
+  "lon": 38.49285
+ },
+ {
+  "geonameid": "188492",
+  "name": "Machakos",
+  "feature": "P.PPLA",
+  "lat": -1.52233,
+  "lon": 37.26521
+ },
+ {
+  "geonameid": "188740",
+  "name": "Lower Kabete",
+  "feature": "P.PPL",
+  "lat": -1.23333,
+  "lon": 36.71667
+ },
+ {
+  "geonameid": "192126",
+  "name": "Kikuyu",
+  "feature": "P.PPL",
+  "lat": -1.24627,
+  "lon": 36.66291
+ },
+ {
+  "geonameid": "192372",
+  "name": "Kibwezi",
+  "feature": "P.PPL",
+  "lat": -2.40935,
+  "lon": 37.96631
+ },
+ {
+  "geonameid": "195789",
+  "name": "Kabete",
+  "feature": "P.PPL",
+  "lat": -1.24098,
+  "lon": 36.7273
+ },
+ {
+  "geonameid": "199175",
+  "name": "Dagoretti Location",
+  "feature": "A.ADMD",
+  "lat": -1.28333,
+  "lon": 36.71667
+ },
+ {
+  "geonameid": "199177",
+  "name": "Dagoretti",
+  "feature": "P.PPL",
+  "lat": -1.27867,
+  "lon": 36.68783
+ },
+ {
+  "geonameid": "8477647",
+  "name": "Ndumbuini",
+  "feature": "P.PPLX",
+  "lat": -1.25876,
+  "lon": 36.71935
+ }
+]

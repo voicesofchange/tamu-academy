@@ -21,7 +21,9 @@ export const MODULE_TOOLS = {
     'module-4': [{ tool: 'seasons' }],
   },
   'waiyaki-wa-hinga': {
-    'module-3': [{ tool: 'timeline' }],
+    'module-2': [{ tool: 'waiyakiMap' }],
+    'module-3': [{ tool: 'timeline' }, { tool: 'waiyakiMap' }],
+    'module-4': [{ tool: 'waiyakiMap' }],
   },
   'mental-health-community-and-culture': {
     'module-5': [{ tool: 'carePathway' }],

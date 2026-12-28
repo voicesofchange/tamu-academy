@@ -96,7 +96,7 @@ export default function SokoInternationalComparison({ comparison }) {
           {comparison.note}
         </p>
       )}
-      <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', color: 'rgba(243,234,216,0.45)', margin: '0.85rem 0 0' }}>
+      <p className="font-body" style={{ ...bodyText, fontSize: '0.82rem', color: 'rgba(243,234,216,0.72)', margin: '0.85rem 0 0' }}>
         {labels.comparisonNoWriting}
       </p>
     </div>

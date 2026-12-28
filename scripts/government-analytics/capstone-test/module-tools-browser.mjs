@@ -129,6 +129,8 @@ for (const [slug, route, expected, field, value, after] of TOOLS) {
     text = (await tool.innerText()).replace(/\s+/g, ' ');
     check(`${url}: pathway types and the referral checklist respond; disclaimer shown`, /do not know what the others are doing/.test(text) && /1 of 9 steps/.test(text) && /does not provide diagnosis/.test(text));
   }
+  // Let entrance animations finish so colours are measured at full opacity (as the other a11y tests do).
+  await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } await new Promise((r) => setTimeout(r, 1200)); window.scrollTo(0, 0); await new Promise((r) => setTimeout(r, 400)); });
   await p.addScriptTag({ content: AXE });
   const violations = await p.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa'] })).violations.map((x) => `${x.id} (${x.nodes.length}): ${x.nodes[0].target.join(' ')}`));
   check(`${url}: with the tool open, no WCAG A/AA violations and no page errors`, violations.length === 0 && errors.length === 0, violations.slice(0, 3).join(' | ') || errors.slice(0, 1).join(''));
@@ -141,6 +143,56 @@ for (const [slug, route, expected, field, value, after] of TOOLS) {
   const overflow = await m.p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
   check(`${url} at 375 px with the tool open: no horizontal overflow`, !overflow);
   await m.ctx.close();
+}
+
+// The Waiyaki map on modules 2, 3 and 4.
+for (const route of ['module-2', 'module-3', 'module-4']) {
+  const url = `/courses/waiyaki-wa-hinga/${route}`;
+  const { p, errors, ctx } = await page({ width: 1366, height: 900 });
+  await go(p, url);
+  const summary = p.locator('details summary:has-text("map of the places")');
+  check(`${url}: map offered`, (await summary.count()) === 1);
+  await summary.focus(); await p.keyboard.press('Enter');
+  const tool = p.locator('details[open]:has(summary:has-text("map of the places")) section');
+  await tool.locator('svg[role="img"]').first().waitFor({ timeout: 15000 }).catch(() => {});
+  let text = (await tool.innerText().catch(() => '')).replace(/\s+/g, ' ');
+  if (route === 'module-2') {
+    check(`${url}: opens on Fort Smith, marked as one source, with its course text`, /Fort Smith\. Major Eric Smith built Fort Smith at Ndumbuini/.test(text) && /No second independent source/.test(text) && /OpenStreetMap \(node\/5613189622\)/.test(text), text.slice(0, 300));
+    await tool.getByRole('button', { name: 'Kibwezi', exact: true }).focus(); await p.keyboard.press('Enter');
+    text = (await tool.innerText()).replace(/\s+/g, ' ');
+    check(`${url}: Kibwezi by keyboard: course text, both sources and their agreement`, /died at Kibwezi/.test(text) && /OpenStreetMap \(way\/677851929\); GeoNames \(192372\)/.test(text) && /agree within 0\.14 km/.test(text));
+    await tool.getByRole('button', { name: 'Dagoretti', exact: true }).click();
+    text = (await tool.innerText()).replace(/\s+/g, ' ');
+    check(`${url}: Dagoretti is shown as an area, with the reason`, /shows an area rather than a point/.test(text));
+    check(`${url}: unmapped places listed with reasons`, /Kihumo[^.]*neither OpenStreetMap nor GeoNames lists it/.test(text) && /Githunguri[^:]*:[^.]*several places/.test(text) && /no route is drawn/.test(text));
+    check(`${url}: attribution for OpenStreetMap, GeoNames and Natural Earth`, /OpenStreetMap contributors \(ODbL\)/.test(text) && /GeoNames \(CC BY 4\.0\)/.test(text) && /Natural Earth/.test(text));
+    const svgs = await tool.locator('svg[role="img"]').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')));
+    check(`${url}: both map panels have text alternatives naming their places`, svgs.length === 2 && /Kibwezi/.test(svgs[0]) && /Fort Smith/.test(svgs[1]));
+  } else {
+    check(`${url}: map loads with both panels and the place list`, (await tool.locator('svg[role="img"]').count()) === 2 && /Fort Smith\. Major Eric Smith/.test(text));
+  }
+  // Let entrance animations finish so colours are measured at full opacity (as the other a11y tests do).
+  await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } await new Promise((r) => setTimeout(r, 1200)); window.scrollTo(0, 0); await new Promise((r) => setTimeout(r, 400)); });
+  await p.addScriptTag({ content: AXE });
+  const violations = await p.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa'] })).violations.map((x) => `${x.id} (${x.nodes.length}): ${x.nodes[0].target.join(' ')}`));
+  check(`${url}: with the map open, no WCAG A/AA violations and no page errors`, violations.length === 0 && errors.length === 0, violations.slice(0, 3).join(' | ') || errors.slice(0, 1).join(''));
+  await ctx.close();
+}
+{
+  const m = await page({ width: 375, height: 812 });
+  await go(m.p, '/courses/waiyaki-wa-hinga/module-2');
+  await m.p.locator('details summary:has-text("map of the places")').click();
+  await m.p.locator('details[open] section svg[role="img"]').first().waitFor({ timeout: 15000 }).catch(() => {});
+  const overflow = await m.p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+  check('Waiyaki map at 375 px: no horizontal overflow', !overflow);
+  await m.p.locator('details[open] section').first().screenshot({ path: '/tmp/claude-0/s/428136933241/scratchpad/waiyaki-map-phone.png' }).catch(() => {});
+  await m.ctx.close();
+  const d = await page({ width: 1100, height: 900 });
+  await go(d.p, '/courses/waiyaki-wa-hinga/module-2');
+  await d.p.locator('details summary:has-text("map of the places")').click();
+  await d.p.locator('details[open] section svg[role="img"]').first().waitFor({ timeout: 15000 }).catch(() => {});
+  await d.p.locator('details[open] section').first().screenshot({ path: '/tmp/claude-0/s/428136933241/scratchpad/waiyaki-map.png' });
+  await d.ctx.close();
 }
 
 await b.close();

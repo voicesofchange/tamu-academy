@@ -54,6 +54,17 @@ check('Energy M2: 25 kWh -> base 303.50, pass-through 125.00, tax 85.70, total a
 check('Energy M2: quiz check, 20 kWh at 12 + 4 pass-through, no tax = KSh 320', M.tariffBill(20, { lifeline: 12, middle: 16, upper: 19, passThrough: 4, taxPct: 0 }).total === 320);
 check('Energy M2: energy burden (600 + 1,200) / 12,000 = 15%', M.energyBurden(1800, 12000) === 15);
 
+// Waiyaki map: every drawn place is backed by its sources as the map claims.
+const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/media/waiyaki/places-map.json'), 'utf8'));
+const hav = (a, b) => { const r = Math.PI / 180; const d = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2; return 2 * 6371 * Math.asin(Math.sqrt(d)); };
+check('Waiyaki map: points drawn as agreed have two independent sources (OpenStreetMap and GeoNames) within 1.5 km', map.places.filter((x) => x.status === 'agree').every((x) => x.sources.length === 2 && new Set(x.sources.map((y) => y.source)).size === 2 && hav(x.sources[0], x.sources[1]) <= 1.5));
+check('Waiyaki map: areas have two sources; the only single-source place is Fort Smith, marked as such', map.places.filter((x) => x.status === 'area').every((x) => x.sources.length === 2) && JSON.stringify(map.places.filter((x) => x.sources.length === 1).map((x) => [x.id, x.status])) === JSON.stringify([['fortSmith', 'oneSource']]));
+check('Waiyaki map: Kihumo, Githunguri and the caravan route are not drawn', ['kihumo', 'githunguri', 'route'].every((k) => map.notMapped.some((n) => n.id === k)) && !map.places.some((x) => ['kihumo', 'githunguri'].includes(x.id)));
+check('Waiyaki map: every place lies in Kenya (lat -4.8 to 5.1, lon 33.8 to 42.1)', map.places.every((x) => x.lat > -4.8 && x.lat < 5.1 && x.lon > 33.8 && x.lon < 42.1));
+const fs1 = map.places.find((x) => x.id === 'fortSmith'); const nd = map.places.find((x) => x.id === 'ndumbuini');
+check('Waiyaki map: the text\u2019s "about 1.7 km" between Fort Smith and Ndumbuini matches the data', Math.round(hav(fs1, nd) * 10) / 10 === 1.7, hav(fs1, nd).toFixed(2));
+check('Waiyaki map: Kibwezi from both sources is the town in Makueni (about -2.41, 37.97)', (() => { const k = map.places.find((x) => x.id === 'kibwezi'); return Math.abs(k.lat + 2.41) < 0.01 && Math.abs(k.lon - 37.966) < 0.01; })());
+
 // Registration: each tool is offered on its module.
 const reg = fs.readFileSync(path.join(ROOT, 'src/components/courses/media/ModuleExplorer.jsx'), 'utf8');
 const expected = [
@@ -61,10 +72,11 @@ const expected = [
   ['building-wealth-together', 'module-1', 'rosca'], ['building-wealth-together', 'module-2', 'runway'], ['building-wealth-together', 'module-5', 'breakEven'],
   ['sauti-za-soko', 'module-3', 'sokoPrice'], ['sauti-za-soko', 'module-4', 'seasons'], ['waiyaki-wa-hinga', 'module-3', 'timeline'],
   ['mental-health-community-and-culture', 'module-5', 'carePathway'], ['diaspora-remittance-economy', 'module-2', 'remittance'],
+  ['waiyaki-wa-hinga', 'module-2', 'waiyakiMap'], ['waiyaki-wa-hinga', 'module-3', 'waiyakiMap'], ['waiyaki-wa-hinga', 'module-4', 'waiyakiMap'],
   ['government-analytics', 'module-6', 'did'], ['power-policy-and-the-public-good', 'module-3', 'matrix'], ['energy-green-growth-sustainable-development', 'module-2', 'tariff'],
 ];
 const { MODULE_TOOLS } = await import(path.join(ROOT, 'src/lib/module-tools-registry.js'));
-check('all 13 tools are registered on their modules', expected.every(([c, m, t]) => (MODULE_TOOLS[c]?.[m] || []).some((x) => x.tool === t)), expected.filter(([c, m, t]) => !(MODULE_TOOLS[c]?.[m] || []).some((x) => x.tool === t)).map((e) => e.join('/')).join(', '));
+check('all 14 tools are registered on their modules', expected.every(([c, m, t]) => (MODULE_TOOLS[c]?.[m] || []).some((x) => x.tool === t)), expected.filter(([c, m, t]) => !(MODULE_TOOLS[c]?.[m] || []).some((x) => x.tool === t)).map((e) => e.join('/')).join(', '));
 check('module page renders the registry', /module-tools-registry/.test(reg));
 
 console.log(`\n${results.filter(Boolean).length}/${results.length} checks passed`);

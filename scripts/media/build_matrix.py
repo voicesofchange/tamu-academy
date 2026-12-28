@@ -24,7 +24,9 @@ TOOLS_BUILT = {
     ('building-wealth-together', 'module-5'): 'Break-even calculator, counting your own time',
     ('sauti-za-soko', 'module-3'): 'Price and margin calculator with shared daily costs',
     ('sauti-za-soko', 'module-4'): 'Seasonal market calendar (learner-recorded)',
-    ('waiyaki-wa-hinga', 'module-3'): 'Annotated timeline 1890\u20131892 with evidence labels, and the places in the story',
+    ('waiyaki-wa-hinga', 'module-3'): 'Annotated timeline 1890\u20131892 with evidence labels, and the map of the places in the story',
+    ('waiyaki-wa-hinga', 'module-2'): 'Map of the places in the story from OpenStreetMap and GeoNames (also on Modules 3 and 4)',
+    ('waiyaki-wa-hinga', 'module-4'): 'Map of the places in the story (Kibwezi and the 2020 Manyani claim)',
     ('mental-health-community-and-culture', 'module-5'): 'Care-pathway and roles explorer with warm-referral checklist (module text only)',
     ('diaspora-remittance-economy', 'module-2'): 'Full transfer-cost calculator (fee + exchange-rate margin) against the 3% target',
     ('government-analytics', 'module-6'): 'Difference-in-differences explainer with counterfactual chart',
@@ -34,7 +36,7 @@ TOOLS_BUILT = {
 
 # Still proposed: not built, with the reason.
 PROPOSED = {
-    'waiyaki-wa-hinga': {'module-2': 'Historical map of the places in the story: needs verified historical locations the course does not give'},
+    'waiyaki-wa-hinga': {'module-2': 'Kihumo and the Githunguri of 1892 on the map: no source locates Kihumo, and several places share the name Githunguri'},
     'mental-health-community-and-culture': {'module-5': 'Review of the care-pathway explorer by a mental health professional (it restates reviewed module text)'},
 }
 

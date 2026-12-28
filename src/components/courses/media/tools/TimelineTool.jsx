@@ -31,7 +31,7 @@ const UI_TEXT = {
   p3: 'Machakos: the course records that the fort Waiyaki helped site at Dagoretti was the first north of Machakos.',
   p4: 'Githunguri: where the porters were killed; Waiyaki was related to its people by marriage.',
   p5: 'Kibwezi, in today’s Makueni County: where Waiyaki died.',
-  note: 'All text restates Modules 3 and 4 of this course, with the course’s own evidence labels. A map of these places is not included: the course does not give verified locations for every historical site.',
+  note: 'All text restates Modules 3 and 4 of this course, with the course’s own evidence labels. The map tool for this module shows the places whose present-day locations two independent sources confirm.',
 };
 const EVENTS = [['e1', 'documented'], ['e2', 'tradition'], ['e3', 'contested'], ['e4', 'documented'], ['e5', 'documented'], ['e6', 'documented'], ['e7', 'documented'], ['e8', 'contested'], ['e9', 'documented'], ['e10', 'contested'], ['e11', 'documented'], ['e12', 'documented'], ['e13', 'documented']];
 const COLOR = { documented: TEAL, contested: CORAL, tradition: GOLD };

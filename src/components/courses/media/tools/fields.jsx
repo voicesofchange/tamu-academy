@@ -37,7 +37,7 @@ export function NumberField({ label: text, value, onChange, step = 'any', min = 
 export function ToolFrame({ eyebrowText, heading, intro, note, children }) {
   const id = useId();
   return (
-    <section style={{ ...panel, margin: '1rem 0 0' }} aria-labelledby={id}>
+    <section style={{ ...panel, margin: '1rem 0 0', textAlign: 'left' }} aria-labelledby={id}>
       {eyebrowText && <span className="font-body" style={eyebrow}>{eyebrowText}</span>}
       <h3 id={id} className="font-body" style={titleStyle}>{heading}</h3>
       {intro && <p className="font-body" style={body}>{intro}</p>}
