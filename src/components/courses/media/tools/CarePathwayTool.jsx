@@ -2,11 +2,14 @@ import React, { useState } from 'react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { fillTemplate } from '@/lib/i18n/fill-template';
 import { ToolFrame, Result, textSmall, INK, GOLD } from './fields';
+import EducationalNotice from '@/components/courses/media/EducationalNotice';
 import { button, row, TEAL, MUTED, FAINT, CORAL } from '@/components/courses/template/interactive/ui';
 
 // All wording restates Module 5 of the course (sections 1, 7 and 8).
 const UI_TEXT = {
   eyebrow: 'Explore: care pathways and roles',
+  educationalTitle: 'For educational purposes only',
+  educationalNotice: 'This explorer shares general educational information from Module 5. It is not medical, psychological, spiritual or traditional medicine advice, and it does not diagnose, treat, or replace professional care or emergency support. If someone is in immediate danger, use the established local emergency and safeguarding pathway.',
   heading: 'More than one doorway to care',
   intro: 'A care pathway is the sequence of people, places, explanations, and decisions through which someone seeks support. Choose a pathway type, then look at what each role may and must not do, and at the steps of a warm referral.',
   pathways: 'Pathway types',
@@ -70,6 +73,7 @@ export default function CarePathwayTool() {
   const toggle = (k) => { const s = new Set(steps); if (s.has(k)) s.delete(k); else s.add(k); setSteps(s); };
   return (
     <ToolFrame eyebrowText={c.eyebrow} heading={c.heading} intro={c.intro} note={c.disclaimer}>
+      <EducationalNotice title={c.educationalTitle} text={c.educationalNotice} />
       <div role="group" aria-label={c.pathways} style={row}>
         {TYPES.map((t) => <button key={t} type="button" aria-pressed={type === t} style={button(type === t)} onClick={() => setType(t)}>{c[t]}</button>)}
       </div>
