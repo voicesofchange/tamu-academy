@@ -25,10 +25,10 @@ WELCOME = dict(COMMON, id='gs-welcome', title={
     'en': 'Welcome to Tamu Academy', 'sw': 'Karibu Tamu Academy', 'es': 'Bienvenida a Tamu Academy', 'fr': 'Bienvenue à Tamu Academy',
 }, beats=[
     {'scene': title({'en': 'Welcome to Tamu Academy', 'sw': 'Karibu Tamu Academy', 'es': 'Bienvenida a Tamu Academy', 'fr': 'Bienvenue à Tamu Academy'}), 'min': 4.5, 'say': {
-        'en': 'Karibu. Welcome to Tamu Academy, a learning community from Waiyaki House LLC, grounded in the philosophy of Ubuntu.',
-        'sw': 'Karibu Tamu Academy, jumuiya ya kujifunza kutoka Waiyaki House LLC, iliyojengwa juu ya falsafa ya Ubuntu.',
-        'es': 'Karibu. Bienvenida a Tamu Academy, una comunidad de aprendizaje de Waiyaki House LLC, basada en la filosofía Ubuntu.',
-        'fr': "Karibu. Bienvenue à Tamu Academy, une communauté d'apprentissage de Waiyaki House LLC, ancrée dans la philosophie Ubuntu.",
+        'en': 'Karibu. Welcome to Tamu Academy, a learning community from Waiyaki House, grounded in the philosophy of Ubuntu.',
+        'sw': 'Karibu Tamu Academy, jumuiya ya kujifunza kutoka Waiyaki House, iliyojengwa juu ya falsafa ya Ubuntu.',
+        'es': 'Karibu. Bienvenida a Tamu Academy, una comunidad de aprendizaje de Waiyaki House, basada en la filosofía Ubuntu.',
+        'fr': "Karibu. Bienvenue à Tamu Academy, une communauté d'apprentissage de Waiyaki House, ancrée dans la philosophie Ubuntu.",
     }},
     {'scene': S.screen('home', highlight='search', at=0.6), 'say': {
         'en': 'Tamu Academy offers free, self-paced courses grounded in research, practical knowledge, and African and diaspora perspectives.',

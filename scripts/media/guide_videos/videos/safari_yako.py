@@ -92,7 +92,7 @@ VIDEO = {
         },
         {
             'scene': S.end_card('Safari Yako'),
-            'min': 3.5,
+            'min': 6.5,
             'say': {
                 'en': 'Walk it slowly. Mwenda pole hajikwai.',
                 'sw': 'Itembee polepole. Mwenda pole hajikwai.',

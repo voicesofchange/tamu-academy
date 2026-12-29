@@ -71,7 +71,7 @@ SAY = {
         (r'\bSema\b', 'Séma'), (r'\bHakikisha\b', 'Hakikicha'), (r'\bHongera\b', 'Honguéra'),
         (r'\bpolepole\b', 'polé polé'), (r'\bUtu\b', 'Outou'), (r'\bMtu ni watu\b', 'Mtou ni watou'), (r'\bKurudi\b', 'Kouroudi'), (r'\bUjima\b', 'Oudjima'),
         (r'\bUthabiti\b', 'Outhabiti'), (r'\bKutatua\b', 'Koutatoua'), (r'\bSauti\b', 'Saouti'), (r'\bKaribu\b', 'Karibou'),
-        (r'\bWaiyaki wa Hinga\b', 'Ouaïaki oua Hinga'), (r'\bWaiyaki House\b', 'Ouaïaki Haousse'), (r'\bLLC\b', 'L L C'),
+        (r'\bWaiyaki wa Hinga\b', 'Ouaïaki oua Hinga'), (r'\bWaiyaki House\b', 'Ouaïaki Haousse'), (r'\bleadership\b', 'lidœrchipe'),
         (r'\bUbuntu\b', 'Oubountou'), (r'\bTamu\b', 'Tamou'), (r'\bKidijitali\b', 'Kidijitali'), (r'—', ', '), (r'&', ' et '),
     ],
     'es': [(r'\bTamu\b', 'Tamu'), (r'—', ', '), (r'&', ' y ')],

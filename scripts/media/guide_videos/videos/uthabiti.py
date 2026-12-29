@@ -83,7 +83,7 @@ VIDEO = {
         },
         {
             'scene': S.end_card('Uthabiti'),
-            'min': 3.5,
+            'min': 6.5,
             'say': {'en': 'Penye nia pana njia.', 'sw': 'Penye nia pana njia.', 'es': 'Penye nia pana njia.', 'fr': 'Penye nia pana njia.'},
         },
     ],

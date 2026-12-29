@@ -56,7 +56,7 @@ def recogniser(lang):
         tokens=os.path.join(ASR, 'tiny-tokens.txt'), language=lang, task='transcribe', num_threads=4)
 
 
-def cue_windows(vtt, longest=8.0):
+def cue_windows(vtt, longest=12.0):
     """Group caption cues into windows of up to `longest` seconds, cut at
     cue boundaries so no window splits a spoken word."""
     t = lambda h, m, s: int(h) * 3600 + int(m) * 60 + float(s)

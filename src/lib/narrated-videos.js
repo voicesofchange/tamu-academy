@@ -3,13 +3,464 @@
 // a transcript per language, all under public/media/guide/<id>/.
 export const NARRATED_VIDEOS = {
   "intro": {
+    "collection": "guide",
     "base": "/media/guide/intro",
-    "duration": 166.9,
+    "masters": [],
+    "duration": 195.5,
     "titles": {
       "en": "Understanding Safari ya Utu",
       "sw": "Kuielewa Safari ya Utu",
       "es": "Conoce Safari ya Utu",
       "fr": "Découvrir Safari ya Utu"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "karibu": {
+    "collection": "guide",
+    "base": "/media/guide/karibu",
+    "masters": [],
+    "duration": 120.7,
+    "titles": {
+      "en": "Karibu: beginning where you are",
+      "sw": "Karibu: kuanzia ulipo",
+      "es": "Karibu: empezar donde estás",
+      "fr": "Karibu : commencer là où vous êtes"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "safari-yako": {
+    "collection": "guide",
+    "base": "/media/guide/safari-yako",
+    "masters": [],
+    "duration": 121.1,
+    "titles": {
+      "en": "Safari Yako: your journey",
+      "sw": "Safari Yako: safari yako",
+      "es": "Safari Yako: tu viaje",
+      "fr": "Safari Yako : votre parcours"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "kioo": {
+    "collection": "guide",
+    "base": "/media/guide/kioo",
+    "masters": [],
+    "duration": 123.0,
+    "titles": {
+      "en": "Kioo: the mirror",
+      "sw": "Kioo: tafakari ya stadi",
+      "es": "Kioo: el espejo",
+      "fr": "Kioo : le miroir"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "uthabiti": {
+    "collection": "guide",
+    "base": "/media/guide/uthabiti",
+    "masters": [],
+    "duration": 121.8,
+    "titles": {
+      "en": "Uthabiti: resilience",
+      "sw": "Uthabiti: ustahimilivu",
+      "es": "Uthabiti: resiliencia",
+      "fr": "Uthabiti : la résilience"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "kutatua": {
+    "collection": "guide",
+    "base": "/media/guide/kutatua",
+    "masters": [],
+    "duration": 125.2,
+    "titles": {
+      "en": "Kutatua: solving problems",
+      "sw": "Kutatua: kutatua matatizo",
+      "es": "Kutatua: resolver problemas",
+      "fr": "Kutatua : résoudre les problèmes"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "sauti": {
+    "collection": "guide",
+    "base": "/media/guide/sauti",
+    "masters": [],
+    "duration": 129.2,
+    "titles": {
+      "en": "Sauti: communicating through relationship",
+      "sw": "Sauti: mawasiliano kupitia mahusiano",
+      "es": "Sauti: comunicarse a través de las relaciones",
+      "fr": "Sauti : communiquer par la relation"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "utu": {
+    "collection": "guide",
+    "base": "/media/guide/utu",
+    "masters": [],
+    "duration": 142.1,
+    "titles": {
+      "en": "Utu: relationships and well-being",
+      "sw": "Utu: mahusiano na ustawi",
+      "es": "Utu: relaciones y bienestar",
+      "fr": "Utu : relations et bien-être"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "ujima": {
+    "collection": "guide",
+    "base": "/media/guide/ujima",
+    "masters": [],
+    "duration": 132.5,
+    "titles": {
+      "en": "Ujima: money and community",
+      "sw": "Ujima: fedha na jamii",
+      "es": "Ujima: dinero y comunidad",
+      "fr": "Ujima : l'argent et la communauté"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "kidijitali": {
+    "collection": "guide",
+    "base": "/media/guide/kidijitali",
+    "masters": [],
+    "duration": 126.1,
+    "titles": {
+      "en": "Kidijitali: digital and AI essentials",
+      "sw": "Kidijitali: misingi ya kidijitali na akili bandia",
+      "es": "Kidijitali: lo esencial de lo digital y la IA",
+      "fr": "Kidijitali : l'essentiel du numérique et de l'IA"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "kurudi": {
+    "collection": "guide",
+    "base": "/media/guide/kurudi",
+    "masters": [],
+    "duration": 128.0,
+    "titles": {
+      "en": "Kurudi: returning to the mirror",
+      "sw": "Kurudi: kurejea kwenye kioo",
+      "es": "Kurudi: volver al espejo",
+      "fr": "Kurudi : revenir au miroir"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-welcome": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-welcome",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 66.6,
+    "titles": {
+      "en": "Welcome to Tamu Academy",
+      "sw": "Karibu Tamu Academy",
+      "es": "Bienvenida a Tamu Academy",
+      "fr": "Bienvenue à Tamu Academy"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-find": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-find",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 46.0,
+    "titles": {
+      "en": "Find your next course",
+      "sw": "Pata kozi yako inayofuata",
+      "es": "Encuentra tu próximo curso",
+      "fr": "Trouvez votre prochain cours"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-account": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-account",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 49.5,
+    "titles": {
+      "en": "Create your account",
+      "sw": "Fungua akaunti yako",
+      "es": "Crea tu cuenta",
+      "fr": "Créez votre compte"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-start": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-start",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 33.9,
+    "titles": {
+      "en": "Start learning",
+      "sw": "Anza kujifunza",
+      "es": "Empieza a aprender",
+      "fr": "Commencez à apprendre"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-inside": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-inside",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 44.2,
+    "titles": {
+      "en": "Inside a Tamu Academy course",
+      "sw": "Ndani ya kozi ya Tamu Academy",
+      "es": "Dentro de un curso de Tamu Academy",
+      "fr": "À l'intérieur d'un cours Tamu Academy"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-pace": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-pace",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 39.1,
+    "titles": {
+      "en": "Learn at your own pace",
+      "sw": "Jifunze kwa mwendo wako",
+      "es": "Aprende a tu ritmo",
+      "fr": "Apprenez à votre rythme"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "gs-complete": {
+    "collection": "getting-started",
+    "base": "/media/getting-started/gs-complete",
+    "masters": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "duration": 45.2,
+    "titles": {
+      "en": "Complete your course",
+      "sw": "Kamilisha kozi yako",
+      "es": "Completa tu curso",
+      "fr": "Terminez votre cours"
+    },
+    "captions": [
+      "en",
+      "sw",
+      "es",
+      "fr"
+    ],
+    "audio": [
+      "en",
+      "es",
+      "fr"
+    ]
+  },
+  "trailer": {
+    "collection": "guide",
+    "base": "/media/guide/trailer",
+    "masters": [],
+    "duration": 40.9,
+    "titles": {
+      "en": "Safari ya Utu: the journey of humanness",
+      "sw": "Safari ya Utu: safari ya ubinadamu",
+      "es": "Safari ya Utu: el viaje de nuestra humanidad",
+      "fr": "Safari ya Utu : le voyage de notre humanité"
     },
     "captions": [
       "en",

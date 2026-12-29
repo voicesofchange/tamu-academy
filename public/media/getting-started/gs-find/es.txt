@@ -1,0 +1,11 @@
+Hay dos formas sencillas de encontrar un curso.
+
+En la página de inicio, busca un tema o elige un área de aprendizaje para ver sus cursos.
+
+La página de Cursos muestra cada curso por área de aprendizaje, e indica cuáles están abiertos ahora y cuáles siguen en desarrollo.
+
+Cada tarjeta muestra el área de aprendizaje, una breve descripción, el número de módulos, el tiempo estimado y si incluye certificado. Selecciona una tarjeta para abrir el curso.
+
+La página del curso te explica qué aprenderás, cómo se organizan los módulos, el tiempo estimado, los idiomas y qué necesitas hacer para obtener el certificado.
+
+Echa un vistazo.

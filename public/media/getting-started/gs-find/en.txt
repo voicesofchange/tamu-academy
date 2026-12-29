@@ -1,0 +1,11 @@
+There are two easy ways to find a course.
+
+On the home page, search for a topic, or choose a learning area to show its courses.
+
+The Courses page lists every course by learning area, and shows which are open now and which are still in development.
+
+Each course card shows its learning area, a short description, the number of modules, the estimated time, and whether a certificate is included. Select a card to open the course.
+
+The course page tells you what you will learn, how the modules are organised, the estimated time, the languages, and what you need to do to earn the certificate.
+
+Take a look around.
