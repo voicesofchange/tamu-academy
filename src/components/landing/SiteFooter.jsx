@@ -25,6 +25,7 @@ const LINKS = [
   { key: 'verify', to: '/verify' },
   { key: 'privacy', to: '/privacy' },
   { key: 'contact', to: '/contact' },
+  { key: 'deleteAccount', to: '/delete-account', dict: 'accountDeletion.footerLink' },
 ];
 
 export default function SiteFooter() {
@@ -40,7 +41,7 @@ export default function SiteFooter() {
         <ul className="font-body site-footer-links">
           {LINKS.map((link) => (
             <li key={link.key}>
-              <Link to={link.to}>{c[link.key]}</Link>
+              <Link to={link.to}>{link.dict ? t(link.dict) : c[link.key]}</Link>
             </li>
           ))}
         </ul>

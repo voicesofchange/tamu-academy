@@ -1,5 +1,18 @@
 # 07. Account deletion assessment
 
+> **Update, 29 December 2026: built.** Learners can delete their account from **My Profile → Delete your
+> account**, and the public page **https://tamuacademy.org/delete-account** explains how, including what to
+> do without signing in. It is linked from the footer and the Privacy Policy. Implementation:
+> `base44/functions/deleteMyAccount`, `base44/shared/account-deletion.js`,
+> `src/components/profile/DeleteAccountCard.jsx`, `src/pages/DeleteAccount.jsx`. Tests: `account-deletion.mjs`
+> (19 checks) and `account-deletion-browser.mjs` (17 checks, emulated Android phone).
+> Decisions taken: certificates are deleted (their codes stop verifying); reports filed *about* the learner are
+> kept for safety review; administrator accounts cannot self-delete. **Still to verify on the live platform:**
+> that the server's `User.delete` call ends the account and its sign-in as expected, how long Base44 keeps
+> deleted records restorable, and that Connections profile photo files are removed from storage (the
+> link is deleted; the file itself may need a manual purge).
+> The assessment below is kept as it was written.
+
 ## Requirement (official, read 29 Dec 2026)
 
 > "If your app enables account creation, you must: provide users with an in-app path to delete their app

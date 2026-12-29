@@ -54,6 +54,7 @@ const STATIC_PAGES = [
   { path: '/contact', changefreq: 'monthly', priority: 0.6 },
   { path: '/verify', changefreq: 'yearly', priority: 0.4 },
   { path: '/privacy', changefreq: 'yearly', priority: 0.3 },
+  { path: '/delete-account', changefreq: 'yearly', priority: 0.3 },
 ];
 
 /**

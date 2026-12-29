@@ -12,7 +12,7 @@ const CONTENT = {
   brandAttr: 'A Waiyaki House LLC learning venture',
   h1: 'Privacy Policy',
   effectiveDate: 'Effective date: July 23, 2026',
-  lastUpdated: 'Last updated: December 23, 2026',
+  lastUpdated: 'Last updated: December 29, 2026',
   s1Heading: '1. About Tamu Academy',
   s1Body: 'Tamu Academy is a learning venture of Waiyaki House LLC. We develop practical, culturally grounded learning in economics, governance, public policy, global affairs, and social change. This Privacy Policy explains what information we collect through our website, how we use it, and the choices you have. It applies to visitors to tamuacademy.org, including those who join our Early Access list.',
   s2Heading: '2. Information We Collect',
@@ -56,6 +56,7 @@ const CONTENT = {
   s5P6: 'You can clear cookies and local storage through your browser settings. Doing so may remove saved activity responses or preferences.',
   s6Heading: '6. Data Retention and Your Choices',
   s6Body: 'We retain your email address and consent while you remain subscribed to early-access updates, and as reasonably necessary to honor our communication and legal obligations. You may unsubscribe from future updates at any time by using the unsubscribe mechanism in any email we send or by contacting us at info@sustainthevoices.org. You may also request access to, correction of, or deletion of your personal information by emailing us. We will respond within a reasonable time and as required by applicable law.',
+  s6Deletion: 'Deleting your account. You can delete your Tamu Academy account at any time from My Profile, or follow the steps at tamuacademy.org/delete-account. Deleting your account removes your profile, course enrolments, progress, quiz results, submissions, certificates (whose verification codes then stop working), email preferences, Tamu Connections profile, connections and messages, and contact messages linked to your email address. Reports that other members made about you on Tamu Connections are kept for safety review. For a limited period after deletion, we can still restore deleted records from our hosting provider; after that period they are removed. If you cannot sign in, email info@sustainthevoices.org from the address on your account and we will confirm the request before deleting anything.',
   s7Heading: "7. Children's Privacy",
   s7Body: 'Tamu Academy is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will take steps to delete that information.',
   s8Heading: '8. Security',
@@ -327,6 +328,7 @@ export default function Privacy() {
           <section style={{ marginBottom: '2rem' }}>
             <h2 className="font-heading" style={h2Style}>{c.s6Heading}</h2>
             <p className="font-body" style={bodyText}>{c.s6Body}</p>
+            <p className="font-body" style={bodyText}>{c.s6Deletion}</p>
           </section>
 
           {/* 7. Children's Privacy */}
