@@ -29,6 +29,7 @@ export default {
     openMenu: 'Fungua menyu ya urambazaji',
     closeMenu: 'Funga menyu ya urambazaji',
     mainSections: "Sehemu kuu",
+    back: "Rudi nyuma",
   },
   hero: {
     eyebrow: 'Kujifunza Tamu kwa Ulimwengu Bora',

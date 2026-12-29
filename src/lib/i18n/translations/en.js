@@ -29,6 +29,7 @@ export default {
     openMenu: 'Open navigation menu',
     closeMenu: 'Close navigation menu',
     mainSections: "Main sections",
+    back: "Back",
   },
   hero: {
     eyebrow: 'Sweet Learning for a Better World',

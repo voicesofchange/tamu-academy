@@ -11,6 +11,7 @@ import { DisplayModeProvider } from '@/lib/display-mode';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import BottomTabBar from '@/components/navigation/BottomTabBar';
+import ScreenTransition from '@/components/navigation/ScreenTransition';
 import ProfileCompletionPrompt from '@/components/profile/ProfileCompletionPrompt';
 import SoftLaunchGate from '@/components/SoftLaunchGate';
 import AppLoadingSpinner from '@/components/AppLoadingSpinner';
@@ -282,6 +283,8 @@ function App() {
             <ScrollToTop />
             {/* Phones only: the app's main destinations in a bottom tab bar. */}
             <BottomTabBar />
+            {/* Phones only: pages slide in forward and back. */}
+            <ScreenTransition />
             {/* The short, skippable profile prompt after a learner's first enrollment */}
             <RecordingPrivacyBoundary always>
               <ProfileCompletionPrompt />

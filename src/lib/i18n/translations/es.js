@@ -29,6 +29,7 @@ export default {
     openMenu: 'Abrir menú de navegación',
     closeMenu: 'Cerrar menú de navegación',
     mainSections: "Secciones principales",
+    back: "Atrás",
   },
   hero: {
     eyebrow: 'Aprendizaje Dulce para un Mundo Mejor',

@@ -30,6 +30,7 @@ export default {
     openMenu: 'Ouvrir le menu de navigation',
     closeMenu: 'Fermer le menu de navigation',
     mainSections: "Sections principales",
+    back: "Retour",
   },
   hero: {
     eyebrow: 'Apprendre avec douceur, pour un monde meilleur',

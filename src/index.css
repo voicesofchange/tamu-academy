@@ -825,3 +825,14 @@ body {
     min-width: 44px;
   }
 }
+
+/* Back button on child screens (TopNav), phones only. */
+.tamu-back-btn { display: none; }
+@media (max-width: 767px) {
+  .tamu-back-btn {
+    display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -12px;
+    background: none; border: none; border-radius: 999px; color: #f8f0df; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .tamu-back-btn:focus-visible { outline: 2px solid rgba(232,184,91,0.8); outline-offset: -2px; }
+}
+@media print { .tamu-back-btn { display: none !important; } }
