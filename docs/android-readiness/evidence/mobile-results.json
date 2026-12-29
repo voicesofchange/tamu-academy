@@ -1,0 +1,1344 @@
+[
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/",
+  "status": 200,
+  "overflow": false,
+  "offenders": [
+   "button.font-body",
+   "button.font-body",
+   "button.font-body"
+  ],
+  "targets": 59,
+  "small24": 22,
+  "small24ex": [
+   "Create Free Account →",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 48,
+  "tiny": 50,
+  "h": 9730,
+  "text": 5989,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/courses",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 55,
+  "small24": 21,
+  "small24ex": [
+   "VIEW SYLLABUS",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 43,
+  "tiny": 66,
+  "h": 12658,
+  "text": 8138,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/about",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 19,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "View courses →"
+  ],
+  "small48": 18,
+  "tiny": 14,
+  "h": 5158,
+  "text": 2851,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/contact",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 28,
+  "small24": 12,
+  "small24ex": [
+   "Home",
+   "INPUT"
+  ],
+  "small48": 27,
+  "tiny": 20,
+  "h": 3812,
+  "text": 3149,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/privacy",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 4,
+  "small24": 3,
+  "small24ex": [
+   "info@sustainthevoices.org",
+   "RETURN TO THE HOMEPAGE"
+  ],
+  "small48": 4,
+  "tiny": 7,
+  "h": 9256,
+  "text": 11036,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/login",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 6,
+  "small24": 2,
+  "small24ex": [
+   "Forgot password?",
+   "Create one"
+  ],
+  "small48": 2,
+  "tiny": 0,
+  "h": 790,
+  "text": 151,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/verify",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 10,
+  "tiny": 13,
+  "h": 1028,
+  "text": 617,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/connections",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 11,
+  "tiny": 12,
+  "h": 3467,
+  "text": 2787,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/courses/data-that-tells-a-story",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 26,
+  "small24": 8,
+  "small24ex": [
+   "Sign in",
+   "Verify a certificate"
+  ],
+  "small48": 16,
+  "tiny": 72,
+  "h": 6914,
+  "text": 6001,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 64,
+  "small24": 34,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 45,
+  "tiny": 71,
+  "h": 24543,
+  "text": 20969,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/courses/government-analytics/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 65,
+  "small24": 13,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 27,
+  "tiny": 63,
+  "h": 17797,
+  "text": 15241,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "small-360 (Galaxy S5-class)",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 97,
+  "small24": 43,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 67,
+  "tiny": 89,
+  "h": 29272,
+  "text": 23256,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/",
+  "status": 200,
+  "overflow": false,
+  "offenders": [
+   "button.font-body",
+   "button.font-body",
+   "button.font-body"
+  ],
+  "targets": 59,
+  "small24": 23,
+  "small24ex": [
+   "Create Free Account →",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 49,
+  "tiny": 50,
+  "h": 9058,
+  "text": 5989,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": [
+   "color-contrast:3"
+  ]
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/courses",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 55,
+  "small24": 21,
+  "small24ex": [
+   "VIEW SYLLABUS",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 45,
+  "tiny": 66,
+  "h": 11683,
+  "text": 8138,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:4"
+  ]
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/about",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 19,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "View courses →"
+  ],
+  "small48": 19,
+  "tiny": 14,
+  "h": 4893,
+  "text": 2851,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/contact",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 28,
+  "small24": 12,
+  "small24ex": [
+   "Home",
+   "INPUT"
+  ],
+  "small48": 27,
+  "tiny": 20,
+  "h": 3541,
+  "text": 3149,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": [
+   "color-contrast:1"
+  ]
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/privacy",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 4,
+  "small24": 3,
+  "small24ex": [
+   "info@sustainthevoices.org",
+   "RETURN TO THE HOMEPAGE"
+  ],
+  "small48": 4,
+  "tiny": 7,
+  "h": 8231,
+  "text": 11036,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/login",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 6,
+  "small24": 2,
+  "small24ex": [
+   "Forgot password?",
+   "Create one"
+  ],
+  "small48": 2,
+  "tiny": 0,
+  "h": 839,
+  "text": 151,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/verify",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 10,
+  "tiny": 13,
+  "h": 1000,
+  "text": 617,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/connections",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 11,
+  "tiny": 12,
+  "h": 3146,
+  "text": 2787,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/courses/data-that-tells-a-story",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 26,
+  "small24": 8,
+  "small24ex": [
+   "Sign in",
+   "Verify a certificate"
+  ],
+  "small48": 16,
+  "tiny": 72,
+  "h": 6457,
+  "text": 6001,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 64,
+  "small24": 34,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 46,
+  "tiny": 71,
+  "h": 22672,
+  "text": 20969,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:16"
+  ]
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/courses/government-analytics/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 65,
+  "small24": 14,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 29,
+  "tiny": 63,
+  "h": 16151,
+  "text": 15241,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:18"
+  ]
+ },
+ {
+  "device": "standard (Pixel 7)",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 97,
+  "small24": 42,
+  "small24ex": [
+   "Sign in",
+   "Mental Health, Community and C"
+  ],
+  "small48": 65,
+  "tiny": 89,
+  "h": 27101,
+  "text": 23256,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:23"
+  ]
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/",
+  "status": 200,
+  "overflow": false,
+  "offenders": [
+   "button.font-body",
+   "button.font-body",
+   "button.font-body"
+  ],
+  "targets": 59,
+  "small24": 23,
+  "small24ex": [
+   "Create Free Account →",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 47,
+  "tiny": 50,
+  "h": 10173,
+  "text": 5989,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/courses",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 55,
+  "small24": 20,
+  "small24ex": [
+   "VIEW SYLLABUS",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 41,
+  "tiny": 66,
+  "h": 13606,
+  "text": 8138,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/about",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 19,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "View courses →"
+  ],
+  "small48": 18,
+  "tiny": 14,
+  "h": 5484,
+  "text": 2851,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/contact",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 28,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "INPUT"
+  ],
+  "small48": 27,
+  "tiny": 20,
+  "h": 3943,
+  "text": 3149,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/privacy",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 4,
+  "small24": 3,
+  "small24ex": [
+   "info@sustainthevoices.org",
+   "RETURN TO THE HOMEPAGE"
+  ],
+  "small48": 4,
+  "tiny": 7,
+  "h": 10526,
+  "text": 11036,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/login",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 6,
+  "small24": 2,
+  "small24ex": [
+   "Forgot password?",
+   "Create one"
+  ],
+  "small48": 2,
+  "tiny": 0,
+  "h": 790,
+  "text": 151,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/verify",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 10,
+  "tiny": 13,
+  "h": 1052,
+  "text": 617,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/connections",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 11,
+  "tiny": 12,
+  "h": 3730,
+  "text": 2787,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/courses/data-that-tells-a-story",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 26,
+  "small24": 8,
+  "small24ex": [
+   "Sign in",
+   "Verify a certificate"
+  ],
+  "small48": 16,
+  "tiny": 72,
+  "h": 7573,
+  "text": 6001,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 64,
+  "small24": 34,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 44,
+  "tiny": 71,
+  "h": 26895,
+  "text": 20969,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/courses/government-analytics/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 65,
+  "small24": 13,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 25,
+  "tiny": 63,
+  "h": 19470,
+  "text": 15241,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "large (Galaxy S9+)",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 97,
+  "small24": 41,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 65,
+  "tiny": 89,
+  "h": 31861,
+  "text": 23256,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 59,
+  "small24": 24,
+  "small24ex": [
+   "Create Free Account →",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 47,
+  "tiny": 50,
+  "h": 6197,
+  "text": 5989,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/courses",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 55,
+  "small24": 21,
+  "small24ex": [
+   "VIEW SYLLABUS",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 43,
+  "tiny": 66,
+  "h": 8526,
+  "text": 8138,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/about",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 19,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "View courses →"
+  ],
+  "small48": 19,
+  "tiny": 14,
+  "h": 3489,
+  "text": 2851,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/contact",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 28,
+  "small24": 12,
+  "small24ex": [
+   "Home",
+   "INPUT"
+  ],
+  "small48": 27,
+  "tiny": 20,
+  "h": 2826,
+  "text": 3149,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/privacy",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 4,
+  "small24": 3,
+  "small24ex": [
+   "info@sustainthevoices.org",
+   "RETURN TO THE HOMEPAGE"
+  ],
+  "small48": 4,
+  "tiny": 7,
+  "h": 5977,
+  "text": 11036,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/login",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 6,
+  "small24": 2,
+  "small24ex": [
+   "Forgot password?",
+   "Create one"
+  ],
+  "small48": 2,
+  "tiny": 0,
+  "h": 1138,
+  "text": 151,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/verify",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 9,
+  "tiny": 13,
+  "h": 1138,
+  "text": 617,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/connections",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 11,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 11,
+  "tiny": 12,
+  "h": 2344,
+  "text": 2787,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/courses/data-that-tells-a-story",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 26,
+  "small24": 8,
+  "small24ex": [
+   "Sign in",
+   "Verify a certificate"
+  ],
+  "small48": 16,
+  "tiny": 72,
+  "h": 5001,
+  "text": 6001,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 64,
+  "small24": 35,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 52,
+  "tiny": 71,
+  "h": 17821,
+  "text": 20969,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/courses/government-analytics/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 65,
+  "small24": 19,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 40,
+  "tiny": 63,
+  "h": 12710,
+  "text": 15241,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "tablet (Galaxy Tab S4)",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 97,
+  "small24": 44,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 72,
+  "tiny": 89,
+  "h": 21528,
+  "text": 23256,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": null
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 66,
+  "small24": 24,
+  "small24ex": [
+   "Create Free Account →",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 56,
+  "tiny": 50,
+  "h": 4796,
+  "text": 6075,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/courses",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 62,
+  "small24": 21,
+  "small24ex": [
+   "VIEW SYLLABUS",
+   "VIEW SYLLABUS"
+  ],
+  "small48": 53,
+  "tiny": 66,
+  "h": 7292,
+  "text": 8224,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/about",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 26,
+  "small24": 11,
+  "small24ex": [
+   "Home",
+   "View courses →"
+  ],
+  "small48": 26,
+  "tiny": 14,
+  "h": 3306,
+  "text": 2937,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/contact",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 35,
+  "small24": 12,
+  "small24ex": [
+   "Home",
+   "INPUT"
+  ],
+  "small48": 34,
+  "tiny": 20,
+  "h": 2907,
+  "text": 3235,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": [
+   "color-contrast:1"
+  ]
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/privacy",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 4,
+  "small24": 3,
+  "small24ex": [
+   "info@sustainthevoices.org",
+   "RETURN TO THE HOMEPAGE"
+  ],
+  "small48": 4,
+  "tiny": 7,
+  "h": 6415,
+  "text": 11036,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/login",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 6,
+  "small24": 2,
+  "small24ex": [
+   "Forgot password?",
+   "Create one"
+  ],
+  "small48": 2,
+  "tiny": 0,
+  "h": 900,
+  "text": 151,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/verify",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 18,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 16,
+  "tiny": 13,
+  "h": 900,
+  "text": 703,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/connections",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 18,
+  "small24": 5,
+  "small24ex": [
+   "Courses",
+   "About"
+  ],
+  "small48": 18,
+  "tiny": 12,
+  "h": 1952,
+  "text": 2873,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/courses/data-that-tells-a-story",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 33,
+  "small24": 8,
+  "small24ex": [
+   "Sign in",
+   "Verify a certificate"
+  ],
+  "small48": 23,
+  "tiny": 72,
+  "h": 4349,
+  "text": 6087,
+  "errors": 0,
+  "consoleErrors": 0,
+  "consoleSample": [],
+  "axe": []
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/courses/sauti-za-soko/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 85,
+  "small24": 35,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 72,
+  "tiny": 71,
+  "h": 17562,
+  "text": 21962,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:17"
+  ]
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/courses/government-analytics/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 87,
+  "small24": 19,
+  "small24ex": [
+   "Sign in",
+   "Read the transcript"
+  ],
+  "small48": 61,
+  "tiny": 63,
+  "h": 12643,
+  "text": 16345,
+  "errors": 0,
+  "consoleErrors": 1,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:16"
+  ]
+ },
+ {
+  "device": "desktop 1366",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "status": 200,
+  "overflow": false,
+  "offenders": [],
+  "targets": 118,
+  "small24": 45,
+  "small24ex": [
+   "Sign in",
+   "Mental Health, Community and C"
+  ],
+  "small48": 92,
+  "tiny": 89,
+  "h": 21229,
+  "text": 24446,
+  "errors": 0,
+  "consoleErrors": 2,
+  "consoleSample": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "axe": [
+   "color-contrast:24"
+  ]
+ }
+]

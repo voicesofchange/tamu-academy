@@ -1,0 +1,21 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Tue, 29 Dec 2026 00:10:45 GMT
+content-type: text/html; charset=utf-8
+cache-control: private, no-store
+permissions-policy: camera=(self), microphone=(self), geolocation=(self), payment=(self), usb=(self), magnetometer=(), gyroscope=()
+referrer-policy: strict-origin-when-cross-origin
+rndr-id: daa5549e-9176-421a
+server: cloudflare
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+via: 1.1 Caddy
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-render-origin-server: uvicorn
+x-request-id: 9acfbb33-0da8-4669-8342-a270589bbac6
+cf-cache-status: DYNAMIC
+cf-ray: a714956238cf0936-IAD
+alt-svc: h3=":443"; ma=86400
+

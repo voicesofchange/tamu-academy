@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Unthrottled (datacentre)",
+  "path": "/",
+  "textAt": 1196,
+  "idleAt": 3082,
+  "kb": 394,
+  "reqs": 12
+ },
+ {
+  "name": "Unthrottled (datacentre)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "textAt": 600,
+  "idleAt": 3245,
+  "kb": 475,
+  "reqs": 28
+ },
+ {
+  "name": "4G (9 Mbps, 85 ms)",
+  "path": "/",
+  "textAt": 640,
+  "idleAt": 1939,
+  "kb": 394,
+  "reqs": 12
+ },
+ {
+  "name": "4G (9 Mbps, 85 ms)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "textAt": 671,
+  "idleAt": 2662,
+  "kb": 464,
+  "reqs": 28
+ },
+ {
+  "name": "3G (1.6 Mbps, 300 ms)",
+  "path": "/",
+  "textAt": 1305,
+  "idleAt": 4264,
+  "kb": 381,
+  "reqs": 12
+ },
+ {
+  "name": "3G (1.6 Mbps, 300 ms)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "textAt": 1313,
+  "idleAt": 5714,
+  "kb": 475,
+  "reqs": 28
+ },
+ {
+  "name": "Slow 3G (400 kbps, 400 ms)",
+  "path": "/",
+  "textAt": 2293,
+  "idleAt": 10495,
+  "kb": 394,
+  "reqs": 12
+ },
+ {
+  "name": "Slow 3G (400 kbps, 400 ms)",
+  "path": "/courses/sauti-za-soko/module-1",
+  "textAt": 2295,
+  "idleAt": 13467,
+  "kb": 475,
+  "reqs": 28
+ }
+]

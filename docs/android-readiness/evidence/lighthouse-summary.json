@@ -1,0 +1,94 @@
+{
+ "home": {
+  "url": "https://tamuacademy.org/",
+  "fetchTime": "2026-12-29T00:29:36.783Z",
+  "lighthouse": "12.8.2",
+  "formFactor": "mobile",
+  "throttling": "simulate",
+  "scores": {
+   "performance": 71,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "3.8\u00a0s",
+   "largest-contentful-paint": "4.1\u00a0s",
+   "total-blocking-time": "300\u00a0ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "3.8\u00a0s",
+   "total-byte-weight": "Total size was 388\u00a0KiB",
+   "unused-javascript": "Est savings of 110\u00a0KiB",
+   "render-blocking-resources": "Est savings of 1,330\u00a0ms"
+  }
+ },
+ "courses": {
+  "url": "https://tamuacademy.org/courses",
+  "fetchTime": "2026-12-29T00:29:50.566Z",
+  "lighthouse": "12.8.2",
+  "formFactor": "mobile",
+  "throttling": "simulate",
+  "scores": {
+   "performance": 72,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "3.5\u00a0s",
+   "largest-contentful-paint": "4.5\u00a0s",
+   "total-blocking-time": "230\u00a0ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "3.5\u00a0s",
+   "total-byte-weight": "Total size was 396\u00a0KiB",
+   "unused-javascript": "Est savings of 133\u00a0KiB",
+   "render-blocking-resources": "Est savings of 1,050\u00a0ms"
+  }
+ },
+ "course": {
+  "url": "https://tamuacademy.org/courses/data-that-tells-a-story",
+  "fetchTime": "2026-12-29T00:30:04.240Z",
+  "lighthouse": "12.8.2",
+  "formFactor": "mobile",
+  "throttling": "simulate",
+  "scores": {
+   "performance": 73,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "3.6\u00a0s",
+   "largest-contentful-paint": "4.5\u00a0s",
+   "total-blocking-time": "210\u00a0ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "3.6\u00a0s",
+   "total-byte-weight": "Total size was 406\u00a0KiB",
+   "unused-javascript": "Est savings of 134\u00a0KiB",
+   "render-blocking-resources": "Est savings of 1,270\u00a0ms"
+  }
+ },
+ "module": {
+  "url": "https://tamuacademy.org/courses/sauti-za-soko/module-1",
+  "fetchTime": "2026-12-29T00:30:18.075Z",
+  "lighthouse": "12.8.2",
+  "formFactor": "mobile",
+  "throttling": "simulate",
+  "scores": {
+   "performance": 71,
+   "accessibility": 100,
+   "best-practices": 96,
+   "seo": 69
+  },
+  "metrics": {
+   "first-contentful-paint": "3.7\u00a0s",
+   "largest-contentful-paint": "4.2\u00a0s",
+   "total-blocking-time": "280\u00a0ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "3.8\u00a0s",
+   "total-byte-weight": "Total size was 459\u00a0KiB",
+   "unused-javascript": "Est savings of 111\u00a0KiB",
+   "render-blocking-resources": "Est savings of 1,070\u00a0ms"
+  }
+ }
+}
