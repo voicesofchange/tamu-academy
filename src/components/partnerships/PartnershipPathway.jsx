@@ -119,7 +119,7 @@ export default function PartnershipPathway() {
             >
               {offer.desc}
             </p>
-            <Link to={offer.to} className="font-body" style={ctaStyle}>
+            <Link to={offer.to} className="font-body tamu-tap" style={ctaStyle}>
               {offer.cta} →
             </Link>
           </motion.div>

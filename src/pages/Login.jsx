@@ -122,7 +122,7 @@ export default function Login() {
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <Label htmlFor="password">{c.password}</Label>
-            <Link to="/forgot-password" className="text-xs text-primary hover:underline">
+            <Link to="/forgot-password" className="tamu-tap text-xs text-primary hover:underline">
               {c.forgotPassword}
             </Link>
           </div>

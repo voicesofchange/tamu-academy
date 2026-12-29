@@ -171,6 +171,7 @@ function SupportingReadingBlock({ reading, c }) {
           href={reading.url}
           target="_blank"
           rel="noopener noreferrer"
+          className="tamu-tap"
           style={{ color: '#e8b85b', textDecoration: 'none', borderBottom: '1px dotted rgba(232,184,91,0.5)' }}
         >
           {c.openReading}

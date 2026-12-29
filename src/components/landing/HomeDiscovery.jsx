@@ -103,7 +103,7 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
             <Link to="/courses" className="font-body hd-browse">{c.browseAll}</Link>
           </form>
           {!isAuthenticated && (
-            <p className="font-body hd-account"><Link to="/register">{c.createAccount} &rarr;</Link></p>
+            <p className="font-body hd-account"><Link to="/register" className="tamu-tap">{c.createAccount} &rarr;</Link></p>
           )}
         </div>
       </section>

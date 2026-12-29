@@ -118,7 +118,7 @@ export default function HomeLearnerVoices() {
         >
           <Link
             to="/stories"
-            className="font-body"
+            className="font-body tamu-tap"
             style={{
               color: '#e8b85b',
               fontSize: '0.72rem',
