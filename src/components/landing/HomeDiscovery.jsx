@@ -167,7 +167,7 @@ export default function HomeDiscovery({ area = 'all', onAreaChange = () => {} })
 const DISCOVERY_CSS = `
 .home-discovery { padding: clamp(6.5rem, 10vw, 8.25rem) clamp(1rem, 5vw, 4rem) clamp(2.25rem, 5vw, 3.25rem); max-width: 1240px; margin: 0 auto; }
 .hd-hero { max-width: 900px; }
-.hd-eyebrow { color: #e8b85b; font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; margin: 0 0 0.9rem; }
+.hd-eyebrow { color: #e8b85b; font-size: max(0.68rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; margin: 0 0 0.9rem; }
 .hd-account { margin: 0.9rem 0 0; font-size: 0.9rem; }
 .hd-account a { color: #e8b85b; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .hd-account a:focus-visible { outline: 2px solid #e8b85b; outline-offset: 2px; }

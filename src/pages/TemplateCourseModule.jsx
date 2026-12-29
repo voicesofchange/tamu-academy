@@ -150,7 +150,7 @@ export default function TemplateCourseModule() {
             border: 'none',
             borderRadius: '2px',
             padding: '0.6rem 1.4rem',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             fontWeight: 600,

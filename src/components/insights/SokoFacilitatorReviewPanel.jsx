@@ -20,7 +20,7 @@ const buttonBase = {
   background: 'rgba(232,184,91,0.08)',
   color: '#e8b85b',
   padding: '0.45rem 1rem',
-  fontSize: '0.7rem',
+  fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
   fontWeight: 500,
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
@@ -143,7 +143,7 @@ export default function SokoFacilitatorReviewPanel() {
                     ['Facilitator reflection', s.reflection],
                   ].map(([label, value]) => (
                     <div key={label} style={{ marginBottom: '1.25rem' }}>
-                      <span className="font-body" style={{ display: 'block', fontSize: '0.7rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.35rem' }}>
+                      <span className="font-body" style={{ display: 'block', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.35rem' }}>
                         {label}
                       </span>
                       <p className="font-body" style={{ ...bodyText, margin: 0, whiteSpace: 'pre-wrap' }}>
@@ -152,7 +152,7 @@ export default function SokoFacilitatorReviewPanel() {
                     </div>
                   ))}
 
-                  <label htmlFor={`feedback-${s.id}`} className="font-body" style={{ display: 'block', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
+                  <label htmlFor={`feedback-${s.id}`} className="font-body" style={{ display: 'block', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
                     Feedback to the learner
                   </label>
                   <textarea

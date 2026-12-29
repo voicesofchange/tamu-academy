@@ -22,7 +22,7 @@ const linkStyle = {
   gap: '0.4rem',
   color: '#24150f',
   backgroundColor: '#e8b85b',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
   fontWeight: 600,

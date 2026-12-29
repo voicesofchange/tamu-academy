@@ -124,7 +124,7 @@ export default function Welcome() {
                 <div style={iconWrapStyle}>
                   <Icon size={20} color="#e8b85b" strokeWidth={1.5} aria-hidden="true" />
                 </div>
-                <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.4rem' }}>
+                <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.4rem' }}>
                   {step.eyebrow}
                 </span>
                 <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: '1.2rem', fontWeight: 400, lineHeight: 1.3, margin: '0 0 0.6rem' }}>

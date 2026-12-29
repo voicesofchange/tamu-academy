@@ -75,7 +75,7 @@ export const READING_LINKS = [
 ];
 
 export const linkBaseStyle = {
-  fontSize: '0.64rem',
+  fontSize: 'max(0.64rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
   fontWeight: 500,

@@ -24,7 +24,7 @@ const UI_TEXT = {
   ofSectionsStarted: '{v0} of {v1} sections started',
 };
 
-const eyebrow = { color: '#e8b85b', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' };
+const eyebrow = { color: '#e8b85b', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' };
 
 /**
  * GuideJourneyBand — the dark band that shows how to walk the guide and where
@@ -104,7 +104,7 @@ export default function GuideJourneyBand({ started = 0, done = 0, total = 0 }) {
                   <strong className="font-guide-heading" style={{ display: 'block', fontSize: '34px', fontWeight: 600, color: '#e8b85b', lineHeight: 1 }}>
                     {stat.value}
                   </strong>
-                  <span className="font-guide-body" style={{ display: 'block', marginTop: '9px', color: '#c6b59e', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
+                  <span className="font-guide-body" style={{ display: 'block', marginTop: '9px', color: '#c6b59e', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
                     {stat.label}
                   </span>
                 </div>
@@ -115,7 +115,7 @@ export default function GuideJourneyBand({ started = 0, done = 0, total = 0 }) {
               <Link
                 to={GUIDE_PRINT_PATH}
                 className="tamu-journey-primary font-guide-body"
-                style={{ padding: '13px 20px', borderRadius: '3px', textDecoration: 'none', fontSize: '11.5px', letterSpacing: '0.13em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: '8px' }}
+                style={{ padding: '13px 20px', borderRadius: '3px', textDecoration: 'none', fontSize: 'max(11.5px, var(--tamu-text-floor, 0px))', letterSpacing: '0.13em', textTransform: 'uppercase', display: 'inline-flex', alignItems: 'center', gap: '8px' }}
               >
                 <Download size={14} strokeWidth={1.8} />
                 {uiText.downloadThePrintablePdf}

@@ -18,7 +18,7 @@ const sourceLink = {
   alignItems: 'center',
   // Dark gold: this link sits on the light syllabus panel (5.8:1 contrast).
   color: '#85561a',
-  fontSize: '11px',
+  fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.14em',
   textTransform: 'uppercase',
   fontWeight: 500,

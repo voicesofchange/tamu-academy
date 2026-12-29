@@ -151,7 +151,7 @@ export default function TemplateCourseCertificate() {
           <p className="font-body" style={{ ...bodyText, maxWidth: '520px', margin: '0 auto 1.75rem' }}>{view.body}</p>
           {incomplete.length > 0 && (
             <div style={{ maxWidth: '520px', margin: '0 auto 2rem', textAlign: 'left' }}>
-              <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.68rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, margin: '0 0 0.6rem' }}>
+              <p className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, margin: '0 0 0.6rem' }}>
                 {uiText.stillToComplete}
               </p>
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '0.5rem' }}>
@@ -216,7 +216,7 @@ export default function TemplateCourseCertificate() {
 
       {isPreview && (
         <div className="no-print" style={{ padding: '0.75rem 1.25rem', border: '1px solid rgba(232,184,91,0.3)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.06)', marginBottom: '1.5rem', textAlign: 'center' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}>
             {uiText.administratorPreview}
           </span>
         </div>

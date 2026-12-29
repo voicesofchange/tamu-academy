@@ -10,7 +10,7 @@ const cardStyle = {
 };
 const labelStyle = {
   color: accent,
-  fontSize: '0.65rem',
+  fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.2em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -185,7 +185,7 @@ export default function VoicesOfChangeAnnouncement() {
             onClick={() => { setMessageType(mt); setPreview(null); setResult(null); }}
             style={{
               fontFamily: "'DM Sans', sans-serif",
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
               padding: '0.5rem 1rem',

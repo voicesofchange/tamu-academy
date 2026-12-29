@@ -31,7 +31,7 @@ const primaryAction = {
   gap: '6px',
   background: '#c18a36',
   color: '#fffaf1',
-  fontSize: '11px',
+  fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.13em',
   textTransform: 'uppercase',
   fontWeight: 600,
@@ -45,7 +45,7 @@ const secondaryAction = {
   alignItems: 'center',
   gap: '6px',
   color: '#9b5d1d',
-  fontSize: '11px',
+  fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.13em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -148,7 +148,7 @@ export default function JourneyCourseTile({
               border: '1px solid rgba(232,184,91,0.45)',
               borderRadius: '20px',
               padding: '5px 11px',
-              fontSize: '9.5px',
+              fontSize: 'max(9.5px, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
               background: 'rgba(36,21,15,0.55)',
@@ -174,7 +174,7 @@ export default function JourneyCourseTile({
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.5rem' }}>
               <span
                 className="font-body"
-                style={{ color: '#85561a', fontSize: '10px', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}
+                style={{ color: '#85561a', fontSize: 'max(10px, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}
               >
                 {progress.label}
               </span>

@@ -184,7 +184,7 @@ export default function EconomicsCourseProgress({ courseSlug }) {
     <div aria-live="polite" role="status">
       <div style={{ marginBottom: '1.25rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.6rem' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {c.overallProgress}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '1rem', fontWeight: 500 }}>
@@ -233,7 +233,7 @@ export default function EconomicsCourseProgress({ courseSlug }) {
                 className="font-body"
                 style={{
                   color: 'rgba(232,184,91,0.7)',
-                  fontSize: '0.72rem',
+                  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                   letterSpacing: '0.04em',
                   textDecoration: 'none',
                   border: '1px solid rgba(232,184,91,0.25)',

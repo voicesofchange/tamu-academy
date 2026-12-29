@@ -121,7 +121,7 @@ export default function WaiyakiProjectForm({ options, project, canSave, onSaved 
           className="font-body"
           style={{
             color: '#e8b85b',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.18em',
             textTransform: 'uppercase',
             fontWeight: 600,
@@ -191,7 +191,7 @@ export default function WaiyakiProjectForm({ options, project, canSave, onSaved 
           style={{
             display: 'block',
             color: '#e8b85b',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 600,
@@ -218,7 +218,7 @@ export default function WaiyakiProjectForm({ options, project, canSave, onSaved 
           style={{
             display: 'block',
             color: '#e8b85b',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 600,

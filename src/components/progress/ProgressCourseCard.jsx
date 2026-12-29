@@ -78,7 +78,7 @@ function moduleStatusStyle(status) {
 
 const statusPillBase = {
   display: 'inline-block',
-  fontSize: '0.58rem',
+  fontSize: 'max(0.58rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.14em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -133,7 +133,7 @@ export default function ProgressCourseCard({ course }) {
 
       <div style={{ marginBottom: '1.25rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '1rem', marginBottom: '0.6rem' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {content.progress}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '0.9rem', fontWeight: 500 }}>
@@ -204,7 +204,7 @@ export default function ProgressCourseCard({ course }) {
                 style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'baseline', padding: '0.85rem 0', borderBottom: '1px solid rgba(232,184,91,0.08)' }}
               >
                 <div style={{ flex: '1 1 220px', minWidth: '220px' }}>
-                  <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.25rem' }}>
+                  <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.25rem' }}>
                     {module.number}
                   </span>
                   {course.enrolled ? (
@@ -222,7 +222,7 @@ export default function ProgressCourseCard({ course }) {
                     {content.moduleStatuses[module.status]}
                   </span>
                   {module.updatedAt && (
-                    <span className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', fontWeight: 300 }}>
+                    <span className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontWeight: 300 }}>
                       {progressDate(module.updatedAt)}
                     </span>
                   )}

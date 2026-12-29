@@ -56,7 +56,7 @@ export default function HomeLearnerVoices() {
         transition={{ duration: 0.7, ease: 'easeOut' }}
         style={{ marginBottom: '2.75rem' }}
       >
-        <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.85rem' }}>
+        <p className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.85rem' }}>
           {uiText.learnerVoices}
         </p>
         <h2 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)', fontWeight: 400, lineHeight: 1.2, margin: 0, maxWidth: '640px' }}>
@@ -121,7 +121,7 @@ export default function HomeLearnerVoices() {
             className="font-body tamu-tap"
             style={{
               color: '#e8b85b',
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.18em',
               textTransform: 'uppercase',
               textDecoration: 'none',

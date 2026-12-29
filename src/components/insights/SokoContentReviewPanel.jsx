@@ -20,7 +20,7 @@ const buttonBase = {
   background: 'rgba(232,184,91,0.08)',
   color: '#e8b85b',
   padding: '0.45rem 1rem',
-  fontSize: '0.7rem',
+  fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
   fontWeight: 500,
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
@@ -167,7 +167,7 @@ export default function SokoContentReviewPanel() {
                 <div style={{ marginTop: '1.25rem', paddingTop: '1.25rem', borderTop: '1px solid rgba(232,184,91,0.15)' }}>
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem', marginBottom: '0.75rem' }}>
                     <div>
-                      <label htmlFor={`reviewer-name-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
+                      <label htmlFor={`reviewer-name-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
                         Reviewer name
                       </label>
                       <input
@@ -179,7 +179,7 @@ export default function SokoContentReviewPanel() {
                       />
                     </div>
                     <div>
-                      <label htmlFor={`reviewer-role-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
+                      <label htmlFor={`reviewer-role-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
                         Relevant expertise or role
                       </label>
                       <input
@@ -191,7 +191,7 @@ export default function SokoContentReviewPanel() {
                       />
                     </div>
                   </div>
-                  <label htmlFor={`reviewer-notes-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
+                  <label htmlFor={`reviewer-notes-${domain.id}`} className="font-body" style={{ display: 'block', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#e8b85b', marginBottom: '0.3rem' }}>
                     Notes or required changes
                   </label>
                   <textarea

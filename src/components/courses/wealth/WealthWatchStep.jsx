@@ -93,7 +93,7 @@ export default function WealthWatchStep({ watch, eyebrow, heading }) {
 
       {playerOpen && embedUrl && <CaptionsNote style={{ margin: '0 0 1.25rem' }} />}
 
-      <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.85rem' }}>
+      <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.85rem' }}>
         {uiText.asYouWatchNotice}
       </span>
       <ol className="font-body" style={{ ...bodyText, margin: 0, paddingLeft: '1.25rem' }}>

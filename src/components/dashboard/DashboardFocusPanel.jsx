@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Compass, Users, Briefcase } from 'lucide-react';
 
-const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.75rem' };
+const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.75rem' };
 const headingStyle = { color: 'var(--tamu-ink)', fontSize: 'clamp(1.3rem, 3vw, 1.8rem)', fontWeight: 400, lineHeight: 1.3, margin: '0 0 0.85rem' };
 const bodyStyle = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.85, fontWeight: 300, margin: '0 0 1.5rem', maxWidth: '44rem' };
-const anchorStyle = { display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: 'var(--tamu-gold)', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', border: '1px solid rgba(232,184,91,0.35)', borderRadius: '2px', padding: '0.5rem 0.85rem' };
+const anchorStyle = { display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: 'var(--tamu-gold)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', border: '1px solid rgba(232,184,91,0.35)', borderRadius: '2px', padding: '0.5rem 0.85rem' };
 
 const THEMES = [
   { key: 'learning', href: '#dashboard-learning', Icon: Compass },

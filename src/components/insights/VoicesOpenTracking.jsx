@@ -12,7 +12,7 @@ const cardStyle = {
 };
 const labelStyle = {
   color: accent,
-  fontSize: '0.65rem',
+  fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.2em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -29,7 +29,7 @@ const bodyText = {
 };
 const btnBase = {
   fontFamily: "'DM Sans', sans-serif",
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
   padding: '0.5rem 1rem',
@@ -78,7 +78,7 @@ export default function VoicesOpenTracking() {
       <div style={{ color: accent, fontSize: '2rem', fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, lineHeight: 1 }}>
         {value}
       </div>
-      <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
+      <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
         {label}
       </div>
     </div>
@@ -176,16 +176,16 @@ export default function VoicesOpenTracking() {
                       {isOpened ? (
                         <>
                           {e.open_count > 1 && (
-                            <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', fontFamily: "'DM Sans', sans-serif" }}>
+                            <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontFamily: "'DM Sans', sans-serif" }}>
                               {e.open_count}×
                             </span>
                           )}
-                          <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', fontFamily: "'DM Sans', sans-serif", whiteSpace: 'nowrap' }}>
+                          <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontFamily: "'DM Sans', sans-serif", whiteSpace: 'nowrap' }}>
                             {formatDistanceToNow(new Date(e.opened_at), { addSuffix: true })}
                           </span>
                         </>
                       ) : (
-                        <span style={{ color: 'rgba(243,234,216,0.35)', fontSize: '0.72rem', fontFamily: "'DM Sans', sans-serif" }}>
+                        <span style={{ color: 'rgba(243,234,216,0.35)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontFamily: "'DM Sans', sans-serif" }}>
                           Not opened
                         </span>
                       )}

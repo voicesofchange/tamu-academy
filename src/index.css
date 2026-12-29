@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -813,7 +811,6 @@ body {
     width: 1.375rem;
     height: 1.375rem;
   }
-  .tamu-tap,
   .cat-jump-link,
   .tamu-site-header a,
   .site-footer-links a {
@@ -836,3 +833,33 @@ body {
   .tamu-back-btn:focus-visible { outline: 2px solid rgba(232,184,91,0.8); outline-offset: -2px; }
 }
 @media print { .tamu-back-btn { display: none !important; } }
+
+/* ── Minimum text size on phones ──────────────────────────────────────────
+   Font sizes under 12 px across the app are written as
+   max(<size>, var(--tamu-text-floor, 0px)). On phones the floor is 12 px, so
+   eyebrows, badges and captions stay readable; elsewhere it is 0 and the
+   design's sizes are unchanged. */
+:root { --tamu-text-floor: 0px; }
+@media (max-width: 767px) {
+  :root { --tamu-text-floor: 12px; }
+}
+@media print {
+  :root { --tamu-text-floor: 0px; }
+}
+
+/* ── Overscroll on phones ─────────────────────────────────────────────────
+   Stops the page "rubber-banding" past its ends, so it behaves like an app
+   screen. Chosen on 29 Dec 2026, knowing that this also turns off Chrome's
+   pull-to-refresh on phones. */
+@media (max-width: 767px) {
+  html, body { overscroll-behavior: none; }
+}
+
+/* ── Stand-alone links ────────────────────────────────────────────────────
+   Links that act as buttons (calls to action, breadcrumbs, quick links)
+   carry .tamu-tap and get a 44 px target on every device. */
+.tamu-tap {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

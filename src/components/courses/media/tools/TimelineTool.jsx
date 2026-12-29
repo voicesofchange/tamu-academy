@@ -52,7 +52,7 @@ export default function TimelineTool() {
         {shown.map(([k, l]) => (
           <li key={k} style={{ position: 'relative', padding: '0 0 0.9rem 1.1rem' }}>
             <span aria-hidden="true" style={{ position: 'absolute', left: '-7px', top: '0.35rem', width: '12px', height: '12px', borderRadius: '50%', background: COLOR[l] }} />
-            <p className="font-body" style={{ margin: 0, color: INK, fontWeight: 600, fontSize: '0.9rem' }}>{c[`${k}d`]} <span style={{ color: COLOR[l], fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', marginLeft: '0.4rem' }}>{c[l]}</span></p>
+            <p className="font-body" style={{ margin: 0, color: INK, fontWeight: 600, fontSize: '0.9rem' }}>{c[`${k}d`]} <span style={{ color: COLOR[l], fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', marginLeft: '0.4rem' }}>{c[l]}</span></p>
             <p className="font-body" style={{ margin: '0.15rem 0 0', color: 'rgba(243,234,216,0.82)', fontSize: '0.88rem', lineHeight: 1.65 }}>{c[`${k}t`]}</p>
           </li>
         ))}

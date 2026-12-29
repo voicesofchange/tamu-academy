@@ -88,7 +88,7 @@ const bar = (p) => p.evaluate(() => {
     active: links.filter((a) => a.getAttribute('aria-current') === 'page').map((a) => a.innerText.trim()),
     top: Math.round(nav.getBoundingClientRect().top),
     minTap: Math.min(...links.map((a) => Math.round(a.getBoundingClientRect().height))),
-    truncated: links.some((a) => { const s = a.querySelector('.tamu-tabbar-label'); return s.scrollWidth > s.clientWidth + 1; }),
+    truncated: links.some((a) => { const s = a.querySelector('.tamu-tabbar-label'); return s.scrollWidth > s.clientWidth + 1 || s.scrollHeight > s.clientHeight + 1 || a.scrollHeight > a.clientHeight + 1; }),
   };
 });
 

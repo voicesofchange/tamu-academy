@@ -69,7 +69,7 @@ export default function QaReviewPanel() {
         {stats.map(stat => (
           <div key={stat.label} style={cardStyle}>
             <div className="font-heading" style={{ color: '#e8b85b', fontSize: '2rem', lineHeight: 1 }}>{stat.value}</div>
-            <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.68rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif", marginTop: '0.5rem' }}>
+            <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif", marginTop: '0.5rem' }}>
               {stat.label}
             </div>
           </div>

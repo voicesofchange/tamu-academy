@@ -96,7 +96,7 @@ export default function CertificateDesignSample() {
 
       {/* ── Review controls (never printed) ─────────────────────────────── */}
       <div className="no-print" style={{ maxWidth: '1080px', margin: '0 auto' }}>
-        <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.66rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 0.75rem' }}>
+        <p className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 0.75rem' }}>
           Administrator Review
         </p>
         <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3vw, 2.1rem)', fontWeight: 400, margin: '0 0 0.9rem' }}>

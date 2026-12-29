@@ -53,12 +53,12 @@ export default function HomeHowItWorks() {
 const HOW_CSS = `
 .home-how { padding: clamp(2.5rem, 5vw, 3.5rem) clamp(1rem, 5vw, 4rem); }
 .hw-inner { max-width: 1112px; margin: 0 auto; }
-.hw-heading { color: #e8b85b; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; margin: 0 0 1.25rem; }
+.hw-heading { color: #e8b85b; font-size: max(0.7rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; margin: 0 0 1.25rem; }
 .hw-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid rgba(232,184,91,0.2); border-radius: 10px; overflow: hidden; }
 .hw-step { position: relative; display: flex; gap: 0.85rem; padding: 1.2rem 1.25rem; background: rgba(243,234,216,0.025); }
 .hw-step + .hw-step { border-left: 1px solid rgba(232,184,91,0.2); }
 .hw-marker { flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 999px; background: rgba(232,184,91,0.12); color: #e8b85b; }
-.hw-num { color: rgba(232,184,91,0.8); font-size: 0.64rem; letter-spacing: 0.16em; margin: 0 0 0.15rem; }
+.hw-num { color: rgba(232,184,91,0.8); font-size: max(0.64rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; margin: 0 0 0.15rem; }
 .hw-title { color: #f8f0df; font-size: 1.05rem; font-weight: 500; line-height: 1.25; margin: 0 0 0.3rem; }
 .hw-body { color: rgba(243,234,216,0.68); font-size: 0.82rem; line-height: 1.55; margin: 0; }
 @media (max-width: 1023px) {

@@ -3,7 +3,7 @@ import React from 'react';
 const headCell = {
   padding: '0.75rem 1rem',
   color: 'rgba(243,234,216,0.55)',
-  fontSize: '0.66rem',
+  fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
   textTransform: 'uppercase',
   letterSpacing: '0.1em',
   fontWeight: 400,
@@ -58,7 +58,7 @@ const courseTitle = {
 
 const courseMeta = {
   color: 'rgba(243,234,216,0.6)',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.05em',
   fontFamily: "'DM Sans', sans-serif",
 };

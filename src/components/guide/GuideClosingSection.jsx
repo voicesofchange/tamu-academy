@@ -28,7 +28,7 @@ export default function GuideClosingSection({ isAdmin = false }) {
   const { content: uiText } = useTranslatedContent('ui-components-guide-guideclosingsection', UI_TEXT);
   return (
     <section style={{ padding: '80px clamp(1.5rem,6vw,88px)', background: '#24150f', textAlign: 'center' }}>
-      <span className="font-guide-body" style={{ display: 'block', marginBottom: '1rem', color: '#C9961A', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
+      <span className="font-guide-body" style={{ display: 'block', marginBottom: '1rem', color: '#C9961A', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
         {uiText.whereNext}
       </span>
       <h2 className="font-guide-heading" style={{ fontSize: 'clamp(2rem,4vw,47px)', fontWeight: 600, lineHeight: 1.1, margin: '0 0 18px', color: '#f8f0df' }}>
@@ -47,7 +47,7 @@ export default function GuideClosingSection({ isAdmin = false }) {
       </div>
       {isAdmin && (
         <p className="font-guide-body" style={{ marginTop: '26px', marginBottom: 0 }}>
-          <Link to="/learners-guide/insights" style={{ color: '#C9961A', fontSize: '11px', letterSpacing: '0.13em', textTransform: 'uppercase', textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+          <Link to="/learners-guide/insights" style={{ color: '#C9961A', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.13em', textTransform: 'uppercase', textDecoration: 'underline', textUnderlineOffset: '3px' }}>
             {uiText.guideInsightsAdmin}
           </Link>
         </p>

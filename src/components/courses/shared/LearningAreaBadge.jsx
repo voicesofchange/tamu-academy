@@ -21,7 +21,7 @@ export default function LearningAreaBadge({ areaId, surface = 'dark' }) {
         border: `1px solid ${light ? 'rgba(185,120,39,0.35)' : 'rgba(232,184,91,0.35)'}`,
         borderRadius: '999px',
         padding: '0.28rem 0.7rem',
-        fontSize: '0.66rem',
+        fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
         letterSpacing: '0.1em',
         textTransform: 'uppercase',
         fontWeight: 600,

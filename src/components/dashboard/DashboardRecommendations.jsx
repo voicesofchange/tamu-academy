@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
-const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' };
+const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' };
 const headingStyle = { color: 'var(--tamu-ink)', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, lineHeight: 1.25, margin: '0 0 1.5rem' };
-const linkStyle = { color: 'var(--tamu-gold)', fontSize: '0.74rem', letterSpacing: '0.06em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' };
+const linkStyle = { color: 'var(--tamu-gold)', fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' };
 
 /**
  * DashboardRecommendations — the recommendations panel. It carries the

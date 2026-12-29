@@ -8,7 +8,7 @@ export const CORAL = '#e9846b';
 export const GREY = '#8a7a6c';
 
 export const panel = { margin: '1.5rem 0', padding: '1.1rem 1.25rem', border: '1px solid rgba(232,184,91,0.35)', borderRadius: '6px', background: 'rgba(232,184,91,0.04)' };
-export const eyebrow = { display: 'block', color: GOLD, fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.4rem' };
+export const eyebrow = { display: 'block', color: GOLD, fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.4rem' };
 export const title = { color: INK, fontSize: '1.02rem', fontWeight: 500, margin: '0 0 0.4rem' };
 export const body = { color: MUTED, fontSize: '0.92rem', lineHeight: 1.7, margin: '0 0 0.75rem' };
 export const small = { color: MUTED, fontSize: '0.8rem', lineHeight: 1.6, margin: '0.5rem 0 0' };

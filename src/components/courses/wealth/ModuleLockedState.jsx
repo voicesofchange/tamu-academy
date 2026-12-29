@@ -51,7 +51,7 @@ export default function ModuleLockedState({ coursePath, module: rawModule, previ
         noindex
       />
       <div style={{ maxWidth: '640px' }}>
-        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' }}>
+        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' }}>
           {module.trackLabel}
         </span>
         <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.6rem, 3.4vw, 2.3rem)', fontWeight: 400, lineHeight: 1.2, margin: '0 0 1.25rem' }}>
@@ -60,7 +60,7 @@ export default function ModuleLockedState({ coursePath, module: rawModule, previ
         <p className="font-body" style={{ ...bodyText, marginBottom: '1.25rem' }}>{module.description}</p>
 
         <div style={{ padding: '1.5rem 1.75rem', border: '1px solid rgba(232,184,91,0.25)', borderRadius: '4px', background: 'rgba(243,234,216,0.02)', marginBottom: '2rem' }}>
-          <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
+          <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
             {uiText.thisModuleOpensNext}
           </span>
           <p className="font-body" style={{ ...bodyText, margin: 0 }}>

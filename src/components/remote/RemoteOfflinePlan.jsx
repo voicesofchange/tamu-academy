@@ -36,7 +36,7 @@ export default function RemoteOfflinePlan({ onPrint }) {
   return (
     <section id="offline-plan" style={{ padding: '0 clamp(1.5rem, 6vw, 4rem)', marginBottom: '5rem', scrollMarginTop: '90px' }}>
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-        <span className="font-body" style={{ display: 'block', color: 'var(--tamu-gold)', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' }}>
+        <span className="font-body" style={{ display: 'block', color: 'var(--tamu-gold)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' }}>
           {content.eyebrow}
         </span>
         <h2 className="font-heading" style={{ color: 'var(--tamu-ink)', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, lineHeight: 1.25, margin: '0 0 1rem' }}>
@@ -50,7 +50,7 @@ export default function RemoteOfflinePlan({ onPrint }) {
           type="button"
           onClick={onPrint}
           className="no-print tamu-journey-primary font-body"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.74rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600, cursor: 'pointer', borderRadius: '2px', padding: '0.7rem 1.3rem', marginBottom: '2rem' }}
+          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600, cursor: 'pointer', borderRadius: '2px', padding: '0.7rem 1.3rem', marginBottom: '2rem' }}
         >
           <Printer size={14} strokeWidth={1.8} aria-hidden="true" />
           {content.print}

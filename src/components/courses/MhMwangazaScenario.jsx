@@ -25,7 +25,7 @@ const UI_TEXT = {
 };
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 const decisionBoxStyle = { padding: '1.4rem 1.6rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)', marginBottom: '1.75rem' };
 const optionBase = { display: 'flex', alignItems: 'flex-start', gap: '0.85rem', padding: '0.9rem 1.15rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', marginBottom: '0.85rem', color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', cursor: 'pointer', transition: 'border-color 0.2s ease, background-color 0.2s ease' };
 const optionSelected = { ...optionBase, borderColor: 'rgba(232,184,91,0.7)', backgroundColor: 'rgba(232,184,91,0.06)' };

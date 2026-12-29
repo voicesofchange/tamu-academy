@@ -167,7 +167,7 @@ export default function KurudiSectionView({ section }) {
                 type="button"
                 onClick={() => setTaking(false)}
                 className="font-guide-body"
-                style={{ background: 'none', border: 'none', color: '#C9961A', fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase', cursor: 'pointer', padding: 0, marginBottom: '2rem' }}
+                style={{ background: 'none', border: 'none', color: '#C9961A', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase', cursor: 'pointer', padding: 0, marginBottom: '2rem' }}
               >
                 {ui.cancel}
               </button>
@@ -186,7 +186,7 @@ export default function KurudiSectionView({ section }) {
                   border: 'none',
                   borderRadius: '3px',
                   padding: '0.85rem 1.5rem',
-                  fontSize: '0.74rem',
+                  fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                   letterSpacing: '0.12em',
                   textTransform: 'uppercase',
                   fontWeight: 600,

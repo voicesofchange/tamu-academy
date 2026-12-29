@@ -89,7 +89,7 @@ const CARD_CSS = `
 .tcc-visual { position: relative; height: 104px; background: #3a261c; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .tcc-glow { position: absolute; inset: 0; }
 .tcc-icon { position: relative; color: #e8b85b; }
-.tcc-soon { position: absolute; top: 12px; right: 12px; color: #f8f0df; border: 1px solid rgba(232,184,91,0.45); border-radius: 999px; padding: 4px 10px; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(36,21,15,0.55); }
+.tcc-soon { position: absolute; top: 12px; right: 12px; color: #f8f0df; border: 1px solid rgba(232,184,91,0.45); border-radius: 999px; padding: 4px 10px; font-size: max(0.62rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.1em; text-transform: uppercase; background: rgba(36,21,15,0.55); }
 .tcc-body { flex: 1; display: flex; flex-direction: column; padding: 18px 20px 20px; }
 .tcc-badge { margin-bottom: 10px; }
 .tcc-title { color: #39251b; font-size: 1.3rem; font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
@@ -102,7 +102,7 @@ const CARD_CSS = `
 .tcc-meta li { display: inline-flex; align-items: center; gap: 5px; }
 .tcc-meta svg { color: #85561a; flex-shrink: 0; }
 .tcc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
-.tcc-secondary { display: inline-flex; align-items: center; gap: 5px; color: #9b5d1d; font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; text-decoration: none; border-bottom: 1px solid #c18a36; padding-bottom: 2px; }
+.tcc-secondary { display: inline-flex; align-items: center; gap: 5px; color: #9b5d1d; font-size: max(0.74rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; text-decoration: none; border-bottom: 1px solid #c18a36; padding-bottom: 2px; }
 .tcc-secondary:focus-visible { outline: 2px solid #85561a; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .tcc-card { transition: none; } .tcc-card:hover { transform: none; } }
 `;

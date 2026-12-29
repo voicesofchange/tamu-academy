@@ -70,7 +70,7 @@ export default function PrewarmTranslationsCard({ onDone }) {
         className="font-body"
         style={{
           color: '#e8b85b',
-          fontSize: '0.66rem',
+          fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.2em',
           textTransform: 'uppercase',
           fontWeight: 500,

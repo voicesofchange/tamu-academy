@@ -175,7 +175,7 @@ export default function TranslationReview() {
           className="font-body"
           style={{
             color: '#e8b85b',
-            fontSize: '0.66rem',
+            fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.22em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -288,7 +288,7 @@ export default function TranslationReview() {
                           className="font-body"
                           style={{
                             color: 'rgba(232,184,91,0.8)',
-                            fontSize: '0.66rem',
+                            fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
                             letterSpacing: '0.18em',
                             textTransform: 'uppercase',
                             fontWeight: 500,

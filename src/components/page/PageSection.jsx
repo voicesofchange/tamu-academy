@@ -36,7 +36,7 @@ export default function PageSection({ id = undefined, eyebrow = undefined, headi
     >
       <div style={isTinted ? { maxWidth: '1100px', margin: '0 auto' } : { maxWidth: '900px', margin: '0 auto' }}>
         {eyebrow && (
-          <span className="font-body" style={{ color: 'var(--tamu-gold)', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
+          <span className="font-body" style={{ color: 'var(--tamu-gold)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
             {eyebrow}
           </span>
         )}

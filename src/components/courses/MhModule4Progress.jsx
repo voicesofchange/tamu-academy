@@ -17,7 +17,7 @@ const SELF_ATTESTED_KEYS = new Set([
 ]);
 
 const requirementRowBase = { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', padding: '0.7rem 1rem', borderRadius: '4px' };
-const markButtonBase = { color: '#e8b85b', backgroundColor: 'transparent', border: '1px solid rgba(232,184,91,0.4)', padding: '0.4rem 0.9rem', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', borderRadius: '2px', whiteSpace: 'nowrap' };
+const markButtonBase = { color: '#e8b85b', backgroundColor: 'transparent', border: '1px solid rgba(232,184,91,0.4)', padding: '0.4rem 0.9rem', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', borderRadius: '2px', whiteSpace: 'nowrap' };
 const completeButtonBase = { border: 'none', padding: '0.7rem 1.7rem', fontSize: '0.82rem', fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', borderRadius: '2px' };
 
 export default function MhModule4Progress({ courseSlug, moduleRoute, completionRequirements, progressTracking, refreshTrigger = 0 }) {
@@ -127,7 +127,7 @@ export default function MhModule4Progress({ courseSlug, moduleRoute, completionR
                     </button>
                   )}
                   {isSelfAttested && isCompleted && (
-                    <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, whiteSpace: 'nowrap' }}>
+                    <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, whiteSpace: 'nowrap' }}>
                       {progressTracking.completedLabel}
                     </span>
                   )}

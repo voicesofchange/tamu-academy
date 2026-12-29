@@ -5,7 +5,7 @@ import PreviewSectionGate from '@/components/courses/preview/PreviewSectionGate'
 
 const eyebrowStyle = {
   color: '#e8b85b',
-  fontSize: '11px',
+  fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
   fontWeight: 700,
   letterSpacing: '0.2em',
   textTransform: 'uppercase',

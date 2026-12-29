@@ -67,7 +67,7 @@ export default function ModuleProgressExportCard() {
 
   return (
     <div>
-      <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
+      <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
         Module progress export
       </span>
       <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.4vw, 1.5rem)', fontWeight: 400, lineHeight: 1.3, margin: '0 0 0.75rem' }}>

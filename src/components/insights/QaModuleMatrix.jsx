@@ -28,7 +28,7 @@ const thStyle = {
   padding: '0.6rem 0.75rem',
   borderBottom: '1px solid rgba(232,184,91,0.28)',
   color: '#e8b85b',
-  fontSize: '0.62rem',
+  fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
   fontWeight: 500,

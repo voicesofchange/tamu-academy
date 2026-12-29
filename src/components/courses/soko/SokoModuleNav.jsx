@@ -14,7 +14,7 @@ const navLinkStyle = {
   alignItems: 'center',
   gap: '0.4rem',
   color: 'rgba(232,184,91,0.75)',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   textDecoration: 'none',
@@ -26,7 +26,7 @@ const disabledStyle = {
   alignItems: 'center',
   gap: '0.4rem',
   color: 'rgba(243,234,216,0.3)',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -61,10 +61,10 @@ export default function SokoModuleNav({ coursePath, prevModule, prevPath, nextMo
           </Link>
         ) : endOfCourse ? (
           <div style={{ textAlign: 'right' }}>
-            <span className="font-body" style={{ display: 'inline-block', color: 'rgba(232,184,91,0.85)', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, border: '1px solid rgba(232,184,91,0.3)', borderRadius: '2px', padding: '0.2rem 0.65rem' }}>
+            <span className="font-body" style={{ display: 'inline-block', color: 'rgba(232,184,91,0.85)', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, border: '1px solid rgba(232,184,91,0.3)', borderRadius: '2px', padding: '0.2rem 0.65rem' }}>
               {endOfCourse.label}
             </span>
-            <p className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: '0.06em', fontStyle: 'italic', margin: '0.55rem 0 0 0' }}>
+            <p className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', fontStyle: 'italic', margin: '0.55rem 0 0 0' }}>
               {endOfCourse.milestone}
             </p>
           </div>

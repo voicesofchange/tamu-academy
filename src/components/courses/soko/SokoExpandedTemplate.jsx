@@ -192,7 +192,7 @@ export default function SokoExpandedTemplate({
           ))}
           {Array.isArray(module.localCase.takeaways) && module.localCase.takeaways.length > 0 && (
             <div style={{ padding: '1.35rem 1.6rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.035)', marginTop: '1.5rem' }}>
-              <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
+              <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>
                 {labels.caseTakeawaysLabel}
               </span>
               <ul className="font-body" style={{ ...bodyText, margin: 0, paddingLeft: '1.35rem' }}>

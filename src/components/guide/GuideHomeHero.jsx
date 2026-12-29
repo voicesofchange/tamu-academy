@@ -59,7 +59,7 @@ export default function GuideHomeHero({ started = 0, total = 0 }) {
         }}
       />
       <motion.div {...rise(0.15)} style={{ position: 'relative', zIndex: 1, maxWidth: '700px' }}>
-        <span className="font-guide-body" style={{ display: 'block', color: '#C9961A', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
+        <span className="font-guide-body" style={{ display: 'block', color: '#C9961A', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
           {uiText.wellBeingPathwayLearnerS}
         </span>
         <h1 className="font-guide-heading" style={{ color: '#FBF5E8', fontWeight: 600, fontSize: 'clamp(2.4rem,5.2vw,68px)', lineHeight: 1.04, letterSpacing: '-0.02em', margin: '18px 0 22px' }}>

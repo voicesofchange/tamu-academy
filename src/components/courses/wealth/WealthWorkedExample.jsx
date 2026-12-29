@@ -34,7 +34,7 @@ export default function WealthWorkedExample({ workedExample, eyebrow, heading })
                     style={{
                       textAlign: 'left',
                       color: '#e8b85b',
-                      fontSize: '0.62rem',
+                      fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
                       letterSpacing: '0.14em',
                       textTransform: 'uppercase',
                       fontWeight: 500,

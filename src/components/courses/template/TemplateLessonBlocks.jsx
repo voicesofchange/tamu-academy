@@ -6,7 +6,7 @@ import InteractiveBlock, { INTERACTIVE_KEYS } from '@/components/courses/templat
 import ChartGuide from '@/components/courses/template/ChartGuide';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
+const eyebrow = { display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
 const panel = { marginTop: '1.25rem', padding: '1.1rem 1.35rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', background: 'rgba(232,184,91,0.05)' };
 const subHeading = { color: '#f8f0df', fontSize: '1.05rem', fontWeight: 500, margin: '1.5rem 0 0.75rem' };
 const summaryStyle = { cursor: 'pointer', color: '#e8b85b', fontSize: '0.86rem', fontWeight: 500 };

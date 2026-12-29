@@ -90,7 +90,7 @@ export default function Resources() {
                   style={{
                     display: 'inline-block',
                     color: 'rgba(243,234,216,0.72)',
-                    fontSize: '0.68rem',
+                    fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
                     letterSpacing: '0.12em',
                     textTransform: 'uppercase',
                     textDecoration: 'none',

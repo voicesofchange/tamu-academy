@@ -126,12 +126,16 @@ const TABBAR_CSS = `
   .tamu-tabbar-item { flex: 1 1 0; min-width: 0; display: flex; }
   .tamu-tabbar-link {
     flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-    min-height: 48px; padding: 4px 2px; text-decoration: none; color: rgba(243,234,216,0.75);
+    min-height: 48px; padding: 3px 2px; text-decoration: none; color: rgba(243,234,216,0.75);
     -webkit-tap-highlight-color: transparent; transition: color 0.2s ease;
   }
   .tamu-tabbar-link.is-active { color: #e8b85b; }
   .tamu-tabbar-link:focus-visible { outline: 2px solid rgba(232,184,91,0.8); outline-offset: -4px; border-radius: 6px; }
-  .tamu-tabbar-label { font-size: 0.66rem; line-height: 1.1; letter-spacing: 0.02em; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tamu-tabbar-label {
+    font-size: max(0.66rem, var(--tamu-text-floor, 0px)); line-height: 1.1; letter-spacing: 0.01em; max-width: 100%; text-align: center;
+    /* Long labels ("Mafunzo Yangu") wrap to a second line rather than being cut off. */
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere;
+  }
 }
 @media print { .tamu-tabbar { display: none !important; } }
 @media (prefers-reduced-motion: reduce) { .tamu-tabbar-link { transition: none; } }

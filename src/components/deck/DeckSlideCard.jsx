@@ -20,7 +20,7 @@ const goldTick = {
 
 const metaLabel = {
   color: '#85561a',
-  fontSize: '0.62rem',
+  fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.18em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -64,7 +64,7 @@ export default function DeckSlideCard({ slide, showNotes }) {
             marginBottom: '1.6rem',
           }}
         >
-          <span className="font-body" style={{ color: '#85561a', fontSize: '0.62rem', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#85561a', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500 }}>
             {slide.eyebrow}
           </span>
           <span className="font-heading" style={{ color: '#85561a', fontSize: '1rem', fontWeight: 400, letterSpacing: '0.06em' }}>

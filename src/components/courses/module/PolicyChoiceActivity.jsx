@@ -90,7 +90,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
             style={{
               color: 'rgba(232,184,91,0.85)',
               fontWeight: 500,
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
               display: 'block',
@@ -126,7 +126,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
                   className="font-body"
                   style={{
                     color: 'rgba(232,184,91,0.85)',
-                    fontSize: '0.7rem',
+                    fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
                     letterSpacing: '0.18em',
                     textTransform: 'uppercase',
                     fontWeight: 500,
@@ -137,7 +137,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
                     className="font-body"
                     style={{
                       color: 'rgba(243,234,216,0.55)',
-                      fontSize: '0.7rem',
+                      fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
                       letterSpacing: '0.14em',
                       textTransform: 'uppercase',
                     }}
@@ -257,7 +257,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
             borderRadius: '2px',
             background: allAnswered ? 'rgba(232,184,91,0.08)' : 'transparent',
             color: allAnswered ? '#e8b85b' : 'rgba(243,234,216,0.35)',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -284,7 +284,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
               <span
                 style={{
                   color: 'rgba(232,184,91,0.85)',
-                  fontSize: '0.66rem',
+                  fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
                   letterSpacing: '0.18em',
                   textTransform: 'uppercase',
                   fontWeight: 500,
@@ -341,7 +341,7 @@ export default function PolicyChoiceActivity({ policyActivity }) {
               borderRadius: '2px',
               background: 'transparent',
               color: '#e8b85b',
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               fontWeight: 500,

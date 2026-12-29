@@ -63,7 +63,7 @@ function BlankTable({ field }) {
               <th
                 key={column.id}
                 className="font-guide-body"
-                style={{ border: BORDER, padding: '0.4rem', textAlign: 'left', color: '#6b5744', fontSize: '0.68rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500 }}
+                style={{ border: BORDER, padding: '0.4rem', textAlign: 'left', color: '#6b5744', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500 }}
               >
                 {column.label}
               </th>
@@ -108,7 +108,7 @@ function RatingRows({ field }) {
               <span
                 key={value}
                 className="font-guide-body"
-                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '26px', height: '26px', border: '1px solid #6b5744', borderRadius: '2px', color: '#4a3a2a', fontSize: '0.7rem' }}
+                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '26px', height: '26px', border: '1px solid #6b5744', borderRadius: '2px', color: '#4a3a2a', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))' }}
               >
                 {value}
               </span>

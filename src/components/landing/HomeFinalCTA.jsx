@@ -50,7 +50,7 @@ export default function HomeFinalCTA() {
                 display: 'inline-flex', alignItems: 'center',
                 color: primary ? '#24150f' : '#e8b85b',
                 backgroundColor: primary ? '#e8b85b' : 'transparent',
-                fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase',
+                fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase',
                 textDecoration: 'none', fontWeight: 500,
                 border: primary ? '1px solid #e8b85b' : '1px solid rgba(232,184,91,0.4)',
                 borderRadius: '2px', padding: '0.65rem 1.3rem',

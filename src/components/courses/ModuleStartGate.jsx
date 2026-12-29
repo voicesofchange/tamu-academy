@@ -45,7 +45,7 @@ const backLinkStyle = {
   display: 'inline-flex',
   alignItems: 'center',
   color: '#e8b85b',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.18em',
   textTransform: 'uppercase',
   textDecoration: 'none',
@@ -139,7 +139,7 @@ export default function ModuleStartGate({ course, module, autoStart = false, onS
       </header>
 
       <div style={{ padding: '2rem 2.25rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' }}>
-        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
+        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
           {uiText.notEnrolledYet}
         </span>
         <p className="font-body" style={{ ...bodyText, margin: '0 0 1.5rem' }}>{fillTemplate(uiText.youAreSignedInStart, { v0: shownCourse.title })}</p>

@@ -52,7 +52,7 @@ export default function ResourceCard({ resource, index = 0 }) {
         className="font-body"
         style={{
           color: '#e8b85b',
-          fontSize: '0.62rem',
+          fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.16em',
           textTransform: 'uppercase',
           fontWeight: 500,
@@ -89,7 +89,7 @@ export default function ResourceCard({ resource, index = 0 }) {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.5)',
-            fontSize: '0.65rem',
+            fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -101,7 +101,7 @@ export default function ResourceCard({ resource, index = 0 }) {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.5)',
-            fontSize: '0.65rem',
+            fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -122,7 +122,7 @@ export default function ResourceCard({ resource, index = 0 }) {
           alignItems: 'center',
           gap: '0.5rem',
           color: '#e8b85b',
-          fontSize: '0.72rem',
+          fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.14em',
           textTransform: 'uppercase',
           textDecoration: 'none',

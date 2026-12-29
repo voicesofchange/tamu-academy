@@ -31,7 +31,7 @@ const inputStyle = {
 const smallButton = {
   display: 'inline-flex', alignItems: 'center',
   backgroundColor: '#e8b85b', color: '#24150f',
-  fontSize: '0.66rem', letterSpacing: '0.14em', textTransform: 'uppercase',
+  fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase',
   fontWeight: 600, fontFamily: "'DM Sans', sans-serif",
   border: '1px solid transparent', borderRadius: '2px', padding: '0.5rem 1rem',
   cursor: 'pointer',

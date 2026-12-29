@@ -60,7 +60,7 @@ const UI_TEXT = {
 const COURSE_PATH = `/courses/${WAIYAKI_COURSE_SLUG}`;
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 
 const moduleLinkStyle = {
   display: 'inline-flex',
@@ -276,7 +276,7 @@ export default function WaiyakiCourseCompletion() {
                         width: '1.5rem',
                         height: '1.5rem',
                         borderRadius: '50%',
-                        fontSize: '0.7rem',
+                        fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
                         fontWeight: 600,
                         color: m.completed ? '#24150f' : 'rgba(243,234,216,0.5)',
                         backgroundColor: m.completed ? '#e8b85b' : 'rgba(243,234,216,0.06)',

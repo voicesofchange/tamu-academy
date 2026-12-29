@@ -28,7 +28,7 @@ const UI_TEXT = {
 // Mobile menu section label — names the group a set of rows belongs to.
 const sectionLabelStyle = {
   color: 'rgba(232,184,91,0.72)',
-  fontSize: '0.58rem',
+  fontSize: 'max(0.58rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.2em',
   textTransform: 'uppercase',
   fontWeight: 600,

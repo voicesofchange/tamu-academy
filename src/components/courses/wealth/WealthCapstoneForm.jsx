@@ -180,7 +180,7 @@ export default function WealthCapstoneForm({ courseSlug, canSave, onSaved = unde
             aria-pressed={format === option.id}
             style={optionCardStyle(format === option.id)}
           >
-            <span className="font-body" style={{ display: 'block', color: format === option.id ? '#e8b85b' : 'rgba(232,184,91,0.75)', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.35rem' }}>
+            <span className="font-body" style={{ display: 'block', color: format === option.id ? '#e8b85b' : 'rgba(232,184,91,0.75)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.35rem' }}>
               {option.buildsOn}
             </span>
             <span style={{ color: '#f8f0df', fontSize: '0.95rem', fontWeight: 500 }}>{option.label}</span>

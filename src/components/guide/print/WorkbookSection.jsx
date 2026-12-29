@@ -23,7 +23,7 @@ const UI_TEXT = {
  * the takeaways and the closing reflection. Used by the printable workbook.
  */
 
-const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
 const headingStyle = { color: '#33241A', fontWeight: 500 };
 const bodyStyle = { color: '#2A2119', fontSize: '0.9rem', lineHeight: 1.75 };
 const labelStyle = { display: 'block', color: '#33241A', fontSize: '0.85rem', fontWeight: 500, margin: '0.95rem 0 0.5rem' };

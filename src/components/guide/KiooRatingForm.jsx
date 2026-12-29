@@ -83,7 +83,7 @@ export default function KiooRatingForm({
           border: 'none',
           borderRadius: '3px',
           padding: '0.85rem 1.5rem',
-          fontSize: '0.74rem',
+          fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.12em',
           textTransform: 'uppercase',
           fontWeight: 600,

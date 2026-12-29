@@ -22,7 +22,7 @@ export default function SavedIndicator({ state, tone = 'cream' }) {
     <span
       aria-live="polite"
       className="font-guide-body"
-      style={{ display: 'inline-block', color, fontSize: '0.68rem', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}
+      style={{ display: 'inline-block', color, fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}
     >
       {label}
     </span>

@@ -85,7 +85,7 @@ export default function DecisionMap({ activity, storageKey }) {
         <button
           type="button"
           onClick={() => window.print()}
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.65rem 1.3rem', border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', background: 'transparent', color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
+          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.65rem 1.3rem', border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', background: 'transparent', color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
         >
           <Printer size={14} aria-hidden="true" />
           {uiText.printSaveAsPdf}
@@ -93,7 +93,7 @@ export default function DecisionMap({ activity, storageKey }) {
         <button
           type="button"
           onClick={handleClear}
-          style={{ padding: '0.65rem 1.3rem', border: '1px solid rgba(243,234,216,0.2)', borderRadius: '2px', background: 'transparent', color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
+          style={{ padding: '0.65rem 1.3rem', border: '1px solid rgba(243,234,216,0.2)', borderRadius: '2px', background: 'transparent', color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
         >
           {uiText.clearResponses}
         </button>

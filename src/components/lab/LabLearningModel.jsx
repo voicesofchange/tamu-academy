@@ -69,7 +69,7 @@ export default function LabLearningModel() {
           </div>
           <div>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.75rem', marginBottom: '0.4rem', flexWrap: 'wrap' }}>
-              <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 }}>{stage}</span>
+              <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 }}>{stage}</span>
               <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: '1.15rem', fontWeight: 400, margin: 0 }}>{label}</h3>
             </div>
             <p className="font-body" style={{ color: 'rgba(243,234,216,0.7)', fontSize: '0.9rem', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>{desc}</p>

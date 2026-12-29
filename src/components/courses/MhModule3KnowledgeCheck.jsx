@@ -34,7 +34,7 @@ const bodyText = {
 
 const eyebrowStyle = {
   color: '#e8b85b',
-  fontSize: '0.6rem',
+  fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,

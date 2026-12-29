@@ -25,7 +25,7 @@ export default function InsightStatCard({ value, label }) {
       </div>
       <div style={{
         color: 'rgba(243,234,216,0.6)',
-        fontSize: '0.68rem',
+        fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
         letterSpacing: '0.1em',
         textTransform: 'uppercase',
         fontWeight: 500,

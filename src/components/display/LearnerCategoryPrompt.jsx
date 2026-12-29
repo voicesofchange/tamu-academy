@@ -91,7 +91,7 @@ export default function LearnerCategoryPrompt() {
       >
         <span
           className="font-body"
-          style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.75rem' }}
+          style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.75rem' }}
         >
           {c.eyebrow}
         </span>
@@ -116,7 +116,7 @@ export default function LearnerCategoryPrompt() {
           <label
             htmlFor="learner-category-select"
             className="font-body"
-            style={{ display: 'block', color: 'rgba(243,234,216,0.72)', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.5rem' }}
+            style={{ display: 'block', color: 'rgba(243,234,216,0.72)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.5rem' }}
           >
             {c.label}
           </label>
@@ -161,7 +161,7 @@ export default function LearnerCategoryPrompt() {
               backgroundColor: status === 'saving' ? 'rgba(232,184,91,0.6)' : '#e8b85b',
               color: '#24150f',
               fontFamily: "'DM Sans', sans-serif",
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               fontWeight: 600,
