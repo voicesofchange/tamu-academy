@@ -69,6 +69,9 @@ export default function LearnerCategoryPrompt() {
         alignItems: 'center',
         justifyContent: 'center',
         padding: '1.25rem',
+        // Clear of the status and navigation bars in a full-screen app (0 in a browser).
+        paddingTop: 'calc(1.25rem + env(safe-area-inset-top, 0px))',
+        paddingBottom: 'calc(1.25rem + env(safe-area-inset-bottom, 0px))',
         backgroundColor: 'rgba(12,8,5,0.82)',
         overflowY: 'auto',
       }}

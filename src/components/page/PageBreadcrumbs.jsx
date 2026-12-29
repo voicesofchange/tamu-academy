@@ -27,7 +27,7 @@ export default function PageBreadcrumbs({ items }) {
           return (
             <React.Fragment key={i}>
               {item.to && !isLast ? (
-                <Link to={item.to} className="font-body" style={linkCrumbStyle}>
+                <Link to={item.to} className="font-body tamu-tap" style={linkCrumbStyle}>
                   {item.label}
                 </Link>
               ) : (

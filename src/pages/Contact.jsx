@@ -87,13 +87,13 @@ export default function Contact() {
 
       {/* Related links */}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.25rem', paddingTop: '1rem', borderTop: '1px solid rgba(232,184,91,0.1)' }}>
-        <Link to="/courses" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
+        <Link to="/courses" className="tamu-tap" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
           {c.linkProgrammes}
         </Link>
-        <Link to="/courses#learning-areas" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
+        <Link to="/courses#learning-areas" className="tamu-tap" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
           {c.linkLearningAreas}
         </Link>
-        <Link to="/resources" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
+        <Link to="/resources" className="tamu-tap" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}>
           {c.linkResources}
         </Link>
       </div>

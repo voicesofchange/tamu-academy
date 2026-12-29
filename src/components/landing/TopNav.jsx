@@ -120,6 +120,7 @@ export default function TopNav() {
   return (
     <header
       ref={menuRef}
+      className="tamu-site-header"
       style={{
         position: 'fixed',
         top: 0,

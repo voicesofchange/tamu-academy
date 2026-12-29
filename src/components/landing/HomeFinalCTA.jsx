@@ -45,7 +45,7 @@ export default function HomeFinalCTA() {
             <Link
               key={label}
               to={to}
-              className="font-body"
+              className="font-body tamu-tap"
               style={{
                 display: 'inline-flex', alignItems: 'center',
                 color: primary ? '#24150f' : '#e8b85b',

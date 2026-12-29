@@ -43,8 +43,9 @@ const PRIVACY_NOTICE =
 
 const BTN_STYLE = {
   position: 'fixed',
-  right: 'clamp(1rem, 3vw, 2rem)',
-  bottom: 'clamp(1rem, 3vw, 2rem)',
+  // Clear of the navigation bar and cut-outs in a full-screen app (0 in a browser).
+  right: 'calc(clamp(1rem, 3vw, 2rem) + env(safe-area-inset-right, 0px))',
+  bottom: 'calc(clamp(1rem, 3vw, 2rem) + env(safe-area-inset-bottom, 0px))',
   zIndex: 60,
   display: 'inline-flex',
   alignItems: 'center',
@@ -73,6 +74,10 @@ const OVERLAY = {
   alignItems: 'flex-end',
   justifyContent: 'flex-end',
   padding: 'clamp(0.75rem, 3vw, 2rem)',
+  paddingTop: 'calc(clamp(0.75rem, 3vw, 2rem) + env(safe-area-inset-top, 0px))',
+  paddingRight: 'calc(clamp(0.75rem, 3vw, 2rem) + env(safe-area-inset-right, 0px))',
+  paddingBottom: 'calc(clamp(0.75rem, 3vw, 2rem) + env(safe-area-inset-bottom, 0px))',
+  paddingLeft: 'calc(clamp(0.75rem, 3vw, 2rem) + env(safe-area-inset-left, 0px))',
 };
 
 /** @type {import('react').CSSProperties} */

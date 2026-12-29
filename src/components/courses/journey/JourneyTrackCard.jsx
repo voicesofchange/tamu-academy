@@ -47,7 +47,7 @@ export default function JourneyTrackCard({ track }) {
         <p className="font-body" style={{ color: '#725a46', fontSize: '13px', lineHeight: 1.6, margin: 0, fontStyle: 'italic' }}>{text.competency}</p>
       </div>
       {trackPath && (
-        <Link to={trackPath} className="font-body" style={{ display: 'inline-flex', alignItems: 'center', color: '#9b5d1d', fontSize: '11px', letterSpacing: '0.13em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, borderBottom: '1px solid #c18a36', paddingBottom: '2px', transition: 'color 0.25s ease' }}>
+        <Link to={trackPath} className="font-body tamu-tap" style={{ display: 'inline-flex', alignItems: 'center', color: '#9b5d1d', fontSize: '11px', letterSpacing: '0.13em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, borderBottom: '1px solid #c18a36', paddingBottom: '2px', transition: 'color 0.25s ease' }}>
           {c.exploreCourse} →
         </Link>
       )}

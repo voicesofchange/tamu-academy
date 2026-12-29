@@ -300,6 +300,9 @@ const PLAYER_CSS = `
   width: min(340px, 88vw);
   overflow-y: auto;
   padding: 1.25rem 1rem;
+  padding-top: calc(1.25rem + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  padding-left: calc(1rem + env(safe-area-inset-left, 0px));
   background: #24150f;
   border-right: 1px solid rgba(232,184,91,0.2);
 }

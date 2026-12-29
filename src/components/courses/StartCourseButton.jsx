@@ -133,7 +133,7 @@ export default function StartCourseButton({
         </p>
       )}
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: compact ? '0.5rem 0.9rem' : '0.75rem 1.1rem' }}>
-        <Link to={modulePath} className="font-body" style={primaryStyle}>
+        <Link to={modulePath} className="font-body tamu-tap" style={primaryStyle}>
           {c.startLearning} &rarr;
         </Link>
         {showSignIn && (
