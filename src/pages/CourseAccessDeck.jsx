@@ -29,7 +29,7 @@ const actionStyle = {
   alignItems: 'center',
   gap: '0.45rem',
   color: '#e8b85b',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -96,7 +96,7 @@ export default function CourseAccessDeck() {
       <div style={{ maxWidth: '1080px', margin: '0 auto', paddingBottom: 'clamp(3rem, 7vw, 6rem)' }}>
         {/* ── Opening ─────────────────────────────────────────────────────── */}
         <header style={{ padding: 'clamp(2rem, 5vw, 3.5rem) 0 clamp(2rem, 4vw, 3rem)' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500 }}>
             {c.eyebrow}
           </span>
           <h1

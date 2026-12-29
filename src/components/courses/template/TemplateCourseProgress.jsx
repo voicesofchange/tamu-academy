@@ -38,7 +38,7 @@ const actionStyle = {
   alignItems: 'center',
   gap: '0.35rem',
   color: '#e8b85b',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.08em',
   textTransform: 'uppercase',
   fontWeight: 500,

@@ -137,7 +137,7 @@ export default function AdminCapstoneReview() {
     <PageLayout><div className="tamu-app-page">
       <PageMeta title="Capstone review | Tamu Academy" path="/admin/capstone-review" noindex />
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>{t.eyebrow}</span>
+        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>{t.eyebrow}</span>
         <h1 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.7rem, 3.6vw, 2.4rem)', fontWeight: 400, margin: '0 0 1rem' }}>{t.heading}</h1>
         <p className="font-body" style={{ ...bodyText, marginBottom: '1.5rem' }}>{t.intro}</p>
 

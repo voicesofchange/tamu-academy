@@ -276,7 +276,7 @@ const PLAYER_CSS = `
   border: 1px solid rgba(232,184,91,0.35);
   border-radius: 4px;
   padding: 0.45rem 0.7rem;
-  font-size: 0.7rem;
+  font-size: max(0.7rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.12em;
   text-transform: uppercase;
   cursor: pointer;

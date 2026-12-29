@@ -36,7 +36,7 @@ const markButtonBase = {
   backgroundColor: 'transparent',
   border: '1px solid rgba(232,184,91,0.4)',
   padding: '0.4rem 0.9rem',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   fontWeight: 500,
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
@@ -228,7 +228,7 @@ export default function MhModule3Progress({
                       className="font-body"
                       style={{
                         color: '#e8b85b',
-                        fontSize: '0.72rem',
+                        fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                         letterSpacing: '0.1em',
                         textTransform: 'uppercase',
                         fontWeight: 500,

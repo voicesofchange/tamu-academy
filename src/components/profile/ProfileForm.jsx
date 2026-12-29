@@ -298,7 +298,7 @@ export default function ProfileForm({ onSaved }) {
           display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
           color: status === 'saving' ? 'rgba(26,19,14,0.6)' : '#24150f',
           backgroundColor: status === 'saving' ? 'rgba(232,184,91,0.6)' : '#e8b85b',
-          fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase',
+          fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase',
           fontWeight: 500, fontFamily: "'DM Sans', sans-serif",
           border: '1px solid transparent', borderRadius: '2px', padding: '0.75rem 1.6rem',
           cursor: status === 'saving' ? 'not-allowed' : 'pointer',

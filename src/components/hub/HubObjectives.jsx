@@ -21,7 +21,7 @@ const courseTitle = { color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.3vw, 1.35rem)
 
 const groupLabel = {
   color: '#e8b85b',
-  fontSize: '0.6rem',
+  fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,

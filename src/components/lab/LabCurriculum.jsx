@@ -101,7 +101,7 @@ export default function LabCurriculum() {
                   style={{ overflow: 'hidden' }}
                 >
                   <div style={{ padding: '0 1.5rem 1.5rem', borderTop: '1px solid rgba(232,184,91,0.08)' }}>
-                    <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '1rem 0 0.65rem' }}>
+                    <p className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '1rem 0 0.65rem' }}>
                       {mod.type === 'questions' ? uiText.keyQuestions : uiText.topics}
                     </p>
                     <ul style={{ margin: 0, paddingLeft: '1.1rem' }}>

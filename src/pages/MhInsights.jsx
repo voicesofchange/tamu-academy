@@ -17,9 +17,9 @@ const UI_TEXT = {
 };
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 const cardStyle = { padding: '1.5rem 1.75rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.015)' };
-const moduleLinkStyle = { display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.06em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.35)', borderRadius: '2px', padding: '0.55rem 1.2rem' };
+const moduleLinkStyle = { display: 'inline-flex', alignItems: 'center', gap: '0.4rem', color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.35)', borderRadius: '2px', padding: '0.55rem 1.2rem' };
 
 const CONTENT = {
   heroEyebrow: 'Insights',

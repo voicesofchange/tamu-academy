@@ -52,7 +52,7 @@ export default function WaiyakiEvidenceLabel({ label }) {
         borderRadius: '2px',
         padding: '0.1rem 0.45rem',
         marginRight: '0.5rem',
-        fontSize: '0.6rem',
+        fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
         letterSpacing: '0.14em',
         textTransform: 'uppercase',
         fontWeight: 600,

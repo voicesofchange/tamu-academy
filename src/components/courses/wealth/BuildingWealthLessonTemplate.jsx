@@ -186,7 +186,7 @@ export default function BuildingWealthLessonTemplate({ course, module, player = 
                   background: 'rgba(232,184,91,0.05)',
                 }}
               >
-                <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
+                <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
                   {uiText.pauseAndThink}
                 </span>
                 <p className="font-body" style={{ ...bodyText, margin: 0 }}>{section.pauseAndThink}</p>
@@ -228,7 +228,7 @@ export default function BuildingWealthLessonTemplate({ course, module, player = 
           <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.15rem, 2.4vw, 1.5rem)', fontWeight: 400, margin: '0 0 0.4rem' }}>
             {module.dilemma.title}
           </h3>
-          <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '1.25rem' }}>
+          <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '1.25rem' }}>
             {module.dilemma.location}
           </span>
           {module.dilemma.paragraphs.map((para, i) => (
@@ -243,7 +243,7 @@ export default function BuildingWealthLessonTemplate({ course, module, player = 
               background: 'rgba(243,234,216,0.02)',
             }}
           >
-            <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
+            <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
               {uiText.yourPost}
             </span>
             <p className="font-body" style={{ ...bodyText, margin: 0 }}>{module.dilemma.prompt}</p>

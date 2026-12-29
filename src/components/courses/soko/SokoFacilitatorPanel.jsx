@@ -145,7 +145,7 @@ export default function SokoFacilitatorPanel({ canSave }) {
   return (
     <div aria-live="polite">
       <div style={{ marginBottom: '1.5rem' }}>
-        <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.35rem' }}>
+        <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.35rem' }}>
           {labels.facilitatorStatusLabel}
         </span>
         <span className="font-body" style={{ ...bodyText, color: '#f8f0df', fontSize: '0.95rem', margin: 0 }}>
@@ -155,7 +155,7 @@ export default function SokoFacilitatorPanel({ canSave }) {
 
       {status === 'returned' && feedback && (
         <div style={{ padding: '1.1rem 1.35rem', border: '1px solid rgba(232,149,92,0.35)', borderRadius: '4px', backgroundColor: 'rgba(232,149,92,0.05)', marginBottom: '1.75rem' }}>
-          <span className="font-body" style={{ color: '#e8955c', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
+          <span className="font-body" style={{ color: '#e8955c', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
             {labels.facilitatorFeedbackLabel}
           </span>
           <p className="font-body" style={{ ...bodyText, margin: 0, fontSize: '0.92rem' }}>{feedback}</p>

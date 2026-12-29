@@ -69,7 +69,7 @@ export default function SaverMediaBlock({
             backgroundColor: '#e8b85b',
             color: '#24150f',
             fontFamily: "'DM Sans', sans-serif",
-            fontSize: '0.68rem',
+            fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             fontWeight: 600,

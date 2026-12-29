@@ -82,7 +82,7 @@ export default function WaiyakiSourceAnalysis({ analysis, acknowledged, canSave 
                   className="font-body"
                   style={{
                     color: '#8fc3a4',
-                    fontSize: '0.6rem',
+                    fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
                     letterSpacing: '0.16em',
                     textTransform: 'uppercase',
                     fontWeight: 600,
@@ -100,7 +100,7 @@ export default function WaiyakiSourceAnalysis({ analysis, acknowledged, canSave 
                   className="font-body"
                   style={{
                     color: '#e8955c',
-                    fontSize: '0.6rem',
+                    fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
                     letterSpacing: '0.16em',
                     textTransform: 'uppercase',
                     fontWeight: 600,
@@ -124,7 +124,7 @@ export default function WaiyakiSourceAnalysis({ analysis, acknowledged, canSave 
             className="font-body"
             style={{
               color: '#e8b85b',
-              fontSize: '0.66rem',
+              fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.18em',
               textTransform: 'uppercase',
               fontWeight: 600,
@@ -205,7 +205,7 @@ export default function WaiyakiSourceAnalysis({ analysis, acknowledged, canSave 
               style={{
                 display: 'block',
                 color: '#e8b85b',
-                fontSize: '0.62rem',
+                fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
                 letterSpacing: '0.16em',
                 textTransform: 'uppercase',
                 fontWeight: 600,

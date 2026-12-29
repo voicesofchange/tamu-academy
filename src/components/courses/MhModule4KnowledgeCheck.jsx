@@ -24,7 +24,7 @@ const UI_TEXT = {
 };
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.7, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 const privacyBoxStyle = { padding: '1.1rem 1.35rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.05)', marginBottom: '1.4rem' };
 const questionCardStyle = { padding: '1.2rem 1.4rem', border: '1px solid rgba(232,184,91,0.18)', borderRadius: '4px', marginBottom: '1.3rem' };
 const optionBase = { display: 'flex', alignItems: 'flex-start', gap: '0.85rem', padding: '0.85rem 1.1rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', marginBottom: '0.65rem', color: 'rgba(243,234,216,0.78)', fontSize: '0.93rem', cursor: 'pointer', transition: 'border-color 0.2s ease, background-color 0.2s ease' };

@@ -80,7 +80,7 @@ export default function ModuleHero({ courseSlug, eyebrow, title, subheading, sta
             className="font-body"
             style={{
               color: '#e8b85b',
-              fontSize: '11px',
+              fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
               fontWeight: 700,
               letterSpacing: '0.2em',
               textTransform: 'uppercase',

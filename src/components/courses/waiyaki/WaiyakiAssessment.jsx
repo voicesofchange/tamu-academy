@@ -187,7 +187,7 @@ export default function WaiyakiAssessment({ assessment, attempt, passRequired, c
             border: '1px solid rgba(232,184,91,0.5)',
             borderRadius: '2px',
             padding: '0.6rem 1.2rem',
-            fontSize: '0.74rem',
+            fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.08em',
             textTransform: 'uppercase',
             fontWeight: 500,

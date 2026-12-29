@@ -78,13 +78,13 @@ function ToolCallDisplay({ toolCall }) {
           {args && (
             <div>
               <div style={{ color: 'rgba(243,234,216,0.4)', marginBottom: '0.2rem' }}>{uiText.parameters}</div>
-              <pre className="whitespace-pre-wrap break-words" style={{ background: 'rgba(0,0,0,0.25)', padding: '0.5rem', borderRadius: '6px', fontSize: '0.7rem' }}>{String(args)}</pre>
+              <pre className="whitespace-pre-wrap break-words" style={{ background: 'rgba(0,0,0,0.25)', padding: '0.5rem', borderRadius: '6px', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))' }}>{String(args)}</pre>
             </div>
           )}
           {results && (
             <div>
               <div style={{ color: 'rgba(243,234,216,0.4)', marginBottom: '0.2rem' }}>{uiText.result}</div>
-              <pre className="whitespace-pre-wrap break-words" style={{ background: 'rgba(0,0,0,0.25)', padding: '0.5rem', borderRadius: '6px', fontSize: '0.7rem' }}>{String(results)}</pre>
+              <pre className="whitespace-pre-wrap break-words" style={{ background: 'rgba(0,0,0,0.25)', padding: '0.5rem', borderRadius: '6px', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))' }}>{String(results)}</pre>
             </div>
           )}
         </div>

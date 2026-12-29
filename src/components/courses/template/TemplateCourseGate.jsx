@@ -76,7 +76,7 @@ export default function TemplateCourseGate({ courseSlug, moduleRoute, moduleLabe
       </header>
 
       <div style={{ padding: '2rem 2.25rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' }}>
-        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
+        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.6rem' }}>
           {c.notEnrolled}
         </span>
         <p className="font-body" style={{ ...bodyText, margin: '0 0 1.5rem' }}>

@@ -21,7 +21,7 @@ const UI_TEXT = {
 };
 
 const panel = { margin: '0 0 2.5rem', padding: '1.1rem 1.35rem', border: '1px solid rgba(243,234,216,0.2)', borderRadius: '6px', background: 'rgba(243,234,216,0.03)' };
-const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.45rem' };
+const eyebrow = { display: 'block', color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.45rem' };
 const body = { color: 'rgba(243,234,216,0.78)', fontSize: '0.88rem', lineHeight: 1.7, fontWeight: 300 };
 const summary = { cursor: 'pointer', color: '#e8b85b', fontSize: '0.86rem', fontWeight: 500 };
 

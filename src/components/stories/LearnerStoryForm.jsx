@@ -27,7 +27,7 @@ const inputStyle = {
 const labelStyle = {
   display: 'block',
   color: 'rgba(243,234,216,0.7)',
-  fontSize: '0.7rem',
+  fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
   fontWeight: 500,

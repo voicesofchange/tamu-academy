@@ -25,7 +25,7 @@ export default function PageNotFound() {
       <div style={{ maxWidth: '480px', width: '100%', textAlign: 'center' }}>
         <span
           className="font-body"
-          style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1.5rem' }}
+          style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1.5rem' }}
         >
           {c.brand}
         </span>
@@ -60,13 +60,13 @@ export default function PageNotFound() {
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem', justifyContent: 'center' }}>
           <Link
             to="/"
-            style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
+            style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
           >
             {c.returnHome}
           </Link>
           <Link
             to="/courses"
-            style={{ display: 'inline-flex', alignItems: 'center', color: '#e8b85b', backgroundColor: 'transparent', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
+            style={{ display: 'inline-flex', alignItems: 'center', color: '#e8b85b', backgroundColor: 'transparent', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
           >
             {c.exploreCourses}
           </Link>

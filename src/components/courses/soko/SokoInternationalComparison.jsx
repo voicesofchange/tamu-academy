@@ -31,7 +31,7 @@ export default function SokoInternationalComparison({ comparison }) {
     >
       <span
         className="font-body"
-        style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.6rem' }}
+        style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.6rem' }}
       >
         {labels.comparisonBadge}
       </span>
@@ -49,7 +49,7 @@ export default function SokoInternationalComparison({ comparison }) {
         <div style={{ marginBottom: '1.5rem' }}>
           <span
             className="font-body"
-            style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.85rem' }}
+            style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.85rem' }}
           >
             {labels.comparisonExamplesHeading}
           </span>
@@ -67,7 +67,7 @@ export default function SokoInternationalComparison({ comparison }) {
                 {entry.region && (
                   <span
                     className="font-body"
-                    style={{ display: 'block', color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.35rem' }}
+                    style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.35rem' }}
                   >
                     {entry.region}
                   </span>

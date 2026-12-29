@@ -53,7 +53,7 @@ const focusButtonStyle = (active) => ({
   border: '1px solid #e8b85b',
   borderRadius: '2px',
   padding: '0.5rem 1rem',
-  fontSize: '0.7rem',
+  fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.08em',
   textTransform: 'uppercase',
   fontWeight: 600,
@@ -151,7 +151,7 @@ export default function BuildingWealthCourseProgress() {
     <div>
       <div style={{ marginBottom: '1.5rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.6rem' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {uiText.modulesCompleted}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '1.05rem', fontWeight: 500 }}>{fillTemplate(uiText.of, { v0: data.completedCount, v1: data.totalModules })}</span>
@@ -183,7 +183,7 @@ export default function BuildingWealthCourseProgress() {
         </Link>
       </div>
 
-      <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.6rem' }}>
+      <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.6rem' }}>
         {uiText.yourPathwayFocus}
       </span>
       <p className="font-body" style={{ ...bodyText, marginBottom: '1rem' }}>

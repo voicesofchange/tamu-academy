@@ -48,7 +48,7 @@ const UI_TEXT = {
  *   transmits responses.
  */
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 const subHeading = { color: '#f8f0df', fontSize: 'clamp(1.1rem, 2.4vw, 1.35rem)', fontWeight: 400, lineHeight: 1.3, margin: '2.25rem 0 0.7rem' };
 const partHeading = { color: '#f8f0df', fontSize: 'clamp(1.2rem, 2.8vw, 1.5rem)', fontWeight: 400, lineHeight: 1.25, margin: '2.6rem 0 0.85rem' };
 const promptStyle = { color: 'rgba(243,234,216,0.62)', fontSize: '0.86rem', lineHeight: 1.6, marginBottom: '0.95rem', fontStyle: 'italic', fontWeight: 300 };
@@ -73,7 +73,7 @@ const clearBtnStyle = {
   alignItems: 'center',
   gap: '0.45rem',
   color: 'rgba(232,184,91,0.9)',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.14em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -274,10 +274,10 @@ export default function MhStrengthWithoutSilenceLab({ lab }) {
           </caption>
           <thead>
             <tr>
-              <th scope="col" style={{ textAlign: 'left', padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(232,184,91,0.3)', color: '#e8b85b', fontSize: '0.7rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <th scope="col" style={{ textAlign: 'left', padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(232,184,91,0.3)', color: '#e8b85b', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 {uiText.labField}
               </th>
-              <th scope="col" style={{ textAlign: 'left', padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(232,184,91,0.3)', color: '#e8b85b', fontSize: '0.7rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <th scope="col" style={{ textAlign: 'left', padding: '0.6rem 0.8rem', borderBottom: '1px solid rgba(232,184,91,0.3)', color: '#e8b85b', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 {uiText.workedResponse}
               </th>
             </tr>

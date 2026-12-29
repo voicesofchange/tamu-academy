@@ -21,7 +21,7 @@ const CTAButton = ({ to, primary, children }) => (
       display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
       color: primary ? '#24150f' : '#e8b85b',
       backgroundColor: primary ? '#e8b85b' : 'transparent',
-      fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase',
+      fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase',
       textDecoration: 'none', fontWeight: 500,
       border: '1px solid rgba(232,184,91,0.5)',
       borderRadius: '2px', padding: '0.65rem 1.3rem',
@@ -253,7 +253,7 @@ export default function InterculturalAILeadershipLab() {
           <a
             href="#programme-model"
             className="font-body"
-            style={{ color: 'rgba(243,234,216,0.65)', fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}
+            style={{ color: 'rgba(243,234,216,0.65)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500 }}
           >
             {c.ctaExploreProgramme}
           </a>
@@ -295,7 +295,7 @@ export default function InterculturalAILeadershipLab() {
       <PageSection eyebrow={c.participantsEyebrow} heading={c.participantsHeading}>
         <p className="font-body" style={{ ...body, marginBottom: '1.25rem' }}>{c.participantsP1}</p>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.75rem', padding: '1rem 1.5rem', border: '1px solid rgba(232,184,91,0.2)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.04)', marginBottom: '1.25rem', flexWrap: 'wrap' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 }}>{c.participantsTargetLabel}</span>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 }}>{c.participantsTargetLabel}</span>
           <span className="font-heading" style={{ color: '#f8f0df', fontSize: '1.15rem', fontWeight: 400 }}>{c.participantsTargetValue}</span>
         </div>
         <p className="font-body" style={bodyMuted}>{c.participantsNote}</p>
@@ -326,7 +326,7 @@ export default function InterculturalAILeadershipLab() {
         transition={{ duration: 0.7 }}
         style={{ marginBottom: '4.5rem', padding: '2.5rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.035)' }}
       >
-        <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{c.signatureLabel}</span>
+        <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.75rem' }}>{c.signatureLabel}</span>
         <h2 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.5rem, 3.5vw, 2.2rem)', fontWeight: 400, lineHeight: 1.2, margin: '0 0 1rem' }}>{c.signatureHeading}</h2>
         <blockquote style={{ borderLeft: '2px solid rgba(232,184,91,0.4)', paddingLeft: '1.25rem', margin: '0 0 1.5rem' }}>
           <p className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.05rem, 2vw, 1.25rem)', fontWeight: 400, fontStyle: 'italic', lineHeight: 1.7, margin: 0 }}>
@@ -356,7 +356,7 @@ export default function InterculturalAILeadershipLab() {
               transition={{ duration: 0.4, ease: 'easeOut', delay: i * 0.07 }}
               style={{ padding: '1.35rem 1.5rem', border: '1px solid rgba(232,184,91,0.14)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.02)' }}
             >
-              <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.4rem' }}>{month}</span>
+              <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.4rem' }}>{month}</span>
               <h3 className="font-heading" style={{ color: '#f8f0df', fontSize: '1.1rem', fontWeight: 400, margin: '0 0 0.5rem' }}>{label}</h3>
               <p className="font-body" style={{ color: 'rgba(243,234,216,0.65)', fontSize: '0.87rem', lineHeight: 1.7, fontWeight: 300, margin: 0 }}>{desc}</p>
             </motion.div>
@@ -394,13 +394,13 @@ export default function InterculturalAILeadershipLab() {
       <PageSection eyebrow={c.identityEyebrow} heading={c.identityHeading}>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }} className="lab-compare-grid">
           <div style={{ padding: '1.5rem', border: '1px solid rgba(232,184,91,0.12)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.015)' }}>
-            <h3 className="font-body" style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.65rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 1rem' }}>{c.identityNotHeading}</h3>
+            <h3 className="font-body" style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 1rem' }}>{c.identityNotHeading}</h3>
             {c.identityNotItems.map((s) => (
               <p key={s} className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.88rem', lineHeight: 1.6, fontWeight: 300, margin: '0 0 0.5rem' }}>— {s}</p>
             ))}
           </div>
           <div style={{ padding: '1.5rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.03)' }}>
-            <h3 className="font-body" style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 1rem' }}>{c.identityIsHeading}</h3>
+            <h3 className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 1rem' }}>{c.identityIsHeading}</h3>
             {c.identityIsItems.map((s) => (
               <p key={s} className="font-body" style={{ color: 'rgba(243,234,216,0.75)', fontSize: '0.88rem', lineHeight: 1.6, fontWeight: 300, margin: '0 0 0.5rem' }}>+ {s}</p>
             ))}

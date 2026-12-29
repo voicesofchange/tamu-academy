@@ -112,7 +112,7 @@ export default function PartnershipInquiry() {
 .pi-accent { color: #e8b85b; }
 .pi-topnav-attr {
   color: #7f9c95;
-  font-size: 0.6rem;
+  font-size: max(0.6rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-weight: 400;
@@ -134,7 +134,7 @@ export default function PartnershipInquiry() {
 }
 .pi-eyebrow {
   color: #e8b85b;
-  font-size: 0.66rem;
+  font-size: max(0.66rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.26em;
   text-transform: uppercase;
   font-weight: 500;
@@ -142,7 +142,7 @@ export default function PartnershipInquiry() {
 }
 .pi-attribution {
   color: #7f9c95;
-  font-size: 0.62rem;
+  font-size: max(0.62rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-weight: 400;
@@ -190,7 +190,7 @@ export default function PartnershipInquiry() {
 }
 .pi-footer-attr {
   color: #7f9c95;
-  font-size: 0.64rem;
+  font-size: max(0.64rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-weight: 400;
@@ -198,14 +198,14 @@ export default function PartnershipInquiry() {
 }
 .pi-footer-copy {
   color: rgba(243,234,216,0.62);
-  font-size: 0.7rem;
+  font-size: max(0.7rem, var(--tamu-text-floor, 0px));
   font-weight: 300;
   margin: 0.85rem 0 0;
 }
 .pi-footer-links { margin: 0.85rem 0 0; }
 .pi-footer-links a {
   color: rgba(232,184,91,0.85);
-  font-size: 0.64rem;
+  font-size: max(0.64rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.18em;
   text-transform: uppercase;
   text-decoration: none;

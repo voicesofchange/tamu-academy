@@ -55,7 +55,7 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
   return (
     <nav aria-label={L.outlineHeading} className="tpl-sidebar-inner">
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '1rem' }}>
-        <h2 className="font-body" style={{ color: GOLD, fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, margin: 0 }}>
+        <h2 className="font-body" style={{ color: GOLD, fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600, margin: 0 }}>
           {L.outlineHeading}
         </h2>
         {onClose && (
@@ -89,7 +89,7 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
             <>
               <ModuleIcon state={state} />
               <span style={{ minWidth: 0 }}>
-                <span className="font-body" style={{ display: 'block', color: isCurrent ? GOLD : muted, fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500 }}>
+                <span className="font-body" style={{ display: 'block', color: isCurrent ? GOLD : muted, fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500 }}>
                   {item.number}
                   <span className="sr-only"> — {statusLabel[state]}</span>
                 </span>
@@ -97,7 +97,7 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
                   {item.title}
                 </span>
                 {lockedNote && (
-                  <span className="font-body" style={{ display: 'block', color: muted, fontSize: '0.74rem', marginTop: '0.2rem' }}>{lockedNote}</span>
+                  <span className="font-body" style={{ display: 'block', color: muted, fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))', marginTop: '0.2rem' }}>{lockedNote}</span>
                 )}
               </span>
             </>
@@ -121,7 +121,7 @@ export default function CourseOutlineSidebar({ course, currentRoute, steps = [],
 
               {isCurrent && steps.length > 0 && (
                 <div style={{ margin: '0.35rem 0 0.75rem 1.9rem' }}>
-                  <p className="font-body" style={{ color: muted, fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', margin: '0 0 0.35rem' }}>
+                  <p className="font-body" style={{ color: muted, fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', margin: '0 0 0.35rem' }}>
                     {L.thisModule}
                   </p>
                   <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>

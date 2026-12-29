@@ -62,9 +62,9 @@ const CCP_CSS = `
 .ccp-link { color: #9b5d1d; font-weight: 600; text-decoration: none; border-bottom: 1px solid #c18a36; white-space: nowrap; }
 .ccp-link:focus-visible { outline: 2px solid #85561a; outline-offset: 2px; }
 .ccp-deliverable { border: 1px solid #dcc8a8; border-radius: 8px; background: #fffaf1; padding: 1.5rem 1.6rem; }
-.ccp-eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; color: #85561a; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
+.ccp-eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; color: #85561a; font-size: max(0.66rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
 .ccp-title { color: #39251b; font-size: 1.35rem; font-weight: 400; line-height: 1.25; margin: 0 0 0.75rem; }
 .ccp-body { color: #725a46; font-size: 0.92rem; line-height: 1.7; margin: 0 0 1rem; }
-.ccp-sub { color: #85561a; font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.5rem; }
+.ccp-sub { color: #85561a; font-size: max(0.64rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.5rem; }
 .ccp-points { color: #725a46; font-size: 0.88rem; line-height: 1.65; margin: 0 0 1rem; padding-left: 1.15rem; }
 `;

@@ -24,7 +24,7 @@ const GROUPS = [
 
 const groupLabel = {
   color: '#85561a',
-  fontSize: '10px',
+  fontSize: 'max(10px, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,

@@ -5,7 +5,7 @@ export const CONNECTIONS_CSS = `
 .tc-tab { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 40px; padding: 0.45rem 0.85rem; border-radius: 999px; color: rgba(243,234,216,0.85); text-decoration: none; font-size: 0.85rem; border: 1px solid rgba(232,184,91,0.25); }
 .tc-tab[aria-current="page"] { background: #e8b85b; color: #24150f; border-color: #e8b85b; font-weight: 600; }
 .tc-tab:focus-visible, .tc-btn:focus-visible, .tc-link:focus-visible, .tc-input:focus-visible, .tc-chip:focus-visible { outline: 2px solid #e8b85b; outline-offset: 2px; }
-.tc-badge-count { background: #b84b2c; color: #fff; border-radius: 999px; font-size: 0.7rem; padding: 0 0.45rem; min-width: 1.2rem; text-align: center; }
+.tc-badge-count { background: #b84b2c; color: #fff; border-radius: 999px; font-size: max(0.7rem, var(--tamu-text-floor, 0px)); padding: 0 0.45rem; min-width: 1.2rem; text-align: center; }
 .tc-h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); font-weight: 400; color: #f8f0df; margin: 0 0 0.6rem; }
 .tc-h3 { font-size: 1.1rem; font-weight: 500; color: #f8f0df; margin: 0 0 0.5rem; }
 .tc-p { color: rgba(243,234,216,0.8); line-height: 1.75; margin: 0 0 1rem; font-size: 0.97rem; }
@@ -40,7 +40,7 @@ select.tc-input option { background: #24150f; color: #f8f0df; }
 .tc-thread { display: flex; flex-direction: column; gap: 0.6rem; max-height: 60vh; overflow-y: auto; padding: 0.5rem 0; }
 .tc-bubble { max-width: min(80%, 560px); padding: 0.6rem 0.85rem; border-radius: 10px; background: rgba(243,234,216,0.08); color: #f8f0df; white-space: pre-wrap; word-break: break-word; line-height: 1.5; }
 .tc-bubble.is-mine { align-self: flex-end; background: rgba(232,184,91,0.22); }
-.tc-section-title { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: #e8b85b; font-weight: 600; margin: 1.75rem 0 0.75rem; }
+.tc-section-title { font-size: max(0.72rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; color: #e8b85b; font-weight: 600; margin: 1.75rem 0 0.75rem; }
 .tc-list { list-style: none; margin: 0; padding: 0; }
 .tc-list > li { padding: 0.85rem 0; border-bottom: 1px solid rgba(232,184,91,0.12); }
 .tc-done { text-decoration: line-through; opacity: 0.7; }

@@ -24,7 +24,7 @@ export default function CourseOverviewSection({ id = undefined, eyebrow, heading
         style={{ maxWidth, margin: '0 auto' }}
       >
         {eyebrow && (
-          <span className="font-body" style={{ color: s.eyebrow, fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', display: 'block', marginBottom: '0.6rem' }}>{eyebrow}</span>
+          <span className="font-body" style={{ color: s.eyebrow, fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', display: 'block', marginBottom: '0.6rem' }}>{eyebrow}</span>
         )}
         {heading && (
           <>

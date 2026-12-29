@@ -52,7 +52,7 @@ export default function JourneyHero({ image, eyebrow, heading, subheading, actio
       <motion.div {...rise(0.2)} style={{ position: 'relative', zIndex: 1, maxWidth: '690px' }}>
         <span
           className="font-body"
-          style={{ color: '#e8b85b', fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}
+          style={{ color: '#e8b85b', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}
         >
           {eyebrow}
         </span>

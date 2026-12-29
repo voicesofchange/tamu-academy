@@ -254,10 +254,10 @@ const SYLLABUS_CSS = `
 .syllabus { --sy-line: rgba(232,184,91,0.18); --sy-text: #f3ead8; --sy-muted: rgba(243,234,216,0.72); --sy-accent: #e8b85b; --sy-bg: rgba(243,234,216,0.02); --sy-tag: rgba(232,184,91,0.1); }
 .syllabus.is-light { --sy-line: #dcc8a8; --sy-text: #39251b; --sy-muted: #725a46; --sy-accent: #9b5d1d; --sy-bg: #fffaf1; --sy-tag: #f3e6cc; }
 .syllabus-tools { display: flex; justify-content: flex-end; margin: 0 0 0.75rem; }
-.syllabus-expand { background: none; border: none; padding: 0.25rem 0; color: var(--sy-accent); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; cursor: pointer; border-bottom: 1px solid var(--sy-accent); }
+.syllabus-expand { background: none; border: none; padding: 0.25rem 0; color: var(--sy-accent); font-size: max(0.74rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; cursor: pointer; border-bottom: 1px solid var(--sy-accent); }
 .syllabus-expand:focus-visible { outline: 2px solid var(--sy-accent); outline-offset: 3px; }
 .syllabus-group + .syllabus-group { margin-top: 2rem; }
-.syllabus-group-eyebrow { color: var(--sy-accent); font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.35rem; }
+.syllabus-group-eyebrow { color: var(--sy-accent); font-size: max(0.64rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.35rem; }
 .syllabus-group-label { color: var(--sy-text); font-size: clamp(1.15rem, 2.2vw, 1.4rem); font-weight: 400; margin: 0 0 0.4rem; }
 .syllabus-group-summary { color: var(--sy-muted); font-size: 0.88rem; line-height: 1.65; margin: 0 0 0.9rem; max-width: 680px; }
 .syllabus-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--sy-line); border-radius: 8px; overflow: hidden; background: var(--sy-bg); }
@@ -265,12 +265,12 @@ const SYLLABUS_CSS = `
 .syllabus-heading { margin: 0; font-size: inherit; }
 .syllabus-toggle { width: 100%; display: flex; align-items: center; gap: 0.9rem; padding: 1rem 1.1rem; background: transparent; border: none; text-align: left; cursor: pointer; color: var(--sy-text); }
 .syllabus-toggle:focus-visible { outline: 2px solid var(--sy-accent); outline-offset: -2px; }
-.syllabus-number { flex-shrink: 0; color: var(--sy-accent); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; min-width: 4.8rem; }
+.syllabus-number { flex-shrink: 0; color: var(--sy-accent); font-size: max(0.66rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.14em; text-transform: uppercase; min-width: 4.8rem; }
 .syllabus-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.2rem; }
 .syllabus-title { font-size: 1.05rem; line-height: 1.35; }
 .syllabus-row-time { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--sy-muted); font-size: 0.76rem; }
 .syllabus-badges { display: inline-flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
-.syllabus-badge { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; border-radius: 999px; padding: 0.25rem 0.55rem; }
+.syllabus-badge { display: inline-flex; align-items: center; gap: 0.3rem; font-size: max(0.66rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; border-radius: 999px; padding: 0.25rem 0.55rem; }
 .syllabus-badge.is-free { background: var(--sy-accent); color: #24150f; }
 .syllabus.is-light .syllabus-badge.is-free { color: #fffaf1; }
 .syllabus-badge.is-locked { color: var(--sy-muted); padding: 0.25rem; }
@@ -280,10 +280,10 @@ const SYLLABUS_CSS = `
 .syllabus-time { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--sy-muted); font-size: 0.78rem; margin: 0 0 0.5rem; }
 .syllabus-desc { color: var(--sy-muted); font-size: 0.9rem; line-height: 1.65; margin: 0 0 0.85rem; }
 .syllabus-tags { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.syllabus-tag { background: var(--sy-tag); color: var(--sy-text); border: 1px solid var(--sy-line); border-radius: 999px; padding: 0.2rem 0.6rem; font-size: 0.72rem; }
-.syllabus-sub { color: var(--sy-accent); font-size: 0.64rem; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 0.4rem; }
+.syllabus-tag { background: var(--sy-tag); color: var(--sy-text); border: 1px solid var(--sy-line); border-radius: 999px; padding: 0.2rem 0.6rem; font-size: max(0.72rem, var(--tamu-text-floor, 0px)); }
+.syllabus-sub { color: var(--sy-accent); font-size: max(0.64rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 0.4rem; }
 .syllabus-sections { margin: 0 0 1rem; padding-left: 1.15rem; color: var(--sy-text); font-size: 0.88rem; line-height: 1.75; }
-.syllabus-cta { display: inline-flex; align-items: center; color: #24150f; background: var(--sy-accent); padding: 0.55rem 0.95rem; border-radius: 6px; text-decoration: none; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; }
+.syllabus-cta { display: inline-flex; align-items: center; color: #24150f; background: var(--sy-accent); padding: 0.55rem 0.95rem; border-radius: 6px; text-decoration: none; font-size: max(0.72rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; }
 .syllabus.is-light .syllabus-cta { color: #fffaf1; }
 .syllabus-cta.is-quiet { background: transparent; color: var(--sy-accent); padding-left: 0; border-bottom: 1px solid var(--sy-accent); border-radius: 0; }
 .syllabus-cta:focus-visible { outline: 2px solid var(--sy-text); outline-offset: 2px; }

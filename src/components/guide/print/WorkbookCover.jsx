@@ -14,7 +14,7 @@ const UI_TEXT = {
   aPrintedWorkbookLivesWherever: '{v0} A printed workbook lives wherever you keep it, so treat it the way you would any private notebook.',
 };
 
-const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: '0.66rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
 const labelStyle = { display: 'block', color: '#33241A', fontSize: '0.85rem', fontWeight: 500, margin: '0.95rem 0 0.5rem' };
 
 /** The opening spread of the printed workbook: title, owner lines, how to use it. */

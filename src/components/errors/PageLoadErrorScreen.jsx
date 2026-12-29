@@ -38,7 +38,7 @@ export default function PageLoadErrorScreen() {
         <span
           style={{
             color: '#e8b85b',
-            fontSize: '0.65rem',
+            fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.2em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -94,7 +94,7 @@ export default function PageLoadErrorScreen() {
               alignItems: 'center',
               color: '#24150f',
               backgroundColor: '#e8b85b',
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               fontWeight: 500,
@@ -114,7 +114,7 @@ export default function PageLoadErrorScreen() {
               alignItems: 'center',
               color: '#e8b85b',
               backgroundColor: 'transparent',
-              fontSize: '0.72rem',
+              fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               textDecoration: 'none',

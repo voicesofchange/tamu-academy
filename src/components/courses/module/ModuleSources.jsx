@@ -51,7 +51,7 @@ export default function ModuleSources({ sources, unsourced, labels }) {
             className="font-body"
             style={{
               color: 'rgba(243,234,216,0.9)',
-              fontSize: '0.7rem',
+              fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
               fontWeight: 600,

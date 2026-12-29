@@ -10,7 +10,7 @@ const cardStyle = {
 };
 const labelStyle = {
   color: accent,
-  fontSize: '0.65rem',
+  fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.2em',
   textTransform: 'uppercase',
   fontWeight: 500,

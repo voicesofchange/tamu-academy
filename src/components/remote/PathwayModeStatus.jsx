@@ -34,7 +34,7 @@ export default function PathwayModeStatus() {
           <div style={{ flex: '1 1 20rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.6rem' }}>
               <Icon size={14} color="var(--tamu-gold)" aria-hidden="true" />
-              <span className="font-body" style={{ color: 'var(--tamu-gold)', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600 }}>
+              <span className="font-body" style={{ color: 'var(--tamu-gold)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600 }}>
                 {isDataSaver ? content.dataSaverOn : content.standardOn}
               </span>
             </div>
@@ -48,7 +48,7 @@ export default function PathwayModeStatus() {
             aria-checked={isDataSaver}
             onClick={() => setMode(isDataSaver ? 'standard' : 'data_saver')}
             className="tamu-mode-toggle font-body"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.7rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600, cursor: 'pointer', borderRadius: '2px', padding: '0.6rem 1.1rem', border: '1px solid var(--tamu-gold)', backgroundColor: 'var(--tamu-gold)', color: '#24150f' }}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 600, cursor: 'pointer', borderRadius: '2px', padding: '0.6rem 1.1rem', border: '1px solid var(--tamu-gold)', backgroundColor: 'var(--tamu-gold)', color: '#24150f' }}
           >
             <Icon size={13} strokeWidth={2} aria-hidden="true" />
             {isDataSaver ? content.switchOff : content.switchOn}

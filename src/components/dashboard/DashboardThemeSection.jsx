@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
-const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' };
+const eyebrowStyle = { display: 'block', color: 'var(--tamu-gold)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.75rem' };
 const headingStyle = { color: 'var(--tamu-ink)', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, lineHeight: 1.25, margin: '0 0 1.5rem' };
 
 /**
@@ -35,7 +35,7 @@ export default function DashboardThemeSection({ id, eyebrow, heading, items }) {
               <p className="font-body" style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.88rem', lineHeight: 1.8, fontWeight: 300, margin: '0 0 1.1rem' }}>
                 {item.body}
               </p>
-              <Link to={item.to} className="font-body" style={{ marginTop: 'auto', color: 'var(--tamu-gold)', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+              <Link to={item.to} className="font-body" style={{ marginTop: 'auto', color: 'var(--tamu-gold)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
                 {item.cta}
                 <ArrowRight size={13} aria-hidden="true" />
               </Link>

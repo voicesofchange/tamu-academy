@@ -267,7 +267,7 @@ export default function CommunityInsights() {
                   <div style={{ color: '#e8b85b', fontSize: '2.2rem', fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, lineHeight: 1 }}>
                     {data.storyStats.total}
                   </div>
-                  <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.68rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
+                  <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
                     {t('insights.statStories')}
                   </div>
                 </div>
@@ -275,7 +275,7 @@ export default function CommunityInsights() {
                   <div style={{ color: '#e8b85b', fontSize: '2.2rem', fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, lineHeight: 1 }}>
                     {data.storyStats.avgRating > 0 ? `${data.storyStats.avgRating} \u2605` : '—'}
                   </div>
-                  <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.68rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
+                  <div style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.4rem' }}>
                     {t('insights.avgRating')}
                   </div>
                 </div>

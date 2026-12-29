@@ -38,7 +38,7 @@ export default function VideoSourceCard({ source, attributionLabel }) {
             display: 'block',
             marginBottom: '0.6rem',
             color: '#e8b85b',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 500,

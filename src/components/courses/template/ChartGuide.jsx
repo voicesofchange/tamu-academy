@@ -35,7 +35,7 @@ export default function ChartGuide({ guide }) {
             <dl style={{ margin: 0 }}>
               {FIELDS.filter((f) => ch[f]).map((f) => (
                 <div key={f} style={{ marginBottom: '0.45rem' }}>
-                  <dt className="font-body" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 600 }}>{l[f]}</dt>
+                  <dt className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 600 }}>{l[f]}</dt>
                   <dd className="font-body" style={{ color: 'rgba(243,234,216,0.8)', fontSize: '0.88rem', lineHeight: 1.6, margin: '0.1rem 0 0' }}>{ch[f]}</dd>
                 </div>
               ))}

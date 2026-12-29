@@ -12,7 +12,7 @@ const navLinkStyle = {
   alignItems: 'center',
   gap: '0.4rem',
   color: 'rgba(232,184,91,0.7)',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   textDecoration: 'none',

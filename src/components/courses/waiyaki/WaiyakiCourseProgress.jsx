@@ -188,7 +188,7 @@ export default function WaiyakiCourseProgress() {
     <div aria-live="polite" role="status">
       <div style={{ marginBottom: '1.25rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.6rem' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600 }}>
             {uiText.overallProgress}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '1rem', fontWeight: 500 }}>{fillTemplate(uiText.ofModules, { v0: completedCount, v1: totalModules })}</span>
@@ -254,7 +254,7 @@ export default function WaiyakiCourseProgress() {
                 className="font-body"
                 style={{
                   color: 'rgba(232,184,91,0.75)',
-                  fontSize: '0.72rem',
+                  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                   letterSpacing: '0.04em',
                   textDecoration: 'none',
                   border: '1px solid rgba(232,184,91,0.25)',

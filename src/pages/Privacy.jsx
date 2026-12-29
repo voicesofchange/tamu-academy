@@ -166,7 +166,7 @@ const brandWordmark = {
 
 const brandAttribution = {
   color: '#7f9c95',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.18em',
   textTransform: 'uppercase',
   fontWeight: 400,
@@ -182,7 +182,7 @@ const linkStyle = {
 
 const footerLinkStyle = {
   color: 'rgba(232,184,91,0.85)',
-  fontSize: '0.64rem',
+  fontSize: 'max(0.64rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.18em',
   textTransform: 'uppercase',
   textDecoration: 'none',
@@ -220,7 +220,7 @@ export default function Privacy() {
           textAlign: 'center',
         }}
       >
-        <Link to="/" aria-label={uiText.tamuAcademyReturnToHomepage} style={{ textDecoration: 'none' }}>
+        <Link to="/" aria-label={uiText.tamuAcademyReturnToHomepage} className="tamu-tap" style={{ textDecoration: 'none' }}>
           <p className="font-heading" style={brandWordmark}>
             Tamu <span style={{ color: '#e8b85b' }}>Academy</span>
           </p>
@@ -375,10 +375,10 @@ export default function Privacy() {
           <p className="font-body" style={{ ...bodyText, textAlign: 'center' }}>
             <Link
               to="/"
-              className="font-body"
+              className="font-body tamu-tap"
               style={{
                 color: '#e8b85b',
-                fontSize: '0.74rem',
+                fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                 letterSpacing: '0.16em',
                 textTransform: 'uppercase',
                 textDecoration: 'none',
@@ -422,7 +422,7 @@ export default function Privacy() {
           className="font-body"
           style={{
             color: '#7f9c95',
-            fontSize: '0.64rem',
+            fontSize: 'max(0.64rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 400,
@@ -435,7 +435,7 @@ export default function Privacy() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.68)',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.22em',
             textTransform: 'uppercase',
             fontWeight: 400,
@@ -448,7 +448,7 @@ export default function Privacy() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.62)',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             lineHeight: 1.7,
             fontWeight: 300,
             margin: '0.75rem 0 0',
@@ -461,7 +461,7 @@ export default function Privacy() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.62)',
-            fontSize: '0.7rem',
+            fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
             fontWeight: 300,
             margin: '0.3rem 0 0',
           }}
@@ -469,7 +469,7 @@ export default function Privacy() {
           {c.footerCopy}
         </p>
         <p style={{ margin: '0.85rem 0 0' }}>
-          <Link to="/privacy" className="font-body tamu-nav-link" style={footerLinkStyle}>
+          <Link to="/privacy" className="font-body tamu-nav-link tamu-tap" style={footerLinkStyle}>
             {c.privacyPolicy}
           </Link>
         </p>

@@ -59,7 +59,7 @@ export default function AfricanCaseStudy({ caseStudy }) {
           className="font-body"
           style={{
             color: 'rgba(232,184,91,0.85)',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             marginBottom: '1rem',
@@ -111,7 +111,7 @@ export default function AfricanCaseStudy({ caseStudy }) {
                     textAlign: 'left',
                     borderBottom: '1px solid rgba(232,184,91,0.3)',
                     color: '#e8b85b',
-                    fontSize: '0.68rem',
+                    fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
                     letterSpacing: '0.12em',
                     textTransform: 'uppercase',
                     fontWeight: 500,
@@ -177,7 +177,7 @@ export default function AfricanCaseStudy({ caseStudy }) {
           <span
             style={{
               color: '#e8b85b',
-              fontSize: '0.66rem',
+              fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               fontWeight: 500,

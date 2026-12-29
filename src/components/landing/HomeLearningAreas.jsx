@@ -96,16 +96,16 @@ export default function HomeLearningAreas({ onSelect = () => {} }) {
 const AREAS_CSS = `
 .home-areas { padding: clamp(3rem, 6vw, 4.5rem) clamp(1rem, 5vw, 4rem); border-top: 1px solid rgba(232,184,91,0.1); }
 .ha-inner { max-width: 1112px; margin: 0 auto; }
-.ha-eyebrow { color: #e8b85b; font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; margin: 0 0 0.7rem; }
+.ha-eyebrow { color: #e8b85b; font-size: max(0.68rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; margin: 0 0 0.7rem; }
 .ha-heading { color: #f8f0df; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 400; line-height: 1.2; margin: 0 0 1.75rem; }
 .ha-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
 .ha-tile { display: flex; flex-direction: column; padding: 1.2rem 1.15rem 1.25rem; border: 1px solid rgba(232,184,91,0.2); border-radius: 10px; background: rgba(243,234,216,0.025); }
 .ha-tile.is-soon { border-style: dashed; }
 .ha-icon { color: #e8b85b; margin-bottom: 0.7rem; }
-.ha-number { margin: 0.55rem 0 0; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #e8b85b; }
+.ha-number { margin: 0.55rem 0 0; font-size: max(10.5px, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; color: #e8b85b; }
 .ha-title { color: #f8f0df; font-size: 1.08rem; font-weight: 500; line-height: 1.25; margin: 0 0 0.45rem; }
 .ha-desc { color: rgba(243,234,216,0.68); font-size: 0.82rem; line-height: 1.55; margin: 0 0 0.85rem; flex: 1; }
-.ha-count { color: #e8b85b; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
+.ha-count { color: #e8b85b; font-size: max(0.68rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; margin: 0 0 0.6rem; }
 .ha-tile.is-soon .ha-count { color: rgba(243,234,216,0.62); margin: 0; }
 .ha-button { align-self: flex-start; display: inline-flex; align-items: center; gap: 0.35rem; background: none; border: none; border-bottom: 1px solid rgba(232,184,91,0.6); padding: 0 0 2px; color: #f8f0df; font-size: 0.78rem; cursor: pointer; }
 .ha-button:hover { color: #e8b85b; }

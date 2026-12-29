@@ -7,7 +7,7 @@ const UI_TEXT = {
   pageBreadcrumbs: 'Page breadcrumbs',
 };
 
-const crumbStyle = { color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: '0.06em', fontWeight: 300 };
+const crumbStyle = { color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', fontWeight: 300 };
 const activeCrumbStyle = { ...crumbStyle, color: 'rgba(243,234,216,0.78)' };
 const linkCrumbStyle = { ...crumbStyle, color: 'rgba(232,184,91,0.75)', textDecoration: 'none' };
 const arrowStyle = { color: 'rgba(232,184,91,0.72)', margin: '0 0.4rem' };

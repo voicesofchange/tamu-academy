@@ -25,7 +25,7 @@ const cardStyle = {
 
 const eyebrowStyle = {
   color: '#e8b85b',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
   fontWeight: 500,

@@ -291,7 +291,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
         aria-live="polite"
         style={{ padding: '2.5rem', border: '1px solid rgba(232,184,91,0.28)', borderRadius: '4px', backgroundColor: 'rgba(232,184,91,0.03)', outline: 'none' }}
       >
-        <p className="font-body" style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.85rem' }}>
+        <p className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.85rem' }}>
           {c.received}
         </p>
         <h2 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, lineHeight: 1.25, margin: '0 0 1rem' }}>
@@ -305,7 +305,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
             <>
               <Link
                 to="/"
-                style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
+                style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
               >
                 {c.returnToHomepage}
               </Link>
@@ -314,13 +314,13 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
             <>
               <Link
                 to="/"
-                style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
+                style={{ display: 'inline-flex', alignItems: 'center', color: '#24150f', backgroundColor: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid #e8b85b', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
               >
                 {c.returnToHomepage}
               </Link>
               <Link
                 to="/courses"
-                style={{ display: 'inline-flex', alignItems: 'center', color: '#e8b85b', backgroundColor: 'transparent', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
+                style={{ display: 'inline-flex', alignItems: 'center', color: '#e8b85b', backgroundColor: 'transparent', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 500, border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', padding: '0.65rem 1.2rem' }}
               >
                 {c.exploreProgrammes}
               </Link>
@@ -468,7 +468,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
       <div style={fieldWrap}>
         <label htmlFor="field-message" style={labelStyle}>
           {c.message} <span aria-hidden="true" style={{ color: '#e8b85b' }}>*</span><span className="sr-only">{' '}{uiText.required}</span>
-          <span style={{ color: 'rgba(243,234,216,0.55)', fontWeight: 300, marginLeft: '0.5rem', fontSize: '0.72rem' }}>{c.messageHint}</span>
+          <span style={{ color: 'rgba(243,234,216,0.55)', fontWeight: 300, marginLeft: '0.5rem', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))' }}>{c.messageHint}</span>
         </label>
         <textarea
           id="field-message"
@@ -483,7 +483,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
         />
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
           <FieldError id="err-message" message={errors.message} />
-          <span id="msg-count" aria-live="polite" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.72rem', marginTop: '0.35rem', marginLeft: 'auto', flexShrink: 0 }}>
+          <span id="msg-count" aria-live="polite" style={{ color: 'rgba(243,234,216,0.55)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', marginTop: '0.35rem', marginLeft: 'auto', flexShrink: 0 }}>
             {form.message.length}/2000
           </span>
         </div>
@@ -510,7 +510,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
             type="checkbox"
             checked={form.updates_consent}
             onChange={set('updates_consent')}
-            style={{ marginTop: '0.2rem', accentColor: '#e8b85b', width: '16px', height: '16px', flexShrink: 0 }}
+            style={{ marginTop: '0.2rem', accentColor: '#e8b85b', width: '22px', height: '22px', flexShrink: 0 }}
           />
           <span className="font-body" style={{ color: 'rgba(243,234,216,0.68)', fontSize: '0.88rem', lineHeight: 1.6, fontWeight: 300 }}>
             {c.updatesConsent}
@@ -528,7 +528,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
             aria-required="true"
             aria-describedby={errors.privacy_acknowledgment ? 'err-privacy' : undefined}
             aria-invalid={!!errors.privacy_acknowledgment}
-            style={{ marginTop: '0.2rem', accentColor: '#e8b85b', width: '16px', height: '16px', flexShrink: 0 }}
+            style={{ marginTop: '0.2rem', accentColor: '#e8b85b', width: '22px', height: '22px', flexShrink: 0 }}
           />
           <span className="font-body" style={{ color: 'rgba(243,234,216,0.78)', fontSize: '0.88rem', lineHeight: 1.6, fontWeight: 300 }}>
             {c.privacyAck} <span aria-hidden="true" style={{ color: '#e8b85b' }}>*</span><span className="sr-only">{' '}{uiText.required}</span>
@@ -552,7 +552,7 @@ export default function ContactInquiryForm({ presetType = undefined, presetProgr
           display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
           color: status === 'submitting' ? 'rgba(26,19,14,0.6)' : '#24150f',
           backgroundColor: status === 'submitting' ? 'rgba(232,184,91,0.6)' : '#e8b85b',
-          fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase',
+          fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase',
           fontWeight: 500, fontFamily: "'DM Sans', sans-serif",
           border: '1px solid transparent', borderRadius: '2px', padding: '0.75rem 1.6rem',
           cursor: status === 'submitting' ? 'not-allowed' : 'pointer',

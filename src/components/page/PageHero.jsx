@@ -17,7 +17,7 @@ export default function PageHero({ eyebrow, heading, subheading }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className="font-body"
-            style={{ color: 'var(--tamu-gold)', fontSize: '11px', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 700, display: 'block', marginBottom: '1rem' }}
+            style={{ color: 'var(--tamu-gold)', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 700, display: 'block', marginBottom: '1rem' }}
           >
             {eyebrow}
           </motion.span>

@@ -15,7 +15,7 @@ const thStyle = {
   padding: '0.75rem 0.9rem',
   borderBottom: '1px solid rgba(232,184,91,0.28)',
   color: '#e8b85b',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -44,7 +44,7 @@ export default function QaScorecard() {
             {COURSES.map(course => (
               <th key={course.slug} style={thStyle}>
                 {course.title}
-                <span style={{ display: 'block', color: 'rgba(243,234,216,0.45)', fontSize: '0.62rem', letterSpacing: '0.06em', textTransform: 'none', fontWeight: 400 }}>
+                <span style={{ display: 'block', color: 'rgba(243,234,216,0.45)', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', textTransform: 'none', fontWeight: 400 }}>
                   {course.modules} {course.modules === 1 ? 'module' : 'modules'}
                 </span>
               </th>

@@ -20,7 +20,7 @@ const UI_TEXT = {
 const COURSE_SLUG = 'understanding-african-economies-and-the-global-system';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.97rem', lineHeight: 1.85, fontWeight: 300 };
-const eyebrowStyle = { color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 };
 
 const moduleLinkStyle = {
   display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
@@ -189,7 +189,7 @@ export default function EconomicsCourseCompletion() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flex: '1 1 auto', minWidth: '200px' }}>
                       <span aria-hidden="true" style={{
                         display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                        width: '1.5rem', height: '1.5rem', borderRadius: '50%', fontSize: '0.7rem', fontWeight: 600,
+                        width: '1.5rem', height: '1.5rem', borderRadius: '50%', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', fontWeight: 600,
                         color: m.completed ? '#24150f' : 'rgba(243,234,216,0.5)',
                         backgroundColor: m.completed ? '#e8b85b' : 'rgba(243,234,216,0.06)',
                         border: m.completed ? 'none' : '1px solid rgba(243,234,216,0.15)', flexShrink: 0,

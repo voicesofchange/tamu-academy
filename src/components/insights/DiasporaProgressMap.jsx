@@ -16,7 +16,7 @@ const liveBadgeStyle = {
   padding: '0.25rem 0.7rem',
   border: '1px solid rgba(232,184,91,0.3)',
   borderRadius: '20px',
-  fontSize: '0.62rem',
+  fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   color: '#e8b85b',
@@ -110,7 +110,7 @@ export default function DiasporaProgressMap({ data, courseLabels, t }) {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
-          <span style={{ color: '#e8b85b', fontSize: '0.65rem', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem', fontFamily: "'DM Sans', sans-serif" }}>
+          <span style={{ color: '#e8b85b', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem', fontFamily: "'DM Sans', sans-serif" }}>
             {t('insights.diasporaEyebrow')}
           </span>
           <h2 className="font-heading" style={{ color: '#f8f0df', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 400, lineHeight: 1.25, margin: 0 }}>
@@ -201,7 +201,7 @@ export default function DiasporaProgressMap({ data, courseLabels, t }) {
               <div style={{ color: liveFlash === 'enrollment' ? '#e8b85b' : '#f8f0df', fontSize: '1.3rem', fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, lineHeight: 1, transition: 'color 0.4s' }}>
                 {enrollmentCount}
               </div>
-              <div style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.6rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.2rem' }}>
+              <div style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.2rem' }}>
                 {t('insights.statEnrollments')}
               </div>
             </div>
@@ -209,7 +209,7 @@ export default function DiasporaProgressMap({ data, courseLabels, t }) {
               <div style={{ color: liveFlash === 'milestone' ? '#e8b85b' : '#f8f0df', fontSize: '1.3rem', fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, lineHeight: 1, transition: 'color 0.4s' }}>
                 {milestoneCount}
               </div>
-              <div style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.6rem', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.2rem' }}>
+              <div style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', textTransform: 'uppercase', letterSpacing: '0.1em', fontFamily: "'DM Sans', sans-serif", marginTop: '0.2rem' }}>
                 {t('insights.statCompletions')}
               </div>
             </div>
@@ -236,7 +236,7 @@ export default function DiasporaProgressMap({ data, courseLabels, t }) {
                   transition: 'background-color 0.5s',
                 }}
               >
-                <span style={{ color: '#e8b85b', fontSize: '0.7rem', fontFamily: "'DM Sans', sans-serif", fontWeight: 500, minWidth: '65px' }}>
+                <span style={{ color: '#e8b85b', fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))', fontFamily: "'DM Sans', sans-serif", fontWeight: 500, minWidth: '65px' }}>
                   {timeAgo(m.completed_at)}
                 </span>
                 <span style={{ color: 'rgba(243,234,216,0.75)', fontSize: '0.85rem', fontFamily: "'DM Sans', sans-serif", fontWeight: 400 }}>

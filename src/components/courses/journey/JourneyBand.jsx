@@ -60,7 +60,7 @@ export default function JourneyBand({ id = undefined, tone = 'dark', eyebrow = u
             className="font-body"
             style={{
               color: t.eyebrow,
-              fontSize: '11px',
+              fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
               fontWeight: 700,
               letterSpacing: '0.2em',
               textTransform: 'uppercase',

@@ -6,7 +6,7 @@ import { useModulePreview, usePreviewLabels } from '@/components/courses/preview
 import PreviewSignupCard from '@/components/courses/preview/PreviewSignupCard';
 
 const bodyText = { color: 'rgba(243,234,216,0.78)', fontSize: '0.95rem', lineHeight: 1.75, fontWeight: 300 };
-const eyebrow = { display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
+const eyebrow = { display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' };
 const button = {
   display: 'inline-flex', alignItems: 'center', gap: '0.5rem', color: '#24150f', fontSize: '0.78rem', letterSpacing: '0.06em',
   textTransform: 'uppercase', fontWeight: 600, border: 'none', borderRadius: '2px', padding: '0.7rem 1.4rem',
@@ -130,7 +130,7 @@ export default function TemplateLessonQuestions({ courseSlug, moduleRoute, lesso
         return (
           <fieldset key={question.id} style={{ border: 'none', margin: '0 0 1.4rem', padding: 0 }}>
             <legend className="font-body" style={{ ...bodyText, color: '#f8f0df', fontWeight: 400, marginBottom: '0.6rem', padding: 0 }}>
-              <span style={{ display: 'block', color: 'rgba(243,234,216,0.6)', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
+              <span style={{ display: 'block', color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
                 {index + 1}. {question.questionType === 'true_false' ? c.trueFalse : c.multipleChoice}
               </span>
               {question.prompt}
@@ -200,7 +200,7 @@ function QuestionList({ questions, c }) {
       {questions.map((question, index) => (
         <div key={question.id} style={{ margin: '0 0 1.1rem' }}>
           <p className="font-body" style={{ ...bodyText, color: '#f8f0df', margin: '0 0 0.4rem' }}>
-            <span style={{ display: 'block', color: 'rgba(243,234,216,0.6)', fontSize: '0.72rem', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
+            <span style={{ display: 'block', color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>
               {index + 1}. {question.questionType === 'true_false' ? c.trueFalse : c.multipleChoice}
             </span>
             {question.prompt}

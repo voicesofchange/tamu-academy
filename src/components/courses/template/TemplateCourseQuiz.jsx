@@ -149,7 +149,7 @@ export default function TemplateCourseQuiz({ courseSlug, moduleRoute, quiz, onPa
                   background: feedback.isCorrect ? 'rgba(232,184,91,0.06)' : 'rgba(232,149,92,0.06)',
                 }}
               >
-                <span className="font-body" style={{ display: 'block', color: feedback.isCorrect ? '#e8b85b' : '#e8955c', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
+                <span className="font-body" style={{ display: 'block', color: feedback.isCorrect ? '#e8b85b' : '#e8955c', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
                   {feedback.isCorrect ? c.correct : c.notThisOne}
                 </span>
                 <p className="font-body" style={{ ...bodyText, fontSize: '0.9rem', margin: 0 }}>{feedback.feedback}</p>

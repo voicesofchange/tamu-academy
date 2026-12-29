@@ -17,7 +17,7 @@ const ctaStyle = {
   padding: '13px 20px',
   borderRadius: '3px',
   textDecoration: 'none',
-  fontSize: '11.5px',
+  fontSize: 'max(11.5px, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.13em',
   textTransform: 'uppercase',
   display: 'inline-flex',
@@ -38,7 +38,7 @@ export default function WorkbookToolbar({ onPrint }) {
       className="no-print"
       style={{ padding: 'clamp(6.5rem, 11vw, 8rem) clamp(1.25rem, 5vw, 4rem) 1.75rem', maxWidth: '900px', margin: '0 auto' }}
     >
-      <span className="font-guide-body" style={{ display: 'block', color: '#C9961A', fontSize: '0.68rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600 }}>
+      <span className="font-guide-body" style={{ display: 'block', color: '#C9961A', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 600 }}>
         {uiText.printableEdition}
       </span>
       <h1 className="font-guide-heading" style={{ color: '#FBF5E8', fontWeight: 600, fontSize: 'clamp(1.7rem, 3.6vw, 2.4rem)', lineHeight: 1.15, margin: '0.6rem 0 0.85rem' }}>

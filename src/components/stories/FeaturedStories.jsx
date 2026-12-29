@@ -13,7 +13,7 @@ const cardStyle = {
 const badgeStyle = {
   display: 'inline-block',
   color: 'rgba(232,184,91,0.85)',
-  fontSize: '0.6rem',
+  fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.15em',
   textTransform: 'uppercase',
   fontWeight: 500,

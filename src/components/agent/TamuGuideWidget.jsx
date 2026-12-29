@@ -298,7 +298,7 @@ export default function TamuGuideWidget() {
 
             {/* Privacy notice */}
             <div style={{ padding: '0.5rem 1rem', borderBottom: '1px solid rgba(232,184,91,0.1)', backgroundColor: 'rgba(232,184,91,0.04)' }}>
-              <p className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: '0.68rem', lineHeight: 1.45, margin: 0 }}>
+              <p className="font-body" style={{ color: 'rgba(243,234,216,0.55)', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', lineHeight: 1.45, margin: 0 }}>
                 {PRIVACY_NOTICE}
               </p>
             </div>
@@ -324,7 +324,7 @@ export default function TamuGuideWidget() {
                           color: '#e8b85b',
                           borderRadius: '999px',
                           padding: '0.4rem 0.8rem',
-                          fontSize: '0.74rem',
+                          fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                           cursor: sending ? 'not-allowed' : 'pointer',
                           opacity: sending ? 0.5 : 1,
                           fontFamily: "'DM Sans', sans-serif",

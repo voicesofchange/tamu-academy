@@ -55,6 +55,6 @@ const STATS_CSS = `
 }
 .hs-stat { display: flex; flex-direction: column-reverse; }
 .hs-value { color: #e8b85b; font-size: clamp(2rem, 4vw, 2.7rem); font-weight: 400; line-height: 1; margin: 0 0 0.5rem; }
-.hs-label { color: rgba(243,234,216,0.65); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
+.hs-label { color: rgba(243,234,216,0.65); font-size: max(0.7rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
 @media (max-width: 639px) { .hs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 `;

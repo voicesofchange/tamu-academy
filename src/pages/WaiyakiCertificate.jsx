@@ -249,7 +249,7 @@ export default function WaiyakiCertificate() {
         >
           <span
             className="font-body"
-            style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}
+            style={{ color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 500 }}
           >
             {uiText.administratorPreviewNoCertificateRecord}
           </span>

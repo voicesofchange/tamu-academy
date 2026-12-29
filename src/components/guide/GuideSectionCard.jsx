@@ -123,7 +123,7 @@ export default function GuideSectionCard({ section, status = 'not_started', inde
             background: tone.background,
             borderRadius: '20px',
             padding: '5px 11px',
-            fontSize: '9.5px',
+            fontSize: 'max(9.5px, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             backdropFilter: 'blur(4px)',
@@ -169,7 +169,7 @@ export default function GuideSectionCard({ section, status = 'not_started', inde
               alignItems: 'center',
               gap: '6px',
               color: '#9b5d1d',
-              fontSize: '11px',
+              fontSize: 'max(11px, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.13em',
               textTransform: 'uppercase',
               textDecoration: 'none',
@@ -185,7 +185,7 @@ export default function GuideSectionCard({ section, status = 'not_started', inde
         ) : (
           <span
             className="font-guide-body"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: '#a89074', fontSize: '11px', letterSpacing: '0.13em', textTransform: 'uppercase', fontWeight: 500 }}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: '#a89074', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.13em', textTransform: 'uppercase', fontWeight: 500 }}
           >
             <Clock size={13} strokeWidth={1.6} />
             {ui.contentInPreparation}

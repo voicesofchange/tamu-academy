@@ -18,7 +18,7 @@ const headCell = {
   ...cell,
   borderTop: 'none',
   color: 'rgba(232,184,91,0.75)',
-  fontSize: '0.62rem',
+  fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.14em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -53,7 +53,7 @@ export default function TranslationCounts({ counts }) {
             textAlign: 'left',
             padding: '0.85rem 0.75rem 0.35rem',
             color: 'rgba(243,234,216,0.55)',
-            fontSize: '0.7rem',
+            fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
           }}

@@ -161,7 +161,7 @@ export default function SokoCourseProgress({ courseSlug = SAUTI_ZA_SOKO_COURSE_S
     <div aria-live="polite" role="status">
       <div style={{ marginBottom: '1.25rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.6rem' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {labels.courseOverallProgress}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '1rem', fontWeight: 500 }}>
@@ -221,7 +221,7 @@ export default function SokoCourseProgress({ courseSlug = SAUTI_ZA_SOKO_COURSE_S
 
       {progress.modulesComplete && (
         <div style={{ marginTop: '1.25rem', padding: '1.25rem 1.5rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.015)' }}>
-          <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
+          <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
             {labels.courseOptionalNextStep}
           </span>
           <p className="font-body" style={{ ...bodyText, fontSize: '0.92rem', marginBottom: '0.85rem' }}>

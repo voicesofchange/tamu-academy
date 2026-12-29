@@ -7,7 +7,7 @@ const chipStyle = (isActive) => ({
   borderRadius: '2px',
   backgroundColor: isActive ? 'var(--tamu-gold)' : 'transparent',
   color: isActive ? '#24150f' : 'rgba(243,234,216,0.75)',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
   fontWeight: isActive ? 600 : 500,
@@ -24,7 +24,7 @@ export default function DashboardGroupFilter({ groups, activeId, isPreviewing, o
   return (
     <div style={{ marginBottom: '1.5rem' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
-        <span className="font-body" style={{ color: 'rgba(243,234,216,0.6)', fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+        <span className="font-body" style={{ color: 'rgba(243,234,216,0.6)', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
           {labels.label}
         </span>
         <div role="group" aria-label={labels.label} style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
@@ -46,7 +46,7 @@ export default function DashboardGroupFilter({ groups, activeId, isPreviewing, o
             type="button"
             onClick={onReset}
             className="font-body"
-            style={{ background: 'none', border: 'none', padding: 0, color: 'var(--tamu-gold)', fontSize: '0.68rem', letterSpacing: '0.06em', textDecoration: 'underline', textUnderlineOffset: '3px', cursor: 'pointer' }}
+            style={{ background: 'none', border: 'none', padding: 0, color: 'var(--tamu-gold)', fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', textDecoration: 'underline', textUnderlineOffset: '3px', cursor: 'pointer' }}
           >
             {labels.backToMyGroup}
           </button>

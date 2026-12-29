@@ -209,7 +209,7 @@ export default function TemplateCourseLesson({ course, module, onRefresh }) {
                   background: 'rgba(232,184,91,0.05)',
                 }}
               >
-                <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
+                <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 600, marginBottom: '0.5rem' }}>
                   {c.pauseAndThink}
                 </span>
                 <p className="font-body" style={{ ...bodyText, margin: 0 }}>{section.pauseAndThink}</p>

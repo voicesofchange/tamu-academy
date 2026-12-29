@@ -224,7 +224,7 @@ const rise = (delay = 0) => ({
   transition: { duration: 0.8, ease: 'easeOut', delay },
 });
 
-const eyebrowStyle = (color) => ({ color, fontSize: '11px', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' });
+const eyebrowStyle = (color) => ({ color, fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' });
 
 /**
  * True for a catalog placeholder whose course is now live (its live card is
@@ -340,7 +340,7 @@ export default function Courses() {
               </ul>
               {area.id === 'economics-and-development' && (
                 <div style={{ marginTop: '2rem' }}>
-                  <span className="font-body" style={{ color: '#85561a', fontSize: '11px', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1rem' }}>{c.competencyTracks}</span>
+                  <span className="font-body" style={{ color: '#85561a', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '1rem' }}>{c.competencyTracks}</span>
                   {ECONOMICS_DEVELOPMENT_TRACKS.map((track) => {
                     const trackPs = pubStatus[track.courses?.[0]?.slug];
                     const trackStatus = trackPs && trackPs.isLive ? c.nowAvailable : track.status;
@@ -385,11 +385,11 @@ export default function Courses() {
             <div style={{ display: 'flex', gap: '48px', margin: '33px 0', flexWrap: 'wrap' }}>
               <div>
                 <strong className="font-heading" style={{ display: 'block', fontSize: '38px', fontWeight: 400, color: '#a8671e' }}>{String(c.courseAreas.length).padStart(2, '0')}</strong>
-                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statAreas}</span>
+                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statAreas}</span>
               </div>
               <div>
                 <strong className="font-heading" style={{ display: 'block', fontSize: '38px', fontWeight: 400, color: '#a8671e' }}>{String(c.courseComponents.length).padStart(2, '0')}</strong>
-                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statComponents}</span>
+                <span className="font-body" style={{ display: 'block', marginTop: '6px', color: '#6f5b4a', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.12em', textTransform: 'uppercase' }}>{c.statComponents}</span>
               </div>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
@@ -422,7 +422,7 @@ const CATALOG_CSS = `
 .cat-jump-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px; border: 1px solid rgba(232,184,91,0.4); background: rgba(36,21,15,0.55); color: #f8f0df; font-size: 0.82rem; text-decoration: none; }
 .cat-jump-link:hover { border-color: #e8b85b; }
 .cat-jump-link:focus-visible { outline: 2px solid #e8b85b; outline-offset: 2px; }
-.cat-jump-count { color: #e8b85b; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.cat-jump-count { color: #e8b85b; font-size: max(0.7rem, var(--tamu-text-floor, 0px)); letter-spacing: 0.06em; text-transform: uppercase; }
 .cat-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .cat-grid > li { display: flex; }
 .cat-grid > li > * { width: 100%; }

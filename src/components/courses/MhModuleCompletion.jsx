@@ -12,7 +12,7 @@ const bodyText = {
 
 const eyebrowStyle = {
   color: '#e8b85b',
-  fontSize: '0.6rem',
+  fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -186,7 +186,7 @@ function RequirementRow({ reqKey, label, note, status, doneLabel, pendingLabel }
         style={{
           marginLeft: 'auto',
           flexShrink: 0,
-          fontSize: '0.7rem',
+          fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.1em',
           textTransform: 'uppercase',
           fontWeight: 500,

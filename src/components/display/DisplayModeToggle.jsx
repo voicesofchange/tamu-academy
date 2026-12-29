@@ -108,7 +108,7 @@ export default function DisplayModeToggle({ variant = 'pill' }) {
         display: 'inline-flex',
         alignItems: 'center',
         gap: '0.35rem',
-        fontSize: '0.62rem',
+        fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
         letterSpacing: '0.14em',
         textTransform: 'uppercase',
         fontWeight: 500,

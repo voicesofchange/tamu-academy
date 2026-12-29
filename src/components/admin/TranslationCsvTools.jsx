@@ -10,7 +10,7 @@ const buttonStyle = {
   border: '1px solid rgba(232,184,91,0.4)',
   borderRadius: '2px',
   padding: '0.5rem 0.9rem',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
   fontWeight: 500,

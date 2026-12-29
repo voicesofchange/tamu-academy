@@ -9,7 +9,7 @@ const UI_TEXT = {
   moduleBreadcrumbs: 'Module breadcrumbs',
 };
 
-const crumbStyle = { color: 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: '0.06em', fontWeight: 300 };
+const crumbStyle = { color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.06em', fontWeight: 300 };
 const arrowStyle = { color: 'rgba(232,184,91,0.72)', margin: '0 0.4rem' };
 
 /**

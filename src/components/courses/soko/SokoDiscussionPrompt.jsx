@@ -24,7 +24,7 @@ const textareaStyle = {
 const buttonStyle = {
   border: '1px solid rgba(232,184,91,0.4)',
   padding: '0.6rem 1.5rem',
-  fontSize: '0.74rem',
+  fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
   fontWeight: 600,
   letterSpacing: '0.12em',
   textTransform: 'uppercase',
@@ -117,7 +117,7 @@ export default function SokoDiscussionPrompt({ courseSlug, moduleRoute, prompt, 
     >
       <span
         className="font-body"
-        style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.7rem' }}
+        style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.7rem' }}
       >
         {labels.discussionBadge}
       </span>

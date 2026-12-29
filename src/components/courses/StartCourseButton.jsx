@@ -139,7 +139,7 @@ export default function StartCourseButton({
         {showSignIn && (
           <span className="font-body" style={{ ...infoStyle, margin: 0, fontSize: '0.8rem' }}>
             {c.haveAccount}{' '}
-            <Link to={`/login?returnTo=${encodedReturnTo}`} style={smallLinkStyle}>{c.signIn}</Link>
+            <Link to={`/login?returnTo=${encodedReturnTo}`} className="tamu-tap" style={smallLinkStyle}>{c.signIn}</Link>
           </span>
         )}
       </div>

@@ -88,7 +88,7 @@ export default function ProgressSummaryStrip({ summary }) {
         >
           <span
             className="font-body"
-            style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.55rem' }}
+            style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.55rem' }}
           >
             {tile.label}
           </span>

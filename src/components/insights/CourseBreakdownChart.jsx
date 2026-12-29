@@ -1,7 +1,7 @@
 import React from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend, CartesianGrid } from 'recharts';
 
-const axisStyle = { fontSize: '0.72rem', fontFamily: "'DM Sans', sans-serif", fill: 'rgba(243,234,216,0.4)' };
+const axisStyle = { fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', fontFamily: "'DM Sans', sans-serif", fill: 'rgba(243,234,216,0.4)' };
 const tooltipContentStyle = {
   backgroundColor: '#24150f',
   border: '1px solid rgba(232,184,91,0.3)',

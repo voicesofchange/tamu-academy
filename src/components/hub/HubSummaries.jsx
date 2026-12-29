@@ -49,7 +49,7 @@ export default function HubSummaries() {
           <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
             {course.modules.map((module) => (
               <li key={module.title} style={{ padding: '0.9rem 0', borderTop: '1px solid rgba(232,184,91,0.12)' }}>
-                <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
+                <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.3rem' }}>
                   {module.number}
                 </span>
                 <span className="font-heading" style={{ color: '#f8f0df', fontSize: '1rem', fontWeight: 400, display: 'block', marginBottom: '0.35rem' }}>
@@ -69,7 +69,7 @@ export default function HubSummaries() {
 
           {course.milestone && (
             <div style={{ marginTop: '1.25rem' }}>
-              <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
+              <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.5rem' }}>
                 {uiText.appliedMilestone}
               </span>
               <span className="font-heading" style={{ color: '#f8f0df', fontSize: '1rem', fontWeight: 400, display: 'block', marginBottom: '0.35rem' }}>

@@ -25,7 +25,7 @@ const markButtonBase = {
   backgroundColor: 'transparent',
   border: '1px solid rgba(232,184,91,0.4)',
   padding: '0.4rem 0.9rem',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   fontWeight: 500,
   letterSpacing: '0.1em',
   textTransform: 'uppercase',
@@ -52,7 +52,7 @@ const SELECT_STYLE = {
   color: 'rgba(243,234,216,0.85)',
   border: '1px solid rgba(232,184,91,0.25)',
   borderRadius: '2px',
-  fontSize: '0.72rem',
+  fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
   fontFamily: 'inherit',
 };
 
@@ -244,19 +244,19 @@ export default function SokoModuleProgress({
               )}
 
               {isSelfAttested && isCompleted && (
-                <span className="font-body" style={{ color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, whiteSpace: 'nowrap' }}>
+                <span className="font-body" style={{ color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.1em', textTransform: 'uppercase', fontWeight: 500, whiteSpace: 'nowrap' }}>
                   {labels.progressCompleted}
                 </span>
               )}
 
               {isKnowledgeCheck && (
-                <span className="font-body" style={{ color: isCompleted ? '#e8b85b' : 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: isCompleted ? '0.1em' : 0, textTransform: isCompleted ? 'uppercase' : 'none', fontStyle: isCompleted ? 'normal' : 'italic', fontWeight: isCompleted ? 500 : 300, whiteSpace: 'nowrap' }}>
+                <span className="font-body" style={{ color: isCompleted ? '#e8b85b' : 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: isCompleted ? '0.1em' : 0, textTransform: isCompleted ? 'uppercase' : 'none', fontStyle: isCompleted ? 'normal' : 'italic', fontWeight: isCompleted ? 500 : 300, whiteSpace: 'nowrap' }}>
                   {isCompleted ? labels.progressPassed : labels.progressVerifiedByCheck}
                 </span>
               )}
 
               {isActivity && (
-                <span className="font-body" style={{ color: isCompleted ? '#e8b85b' : 'rgba(243,234,216,0.5)', fontSize: '0.72rem', letterSpacing: isCompleted ? '0.1em' : 0, textTransform: isCompleted ? 'uppercase' : 'none', fontStyle: isCompleted ? 'normal' : 'italic', fontWeight: isCompleted ? 500 : 300, whiteSpace: 'nowrap' }}>
+                <span className="font-body" style={{ color: isCompleted ? '#e8b85b' : 'rgba(243,234,216,0.5)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: isCompleted ? '0.1em' : 0, textTransform: isCompleted ? 'uppercase' : 'none', fontStyle: isCompleted ? 'normal' : 'italic', fontWeight: isCompleted ? 500 : 300, whiteSpace: 'nowrap' }}>
                   {isCompleted ? labels.progressSaved : labels.progressSaveSection}
                 </span>
               )}

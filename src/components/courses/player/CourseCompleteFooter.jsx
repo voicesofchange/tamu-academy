@@ -168,7 +168,7 @@ const FOOTER_CSS = `
 .tpl-footer-badge {
   margin-left: 0.6rem;
   color: #e8b85b;
-  font-size: 0.62rem;
+  font-size: max(0.62rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -182,7 +182,7 @@ const FOOTER_CSS = `
   border: 1px solid #e8b85b;
   border-radius: 3px;
   padding: 0.7rem 1.2rem;
-  font-size: 0.74rem;
+  font-size: max(0.74rem, var(--tamu-text-floor, 0px));
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-weight: 600;

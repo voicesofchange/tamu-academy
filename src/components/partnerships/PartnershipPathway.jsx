@@ -55,7 +55,7 @@ const cardStyle = {
 
 const ctaStyle = {
   color: 'var(--tamu-gold)',
-  fontSize: '0.68rem',
+  fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   textDecoration: 'none',
@@ -72,7 +72,7 @@ export default function PartnershipPathway() {
     <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
       <p
         className="font-body"
-        style={{ color: 'var(--tamu-gold)', fontSize: '0.65rem', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 0.85rem' }}
+        style={{ color: 'var(--tamu-gold)', fontSize: 'max(0.65rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.22em', textTransform: 'uppercase', fontWeight: 500, margin: '0 0 0.85rem' }}
       >
         {c.eyebrow}
       </p>
@@ -103,7 +103,7 @@ export default function PartnershipPathway() {
           >
             <span
               className="font-body"
-              style={{ color: 'var(--tamu-gold)', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.7rem' }}
+              style={{ color: 'var(--tamu-gold)', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500, display: 'block', marginBottom: '0.7rem' }}
             >
               {offer.audience}
             </span>

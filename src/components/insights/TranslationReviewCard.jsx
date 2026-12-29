@@ -20,7 +20,7 @@ export default function TranslationReviewCard() {
         className="font-body"
         style={{
           color: '#e8b85b',
-          fontSize: '0.62rem',
+          fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.18em',
           textTransform: 'uppercase',
           fontWeight: 500,
@@ -59,7 +59,7 @@ export default function TranslationReviewCard() {
           border: '1px solid #e8b85b',
           borderRadius: '2px',
           padding: '0.55rem 1rem',
-          fontSize: '0.7rem',
+          fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
           letterSpacing: '0.12em',
           textTransform: 'uppercase',
           textDecoration: 'none',

@@ -170,7 +170,7 @@ export default function LaunchLanding() {
             className="font-body launch-topnav-attr"
             style={{
               color: '#7f9c95',
-              fontSize: '0.6rem',
+              fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.18em',
               textTransform: 'uppercase',
               fontWeight: 400,
@@ -194,7 +194,7 @@ export default function LaunchLanding() {
             style={{
               color: '#24150f',
               backgroundColor: '#e8b85b',
-              fontSize: '0.7rem',
+              fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.16em',
               textTransform: 'uppercase',
               fontWeight: 500,
@@ -284,7 +284,7 @@ export default function LaunchLanding() {
                 display: 'inline-block',
                 color: '#24150f',
                 backgroundColor: '#e8b85b',
-                fontSize: '0.72rem',
+                fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                 letterSpacing: '0.18em',
                 textTransform: 'uppercase',
                 fontWeight: 500,
@@ -422,7 +422,7 @@ export default function LaunchLanding() {
                       display: 'inline-block',
                       color: '#24150f',
                       backgroundColor: '#e8b85b',
-                      fontSize: '0.72rem',
+                      fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                       letterSpacing: '0.18em',
                       textTransform: 'uppercase',
                       fontWeight: 500,
@@ -441,7 +441,7 @@ export default function LaunchLanding() {
                     className="font-body"
                     style={{
                       color: 'rgba(243,234,216,0.55)',
-                      fontSize: '0.74rem',
+                      fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                       lineHeight: 1.55,
                       fontWeight: 300,
                       margin: '0.85rem 0 0',
@@ -555,7 +555,7 @@ export default function LaunchLanding() {
                       style={{
                         color: status === 'submitting' ? 'rgba(26,19,14,0.6)' : '#24150f',
                         backgroundColor: status === 'submitting' ? 'rgba(232,184,91,0.6)' : '#e8b85b',
-                        fontSize: '0.72rem',
+                        fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
                         letterSpacing: '0.18em',
                         textTransform: 'uppercase',
                         fontWeight: 500,
@@ -656,7 +656,7 @@ export default function LaunchLanding() {
                       className="font-body"
                       style={{
                         color: 'rgba(232,184,91,0.95)',
-                        fontSize: '0.74rem',
+                        fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                         letterSpacing: '0.1em',
                         textTransform: 'uppercase',
                         textDecoration: 'none',
@@ -679,7 +679,7 @@ export default function LaunchLanding() {
                       background: 'none',
                       border: 'none',
                       color: 'rgba(232,184,91,0.85)',
-                      fontSize: '0.74rem',
+                      fontSize: 'max(0.74rem, var(--tamu-text-floor, 0px))',
                       letterSpacing: '0.12em',
                       textTransform: 'uppercase',
                       fontWeight: 500,
@@ -726,7 +726,7 @@ export default function LaunchLanding() {
           className="font-body"
           style={{
             color: '#7f9c95',
-            fontSize: '0.64rem',
+            fontSize: 'max(0.64rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 400,
@@ -739,7 +739,7 @@ export default function LaunchLanding() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.55)',
-            fontSize: '0.62rem',
+            fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.22em',
             textTransform: 'uppercase',
             fontWeight: 400,
@@ -752,7 +752,7 @@ export default function LaunchLanding() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.62)',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             lineHeight: 1.7,
             fontWeight: 300,
             margin: '0.75rem 0 0',
@@ -765,7 +765,7 @@ export default function LaunchLanding() {
           className="font-body"
           style={{
             color: 'rgba(243,234,216,0.62)',
-            fontSize: '0.7rem',
+            fontSize: 'max(0.7rem, var(--tamu-text-floor, 0px))',
             fontWeight: 300,
             margin: '0.3rem 0 0',
           }}
@@ -778,7 +778,7 @@ export default function LaunchLanding() {
             className="font-body"
             style={{
               color: 'rgba(232,184,91,0.85)',
-              fontSize: '0.64rem',
+              fontSize: 'max(0.64rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.18em',
               textTransform: 'uppercase',
               textDecoration: 'none',

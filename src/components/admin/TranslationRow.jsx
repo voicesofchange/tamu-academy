@@ -10,7 +10,7 @@ const STATUS_STYLE = {
 
 const labelStyle = {
   color: 'rgba(232,184,91,0.7)',
-  fontSize: '0.6rem',
+  fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
   letterSpacing: '0.16em',
   textTransform: 'uppercase',
   fontWeight: 500,
@@ -62,7 +62,7 @@ export default function TranslationRow({ row, saving, onSave }) {
             border: `1px solid ${meta.border}`,
             borderRadius: '999px',
             padding: '0.12rem 0.6rem',
-            fontSize: '0.6rem',
+            fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.12em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -136,7 +136,7 @@ export default function TranslationRow({ row, saving, onSave }) {
             border: '1px solid #e8b85b',
             borderRadius: '2px',
             padding: '0.42rem 0.85rem',
-            fontSize: '0.68rem',
+            fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -162,7 +162,7 @@ export default function TranslationRow({ row, saving, onSave }) {
               border: '1px solid rgba(232,184,91,0.35)',
               borderRadius: '2px',
               padding: '0.42rem 0.85rem',
-              fontSize: '0.68rem',
+              fontSize: 'max(0.68rem, var(--tamu-text-floor, 0px))',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
               fontWeight: 400,
@@ -175,7 +175,7 @@ export default function TranslationRow({ row, saving, onSave }) {
         )}
 
         {dirty && !saving && (
-          <span className="font-body" style={{ color: 'rgba(243,234,216,0.4)', fontSize: '0.72rem' }}>
+          <span className="font-body" style={{ color: 'rgba(243,234,216,0.4)', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))' }}>
             Unsaved changes
           </span>
         )}

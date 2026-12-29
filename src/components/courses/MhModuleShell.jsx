@@ -53,7 +53,7 @@ export default function MhModuleShell({ course, module: mod }) {
     alignItems: 'center',
     gap: '0.4rem',
     color: 'rgba(232,184,91,0.7)',
-    fontSize: '0.72rem',
+    fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
     letterSpacing: '0.16em',
     textTransform: 'uppercase',
     textDecoration: 'none',
@@ -114,7 +114,7 @@ export default function MhModuleShell({ course, module: mod }) {
       {/* Placeholder progress area — ready to display learner progress later.
           Shows no PII and no Care Map content. */}
       <div style={{ padding: '1.5rem 1.75rem', border: '1px dashed rgba(232,184,91,0.18)', borderRadius: '4px', backgroundColor: 'rgba(243,234,216,0.015)', marginBottom: '2.5rem' }}>
-        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.5rem' }}>
+        <span className="font-body" style={{ display: 'block', color: '#e8b85b', fontSize: 'max(0.6rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, marginBottom: '0.5rem' }}>
           {t('course.progress')}
         </span>
         <p className="font-body" style={{ ...bodyText, margin: 0, fontStyle: 'italic', color: 'rgba(243,234,216,0.55)' }}>

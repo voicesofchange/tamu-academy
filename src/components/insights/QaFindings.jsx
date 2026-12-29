@@ -42,10 +42,10 @@ export default function QaFindings() {
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
-                    <span style={{ color: priority.color, fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif", fontWeight: 500, border: `1px solid ${priority.color}`, borderRadius: '2px', padding: '0.15rem 0.5rem' }}>
+                    <span style={{ color: priority.color, fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif", fontWeight: 500, border: `1px solid ${priority.color}`, borderRadius: '2px', padding: '0.15rem 0.5rem' }}>
                       {finding.priority}
                     </span>
-                    <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif" }}>
+                    <span style={{ color: 'rgba(243,234,216,0.5)', fontSize: 'max(0.62rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.14em', textTransform: 'uppercase', fontFamily: "'DM Sans', sans-serif" }}>
                       {finding.category}
                     </span>
                   </div>

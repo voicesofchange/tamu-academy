@@ -89,7 +89,7 @@ export default function Profile() {
           {c.accountBody}
         </p>
         <div style={{ display: 'inline-flex', flexDirection: 'column', gap: '0.3rem', padding: '0.8rem 1.1rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '3px', backgroundColor: 'rgba(243,234,216,0.02)' }}>
-          <span className="font-body" style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.66rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: 'rgba(243,234,216,0.72)', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {c.emailLabel}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '0.92rem', fontWeight: 400 }}>

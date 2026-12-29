@@ -229,7 +229,7 @@ export default function KnowledgeCheck({
             borderRadius: '2px',
             background: allAnswered ? 'rgba(232,184,91,0.08)' : 'transparent',
             color: allAnswered ? '#e8b85b' : 'rgba(243,234,216,0.35)',
-            fontSize: '0.72rem',
+            fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))',
             letterSpacing: '0.16em',
             textTransform: 'uppercase',
             fontWeight: 500,
@@ -261,7 +261,7 @@ export default function KnowledgeCheck({
           <button
             type="button"
             onClick={handleRetry}
-            style={{ padding: '0.7rem 1.6rem', border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', background: 'transparent', color: '#e8b85b', fontSize: '0.72rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
+            style={{ padding: '0.7rem 1.6rem', border: '1px solid rgba(232,184,91,0.4)', borderRadius: '2px', background: 'transparent', color: '#e8b85b', fontSize: 'max(0.72rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500, cursor: 'pointer', fontFamily: 'inherit' }}
           >
             {c.tryAgain}
           </button>
