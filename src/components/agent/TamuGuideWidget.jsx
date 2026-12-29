@@ -244,6 +244,7 @@ export default function TamuGuideWidget() {
         aria-label={uiText.askTheTamuGuide}
         aria-expanded={open}
         className="font-body tamu-guide-trigger"
+        data-tamu-floating=""
         style={BTN_STYLE}
       >
         <MessageCircle size={16} aria-hidden="true" />

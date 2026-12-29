@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { LogOut, LogIn, UserPlus } from 'lucide-react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { LogOut, LogIn, UserPlus, ChevronLeft } from 'lucide-react';
+import { backTarget } from '@/lib/screen-navigation';
 import { useAuth } from '@/lib/AuthContext';
 import { useTranslation } from '@/lib/i18n';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
@@ -40,6 +41,7 @@ export default function TopNav() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
   const menuRef = useRef(null);
   const { isAuthenticated, logout, user } = useAuth();
   const { t } = useTranslation();
@@ -76,6 +78,16 @@ export default function TopNav() {
     document.addEventListener('keydown', handleKey);
     return () => document.removeEventListener('keydown', handleKey);
   }, [menuOpen]);
+
+  // Phones: child screens get a back button before the wordmark. It goes back
+  // through the app's history, or up to the parent page when this page was
+  // opened directly (see src/lib/screen-navigation.js).
+  const back = backTarget(location.pathname, window.history.state?.idx);
+  const goBack = () => {
+    if (!back) return;
+    if (back.type === 'history') navigate(-1);
+    else navigate(back.to);
+  };
 
   const handleSignOut = () => {
     setMenuOpen(false);
@@ -142,6 +154,12 @@ export default function TopNav() {
           padding: '0.85rem clamp(1.25rem, 5vw, 3.5rem)',
         }}
       >
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', minWidth: 0 }}>
+        {back && (
+          <button type="button" onClick={goBack} aria-label={t('nav.back')} className="tamu-back-btn">
+            <ChevronLeft size={24} aria-hidden="true" />
+          </button>
+        )}
         {/* Logo / wordmark */}
         <Link
           to="/"
@@ -156,6 +174,7 @@ export default function TopNav() {
         >
           Tamu <span style={{ color: '#e8b85b' }}>Academy</span>
         </Link>
+        </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem' }}>
           {/* Desktop account actions and controls */}
