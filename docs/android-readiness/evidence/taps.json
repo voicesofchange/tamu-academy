@@ -1,0 +1,218 @@
+[
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/",
+  "all": 59,
+  "nonInline": 24,
+  "s24": 11,
+  "s48": 22,
+  "ex": [
+   "Create Free Account → 158x18",
+   "Show these courses : Mind  135x22",
+   "Show these courses : Econo 135x22",
+   "Show these courses : Publi 135x22"
+  ],
+  "tinySizes": {
+   "10": 11,
+   "11": 29
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/courses",
+  "all": 55,
+  "nonInline": 19,
+  "s24": 9,
+  "s48": 18,
+  "ex": [
+   "EXPLORE THE COURSE → 157x20",
+   "EXPLORE THE COURSE → 157x20",
+   "CONNECT AS AN EDUCATOR → 318x16",
+   "DISCUSS INSTITUTIONAL ACCE 318x16"
+  ],
+  "tinySizes": {
+   "10": 17,
+   "11": 36
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/contact",
+  "all": 28,
+  "nonInline": 27,
+  "s24": 11,
+  "s48": 26,
+  "ex": [
+   "Home 34x15",
+   "INPUT 16x16",
+   "INPUT 16x16",
+   "EXPLORE COURSES → 153x17"
+  ],
+  "tinySizes": {
+   "10": 9,
+   "11": 2
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "all": 97,
+  "nonInline": 90,
+  "s24": 38,
+  "s48": 60,
+  "ex": [
+   "Sign in 39x17",
+   "Mental Health, Community a 228x15",
+   "Read the transcript 326x21",
+   "Open on YouTube 102x17"
+  ],
+  "tinySizes": {
+   "10": 43,
+   "11": 29
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/courses/government-analytics/module-1",
+  "all": 65,
+  "nonInline": 59,
+  "s24": 13,
+  "s48": 25,
+  "ex": [
+   "Sign in 39x17",
+   "Read the transcript 326x21",
+   "Sign in 39x17",
+   "Sign in 39x17"
+  ],
+  "tinySizes": {
+   "10": 31,
+   "11": 14
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 portrait",
+  "path": "/login",
+  "all": 6,
+  "nonInline": 5,
+  "s24": 1,
+  "s48": 1,
+  "ex": [
+   "Forgot password? 99x16"
+  ],
+  "tinySizes": {},
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/",
+  "all": 66,
+  "nonInline": 31,
+  "s24": 11,
+  "s48": 29,
+  "ex": [
+   "Create Free Account → 158x18",
+   "Show these courses : Mind  135x22",
+   "Show these courses : Econo 135x22",
+   "Show these courses : Publi 135x22"
+  ],
+  "tinySizes": {
+   "10": 11,
+   "11": 29
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/courses",
+  "all": 62,
+  "nonInline": 26,
+  "s24": 9,
+  "s48": 25,
+  "ex": [
+   "EXPLORE THE COURSE → 157x20",
+   "EXPLORE THE COURSE → 157x20",
+   "CONNECT AS AN EDUCATOR → 326x16",
+   "DISCUSS INSTITUTIONAL ACCE 326x16"
+  ],
+  "tinySizes": {
+   "10": 17,
+   "11": 36
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/contact",
+  "all": 35,
+  "nonInline": 34,
+  "s24": 11,
+  "s48": 33,
+  "ex": [
+   "Home 34x15",
+   "INPUT 16x16",
+   "INPUT 16x16",
+   "EXPLORE COURSES → 153x17"
+  ],
+  "tinySizes": {
+   "10": 9,
+   "11": 2
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/courses/mental-health-community-and-culture/module-1",
+  "all": 104,
+  "nonInline": 97,
+  "s24": 38,
+  "s48": 72,
+  "ex": [
+   "Sign in 39x17",
+   "Mental Health, Community a 228x15",
+   "Read the transcript 669x21",
+   "Open on YouTube 102x17"
+  ],
+  "tinySizes": {
+   "10": 43,
+   "11": 29
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/courses/government-analytics/module-1",
+  "all": 72,
+  "nonInline": 66,
+  "s24": 15,
+  "s48": 41,
+  "ex": [
+   "Sign in 39x17",
+   "Read the transcript 669x21",
+   "Sign in 39x17",
+   "Sign in 39x17"
+  ],
+  "tinySizes": {
+   "10": 31,
+   "11": 14
+  },
+  "overflow": false
+ },
+ {
+  "label": "Pixel 7 landscape",
+  "path": "/login",
+  "all": 6,
+  "nonInline": 5,
+  "s24": 1,
+  "s48": 1,
+  "ex": [
+   "Forgot password? 99x16"
+  ],
+  "tinySizes": {},
+  "overflow": false
+ }
+]
