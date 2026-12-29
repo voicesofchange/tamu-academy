@@ -29,6 +29,7 @@ export default {
     createAccount: 'Créer un compte',
     openMenu: 'Ouvrir le menu de navigation',
     closeMenu: 'Fermer le menu de navigation',
+    mainSections: "Sections principales",
   },
   hero: {
     eyebrow: 'Apprendre avec douceur, pour un monde meilleur',

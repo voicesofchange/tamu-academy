@@ -28,6 +28,7 @@ export default {
     createAccount: 'Fungua Akaunti',
     openMenu: 'Fungua menyu ya urambazaji',
     closeMenu: 'Funga menyu ya urambazaji',
+    mainSections: "Sehemu kuu",
   },
   hero: {
     eyebrow: 'Kujifunza Tamu kwa Ulimwengu Bora',

@@ -28,6 +28,7 @@ export default {
     createAccount: 'Create Account',
     openMenu: 'Open navigation menu',
     closeMenu: 'Close navigation menu',
+    mainSections: "Main sections",
   },
   hero: {
     eyebrow: 'Sweet Learning for a Better World',

@@ -770,8 +770,18 @@ select option {
 body {
   padding-top: env(safe-area-inset-top, 0px);
   padding-right: env(safe-area-inset-right, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + var(--tamu-tabbar-offset));
   padding-left: env(safe-area-inset-left, 0px);
+}
+
+/* The bottom tab bar (BottomTabBar.jsx) shows on phones only. Its height is
+   reserved below the page, and floating controls sit above it. */
+:root { --tamu-tabbar-h: 56px; --tamu-tabbar-offset: 0px; }
+@media (max-width: 767px) {
+  :root { --tamu-tabbar-offset: var(--tamu-tabbar-h); }
+}
+@media print {
+  :root { --tamu-tabbar-offset: 0px; }
 }
 .tamu-site-header {
   padding-top: env(safe-area-inset-top, 0px);

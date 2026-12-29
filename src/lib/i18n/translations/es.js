@@ -28,6 +28,7 @@ export default {
     createAccount: 'Crear Cuenta',
     openMenu: 'Abrir menú de navegación',
     closeMenu: 'Cerrar menú de navegación',
+    mainSections: "Secciones principales",
   },
   hero: {
     eyebrow: 'Aprendizaje Dulce para un Mundo Mejor',

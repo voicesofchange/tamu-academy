@@ -10,6 +10,7 @@ import { LanguageProvider } from '@/lib/i18n';
 import { DisplayModeProvider } from '@/lib/display-mode';
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
+import BottomTabBar from '@/components/navigation/BottomTabBar';
 import ProfileCompletionPrompt from '@/components/profile/ProfileCompletionPrompt';
 import SoftLaunchGate from '@/components/SoftLaunchGate';
 import AppLoadingSpinner from '@/components/AppLoadingSpinner';
@@ -279,6 +280,8 @@ function App() {
         <MotionConfig reducedMotion="user">
           <Router>
             <ScrollToTop />
+            {/* Phones only: the app's main destinations in a bottom tab bar. */}
+            <BottomTabBar />
             {/* The short, skippable profile prompt after a learner's first enrollment */}
             <RecordingPrivacyBoundary always>
               <ProfileCompletionPrompt />
