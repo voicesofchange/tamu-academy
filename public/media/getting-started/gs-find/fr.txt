@@ -1,0 +1,11 @@
+Il existe deux façons simples de trouver un cours.
+
+Sur la page d'accueil, recherchez un sujet, ou choisissez un domaine d'apprentissage pour afficher ses cours.
+
+La page Cours présente chaque cours par domaine d'apprentissage, et indique ceux qui sont ouverts et ceux qui sont encore en préparation.
+
+Chaque carte de cours indique son domaine, une courte description, le nombre de modules, la durée estimée et si un certificat est inclus. Sélectionnez une carte pour ouvrir le cours.
+
+La page du cours vous indique ce que vous apprendrez, comment les modules sont organisés, la durée estimée, les langues, et ce qu'il faut faire pour obtenir le certificat.
+
+Faites le tour.

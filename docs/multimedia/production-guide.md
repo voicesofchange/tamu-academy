@@ -105,3 +105,80 @@ python scripts/media/check_module_videos.py
 ```
 
 Environment: `DS_FONTS` (DM Sans and Cormorant static TTFs), `DS_KOKORO` (Kokoro model files), `DS_WORK`, `DS_WORKERS`, `DS_ASR` (Whisper tiny.en for sherpa-onnx).
+
+## 12. Multilingual narrated videos (Safari ya Utu and Getting Started)
+
+The Learner's Guide videos and the Getting Started videos use a second engine,
+`scripts/media/guide_videos/`, built for several languages at once.
+
+**One picture, separate voices.** Each video is a list of beats: a scene plus
+what is said in English, Kiswahili, Spanish and French. A beat lasts as long
+as its longest narration, so every language fits the same picture. The engine
+writes:
+- `master.mp4`, the picture with a silent audio track, so browsers show volume controls;
+- `<lang>.m4a`, the narration;
+- `<lang>.vtt` and `<lang>.txt`, the captions and the transcript;
+- `poster.jpg`.
+
+Screen-based videos (`localizedVisuals`, the Getting Started set) also get a
+`master-<lang>.mp4` for each language. It shows the site in that language,
+with the same timing.
+
+**The player.** `src/components/media/NarratedVideo.jsx` is the shared player.
+- Before play it shows only the poster.
+- It plays the video's master and keeps the narration for the site's language in step with it: play, pause, seek, speed, volume and mute.
+- It shows captions in the site's language, and the transcript on request.
+- If a language has no narration, it plays the English narration with captions and transcript in the site's language, and says so in a visible note. It never presents English audio as a translation.
+- It never autoplays or changes progress.
+
+**Kiswahili.** Kiswahili has captions and transcripts but no narration yet: no
+voice with an acceptable licence and quality was available offline. The Piper
+`sw_CD` voice is restricted to non-profit, educational and public-benefit use.
+The engine will add Kiswahili narration once a voice is approved and
+`GV_PIPER_SW` is set.
+
+**Pronunciation.** Kiswahili words and brand names are respelled for each
+voice only, through the `SAY` table in `engine.py`. Captions and transcripts
+keep the written form. Respellings approximate the Kiswahili; they do not
+change it.
+
+**Content rules.** Every statement comes from the published text:
+- for the guide, `src/lib/guide/sections.js`;
+- for Getting Started, the live site and the current code, checked when the screens were captured.
+
+The scripts quote no exercise answers and no learner data. Illustrative
+stories are labelled as illustrative. Proverbs appear exactly as the guide
+gives them, with no added origins or interpretations.
+
+**Screens.** `scripts/media/guide_videos/capture-screens.mjs` captures each
+screen in every language:
+- public pages from the live site, signed out;
+- signed-in pages from a local build with a synthetic learner, "Amani Example", whose data are held in memory.
+
+It records where each highlighted control sits in each language, so the
+highlight lands on the real button. Images the capture cannot reach are
+hidden, not shown broken.
+
+**Checks.** `check.py` checks each video:
+- each narration matches the video's length;
+- the captions end within the video;
+- each per-language master matches the main master;
+- the word error rate per language stays within its limit (en 15%, es 22%, fr 30%), using offline multilingual Whisper tiny.
+
+Kiswahili names and brand names count as errors, which is why the Spanish and
+French limits are higher. A fluent speaker should still review the translated
+scripts.
+
+**Social versions.** `promo.py` turns the trailer into 16:9, 1:1 and 9:16
+files for each language, with captions burned in, plus thumbnails. They are
+written to `media/promo/safari-ya-utu/` with descriptions and suggested posts.
+Nothing is posted automatically.
+
+```bash
+S=/path/to/tools
+GV_KOKORO=$S/kokoro GV_SCREENS=$S/screens python scripts/media/guide_videos/render.py --all              # guide videos
+GV_KOKORO=$S/kokoro GV_SCREENS=$S/screens python scripts/media/guide_videos/render.py --getting-started  # screens videos
+GV_ASR=$S/sherpa-onnx-whisper-tiny python scripts/media/guide_videos/check.py <ids>
+python scripts/media/guide_videos/promo.py
+python scripts/media/guide_videos/inventory.py   # docs/multimedia/learner-experience-inventory.md
+```

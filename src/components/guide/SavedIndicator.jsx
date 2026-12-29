@@ -16,7 +16,7 @@ export default function SavedIndicator({ state, tone = 'cream' }) {
   const label =
     state === 'saving' ? 'Saving…' : state === 'saved' ? 'Saved' : state === 'error' ? uiText.notSavedCheckYourConnection : uiText.answersSaveAsYouType;
 
-  const color = state === 'error' ? '#a4342a' : tone === 'dark' ? 'rgba(201,150,26,0.9)' : '#8A650B';
+  const color = state === 'error' ? '#a4342a' : tone === 'dark' ? 'rgba(201,150,26,0.9)' : '#7A5809';
 
   return (
     <span

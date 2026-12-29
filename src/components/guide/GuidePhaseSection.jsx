@@ -40,7 +40,7 @@ export default function GuidePhaseSection({ phase, progressMap = {}, isFirst = f
       }}
     >
       <div style={{ marginBottom: '2rem', maxWidth: '720px' }}>
-        <span className="font-guide-body" style={{ color: '#8A650B', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 700 }}>{fillTemplate(uiText.phase, { v0: phase.number, v1: phase.eyebrow })}</span>
+        <span className="font-guide-body" style={{ color: '#7A5809', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', letterSpacing: '0.2em', textTransform: 'uppercase', fontWeight: 700 }}>{fillTemplate(uiText.phase, { v0: phase.number, v1: phase.eyebrow })}</span>
         <h3 className="font-guide-heading" style={{ color: '#33241A', fontSize: 'clamp(1.6rem,3vw,2.3rem)', lineHeight: 1.15, fontWeight: 600, margin: '10px 0 0.7rem' }}>
           {phase.title}
         </h3>

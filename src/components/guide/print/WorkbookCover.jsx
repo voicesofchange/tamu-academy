@@ -14,7 +14,7 @@ const UI_TEXT = {
   aPrintedWorkbookLivesWherever: '{v0} A printed workbook lives wherever you keep it, so treat it the way you would any private notebook.',
 };
 
-const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { display: 'block', color: '#7A5809', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
 const labelStyle = { display: 'block', color: '#33241A', fontSize: '0.85rem', fontWeight: 500, margin: '0.95rem 0 0.5rem' };
 
 /** The opening spread of the printed workbook: title, owner lines, how to use it. */
@@ -30,7 +30,7 @@ export default function WorkbookCover() {
       <p className="font-guide-body" style={{ color: '#2A2119', fontSize: '0.95rem', lineHeight: 1.75, margin: '0 0 0.9rem' }}>
         {front.subtitle}
       </p>
-      <p className="font-guide-heading" style={{ color: '#8A650B', fontStyle: 'italic', fontSize: '1.05rem', margin: 0 }}>
+      <p className="font-guide-heading" style={{ color: '#7A5809', fontStyle: 'italic', fontSize: '1.05rem', margin: 0 }}>
         {GUIDE_PROVERB.sw} — {front.proverbMeaning} ({front.proverbLanguage})
       </p>
 

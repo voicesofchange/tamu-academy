@@ -140,7 +140,7 @@ export default function GuideSectionCard({ section, status = 'not_started', inde
         </h3>
         <p className="font-guide-body" style={{ fontSize: '12.5px', letterSpacing: '0.03em', color: '#8a7860', margin: '0 0 12px' }}>{fillTemplate(uiText.kiswahili, { v0: section.swahili })}</p>
         {section.proverb?.en && (
-          <p className="font-guide-heading" style={{ fontSize: '0.95rem', fontStyle: 'italic', color: '#8A650B', lineHeight: 1.5, margin: '0 0 18px', flex: 1 }}>
+          <p className="font-guide-heading" style={{ fontSize: '0.95rem', fontStyle: 'italic', color: '#7A5809', lineHeight: 1.5, margin: '0 0 18px', flex: 1 }}>
             {section.proverb.en}
           </p>
         )}

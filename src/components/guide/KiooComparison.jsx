@@ -68,7 +68,7 @@ export default function KiooComparison({ first, latest }) {
                 </td>
                 <td className="font-guide-body" style={{ ...creamText.body, padding: '0.75rem 0.6rem', verticalAlign: 'top', fontWeight: 500 }}>
                   {labelFor(row.after, frequencyScale)}
-                  {row.movedUp && <span style={{ color: '#8A650B', fontWeight: 600 }}> &uarr;</span>}
+                  {row.movedUp && <span style={{ color: '#7A5809', fontWeight: 600 }}> &uarr;</span>}
                 </td>
               </tr>
             ))}
@@ -95,7 +95,7 @@ export default function KiooComparison({ first, latest }) {
                 <span className="font-guide-body" style={{ ...creamText.eyebrow, display: 'block' }}>{ui.latestColumn}</span>
                 <span className="font-guide-body" style={{ ...creamText.body, fontWeight: 500 }}>
                   {labelFor(row.after, frequencyScale)}
-                  {row.movedUp && <span style={{ color: '#8A650B', fontWeight: 600 }}> &uarr;</span>}
+                  {row.movedUp && <span style={{ color: '#7A5809', fontWeight: 600 }}> &uarr;</span>}
                 </span>
               </div>
             </div>

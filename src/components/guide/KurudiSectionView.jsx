@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import SectionBanner from './SectionBanner';
+import GuideSectionVideo from './GuideSectionVideo';
 import FrameworkCards from './FrameworkCards';
 import SectionFooterNav from './SectionFooterNav';
 import KiooRatingForm from './KiooRatingForm';
@@ -97,6 +98,7 @@ export default function KurudiSectionView({ section }) {
   return (
     <div>
       <SectionBanner section={section} />
+      <GuideSectionVideo id={section.id} />
       <FrameworkCards framework={section.framework} />
 
       {loading ? (

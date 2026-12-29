@@ -1,0 +1,988 @@
+{
+ "intro": {
+  "id": "intro",
+  "duration": 195.5,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Understanding Safari ya Utu"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kuielewa Safari ya Utu"
+   },
+   "es": {
+    "audio": true,
+    "title": "Conoce Safari ya Utu"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Découvrir Safari ya Utu"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 1181206,
+   "en.txt": 2587,
+   "en.vtt": 4374,
+   "es.m4a": 1243024,
+   "es.txt": 2800,
+   "es.vtt": 4621,
+   "fr.m4a": 1312984,
+   "fr.txt": 3125,
+   "fr.vtt": 5048,
+   "master.mp4": 2974744,
+   "poster.jpg": 20960,
+   "sw.txt": 2592,
+   "sw.vtt": 4345
+  },
+  "beats": [
+   9.87,
+   18.79,
+   16.63,
+   11.64,
+   10.62,
+   18.32,
+   15.34,
+   10.85,
+   13.33,
+   12.39,
+   12.3,
+   11.17,
+   9.02,
+   13.88,
+   10.7
+  ],
+  "collection": "guide"
+ },
+ "karibu": {
+  "id": "karibu",
+  "duration": 120.7,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Karibu: beginning where you are"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Karibu: kuanzia ulipo"
+   },
+   "es": {
+    "audio": true,
+    "title": "Karibu: empezar donde estás"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Karibu : commencer là où vous êtes"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 756987,
+   "en.txt": 1707,
+   "en.vtt": 2888,
+   "es.m4a": 769938,
+   "es.txt": 1747,
+   "es.vtt": 2894,
+   "fr.m4a": 799595,
+   "fr.txt": 1917,
+   "fr.vtt": 3132,
+   "master.mp4": 1875235,
+   "poster.jpg": 20321,
+   "sw.txt": 1681,
+   "sw.vtt": 2692
+  },
+  "beats": [
+   12.13,
+   11.69,
+   25.97,
+   12.82,
+   11.84,
+   15.99,
+   17.61,
+   8.06,
+   4.0
+  ],
+  "collection": "guide"
+ },
+ "safari-yako": {
+  "id": "safari-yako",
+  "duration": 121.1,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Safari Yako: your journey"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Safari Yako: safari yako"
+   },
+   "es": {
+    "audio": true,
+    "title": "Safari Yako: tu viaje"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Safari Yako : votre parcours"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 729826,
+   "en.txt": 1644,
+   "en.vtt": 2688,
+   "es.m4a": 745462,
+   "es.txt": 1720,
+   "es.vtt": 2764,
+   "fr.m4a": 798241,
+   "fr.txt": 1937,
+   "fr.vtt": 3083,
+   "master.mp4": 1602961,
+   "poster.jpg": 22387,
+   "sw.txt": 1546,
+   "sw.vtt": 2556
+  },
+  "beats": [
+   8.44,
+   13.29,
+   6.63,
+   26.38,
+   13.35,
+   11.32,
+   11.49,
+   15.97,
+   7.12,
+   6.5
+  ],
+  "collection": "guide"
+ },
+ "kioo": {
+  "id": "kioo",
+  "duration": 123.0,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Kioo: the mirror"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kioo: tafakari ya stadi"
+   },
+   "es": {
+    "audio": true,
+    "title": "Kioo: el espejo"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Kioo : le miroir"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 764645,
+   "en.txt": 1723,
+   "en.vtt": 2700,
+   "es.m4a": 788242,
+   "es.txt": 1805,
+   "es.vtt": 2782,
+   "fr.m4a": 821505,
+   "fr.txt": 1998,
+   "fr.vtt": 3043,
+   "master.mp4": 1656240,
+   "poster.jpg": 18704,
+   "sw.txt": 1672,
+   "sw.vtt": 2649
+  },
+  "beats": [
+   7.57,
+   11.81,
+   21.07,
+   18.45,
+   22.22,
+   13.88,
+   18.64,
+   5.27,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "uthabiti": {
+  "id": "uthabiti",
+  "duration": 121.8,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Uthabiti: resilience"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Uthabiti: ustahimilivu"
+   },
+   "es": {
+    "audio": true,
+    "title": "Uthabiti: resiliencia"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Uthabiti : la résilience"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 698685,
+   "en.txt": 1589,
+   "en.vtt": 2532,
+   "es.m4a": 721436,
+   "es.txt": 1672,
+   "es.vtt": 2581,
+   "fr.m4a": 797132,
+   "fr.txt": 1931,
+   "fr.vtt": 3010,
+   "master.mp4": 1987054,
+   "poster.jpg": 20399,
+   "sw.txt": 1524,
+   "sw.vtt": 2433
+  },
+  "beats": [
+   8.85,
+   14.05,
+   20.28,
+   24.21,
+   15.31,
+   14.93,
+   12.62,
+   4.48,
+   6.5
+  ],
+  "collection": "guide"
+ },
+ "kutatua": {
+  "id": "kutatua",
+  "duration": 125.2,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Kutatua: solving problems"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kutatua: kutatua matatizo"
+   },
+   "es": {
+    "audio": true,
+    "title": "Kutatua: resolver problemas"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Kutatua : résoudre les problèmes"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 789845,
+   "en.txt": 1713,
+   "en.vtt": 2792,
+   "es.m4a": 820875,
+   "es.txt": 1865,
+   "es.vtt": 3012,
+   "fr.m4a": 841995,
+   "fr.txt": 2034,
+   "fr.vtt": 3215,
+   "master.mp4": 1927489,
+   "poster.jpg": 20272,
+   "sw.txt": 1730,
+   "sw.vtt": 2843
+  },
+  "beats": [
+   11.49,
+   14.26,
+   24.14,
+   18.15,
+   12.67,
+   20.37,
+   13.05,
+   6.95,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "sauti": {
+  "id": "sauti",
+  "duration": 129.2,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Sauti: communicating through relationship"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Sauti: mawasiliano kupitia mahusiano"
+   },
+   "es": {
+    "audio": true,
+    "title": "Sauti: comunicarse a través de las relaciones"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Sauti : communiquer par la relation"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 808376,
+   "en.txt": 1775,
+   "en.vtt": 2820,
+   "es.m4a": 808183,
+   "es.txt": 1851,
+   "es.vtt": 2896,
+   "fr.m4a": 859134,
+   "fr.txt": 2128,
+   "fr.vtt": 3343,
+   "master.mp4": 1548813,
+   "poster.jpg": 20136,
+   "sw.txt": 1741,
+   "sw.vtt": 2786
+  },
+  "beats": [
+   8.17,
+   15.72,
+   25.19,
+   15.61,
+   20.07,
+   16.46,
+   16.38,
+   7.53,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "utu": {
+  "id": "utu",
+  "duration": 142.1,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Utu: relationships and well-being"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Utu: mahusiano na ustawi"
+   },
+   "es": {
+    "audio": true,
+    "title": "Utu: relaciones y bienestar"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Utu : relations et bien-être"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 873823,
+   "en.txt": 1951,
+   "en.vtt": 3064,
+   "es.m4a": 884950,
+   "es.txt": 2062,
+   "es.vtt": 3141,
+   "fr.m4a": 964463,
+   "fr.txt": 2371,
+   "fr.vtt": 3722,
+   "master.mp4": 2157863,
+   "poster.jpg": 17348,
+   "sw.txt": 1885,
+   "sw.vtt": 3032
+  },
+  "beats": [
+   10.64,
+   20.71,
+   25.34,
+   16.44,
+   20.58,
+   19.22,
+   19.24,
+   5.86,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "ujima": {
+  "id": "ujima",
+  "duration": 132.5,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Ujima: money and community"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Ujima: fedha na jamii"
+   },
+   "es": {
+    "audio": true,
+    "title": "Ujima: dinero y comunidad"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Ujima : l'argent et la communauté"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 784976,
+   "en.txt": 1771,
+   "en.vtt": 2851,
+   "es.m4a": 829761,
+   "es.txt": 1915,
+   "es.vtt": 3029,
+   "fr.m4a": 899192,
+   "fr.txt": 2184,
+   "fr.vtt": 3400,
+   "master.mp4": 1946895,
+   "poster.jpg": 19010,
+   "sw.txt": 1677,
+   "sw.vtt": 2655
+  },
+  "beats": [
+   12.37,
+   20.13,
+   28.11,
+   19.13,
+   24.34,
+   17.19,
+   7.16,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "kidijitali": {
+  "id": "kidijitali",
+  "duration": 126.1,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Kidijitali: digital and AI essentials"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kidijitali: misingi ya kidijitali na akili bandia"
+   },
+   "es": {
+    "audio": true,
+    "title": "Kidijitali: lo esencial de lo digital y la IA"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Kidijitali : l'essentiel du numérique et de l'IA"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 781591,
+   "en.txt": 1725,
+   "en.vtt": 2736,
+   "es.m4a": 833803,
+   "es.txt": 1964,
+   "es.vtt": 3043,
+   "fr.m4a": 836452,
+   "fr.txt": 2039,
+   "fr.vtt": 3152,
+   "master.mp4": 1753404,
+   "poster.jpg": 20221,
+   "sw.txt": 1739,
+   "sw.vtt": 2750
+  },
+  "beats": [
+   6.86,
+   16.02,
+   36.86,
+   11.24,
+   18.75,
+   14.52,
+   11.54,
+   6.25,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "kurudi": {
+  "id": "kurudi",
+  "duration": 128.0,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Kurudi: returning to the mirror"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kurudi: kurejea kwenye kioo"
+   },
+   "es": {
+    "audio": true,
+    "title": "Kurudi: volver al espejo"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Kurudi : revenir au miroir"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 824683,
+   "en.txt": 1850,
+   "en.vtt": 2894,
+   "es.m4a": 799834,
+   "es.txt": 1883,
+   "es.vtt": 2927,
+   "fr.m4a": 826783,
+   "fr.txt": 2088,
+   "fr.vtt": 3234,
+   "master.mp4": 1727019,
+   "poster.jpg": 20469,
+   "sw.txt": 1896,
+   "sw.vtt": 3008
+  },
+  "beats": [
+   5.16,
+   11.18,
+   12.41,
+   22.73,
+   9.36,
+   26.71,
+   11.17,
+   16.85,
+   8.38,
+   3.5
+  ],
+  "collection": "guide"
+ },
+ "trailer": {
+  "id": "trailer",
+  "duration": 40.9,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Safari ya Utu: the journey of humanness"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Safari ya Utu: safari ya ubinadamu"
+   },
+   "es": {
+    "audio": true,
+    "title": "Safari ya Utu: el viaje de nuestra humanidad"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Safari ya Utu : le voyage de notre humanité"
+   }
+  },
+  "masters": [],
+  "bytes": {
+   "en.m4a": 234859,
+   "en.txt": 494,
+   "en.vtt": 828,
+   "es.m4a": 234468,
+   "es.txt": 522,
+   "es.vtt": 856,
+   "fr.m4a": 262155,
+   "fr.txt": 580,
+   "fr.vtt": 948,
+   "master.mp4": 707668,
+   "poster.jpg": 20960,
+   "sw.txt": 508,
+   "sw.vtt": 842
+  },
+  "beats": [
+   4.37,
+   8.02,
+   11.9,
+   5.35,
+   3.96,
+   6.74
+  ],
+  "collection": "guide"
+ },
+ "gs-welcome": {
+  "id": "gs-welcome",
+  "duration": 66.6,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Welcome to Tamu Academy"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Karibu Tamu Academy"
+   },
+   "es": {
+    "audio": true,
+    "title": "Bienvenida a Tamu Academy"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Bienvenue à Tamu Academy"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 396607,
+   "en.txt": 812,
+   "en.vtt": 1350,
+   "es.m4a": 408938,
+   "es.txt": 908,
+   "es.vtt": 1480,
+   "fr.m4a": 438424,
+   "fr.txt": 986,
+   "fr.vtt": 1558,
+   "master-es.mp4": 1275065,
+   "master-fr.mp4": 1265592,
+   "master-sw.mp4": 1273901,
+   "master.mp4": 1270761,
+   "poster.jpg": 22750,
+   "sw.txt": 859,
+   "sw.vtt": 1397
+  },
+  "beats": [
+   9.47,
+   11.35,
+   20.07,
+   13.48,
+   8.1,
+   3.5
+  ],
+  "collection": "getting-started"
+ },
+ "gs-find": {
+  "id": "gs-find",
+  "duration": 46.0,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Find your next course"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Pata kozi yako inayofuata"
+   },
+   "es": {
+    "audio": true,
+    "title": "Encuentra tu próximo curso"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Trouvez votre prochain cours"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 270732,
+   "en.txt": 612,
+   "en.vtt": 946,
+   "es.m4a": 277748,
+   "es.txt": 649,
+   "es.vtt": 1017,
+   "fr.m4a": 292162,
+   "fr.txt": 684,
+   "fr.vtt": 1086,
+   "master-es.mp4": 1124922,
+   "master-fr.mp4": 1125089,
+   "master-sw.mp4": 1115463,
+   "master.mp4": 1128126,
+   "poster.jpg": 20675,
+   "sw.txt": 577,
+   "sw.vtt": 945
+  },
+  "beats": [
+   4.0,
+   7.12,
+   8.68,
+   11.86,
+   10.73,
+   3.0
+  ],
+  "collection": "getting-started"
+ },
+ "gs-account": {
+  "id": "gs-account",
+  "duration": 49.5,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Create your account"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Fungua akaunti yako"
+   },
+   "es": {
+    "audio": true,
+    "title": "Crea tu cuenta"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Créez votre compte"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 251868,
+   "en.txt": 576,
+   "en.vtt": 944,
+   "es.m4a": 299093,
+   "es.txt": 676,
+   "es.vtt": 1044,
+   "fr.m4a": 317928,
+   "fr.txt": 743,
+   "fr.vtt": 1247,
+   "master-es.mp4": 686502,
+   "master-fr.mp4": 693292,
+   "master-sw.mp4": 694172,
+   "master.mp4": 686985,
+   "poster.jpg": 22487,
+   "sw.txt": 619,
+   "sw.vtt": 987
+  },
+  "beats": [
+   11.13,
+   9.47,
+   6.61,
+   8.06,
+   10.64,
+   3.0
+  ],
+  "collection": "getting-started"
+ },
+ "gs-start": {
+  "id": "gs-start",
+  "duration": 33.9,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Start learning"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Anza kujifunza"
+   },
+   "es": {
+    "audio": true,
+    "title": "Empieza a aprender"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Commencez à apprendre"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 182322,
+   "en.txt": 410,
+   "en.vtt": 711,
+   "es.m4a": 201991,
+   "es.txt": 458,
+   "es.vtt": 759,
+   "fr.m4a": 195915,
+   "fr.txt": 466,
+   "fr.vtt": 767,
+   "master-es.mp4": 557037,
+   "master-fr.mp4": 541439,
+   "master-sw.mp4": 554005,
+   "master.mp4": 554522,
+   "poster.jpg": 20633,
+   "sw.txt": 393,
+   "sw.vtt": 661
+  },
+  "beats": [
+   4.37,
+   4.07,
+   15.63,
+   6.27,
+   3.0
+  ],
+  "collection": "getting-started"
+ },
+ "gs-inside": {
+  "id": "gs-inside",
+  "duration": 44.2,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Inside a Tamu Academy course"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Ndani ya kozi ya Tamu Academy"
+   },
+   "es": {
+    "audio": true,
+    "title": "Dentro de un curso de Tamu Academy"
+   },
+   "fr": {
+    "audio": true,
+    "title": "À l'intérieur d'un cours Tamu Academy"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 253245,
+   "en.txt": 577,
+   "en.vtt": 945,
+   "es.m4a": 272901,
+   "es.txt": 644,
+   "es.vtt": 978,
+   "fr.m4a": 277078,
+   "fr.txt": 668,
+   "fr.vtt": 1002,
+   "master-es.mp4": 950165,
+   "master-fr.mp4": 948882,
+   "master-sw.mp4": 947436,
+   "master.mp4": 944967,
+   "poster.jpg": 20466,
+   "sw.txt": 571,
+   "sw.vtt": 905
+  },
+  "beats": [
+   3.79,
+   6.12,
+   15.65,
+   9.7,
+   5.37,
+   3.0
+  ],
+  "collection": "getting-started"
+ },
+ "gs-pace": {
+  "id": "gs-pace",
+  "duration": 39.1,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Learn at your own pace"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Jifunze kwa mwendo wako"
+   },
+   "es": {
+    "audio": true,
+    "title": "Aprende a tu ritmo"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Apprenez à votre rythme"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 222034,
+   "en.txt": 500,
+   "en.vtt": 801,
+   "es.m4a": 240235,
+   "es.txt": 549,
+   "es.vtt": 884,
+   "fr.m4a": 242702,
+   "fr.txt": 569,
+   "fr.vtt": 870,
+   "master-es.mp4": 540865,
+   "master-fr.mp4": 529949,
+   "master-sw.mp4": 528460,
+   "master.mp4": 528297,
+   "poster.jpg": 20858,
+   "sw.txt": 542,
+   "sw.vtt": 877
+  },
+  "beats": [
+   4.41,
+   8.02,
+   7.91,
+   15.14,
+   3.0
+  ],
+  "collection": "getting-started"
+ },
+ "gs-complete": {
+  "id": "gs-complete",
+  "duration": 45.2,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Complete your course"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kamilisha kozi yako"
+   },
+   "es": {
+    "audio": true,
+    "title": "Completa tu curso"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Terminez votre cours"
+   }
+  },
+  "masters": [
+   "en",
+   "sw",
+   "es",
+   "fr"
+  ],
+  "bytes": {
+   "en.m4a": 264323,
+   "en.txt": 556,
+   "en.vtt": 891,
+   "es.m4a": 267160,
+   "es.txt": 602,
+   "es.vtt": 937,
+   "fr.m4a": 293653,
+   "fr.txt": 663,
+   "fr.vtt": 1032,
+   "master-es.mp4": 658729,
+   "master-fr.mp4": 655688,
+   "master-sw.mp4": 656837,
+   "master.mp4": 669185,
+   "poster.jpg": 21017,
+   "sw.txt": 557,
+   "sw.vtt": 892
+  },
+  "beats": [
+   3.96,
+   12.13,
+   12.26,
+   12.5,
+   3.73
+  ],
+  "collection": "getting-started"
+ }
+}
