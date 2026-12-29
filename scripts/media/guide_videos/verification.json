@@ -1,0 +1,35 @@
+{
+ "intro": {
+  "master": 166.9,
+  "languages": {
+   "en": {
+    "captionsEnd": 165.8,
+    "captionsWithinVideo": true,
+    "audio": 166.9,
+    "audioMatchesVideo": true,
+    "wer": 0.099,
+    "werOk": true
+   },
+   "sw": {
+    "captionsEnd": 165.7,
+    "captionsWithinVideo": true
+   },
+   "es": {
+    "captionsEnd": 165.6,
+    "captionsWithinVideo": true,
+    "audio": 166.9,
+    "audioMatchesVideo": true,
+    "wer": 0.129,
+    "werOk": true
+   },
+   "fr": {
+    "captionsEnd": 165.7,
+    "captionsWithinVideo": true,
+    "audio": 166.9,
+    "audioMatchesVideo": true,
+    "wer": 0.266,
+    "werOk": false
+   }
+  }
+ }
+}

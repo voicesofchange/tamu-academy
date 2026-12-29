@@ -23,7 +23,7 @@ const UI_TEXT = {
  * the takeaways and the closing reflection. Used by the printable workbook.
  */
 
-const eyebrowStyle = { display: 'block', color: '#8A650B', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
+const eyebrowStyle = { display: 'block', color: '#7A5809', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 };
 const headingStyle = { color: '#33241A', fontWeight: 500 };
 const bodyStyle = { color: '#2A2119', fontSize: '0.9rem', lineHeight: 1.75 };
 const labelStyle = { display: 'block', color: '#33241A', fontSize: '0.85rem', fontWeight: 500, margin: '0.95rem 0 0.5rem' };
@@ -49,7 +49,7 @@ export default function WorkbookSection({ section: sourceSection }) {
           {section.english}
         </h2>
         {section.proverb && (
-          <p className="font-guide-heading" style={{ color: '#8A650B', fontStyle: 'italic', fontSize: '0.95rem', margin: '0.5rem 0 0' }}>
+          <p className="font-guide-heading" style={{ color: '#7A5809', fontStyle: 'italic', fontSize: '0.95rem', margin: '0.5rem 0 0' }}>
             {section.proverb.sw} — {section.proverb.en}
           </p>
         )}

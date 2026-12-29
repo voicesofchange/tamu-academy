@@ -300,4 +300,17 @@ export default {
     privacyLink: "Soma Sera yetu ya Faragha",
     footerLink: "Futa Akaunti",
   },
+  // Narrated guide and orientation videos (src/components/media/NarratedVideo.jsx).
+  media: {
+    length: "Muda: {time}",
+    play: "Cheza video ({time})",
+    narrationFallback: "Masimulizi kwa Kiingereza, pamoja na manukuu na nakala kwa {language}.",
+    videoFailed: "Video haikuweza kuchezwa kwenye muunganisho huu. Nakala ya maandishi ina maudhui yale yale.",
+    readTranscript: "Soma nakala ya maandishi",
+    loadingTranscript: "Inapakia nakala ya maandishi…",
+    transcriptFailed: "Nakala ya maandishi haikuweza kupakiwa.",
+    guideIntroEyebrow: "Filamu ya utangulizi",
+    guideSectionEyebrow: "Video ya kuandamana",
+    guideNote: "Ni hiari. Kutazama hakubadilishi maendeleo yako, na kila unachohitaji kiko kwenye ukurasa huu.",
+  },
 };

@@ -300,4 +300,17 @@ export default {
     privacyLink: "Read our Privacy Policy",
     footerLink: "Delete Account",
   },
+  // Narrated guide and orientation videos (src/components/media/NarratedVideo.jsx).
+  media: {
+    length: "Length: {time}",
+    play: "Play the video ({time})",
+    narrationFallback: "Narration in English, with captions and a transcript in {language}.",
+    videoFailed: "The video could not be played on this connection. The transcript covers the same material.",
+    readTranscript: "Read the transcript",
+    loadingTranscript: "Loading the transcript…",
+    transcriptFailed: "The transcript could not be loaded.",
+    guideIntroEyebrow: "Introductory film",
+    guideSectionEyebrow: "Companion video",
+    guideNote: "Optional. Watching does not change your progress, and everything you need is on this page.",
+  },
 };

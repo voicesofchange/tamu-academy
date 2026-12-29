@@ -1,0 +1,54 @@
+{
+ "intro": {
+  "id": "intro",
+  "duration": 166.9,
+  "languages": {
+   "en": {
+    "audio": true,
+    "title": "Understanding Safari ya Utu"
+   },
+   "sw": {
+    "audio": false,
+    "title": "Kuielewa Safari ya Utu"
+   },
+   "es": {
+    "audio": true,
+    "title": "Conoce Safari ya Utu"
+   },
+   "fr": {
+    "audio": true,
+    "title": "Découvrir Safari ya Utu"
+   }
+  },
+  "bytes": {
+   "en.m4a": 1001845,
+   "en.txt": 2200,
+   "en.vtt": 3717,
+   "es.m4a": 1055149,
+   "es.txt": 2372,
+   "es.vtt": 3923,
+   "fr.m4a": 1120212,
+   "fr.txt": 2649,
+   "fr.vtt": 4302,
+   "master.mp4": 2641935,
+   "poster.jpg": 20960,
+   "sw.txt": 2201,
+   "sw.vtt": 3684
+  },
+  "beats": [
+   10.26,
+   18.79,
+   16.63,
+   11.64,
+   10.62,
+   15.27,
+   13.33,
+   12.84,
+   12.13,
+   11.17,
+   9.02,
+   13.88,
+   10.7
+  ]
+ }
+}
