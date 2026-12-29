@@ -8,7 +8,7 @@ This audit did none of them.
 | Item | IDs | Effort |
 |---|---|---|
 | Confirm with Base44 that tamuacademy.org can serve a custom `/.well-known/assetlinks.json`. If not, decide the fallback before any Android work. | R8 | S + vendor time |
-| Build account deletion: in-app path, `/delete-account` web page, data cascade, certificate policy, tests, four languages | A-1 | M–L |
+| ~~Build account deletion~~ **Built 29 Dec 2026**; still to verify on the live site with a test account | A-1 | Done (verify: S) |
 | Update the Privacy Policy (deletion, email-open tracking, Sheets exports, fonts, analytics, retention, age), publish Terms of Use, write the moderation procedure | P-1 to P-7, C-1 to C-3 | M |
 | Start organization verification: D-U-N-S number, then Play Console organization account for Waiyaki House LLC | ACC-1 | S + 1–4 weeks of verification |
 

@@ -5,7 +5,7 @@ Play production release.
 
 | ID | Finding | Evidence | Severity | Affected functionality | Resolution | Effort | Dependency | Before publication? |
 |---|---|---|---|---|---|---|---|---|
-| A-1 | No Tamu Academy account deletion, in-app or on the web | Code search; Privacy Policy wording ([07](07-account-deletion.md)) | **Critical** | Account management; Play policy R12; Data safety | Self-service deletion, a `/delete-account` web page, record cascade, policy update | M–L | Base44 user-removal capability | **Yes** |
+| A-1 | No Tamu Academy account deletion, in-app or on the web | Code search; Privacy Policy wording ([07](07-account-deletion.md)) | **Critical** | Account management; Play policy R12; Data safety | **Built (29 Dec 2026):** self-service deletion, `/delete-account` page, record cascade, policy paragraph. Live verification pending. | M–L | Base44 user-removal capability | **Yes**: verify live |
 | R8 | `/.well-known/assetlinks.json` is answered by the platform with `[]` | Live HTTP check ([01](01-architecture.md)) | **High** (unverified) | TWA verification; full-screen app | Confirm with Base44 that a custom file can be served, then publish the Play signing fingerprint | S, plus vendor time | Base44 support | **Yes** |
 | P-2 | Email-open tracking not disclosed | `trackEmailOpen`; Privacy Policy | High | Privacy Policy accuracy; Data safety | Disclose it; offer an opt-out | S | Copy review | **Yes** |
 | P-3 | Google Sheets exports of name, email and progress not disclosed | `exportCourseCompletionsToSheet`, `exportModuleProgressToSheet` | High | Privacy Policy accuracy | Disclose Google as a processor, or remove email addresses from exports | S | n/a | **Yes** |

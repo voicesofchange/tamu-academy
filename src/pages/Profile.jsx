@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import PageMeta from '@/components/seo/PageMeta';
 import PageLayout from '@/components/page/PageLayout';
@@ -6,6 +6,8 @@ import PageHero from '@/components/page/PageHero';
 import PageSection from '@/components/page/PageSection';
 import ProfileForm from '@/components/profile/ProfileForm';
 import EmailPreferencesCard from '@/components/profile/EmailPreferencesCard';
+import DeleteAccountCard from '@/components/profile/DeleteAccountCard';
+import { useTranslation } from '@/lib/i18n';
 import { useAuth } from '@/lib/AuthContext';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
@@ -33,8 +35,17 @@ const CONTENT = {
 
 export default function Profile() {
   const { content: c } = useTranslatedContent('profile', CONTENT);
+  const { t } = useTranslation();
   const { user } = useAuth();
   const navigate = useNavigate();
+
+  // Links from /delete-account open #delete-account; the section renders after
+  // the signed-in user loads, so scroll once it exists.
+  useEffect(() => {
+    if (window.location.hash !== '#delete-account') return undefined;
+    const timer = window.setTimeout(() => document.getElementById('delete-account')?.scrollIntoView(), 400);
+    return () => window.clearTimeout(timer);
+  }, []);
   const urlParams = new URLSearchParams(window.location.search);
   const isOnboarding = urlParams.get('onboarding') === '1';
 
@@ -78,13 +89,17 @@ export default function Profile() {
           {c.accountBody}
         </p>
         <div style={{ display: 'inline-flex', flexDirection: 'column', gap: '0.3rem', padding: '0.8rem 1.1rem', border: '1px solid rgba(232,184,91,0.22)', borderRadius: '3px', backgroundColor: 'rgba(243,234,216,0.02)' }}>
-          <span className="font-body" style={{ color: 'rgba(243,234,216,0.5)', fontSize: '0.66rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
+          <span className="font-body" style={{ color: 'rgba(243,234,216,0.72)', fontSize: '0.66rem', letterSpacing: '0.16em', textTransform: 'uppercase', fontWeight: 500 }}>
             {c.emailLabel}
           </span>
           <span className="font-body" style={{ color: '#f8f0df', fontSize: '0.92rem', fontWeight: 400 }}>
             {user?.email || '—'}
           </span>
         </div>
+      </PageSection>
+
+      <PageSection id="delete-account" eyebrow={t('accountDeletion.sectionEyebrow')} heading={t('accountDeletion.sectionHeading')}>
+        <DeleteAccountCard email={user?.email} />
       </PageSection>
     </PageLayout>
   );

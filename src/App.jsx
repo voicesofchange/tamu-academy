@@ -68,6 +68,7 @@ import {
   Connections,
   PartnershipInquiry,
   Privacy,
+  DeleteAccount,
   Profile,
   ProgressDashboard,
   RemotePathway,
@@ -254,6 +255,8 @@ const AuthenticatedApp = () => {
       {/* Tamu Connections: public introduction; members sign in inside the page. */}
       <Route path="/connections/*" element={<Connections />} />
       <Route path="/privacy" element={<Privacy />} />
+      {/* Public account deletion page: Google Play links to it; works signed out. */}
+      <Route path="/delete-account" element={<DeleteAccount />} />
       <Route path="/partnership-inquiry" element={<PartnershipInquiry />} />
       {/* Retired routes — redirects */}
       <Route path="/programmes" element={<Navigate to="/courses" replace />} />

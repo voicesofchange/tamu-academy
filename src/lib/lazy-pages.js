@@ -76,6 +76,7 @@ export const TranslationReview = lazyPage(() => import('@/pages/TranslationRevie
 export const AdminCapstoneReview = lazyPage(() => import('@/pages/AdminCapstoneReview'));
 export const Contact = lazyPage(() => import('@/pages/Contact'));
 export const Privacy = lazyPage(() => import('@/pages/Privacy'));
+export const DeleteAccount = lazyPage(() => import('@/pages/DeleteAccount'));
 export const PartnershipInquiry = lazyPage(() => import('@/pages/PartnershipInquiry'));
 
 export const MyCourses = lazyPage(() => import('@/pages/MyCourses'));
