@@ -57,14 +57,15 @@ async function open(url, { signedIn = false, lang = 'en' } = {}) {
     } catch (e) { /* */ }
   }, [signedIn, lang]);
   await ctx.route(/^https:\/\/([a-z0-9-]+\.)*(base44\.com|youtube\.com|youtube-nocookie\.com|ytimg\.com|googleapis\.com|gstatic\.com)\//, (r) => r.abort());
-  await ctx.route(/\/media\/guide\//, async (r) => {
+  await ctx.route(/\/media\/(guide|getting-started)\//, async (r) => {
     const u = new URL(r.request().url());
     mediaRequests.push(u.pathname);
-    const m = u.pathname.match(/\/media\/guide\/([^/]+)\/(master\.mp4|(\w+)\.m4a)$/);
+    const m = u.pathname.match(/\/media\/[\w-]+\/([^/]+)\/((master(?:-\w+)?)\.mp4|(\w+)\.m4a)$/);
     if (m) {
-      const file = m[2] === 'master.mp4' ? 'master.webm' : `${m[3]}.webm`;
+      const isVideo = !!m[3];
+      const file = isVideo ? `${m[3]}.webm` : `${m[4]}.webm`;
       const data = fs.readFileSync(path.join(WEBM, m[1], file));
-      const type = m[2] === 'master.mp4' ? 'video/webm' : 'audio/webm';
+      const type = isVideo ? 'video/webm' : 'audio/webm';
       // Byte ranges, as a real media host serves them, so seeking works.
       const range = (r.request().headers().range || '').match(/bytes=(\d+)-(\d*)/);
       if (range) {
@@ -162,7 +163,10 @@ check('360 px: the guide home fits with the player open', await fits(p));
 await ctx.close();
 
 // ── Section pages: a companion video where one exists, never otherwise; exercises intact ──
-for (const id of ['karibu', 'kioo', 'utu', 'kurudi']) {
+const { GUIDE_SECTIONS } = await import(path.join(R, '..', 'src/lib/guide/sections.js'));
+const SECTION_IDS = GUIDE_SECTIONS.map((x) => x.id);
+check('the guide still has its ten sections, and each has a companion video', SECTION_IDS.length === 10 && SECTION_IDS.every((id) => NARRATED_VIDEOS[id]), SECTION_IDS.join());
+for (const id of SECTION_IDS) {
   ({ ctx, p, errors } = await open(`/learners-guide/${id}`, { signedIn: true }));
   const has = !!NARRATED_VIDEOS[id];
   const panel = await p.locator('aside', { hasText: EN.guideSectionEyebrow }).count();
@@ -171,6 +175,44 @@ for (const id of ['karibu', 'kioo', 'utu', 'kurudi']) {
   if (has) { v = await axe(p); check(`${id}: axe WCAG A/AA clean with the video`, v.length === 0, v.join(' ')); }
   await ctx.close();
 }
+
+// ── Getting Started: public playlist on the home page and the Welcome page ──
+const GS = ['gs-welcome', 'gs-find', 'gs-account', 'gs-start', 'gs-inside', 'gs-pace', 'gs-complete'].map((id) => NARRATED_VIDEOS[id]);
+check('all seven Getting Started videos are in the manifest, each with a master per language', GS.every((x) => x && ['sw', 'es', 'fr'].every((l) => x.masters.includes(l))));
+mediaRequests.length = 0;
+({ ctx, p, errors } = await open('/'));
+let list = p.locator('.gs-list button');
+check('home (signed out): the playlist lists the seven videos in order', (await list.count()) === 7 && (await list.nth(0).innerText()).includes(GS[0].titles.en) && (await list.nth(6).innerText()).includes(GS[6].titles.en));
+check('home: nothing but posters loads before play', mediaRequests.every((u) => u.endsWith('poster.jpg')), mediaRequests.join(' '));
+await list.nth(2).click(); await p.waitForTimeout(400);
+check('choosing a video marks it current and shows its title in the player', (await list.nth(2).getAttribute('aria-current')) === 'true' && (await p.locator('.gs-player').innerText()).includes(GS[2].titles.en));
+v = await axe(p); check('home with the playlist: axe WCAG A/AA clean', v.length === 0, v.join(' '));
+await p.locator('.gs-player button').first().click(); await p.waitForTimeout(3000);
+s = await state(p);
+check('home: plays the English master with English narration and captions', s && !s.vp && s.audio.endsWith('/gs-account/en.m4a') && s.showing.join() === 'en' && mediaRequests.some((u) => u.endsWith('/gs-account/master.mp4')), JSON.stringify(s));
+check('home: no script errors', errors.length === 0, errors.join(' '));
+await ctx.close();
+
+mediaRequests.length = 0;
+({ ctx, p, errors } = await open('/', { lang: 'fr' }));
+await p.locator('.gs-list button').nth(1).click(); await p.waitForTimeout(300);
+await p.locator('.gs-player button').first().click(); await p.waitForTimeout(3000);
+s = await state(p);
+check('French: the French screens (master-fr), French narration and captions', s && !s.vp && s.audio.endsWith('/gs-find/fr.m4a') && s.showing.join() === 'fr' && mediaRequests.some((u) => u.endsWith('/gs-find/master-fr.mp4')), JSON.stringify(s) + ' ' + mediaRequests.join(' '));
+await ctx.close();
+
+mediaRequests.length = 0;
+({ ctx, p, errors } = await open('/', { lang: 'sw' }));
+await p.locator('.gs-player button').first().click(); await p.waitForTimeout(3000);
+s = await state(p); body = await text(p);
+check('Kiswahili: Kiswahili screens and captions, English narration, and the note says so', s && s.showing.join() === 'sw' && s.audio.endsWith(swHasAudio ? '/gs-welcome/sw.m4a' : '/gs-welcome/en.m4a') && mediaRequests.some((u) => u.endsWith('/gs-welcome/master-sw.mp4')) && (swHasAudio || body.includes(SW.narrationFallback.replace('{language}', 'Kiswahili'))), JSON.stringify(s));
+check('360 px: the home page fits with the playlist player open', await fits(p));
+await ctx.close();
+
+({ ctx, p, errors } = await open('/welcome', { signedIn: true }));
+check('Welcome page (signed in): the same playlist appears', (await p.locator('.gs-list button').count()) === 7 && errors.length === 0, errors.join(' '));
+v = await axe(p); check('Welcome page: axe WCAG A/AA clean', v.length === 0, v.join(' '));
+await ctx.close();
 
 await b.close();
 const failed = results.filter((x) => !x).length;

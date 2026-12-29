@@ -67,8 +67,11 @@ SAY = {
     'fr': [
         (r'\bSafari ya Utu\b', 'Safari ya Outou'), (r'\bTamu Academy\b', 'Tamou Akadémie'), (r'\bKaribu sana\b', 'Karibou sana'),
         (r'\brafiki wa safari\b', 'rafiki oua safari'), (r'\bSafari Yako\b', 'Safari Yako'), (r'\bKioo\b', 'Kio'), (r'\bNjia\b', 'Ndjia'),
+        (r'\bMkono mmoja haulei mwana\b', 'Mkono mmodja haoulé mouana'), (r'\bSikiliza\b', 'Sikiliza'), (r'\bElewa\b', 'Éléoua'),
+        (r'\bSema\b', 'Séma'), (r'\bHakikisha\b', 'Hakikicha'), (r'\bHongera\b', 'Honguéra'),
         (r'\bpolepole\b', 'polé polé'), (r'\bUtu\b', 'Outou'), (r'\bMtu ni watu\b', 'Mtou ni watou'), (r'\bKurudi\b', 'Kouroudi'), (r'\bUjima\b', 'Oudjima'),
         (r'\bUthabiti\b', 'Outhabiti'), (r'\bKutatua\b', 'Koutatoua'), (r'\bSauti\b', 'Saouti'), (r'\bKaribu\b', 'Karibou'),
+        (r'\bWaiyaki wa Hinga\b', 'Ouaïaki oua Hinga'), (r'\bWaiyaki House\b', 'Ouaïaki Haousse'), (r'\bLLC\b', 'L L C'),
         (r'\bUbuntu\b', 'Oubountou'), (r'\bTamu\b', 'Tamou'), (r'\bKidijitali\b', 'Kidijitali'), (r'—', ', '), (r'&', ' et '),
     ],
     'es': [(r'\bTamu\b', 'Tamu'), (r'—', ', '), (r'&', ' y ')],
@@ -160,8 +163,22 @@ def wrap(text, width=44):
 
 
 def caption_cues(sentence, start, end):
-    lines = wrap(sentence)
-    groups = [lines[i:i + 2] for i in range(0, len(lines), 2)]
+    """Split a sentence into cues of at most two lines, with the words spread
+    evenly across the cues so none is left holding a lone word for a moment."""
+    n = math.ceil(len(wrap(sentence)) / 2)
+    words = sentence.split()
+    target = len(sentence) / n
+    chunks, cur = [], []
+    for w in words:
+        if cur and len(chunks) < n - 1 and len(' '.join(cur + [w])) > target:
+            chunks.append(cur)
+            cur = []
+        cur.append(w)
+    chunks.append(cur)
+    groups = []
+    for c in chunks:
+        g = wrap(' '.join(c))
+        groups.append(g if len(g) <= 2 else wrap(' '.join(c), 52))
     total = sum(len(' '.join(g)) for g in groups) or 1
     cues, t = [], start
     for g in groups:
@@ -242,44 +259,49 @@ def render(video, out_dir, langs=LANGS, verbose=True):
             f.write('\n\n'.join(text_lines) + '\n')
         info['languages'][l] = {'audio': l in voiced, 'title': video['title'][l]}
 
-    # 3. Pictures: draw every frame with Cairo and stream it to ffmpeg.
+    # 3. Pictures: draw every frame with Cairo and stream it to ffmpeg. Videos
+    # built from screenshots of the site (localizedVisuals) get one master per
+    # language, all on the same beat timings as the narration.
+    import scenes as S
     W, H = I.W, I.H
     surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
     ctx = cairo.Context(surf)
     silent = os.path.join(work, 'silence.wav')
     write_wav(silent, np.zeros(int(total * SR), dtype=np.float32))
-    mp4 = os.path.join(out_dir, 'master.mp4')
-    enc = subprocess.Popen([
-        'ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr0', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-        '-i', silent, '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(video.get('crf', 28)),
-        '-tune', 'animation', '-c:a', 'aac', '-b:a', '24k', '-ac', '1', '-shortest', '-movflags', '+faststart', mp4,
-    ], stdin=subprocess.PIPE)
-    nframes = int(round(total * FPS))
-    poster_frame = int(video.get('posterAt', 2.2) * FPS)
-    beat_i = 0
-    for fno in range(nframes):
-        gt = fno / FPS
-        while beat_i < len(starts) - 1 and gt >= starts[beat_i + 1]:
-            beat_i += 1
-        beat = video['beats'][beat_i]
-        bt = gt - starts[beat_i]
-        d = durations[beat_i]
-        ctx.save()
-        beat['scene'](ctx, bt, d, gt)
-        ctx.restore()
-        # Cross-fade from the previous beat's last picture is handled by
-        # scenes themselves (fade-in over 0.5 s) to keep every frame drawn once.
-        if bt < 0.45 and beat_i > 0:
-            ctx.set_source_rgba(*I.ESPRESSO, 0.9 * (1 - bt / 0.45))
-            ctx.paint()
-        if fno == nframes - 1:
-            ctx.set_source_rgba(*I.ESPRESSO, 0.0)
-        enc.stdin.write(bytes(surf.get_data()))
-        if fno == poster_frame:
-            surf.write_to_png(os.path.join(work, 'poster.png'))
-    enc.stdin.close()
-    if enc.wait() != 0:
-        raise RuntimeError('ffmpeg failed')
+    visual_langs = list(langs) if video.get('localizedVisuals') else ['en']
+    info['masters'] = visual_langs if video.get('localizedVisuals') else []
+    for vlang in visual_langs:
+        S.LANG = vlang
+        mp4 = os.path.join(out_dir, 'master.mp4' if vlang == 'en' else f'master-{vlang}.mp4')
+        enc = subprocess.Popen([
+            'ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr0', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+            '-i', silent, '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(video.get('crf', 28)),
+            '-tune', 'animation' if not video.get('localizedVisuals') else 'stillimage', '-c:a', 'aac', '-b:a', '24k', '-ac', '1', '-shortest', '-movflags', '+faststart', mp4,
+        ], stdin=subprocess.PIPE)
+        nframes = int(round(total * FPS))
+        poster_frame = int(video.get('posterAt', 2.2) * FPS)
+        beat_i = 0
+        for fno in range(nframes):
+            gt = fno / FPS
+            while beat_i < len(starts) - 1 and gt >= starts[beat_i + 1]:
+                beat_i += 1
+            beat = video['beats'][beat_i]
+            bt = gt - starts[beat_i]
+            d = durations[beat_i]
+            ctx.save()
+            beat['scene'](ctx, bt, d, gt)
+            ctx.restore()
+            # A short dip from espresso opens every beat after the first.
+            if bt < 0.45 and beat_i > 0:
+                ctx.set_source_rgba(*I.ESPRESSO, 0.9 * (1 - bt / 0.45))
+                ctx.paint()
+            enc.stdin.write(bytes(surf.get_data()))
+            if fno == poster_frame and vlang == 'en':
+                surf.write_to_png(os.path.join(work, 'poster.png'))
+        enc.stdin.close()
+        if enc.wait() != 0:
+            raise RuntimeError('ffmpeg failed')
+    S.LANG = 'en'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(work, 'poster.png'), '-vf', 'scale=960:-2', '-q:v', '4',
                     os.path.join(out_dir, 'poster.jpg')], check=True)
     info['bytes'] = {f: os.path.getsize(os.path.join(out_dir, f)) for f in sorted(os.listdir(out_dir))}

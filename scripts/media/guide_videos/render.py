@@ -21,6 +21,8 @@ import illus as I  # noqa: E402
 ROOT = engine.ROOT
 OUT = os.path.join(ROOT, 'public', 'media', 'guide')
 ORDER = ['intro', 'karibu', 'safari-yako', 'kioo', 'uthabiti', 'kutatua', 'sauti', 'utu', 'ujima', 'kidijitali', 'kurudi']
+GETTING_STARTED = ['gs-welcome', 'gs-find', 'gs-account', 'gs-start', 'gs-inside', 'gs-pace', 'gs-complete']
+ALL = ORDER + GETTING_STARTED
 MANIFEST = os.path.join(os.path.dirname(__file__), 'rendered.json')
 
 
@@ -48,11 +50,13 @@ MANIFEST_JS = os.path.join(ROOT, 'src', 'lib', 'narrated-videos.js')
 def write_manifest(manifest):
     """src/lib/narrated-videos.js, generated from rendered.json."""
     entries = {}
-    for vid in sorted(manifest, key=lambda v: ORDER.index(v) if v in ORDER else 99):
+    for vid in sorted(manifest, key=lambda v: ALL.index(v) if v in ALL else 99):
         info = manifest[vid]
         langs = info['languages']
         entries[vid] = {
-            'base': f'/media/guide/{vid}',
+            'collection': info.get('collection', 'guide'),
+            'base': f"/media/{info.get('collection', 'guide')}/{vid}",
+            'masters': info.get('masters', []),
             'duration': info['duration'],
             'titles': {l: langs[l]['title'] for l in langs},
             'captions': [l for l in engine.LANGS if l in langs],
@@ -76,10 +80,13 @@ def main(args):
         for vid in args[1:]:
             stills(vid, os.environ.get('GV_STILLS', '/tmp/guide-stills'))
         return
-    ids = ORDER if args == ['--all'] else args
+    ids = ORDER if args == ['--all'] else GETTING_STARTED if args == ['--getting-started'] else args
     manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
     for vid in ids:
-        info = engine.render(load(vid), os.path.join(OUT, vid))
+        video = load(vid)
+        collection = video.get('collection', 'guide')
+        info = engine.render(video, os.path.join(ROOT, 'public', 'media', collection, vid))
+        info['collection'] = collection
         manifest[vid] = info
         json.dump(manifest, open(MANIFEST, 'w'), indent=1, ensure_ascii=False)
         write_manifest(manifest)

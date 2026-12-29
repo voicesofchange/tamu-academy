@@ -56,11 +56,10 @@ def recogniser(lang):
         tokens=os.path.join(ASR, 'tiny-tokens.txt'), language=lang, task='transcribe', num_threads=4)
 
 
-def cue_windows(vtt, longest=12.0):
+def cue_windows(vtt, longest=8.0):
     """Group caption cues into windows of up to `longest` seconds, cut at
     cue boundaries so no window splits a spoken word."""
     t = lambda h, m, s: int(h) * 3600 + int(m) * 60 + float(s)
-    cues = [(t(*a), t(*b)) for a, b in re.findall(r'(\d+):(\d+):([\d.]+) --> (\d+):(\d+):([\d.]+)', vtt) for a, b in [((a[0], a[1], a[2]), (a[3], a[4], a[5]))]] if False else None
     spans = []
     for m in re.finditer(r'(\d+):(\d+):([\d.]+) --> (\d+):(\d+):([\d.]+)', vtt):
         g = m.groups()
@@ -92,12 +91,23 @@ def transcribe(rec, m4a, vtt=None):
 
 
 def main(ids):
-    results, ok = {}, True
-    recs = {}
+    vpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'verification.json')
+    results = json.load(open(vpath)) if os.path.exists(vpath) else {}
+    rendered = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rendered.json')))
+    ok, recs = True, {}
     for vid in ids:
-        d = os.path.join(OUT, vid)
+        collection = rendered.get(vid, {}).get('collection', 'guide')
+        d = os.path.join(engine.ROOT, 'public', 'media', collection, vid)
         master = probe(os.path.join(d, 'master.mp4'))
-        row = {'master': round(master, 1), 'languages': {}}
+        row = {'collection': collection, 'master': round(master, 1), 'languages': {}}
+        # Screen-based videos have a master per language; each must match.
+        for vlang in rendered.get(vid, {}).get('masters', []):
+            if vlang != 'en':
+                m = probe(os.path.join(d, f'master-{vlang}.mp4'))
+                row.setdefault('localMasters', {})[vlang] = round(m, 1)
+                if abs(m - master) > 0.2:
+                    ok = False
+                    print(f'FAIL {vid}: master-{vlang}.mp4 is {m:.1f}s, master.mp4 is {master:.1f}s')
         for lang in engine.LANGS:
             vtt = open(os.path.join(d, f'{lang}.vtt'), encoding='utf-8').read()
             last = max((re.findall(r'--> (\d+):(\d+):([\d.]+)', vtt) or [('0', '0', '0')]), key=lambda x: float(x[2]) + 60 * int(x[1]))
@@ -119,7 +129,7 @@ def main(ids):
             row['languages'][lang] = entry
             print(f"{'PASS' if good else 'FAIL'} {vid} {lang}: " + ', '.join(f'{k}={v}' for k, v in entry.items()))
         results[vid] = row
-    json.dump(results, open(os.path.join(os.path.dirname(__file__), 'verification.json'), 'w'), indent=1)
+    json.dump(results, open(vpath, 'w'), indent=1)
     sys.exit(0 if ok else 1)
 
 

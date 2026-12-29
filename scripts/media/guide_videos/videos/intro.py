@@ -66,6 +66,15 @@ VIDEO = {
             },
         },
         {
+            'scene': S.vignettes([(I.campus, [('amani', 900, 'think', {'mood': 'thoughtful'})], []), (I.market, [('baraka', 900, 'talk', {})], []), (I.community, [('neema', 900, 'listen', {'mood': 'calm'})], [])]),
+            'say': {
+                'en': 'In the first look in the mirror, Kioo, you answer ten short statements about everyday skills, from asking for help when you need it to using digital tools and AI carefully and honestly. There is no score. It is simply where you start.',
+                'sw': 'Katika mtazamo wa kwanza kwenye kioo, Kioo, unajibu kauli kumi fupi kuhusu stadi za kila siku, kuanzia kuomba msaada unapouhitaji hadi kutumia zana za kidijitali na AI kwa uangalifu na uaminifu. Hakuna alama. Ni mahali tu unapoanzia.',
+                'es': 'En la primera mirada al espejo, Kioo, respondes diez frases breves sobre habilidades cotidianas, desde pedir ayuda cuando la necesitas hasta usar las herramientas digitales y la IA con cuidado y honestidad. No hay puntuación. Es simplemente tu punto de partida.',
+                'fr': "Lors du premier regard dans le miroir, Kioo, vous répondez à dix courtes affirmations sur des compétences du quotidien, de demander de l'aide quand vous en avez besoin à utiliser les outils numériques et l'IA avec soin et honnêteté. Il n'y a pas de score. C'est simplement votre point de départ.",
+            },
+        },
+        {
             'scene': S.vignettes([
                 (I.community, [('zawadi', 840, 'listen', {'facing': 1}), ('baraka', 1080, 'talk', {'facing': -1})], []),
                 (I.market, [('baraka', 900, 'think', {'mood': 'thoughtful'})], [S.coin_stack(1240, 860)]),
@@ -76,6 +85,15 @@ VIDEO = {
                 'sw': 'Njia ni sehemu ya kufanya mazoezi ya stadi: uthabiti, kutatua matatizo, mawasiliano kupitia mahusiano, ustawi, fedha na jamii, na misingi ya kidijitali na akili bandia.',
                 'es': 'Njia, el camino, es donde practicas habilidades: resiliencia, resolución de problemas, comunicación a través de las relaciones, bienestar, dinero y comunidad, y lo esencial de lo digital y la inteligencia artificial.',
                 'fr': "Njia, le chemin, est l'endroit où vous pratiquez des compétences : la résilience, la résolution de problèmes, la communication par la relation, le bien-être, l'argent et la communauté, et l'essentiel du numérique et de l'intelligence artificielle.",
+            },
+        },
+        {
+            'scene': S.cast_scene(I.home, [('kofi', 560, 'write', {'mood': 'calm'})], props=[S.at_table(820, 745), S.writing_notebook(840, 712, 0.9)], cx=760),
+            'say': {
+                'en': 'Each section opens with a proverb and four guiding ideas. Then come a few exercises, some key points to remember, and a closing question to sit with.',
+                'sw': 'Kila sehemu inaanza na methali na mawazo manne ya mwongozo. Kisha yanakuja mazoezi machache, mambo muhimu ya kukumbuka, na swali la kufunga la kutafakari.',
+                'es': 'Cada sección empieza con un proverbio y cuatro ideas guía. Después vienen algunos ejercicios, unas ideas clave para recordar y una pregunta final para meditar.',
+                'fr': "Chaque section s'ouvre sur un proverbe et quatre idées directrices. Viennent ensuite quelques exercices, des points clés à retenir et une question finale à méditer.",
             },
         },
         {

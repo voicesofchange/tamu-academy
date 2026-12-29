@@ -312,5 +312,10 @@ export default {
     guideIntroEyebrow: "Filamu ya utangulizi",
     guideSectionEyebrow: "Video ya kuandamana",
     guideNote: "Ni hiari. Kutazama hakubadilishi maendeleo yako, na kila unachohitaji kiko kwenye ukurasa huu.",
+    gettingStartedEyebrow: "Kuanza",
+    gettingStartedHeading: "Kuanza na Tamu Academy",
+    gettingStartedIntro: "Video saba fupi zinaonyesha jinsi ya kupata kozi, kufungua akaunti yako, kuanza kujifunza na kupata cheti chako.",
+    gettingStartedNote: "Ni hiari. Kila video ina manukuu na nakala ya maandishi.",
+    chooseVideo: "Chagua video",
   },
 };

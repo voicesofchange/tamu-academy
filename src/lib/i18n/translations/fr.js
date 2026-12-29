@@ -321,5 +321,10 @@ export default {
     guideIntroEyebrow: "Film d'introduction",
     guideSectionEyebrow: "Vidéo d’accompagnement",
     guideNote: "Facultatif. La regarder ne change pas votre progression, et tout ce dont vous avez besoin se trouve sur cette page.",
+    gettingStartedEyebrow: "Bien démarrer",
+    gettingStartedHeading: "Bien démarrer avec Tamu Academy",
+    gettingStartedIntro: "Sept courtes vidéos montrent comment trouver un cours, créer votre compte, commencer à apprendre et obtenir votre certificat.",
+    gettingStartedNote: "Facultatif. Chaque vidéo a des sous-titres et une transcription.",
+    chooseVideo: "Choisir une vidéo",
   },
 };

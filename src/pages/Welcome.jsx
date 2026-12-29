@@ -9,6 +9,7 @@ import PageSection from '@/components/page/PageSection';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 import { useAuth } from '@/lib/AuthContext';
 import { hasCompletedProfile } from '@/lib/learner-profile';
+import GettingStartedVideos from '@/components/media/GettingStartedVideos';
 
 // Visible text on this screen, translated with the rest of the page.
 const UI_TEXT = {
@@ -138,6 +139,9 @@ export default function Welcome() {
           })}
         </div>
       </PageSection>
+
+      {/* The same short orientation videos as the home page, optional. */}
+      <GettingStartedVideos />
 
       <PageSection eyebrow={c.readyEyebrow} heading={c.readyHeading}>
         <p className="font-body" style={{ ...bodyText, marginBottom: '1.75rem' }}>

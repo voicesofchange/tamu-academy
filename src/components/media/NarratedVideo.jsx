@@ -39,6 +39,9 @@ export default function NarratedVideo({ video, eyebrow = undefined, note = undef
   const audioLang = video && video.audio.includes(lang) ? lang : 'en';
   const fallback = audioLang !== lang;
   const title = (video && (video.titles[lang] || video.titles.en)) || '';
+  // Screen-based videos have a master per language (the site shown in that
+  // language); illustrated ones share one master.
+  const master = video && lang !== 'en' && (video.masters || []).includes(lang) ? `master-${lang}.mp4` : 'master.mp4';
   const time = video ? formatDuration(video.duration) : '';
   const src = (file) => `${video.base}/${file}`;
 
@@ -78,7 +81,7 @@ export default function NarratedVideo({ video, eyebrow = undefined, note = undef
       a.removeEventListener('waiting', onAudioWaiting);
       a.removeEventListener('canplay', onAudioReady);
     };
-  }, [open, audioLang]);
+  }, [open, audioLang, master]);
 
   // Show captions in the reader's language, and only those. Browsers pick a
   // caption track of their own once the video loads, so apply it again then.
@@ -138,6 +141,7 @@ export default function NarratedVideo({ video, eyebrow = undefined, note = undef
       {open ? (
         <>
           <video
+            key={master}
             ref={videoRef}
             controls
             autoPlay
@@ -148,7 +152,7 @@ export default function NarratedVideo({ video, eyebrow = undefined, note = undef
             aria-label={title}
             style={{ display: 'block', width: '100%', aspectRatio: '16 / 9', background: '#000', borderRadius: '4px', marginBottom: '0.75rem' }}
           >
-            <source src={src('master.mp4')} type="video/mp4" onError={() => setFailed(true)} />
+            <source src={src(master)} type="video/mp4" onError={() => setFailed(true)} />
             {video.captions.map((code) => (
               <track key={code} kind="captions" src={src(`${code}.vtt`)} srcLang={code} label={LANG_NAMES[code]} default={code === lang} />
             ))}
