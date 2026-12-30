@@ -300,4 +300,22 @@ export default {
     privacyLink: "Lee nuestra Política de Privacidad",
     footerLink: "Eliminar cuenta",
   },
+  // Narrated guide and orientation videos (src/components/media/NarratedVideo.jsx).
+  media: {
+    length: "Duración: {time}",
+    play: "Reproducir el video ({time})",
+    narrationFallback: "Narración en inglés, con subtítulos y transcripción en {language}.",
+    videoFailed: "No se pudo reproducir el video con esta conexión. La transcripción cubre el mismo contenido.",
+    readTranscript: "Leer la transcripción",
+    loadingTranscript: "Cargando la transcripción…",
+    transcriptFailed: "No se pudo cargar la transcripción.",
+    guideIntroEyebrow: "Película de introducción",
+    guideSectionEyebrow: "Video de acompañamiento",
+    guideNote: "Opcional. Verlo no cambia tu progreso, y todo lo que necesitas está en esta página.",
+    gettingStartedEyebrow: "Primeros pasos",
+    gettingStartedHeading: "Primeros pasos en Tamu Academy",
+    gettingStartedIntro: "Siete videos breves muestran cómo encontrar un curso, crear tu cuenta, empezar a aprender y obtener tu certificado.",
+    gettingStartedNote: "Opcional. Cada video tiene subtítulos y transcripción.",
+    chooseVideo: "Elige un video",
+  },
 };

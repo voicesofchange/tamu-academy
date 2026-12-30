@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import SectionBanner from './SectionBanner';
+import GuideSectionVideo from './GuideSectionVideo';
 import FrameworkCards from './FrameworkCards';
 import ExerciseBlock from './ExerciseBlock';
 import SectionFooterNav from './SectionFooterNav';
@@ -46,6 +47,7 @@ export default function GuideSectionView({ section }) {
   return (
     <div>
       <SectionBanner section={section} />
+      <GuideSectionVideo id={section.id} />
       <FrameworkCards framework={section.framework} />
 
       <section style={{ marginBottom: 'clamp(2rem, 5vw, 3rem)' }}>

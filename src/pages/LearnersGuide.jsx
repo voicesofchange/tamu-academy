@@ -5,6 +5,7 @@ import GuideHomeHero from '@/components/guide/GuideHomeHero';
 import GuidePhaseSection from '@/components/guide/GuidePhaseSection';
 import GuideJourneyBand from '@/components/guide/GuideJourneyBand';
 import GuideClosingSection from '@/components/guide/GuideClosingSection';
+import GuideSectionVideo from '@/components/guide/GuideSectionVideo';
 import TamuGuideWidget from '@/components/agent/TamuGuideWidget';
 import { useAuth } from '@/lib/AuthContext';
 import { TOTAL_SECTIONS } from '@/lib/guide/sections';
@@ -64,8 +65,12 @@ export default function LearnersGuide() {
 
       {/* The pathway — the guide's sections, grouped in phases */}
       <section id="section-pathway" style={{ padding: '76px clamp(1.5rem,6vw,88px)', background: '#F1E7D3', color: '#33241A', scrollMarginTop: '90px' }}>
+        {/* The guide's optional introductory film. */}
+        <div style={{ maxWidth: '820px', marginBottom: 'clamp(2rem, 4vw, 3rem)' }}>
+          <GuideSectionVideo id="intro" tone="light" />
+        </div>
         <div style={{ marginBottom: 'clamp(2.5rem, 5vw, 3.5rem)', maxWidth: '720px' }}>
-          <span className="font-guide-body" style={{ color: '#8A650B', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
+          <span className="font-guide-body" style={{ color: '#7A5809', fontSize: 'max(11px, var(--tamu-text-floor, 0px))', fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase' }}>
             {homeText.sectionsEyebrow}
           </span>
           <h2 className="font-guide-heading" style={{ color: '#33241A', fontSize: 'clamp(1.8rem,3.5vw,43px)', lineHeight: 1.1, fontWeight: 600, margin: '10px 0 0.8rem' }}>

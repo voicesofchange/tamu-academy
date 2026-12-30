@@ -2,7 +2,7 @@
  * Shared text styles for the Safari ya Utu guide.
  *
  * Two surfaces: the deep brown page background (dark) and the cream answer
- * cards (cream). Gold is only ever used for small text on cream (#8A650B) or
+ * cards (cream). Gold is only ever used for small text on cream (#7A5809) or
  * for small text and rules on dark (#C9961A) — never for body copy on cream.
  */
 
@@ -18,7 +18,7 @@ export const creamText = {
   body: { color: '#2A2119', fontSize: '0.92rem', lineHeight: 1.8, fontWeight: 300 },
   label: { color: '#33241A', fontSize: '0.85rem', fontWeight: 500, display: 'block', marginBottom: '0.5rem' },
   hint: { color: '#6b5744', fontSize: '0.78rem', lineHeight: 1.6, margin: '0 0 0.6rem' },
-  eyebrow: { color: '#8A650B', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 },
+  eyebrow: { color: '#7A5809', fontSize: 'max(0.66rem, var(--tamu-text-floor, 0px))', letterSpacing: '0.18em', textTransform: 'uppercase', fontWeight: 500 },
 };
 
 export const GUIDE_PAGE_PADDING = 'clamp(1.25rem, 5vw, 4rem)';

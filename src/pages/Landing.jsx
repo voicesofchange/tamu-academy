@@ -4,6 +4,7 @@ import TopNav from '@/components/landing/TopNav';
 import HomeDiscovery from '@/components/landing/HomeDiscovery';
 import HomeProofStats from '@/components/landing/HomeProofStats';
 import HomeHowItWorks from '@/components/landing/HomeHowItWorks';
+import GettingStartedVideos from '@/components/media/GettingStartedVideos';
 import HomeLearningAreas from '@/components/landing/HomeLearningAreas';
 import HomeLearnerVoices from '@/components/landing/HomeLearnerVoices';
 import HomeFinalCTA from '@/components/landing/HomeFinalCTA';
@@ -59,6 +60,7 @@ export default function Landing() {
         <HomeProofStats />
         {/* 3. The four learner steps */}
         <HomeHowItWorks />
+        <GettingStartedVideos />
         {/* 4. The five learning areas; each filters the grid above */}
         <HomeLearningAreas onSelect={showArea} />
         {/* 5. Learner voices, only when approved stories exist */}
