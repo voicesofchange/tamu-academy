@@ -80,6 +80,8 @@ export const DeleteAccount = lazyPage(() => import('@/pages/DeleteAccount'));
 export const PartnershipInquiry = lazyPage(() => import('@/pages/PartnershipInquiry'));
 
 export const MyCourses = lazyPage(() => import('@/pages/MyCourses'));
+// MCP OAuth consent screen — opened by an AI client, not by ordinary browsing.
+export const OAuthConsent = lazyPage(() => import('@/pages/OAuthConsent'));
 export const Connections = lazyPage(() => import('@/pages/Connections'));
 export const MotivationCoach = lazyPage(() => import('@/pages/MotivationCoach'));
 export const Welcome = lazyPage(() => import('@/pages/Welcome'));

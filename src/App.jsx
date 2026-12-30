@@ -67,6 +67,7 @@ import {
   Module6Economics,
   MotivationCoach,
   MyCourses,
+  OAuthConsent,
   Connections,
   PartnershipInquiry,
   Privacy,
@@ -127,6 +128,11 @@ const AuthenticatedApp = () => {
   // Render the main app
   return (
     <Routes>
+      {/* MCP OAuth consent — the platform sends an AI client here so the
+          signed-in learner can approve access. It sits outside every guard:
+          the page handles the signed-out case itself and keeps the ctx handle
+          in returnTo, which a guard would strip. */}
+      <Route path="/oauth/consent" element={<OAuthConsent />} />
       <Route element={<SoftLaunchGate />}>
       <Route path="/" element={<Landing />} />
       <Route path="/about" element={<About />} />
