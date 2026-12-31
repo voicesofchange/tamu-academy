@@ -1,6 +1,7 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.52';
 import { getCourseConfig, getRequiredModuleRoutes } from '../../shared/course-registry.js';
 import { generateCertificatePdfBase64 } from '../../shared/certificate-pdf.js';
+import { integrationCreditsPaused } from '../../shared/integration-credits.js';
 
 /**
  * adminCorrectCertificate — administrator-only correction of the name on an
@@ -119,14 +120,18 @@ export default async function (req: Request): Promise<Response> {
         `<a href="https://tamuacademy.org" style="color:#D4A12A;">https://tamuacademy.org</a></p>` +
         `</div>`;
 
-      await base44.asServiceRole.integrations.Core.SendEmail({
-        to: learner.email,
-        subject,
-        text: textBody,
-        html: htmlBody,
-        attachments: [{ filename: 'Tamu-Academy-Certificate.pdf', content: pdfBase64 }],
-      });
-      emailedTo = learner.email;
+      // Credits paused: the correction is still saved, nothing is emailed,
+      // and emailed_to stays empty.
+      if (!integrationCreditsPaused()) {
+        await base44.asServiceRole.integrations.Core.SendEmail({
+          to: learner.email,
+          subject,
+          text: textBody,
+          html: htmlBody,
+          attachments: [{ filename: 'Tamu-Academy-Certificate.pdf', content: pdfBase64 }],
+        });
+        emailedTo = learner.email;
+      }
     } catch (emailErr) {
       emailFailed = true;
       console.warn('[adminCorrectCertificate] Resend failed:', emailErr && emailErr.message);

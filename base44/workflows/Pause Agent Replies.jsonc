@@ -1,0 +1,39 @@
+{
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "pause_agent_replies",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "decline_reply": {
+          "call": "calculate_field",
+          "with": {
+            "field": "response",
+            "value": {
+              "allow": false,
+              "reason": "The Tamu Guide is paused while the academy's AI budget is paused. Please try again later, or reach the team through the Contact page."
+            }
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "Decline the reply",
+            "description": "Answers nothing, spends nothing"
+          }
+        }
+      }
+    ]
+  },
+  "name": "Pause Agent Replies",
+  "trigger": {
+    "condition": "${ true }",
+    "config": {
+      "trigger_type": "hook",
+      "events": [],
+      "hook_type": "agent_before_turn"
+    }
+  },
+  "description": "While the academy's integration credits are paused, the in-app agents (Tamu Learning Guide and Motivation Coach) decline to answer instead of spending AI credits on a reply."
+}

@@ -2,6 +2,7 @@ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
 import { getCourseConfig, getRequiredModuleRoutes } from '../../shared/course-registry.js';
 import { generateCertificatePdfBase64 } from '../../shared/certificate-pdf.js';
 import { resolvePreferredName } from '../../shared/learner-name.js';
+import { integrationCreditsPaused } from '../../shared/integration-credits.js';
 import { learnerLanguage, localizeEmailCopy } from '../../shared/email-localization.js';
 import { CERTIFICATE_EMAIL_COPY, buildCertificateEmail } from '../../shared/learner-emails.js';
 import {
@@ -197,13 +198,17 @@ export default async function(req: Request): Promise<Response> {
           moduleCount
         );
 
-        await base44.asServiceRole.integrations.Core.SendEmail({
-          to: learnerEmail,
-          subject,
-          text: textBody,
-          html: htmlBody,
-          attachments: [{ filename: 'Tamu-Academy-Certificate.pdf', content: pdfBase64 }],
-        });
+        // Credits paused: the certificate is issued and recorded, the
+        // notification email waits until the app may spend again.
+        if (!integrationCreditsPaused()) {
+          await base44.asServiceRole.integrations.Core.SendEmail({
+            to: learnerEmail,
+            subject,
+            text: textBody,
+            html: htmlBody,
+            attachments: [{ filename: 'Tamu-Academy-Certificate.pdf', content: pdfBase64 }],
+          });
+        }
       }
     } catch (emailErr) {
       console.warn('[issueCourseCertificate] Certificate email failed:', emailErr && emailErr.message);

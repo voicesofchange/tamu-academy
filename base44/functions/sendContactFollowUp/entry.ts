@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
+import { integrationCreditsPaused } from '../../shared/integration-credits.js';
 
 // Public site URL used in the email body. Matches the canonical domain
 // referenced across the app (PageMeta, sitemap, structured data).
@@ -67,6 +68,9 @@ export default async function(req) {
     for (const inq of eligible) {
       const firstName = (inq.full_name || '').split(' ')[0].trim();
       try {
+        // Credits paused: leave this inquiry untouched so it can still be
+        // sent once the app is allowed to spend again.
+        if (integrationCreditsPaused()) continue;
         await base44.asServiceRole.integrations.Core.SendEmail({
           to: inq.email,
           subject: 'Your courses at Tamu Academy are now live',

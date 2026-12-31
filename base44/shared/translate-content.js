@@ -10,6 +10,7 @@
 
 import { allowRequest } from './rate-limit.js';
 import { buildSourceKey } from './translation-review.js';
+import { integrationCreditsPaused } from './integration-credits.js';
 
 // The model is only asked to translate strings that are not already cached.
 // New strings are capped per hour so the cost of the translation endpoint is
@@ -338,6 +339,9 @@ async function storeTranslations(base44, sources, translated, language, context 
  * the caller is stable between runs.
  */
 async function callTranslator(base44, texts, languageName, instructions = '') {
+  // Credits paused: nothing is sent to the model, so callers fall back to the
+  // English they already have.
+  if (integrationCreditsPaused()) return {};
   try {
     const prompt = [
       `You are a professional translator for an educational platform.`,
@@ -392,6 +396,8 @@ export async function translateModuleContent(base44, content, language) {
   if (!language || language === 'en') return content;
   const languageName = LANGUAGE_NAMES[language];
   if (!languageName) return content;
+  // Credits paused: serve the original English rather than call the model.
+  if (integrationCreditsPaused()) return content;
 
   try {
     // Only translate text-heavy fields. Metadata (route, number, status,
