@@ -18,7 +18,7 @@ const CONTENT = {
     scenario: 'Work through the scenario and write your position.',
     knowledge_check: 'Pass the knowledge check.',
     reflection: 'Write your reflection.',
-    capstone: 'Submit your project for review on the project page.',
+    capstone: 'Complete your project on the project page (submitting it, or marking it complete if it is self-assessed).',
   },
   previewNote: 'This module is a preview, so your progress is not being saved.',
   notOpen: 'This module is not open for saved progress yet.',

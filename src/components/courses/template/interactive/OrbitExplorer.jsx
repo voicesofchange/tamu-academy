@@ -12,6 +12,7 @@ const CONTENT = {
   elapsed: 'Simulated time: {h} hours',
   view: 'Seen from above the North Pole (not to scale)',
   track: 'Ground track: the path of the point directly below the satellite',
+  illustrativeOrbit: 'height and period shown are typical of a low orbit, for illustration',
   chartLabel: '{name}: the satellite circles Earth while Earth turns beneath it. The ground track map shows where it has passed over in the last {h} hours.',
   ...MOTION_TEXT,
 };
@@ -30,7 +31,9 @@ function subPoint(orbit, tMin) {
 
 /**
  * Orbit explorer. data: { title, prompt?, orbits: [{ id, name, altitudeKm,
- * periodMin, inclination, startLon?, text }], note? }. Sub-satellite points
+ * periodMin, inclination, startLon?, illustrative?, text }], note? }.
+ * `illustrative: true` hides the height and period (used when only the
+ * inclination is verified). Sub-satellite points
  * are computed from the orbit's real inclination and period against Earth's
  * sidereal rotation, so a geostationary orbit stays over one longitude and a
  * polar orbit's passes shift west with every orbit. Sizes are not to scale.
@@ -99,7 +102,10 @@ export default function OrbitExplorer({ data }) {
         </figure>
       </div>
       <p className="font-body" style={{ ...body, color: INK, marginTop: '0.6rem' }}>
-        <strong style={{ color: GOLD }}>{orbit.name}</strong> · {fillTemplate(c.altitude, { km: fmt(orbit.altitudeKm, 0) })} · {fillTemplate(c.period, { min: fmt(orbit.periodMin, 0) })} · {fillTemplate(c.inclination, { deg: fmt(orbit.inclination, 1) })}
+        <strong style={{ color: GOLD }}>{orbit.name}</strong>
+        {!orbit.illustrative && <> · {fillTemplate(c.altitude, { km: fmt(orbit.altitudeKm, 0) })} · {fillTemplate(c.period, { min: fmt(orbit.periodMin, 0) })}</>}
+        {' · '}{fillTemplate(c.inclination, { deg: fmt(orbit.inclination, 1) })}
+        {orbit.illustrative && <> · {c.illustrativeOrbit}</>}
       </p>
       <p className="font-body" style={small} aria-live="polite">{orbit.text}</p>
       <p className="font-body" style={{ ...small, color: MUTED }}>{fillTemplate(c.elapsed, { h: fmt(tMin / 60, 0) })}</p>
