@@ -35,9 +35,14 @@ import {
  *   - Identity always comes from the session. Request bodies cannot set
  *     user ids, statuses, verification, moderation or publication fields.
  *   - While CONNECTIONS_ENABLED is false, only administrators get in.
- *   - Members must confirm they are 18 or older (and must not have recorded
- *     "Under 18" as their age range) and accept the Community Guidelines to
- *     activate a profile.
+ *   - Members must confirm they are 18 or older and accept the Community
+ *     Guidelines to activate a profile. That confirmation is stamped once by
+ *     this function into ConnectionProfile.age_confirmed_at, a field members
+ *     cannot write (admin-only under RLS, rejected in PROTECTED_FIELDS), and
+ *     every later request is checked against that stamp rather than against
+ *     the editable User record. An account declaring "Under 18" is closed out
+ *     and its profile suspended, so rewriting that declaration later cannot
+ *     reopen the adults-only space.
  *   - Profiles are seen only by other active members, never by visitors;
  *     email addresses and account details are never returned.
  *   - A block (either way) hides both members from each other and stops
@@ -129,10 +134,27 @@ const limited = (ctx: any, scope: string, rule: { limit: number; windowMs: numbe
   ? Promise.resolve(true)
   : allowRequest(ctx.base44, { scope: `connections_${scope}`, key: `user:${ctx.me}`, limit: rule.limit, windowMs: rule.windowMs }));
 
+/**
+ * Whether the account itself records a minor. `age_range` lives on the User
+ * record and its owner can set it to anything at any time, so it is only ever
+ * used to REFUSE access, never to grant it.
+ */
+const declaresMinor = (user: any) => user?.age_range === 'Under 18';
+
 /** The caller's own active profile, or an error response. */
 async function requireActive(ctx: any, { allowPaused = false } = {}) {
   const profile = await profileOf(ctx.E, ctx.me);
   if (!profile) return { error: fail(409, 'profile_required') };
+  // A recorded minor declaration closes the adults-only space for good: the
+  // profile is suspended, so editing age_range back afterwards cannot reopen
+  // it without an administrator.
+  if (declaresMinor(ctx.user)) {
+    if (profile.status !== 'suspended') await ctx.E.ConnectionProfile.update(profile.id, { status: 'suspended' });
+    return { error: fail(403, 'adults_only') };
+  }
+  // Adult access comes from the server-written confirmation, never from the
+  // mutable User record.
+  if (!profile.age_confirmed_at) return { error: fail(403, 'adults_only') };
   if (profile.status === 'suspended') return { error: fail(403, 'suspended') };
   if (profile.status === 'paused' && !allowPaused) return { error: fail(409, 'profile_paused') };
   return { profile };
@@ -172,27 +194,31 @@ function connectionView(c: any, me: string, card: any) {
 const HANDLERS: Record<string, (ctx: any, body: Json) => Promise<Response>> = {
   async status(ctx) {
     const profile = await profileOf(ctx.E, ctx.me);
-    const underage = ctx.user.age_range === 'Under 18';
+    const underage = declaresMinor(ctx.user);
     return ok({ enabled: CONNECTIONS_ENABLED, previewAsAdmin: !CONNECTIONS_ENABLED && ctx.isAdmin, isAdmin: ctx.isAdmin, underage, profile: ownView(profile) });
   },
 
   // ── Phase 1: profile ──
   async saveProfile(ctx, body) {
-    if (ctx.user.age_range === 'Under 18') return fail(403, 'adults_only');
+    if (declaresMinor(ctx.user)) return fail(403, 'adults_only');
     const existing = await profileOf(ctx.E, ctx.me);
     if (existing && existing.status === 'suspended') return fail(403, 'suspended');
-    if (!existing && (body.confirmAdult !== true || body.acceptPrinciples !== true)) return fail(400, 'confirmation_required');
+    // The adult confirmation is captured once, here, into fields the member
+    // cannot write, and is never re-asked or re-stamped afterwards.
+    const needsConfirmation = !existing || !existing.age_confirmed_at;
+    if (needsConfirmation && (body.confirmAdult !== true || body.acceptPrinciples !== true)) return fail(400, 'confirmation_required');
     const checked = sanitizeProfileInput(body.profile);
     if (!checked.ok) return fail(400, checked.error);
     const data: Json = { ...checked.profile };
     data.search_text = searchTextFor(data);
     const now = new Date().toISOString();
+    const stamps = needsConfirmation ? { age_confirmed_at: now, principles_accepted_at: now } : {};
     if (existing) {
-      const saved = await ctx.E.ConnectionProfile.update(existing.id, data);
-      return ok({ profile: ownView({ ...existing, ...saved, ...data }) });
+      const saved = await ctx.E.ConnectionProfile.update(existing.id, { ...data, ...stamps });
+      return ok({ profile: ownView({ ...existing, ...saved, ...data, ...stamps }) });
     }
     const created = await ctx.E.ConnectionProfile.create({
-      ...data, user_id: ctx.me, status: 'active', guide_verified: false, age_confirmed_at: now, principles_accepted_at: now,
+      ...data, user_id: ctx.me, status: 'active', guide_verified: false, ...stamps,
     });
     return ok({ profile: ownView(created) });
   },
@@ -209,7 +235,9 @@ const HANDLERS: Record<string, (ctx: any, body: Json) => Promise<Response>> = {
   async deleteProfile(ctx) {
     const profile = await profileOf(ctx.E, ctx.me);
     if (!profile) return ok({ deleted: false });
-    if (profile.status === 'suspended') return fail(403, 'suspended');
+    // A member closed out for declaring themselves under 18 can still erase
+    // their own profile and connections.
+    if (profile.status === 'suspended' && !declaresMinor(ctx.user)) return fail(403, 'suspended');
     // Close open requests and connections, then remove the profile itself.
     for (const c of await myConnections(ctx.E, ctx.me)) {
       if (c.status === 'pending' || c.status === 'accepted') await ctx.E.Connection.update(c.id, { status: 'removed', responded_at: new Date().toISOString() });
