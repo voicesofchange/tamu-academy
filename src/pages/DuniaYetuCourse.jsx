@@ -8,7 +8,7 @@ import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 /**
  * DuniaYetuCourse — the overview page for Dunia Yetu: Understanding Africa
  * Through Earth Observation, a Learning Area 03 course built with the course
- * template. Visible only to administrators until publication is authorised.
+ * template.
  */
 const PAGE_CONTENT = {
   syllabusIntro:

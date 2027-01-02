@@ -337,9 +337,8 @@ export const TEMPLATE_COURSE_REGISTRY = {
   },
 
   // Dunia Yetu: Understanding Africa Through Earth Observation (Learning Area
-  // 03, also Economics & Development). DRAFT: enrollment closed and every
-  // module unpublished until publication is authorised; administrators can
-  // review. Completion: graded lessons and a knowledge check in every module,
+  // 03, also Economics & Development). Published: enrollment open and all six
+  // modules open in order. Completion: graded lessons and a knowledge check in every module,
   // activities, and the self-assessed final project (selfAssessed capstone:
   // saved privately, never reviewed), which records the Module 6 step.
   'dunia-yetu': {
@@ -349,7 +348,7 @@ export const TEMPLATE_COURSE_REGISTRY = {
     track: 'Climate, Science, Technology and Sustainable Development',
     completionStatement:
       'This certifies that the learner named below has completed every module of Dunia Yetu: Understanding Africa Through Earth Observation, a Tamu Academy course: eighteen lessons with graded knowledge questions, six module knowledge checks, practical activities, and the final project My Community from Space, which the learner self-assessed against the published rubric. The project was not reviewed or graded by Tamu Academy. This certificate confirms completion of an introductory course in environmental and scientific literacy and is not a professional or accredited qualification.',
-    enrollmentOpen: false,
+    enrollmentOpen: true,
     certificate: {
       includeEnrollmentId: true,
       verificationCode: true,
@@ -359,12 +358,12 @@ export const TEMPLATE_COURSE_REGISTRY = {
     },
     capstone: DUNIA_YETU_CAPSTONE,
     modules: [
-      { route: 'module-1', number: 'Module 1', title: 'Our Earth, Our Communities', published: false, prerequisite: null },
-      { route: 'module-2', number: 'Module 2', title: 'Africa from Above', published: false, prerequisite: 'module-1' },
-      { route: 'module-3', number: 'Module 3', title: 'Reading the Earth\u2019s Signals', published: false, prerequisite: 'module-2' },
-      { route: 'module-4', number: 'Module 4', title: 'Land, Water and Food', published: false, prerequisite: 'module-3' },
-      { route: 'module-5', number: 'Module 5', title: 'Understanding a Changing Africa', published: false, prerequisite: 'module-4' },
-      { route: 'module-6', number: 'Module 6', title: 'Knowledge into Community Action', published: false, prerequisite: 'module-5' },
+      { route: 'module-1', number: 'Module 1', title: 'Our Earth, Our Communities', published: true, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Africa from Above', published: true, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Reading the Earth\u2019s Signals', published: true, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Land, Water and Food', published: true, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Understanding a Changing Africa', published: true, prerequisite: 'module-4' },
+      { route: 'module-6', number: 'Module 6', title: 'Knowledge into Community Action', published: true, prerequisite: 'module-5' },
     ],
   },
 };

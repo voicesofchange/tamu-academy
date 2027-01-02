@@ -21,6 +21,11 @@ const { chromium } = require('playwright');
 const { POWER_POLICY_PUBLISHED } = await import(new URL('../../../src/lib/power-policy-tracks.js', import.meta.url).href);
 const { UBUNTU_COURSE_PUBLISHED } = await import(new URL('../../../src/lib/ubuntu-tracks.js', import.meta.url).href);
 const AREA_04_LIVE = 2 + (POWER_POLICY_PUBLISHED ? 1 : 0) + (UBUNTU_COURSE_PUBLISHED ? 1 : 0);
+// Area 02 also gains Data That Tells a Story and the cross-listed Dunia Yetu
+// once each is published.
+const { DATA_STORY_COURSE_PUBLISHED } = await import(new URL('../../../src/lib/data-story-tracks.js', import.meta.url).href);
+const { DUNIA_YETU_PUBLISHED } = await import(new URL('../../../src/lib/dunia-yetu-tracks.js', import.meta.url).href);
+const AREA_02_LIVE = 5 + (DATA_STORY_COURSE_PUBLISHED ? 1 : 0) + (DUNIA_YETU_PUBLISHED ? 1 : 0);
 const SLUG = 'energy-green-growth-sustainable-development';
 const TITLE = 'Energy, Green Growth and Sustainable Development';
 const results = [];
@@ -102,7 +107,7 @@ check('counted once in the live-course total', n(pubStats) === n(draftStats) + 1
 check('Government Analytics still in Area 04 only; economics courses unchanged', policy.text.includes('Government Analytics') && econ.text.includes('Building Wealth Together') && !econ.text.includes('Government Analytics: Using Data'));
 const jump02 = await s.p.$eval('a.cat-jump-link[href="#economics-and-development"]', (a) => a.innerText).catch(() => '');
 const jump04 = await s.p.$eval('a.cat-jump-link[href="#public-policy-and-governance"]', (a) => a.innerText).catch(() => '');
-check('area jump links count the course in both areas', /5 live|5\b/.test(jump02) && new RegExp(`${AREA_04_LIVE} live|${AREA_04_LIVE}\\b`).test(jump04), `${jump02.replace(/\s+/g, ' ')} | ${jump04.replace(/\s+/g, ' ')}`);
+check('area jump links count the course in both areas', new RegExp(`${AREA_02_LIVE} live|${AREA_02_LIVE}\\b`).test(jump02) && new RegExp(`${AREA_04_LIVE} live|${AREA_04_LIVE}\\b`).test(jump04), `${jump02.replace(/\s+/g, ' ')} | ${jump04.replace(/\s+/g, ' ')}`);
 
 await s.go('/');
 const countCards = () => s.p.$$eval(`#home-course-grid a[href="/courses/${SLUG}"]`, (as) => as.length);

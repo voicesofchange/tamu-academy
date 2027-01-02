@@ -3,7 +3,7 @@
 Course: **Dunia Yetu: Understanding Africa Through Earth Observation**, slug `dunia-yetu`, provider Tamu Academy.
 Branch: `claude/dunia-yetu-1798877683`. Report date: 2 January 2027.
 
-**Release status: unpublished draft.** `DUNIA_YETU_PUBLISHED = false` (`src/lib/dunia-yetu-tracks.js`). The registry has `enrollmentOpen: false`, and all six modules are `published: false`. Nothing has been deployed, and no app store build was made. Learners cannot enrol or open modules; administrators can preview.
+**Release status: published (January 2027).** `DUNIA_YETU_PUBLISHED = true` (`src/lib/dunia-yetu-tracks.js`); the registry has `enrollmentOpen: true` and all six modules `published: true`. The course is listed in Learning Area 03 and cross-listed in Learning Area 02, with every listing linking to https://tamuacademy.org/courses/dunia-yetu. Signed-out visitors can read the overview; signed-in learners can enrol, as with other template courses. No app store build was made. (Until publication, the course was a draft: the sections below describe the draft build and its tests; publication changed only the flags.)
 
 This report separates what was built and tested from what was not.
 
@@ -28,7 +28,7 @@ This report separates what was built and tested from what was not.
 | Performance | Measured sizes: new interactive chunks are 1–3 KB gzipped each; course imagery is 3.5 MB across 22 images (lazy-loaded, at most 1,200 px wide, about 30–310 KB each); covers total 456 KB; downloads total 540 KB. No field performance (Core Web Vitals) measurement on devices was made. |
 | Regression testing | Existing server suites and browser regression suites were re-run. See testing-results.md. |
 | Checkpoints | Recovery states are the Git commits on this branch (no Base44 checkpoint tool was used, because changes went through the repository). `main` is untouched until the PR is merged. |
-| Release status | Draft; not deployed; not published. |
+| Release status | Published; see the release status note above. |
 
 ## Scientific integrity
 
@@ -46,7 +46,7 @@ All new interface strings go through `useTranslatedContent` (module-level `UI_TE
 
 ## Not done, or needing a decision
 
-1. **Publication**: not authorised, so not done. To publish: set `DUNIA_YETU_PUBLISHED = true`, set `enrollmentOpen: true` and each module to `published: true` in the registry, add `PageMeta` (values in promotion-and-seo.md), run the tests, deploy, and check the live page.
+1. **Per-page metadata**: like the other template courses (for example Data That Tells a Story), the overview page does not set its own title and description tags; the sitemap entry is live. Recommended values are in promotion-and-seo.md if per-page metadata is added to template courses later.
 2. **Human expert review**: the science was checked against sources, but no independent subject-matter expert or accessibility specialist has reviewed it.
 3. **Video**: no narrated video was produced; the brief allows programmatic animation instead.
 4. **Digital Earth Africa**: the course only points to its site, because the build environment could not reach it to verify its tools.

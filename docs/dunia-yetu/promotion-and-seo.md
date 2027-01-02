@@ -1,6 +1,6 @@
 # Dunia Yetu: search metadata and promotional copy
 
-**Status: drafts for use at publication only.** The course is an unpublished draft. Do not post any of this, or call the course available, until publication has been authorised and the live course page has been checked. Every claim below matches content that exists in this branch.
+**Status:** the course is published. Use this copy only once the live course page has been checked. Every claim below matches content that exists in the course.
 
 ## Search and sharing metadata
 
@@ -15,7 +15,7 @@
 | Learning areas | AI, Technology and Digital Futures (primary); Economics and Development (also listed) |
 | Discovery terms | Earth observation; remote sensing for beginners; satellite imagery; environmental literacy; African environmental education; climate resilience; agriculture; water management; sustainable development; community research |
 
-Template course pages do not currently set per-page metadata; the sitemap entry is already wired and gated on `DUNIA_YETU_PUBLISHED`. Before publication, add `PageMeta` with the values above to `src/pages/DuniaYetuCourse.jsx` (using the existing `src/components/seo/PageMeta.jsx`).
+Template course pages do not currently set per-page metadata (the same as the other template courses); the course is in the sitemap. If per-page metadata is added to template courses later, use the values above with the existing `src/components/seo/PageMeta.jsx`.
 
 Suggested schema.org `Course` data, for `StructuredData` if used:
 
