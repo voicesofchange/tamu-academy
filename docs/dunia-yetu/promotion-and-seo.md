@@ -15,7 +15,15 @@
 | Learning areas | AI, Technology and Digital Futures (primary); Economics and Development (also listed) |
 | Discovery terms | Earth observation; remote sensing for beginners; satellite imagery; environmental literacy; African environmental education; climate resilience; agriculture; water management; sustainable development; community research |
 
-Template course pages do not currently set per-page metadata (the same as the other template courses); the course is in the sitemap. If per-page metadata is added to template courses later, use the values above with the existing `src/components/seo/PageMeta.jsx`.
+What the live page sets (checked on 2 January 2027), through `PageMeta` in the shared `CoursePageTemplate`:
+
+- **Title:** Dunia Yetu: Understanding Africa Through Earth Observation | Tamu Academy
+- **Description:** the course description ("Learn how satellite imagery, environmental data and community knowledge help us understand Africa's environments, economies and development, and how to read that evidence responsibly.")
+- **Canonical and og:url:** https://tamuacademy.org/courses/dunia-yetu
+- **Robots:** index, follow. Open Graph and Twitter titles and descriptions match the title and description above.
+- **Sharing image:** the site-wide Tamu Academy logo (set in `index.html`), not the course cover.
+
+The values in the table above are suggestions; the live page uses the shared template's values, like every other course.
 
 Suggested schema.org `Course` data, for `StructuredData` if used:
 

@@ -46,7 +46,7 @@ All new interface strings go through `useTranslatedContent` (module-level `UI_TE
 
 ## Not done, or needing a decision
 
-1. **Per-page metadata**: like the other template courses (for example Data That Tells a Story), the overview page does not set its own title and description tags; the sitemap entry is live. Recommended values are in promotion-and-seo.md if per-page metadata is added to template courses later.
+1. **Per-page metadata**: the overview page sets its title, description, canonical URL and Open Graph/Twitter tags through `PageMeta` in the shared `CoursePageTemplate`, as every course overview does (checked on the live site, 2 January 2027). The sharing image is the site-wide Tamu Academy logo; the course cover is not used for link previews, because `PageMeta` does not set `og:image`.
 2. **Human expert review**: the science was checked against sources, but no independent subject-matter expert or accessibility specialist has reviewed it.
 3. **Video**: no narrated video was produced; the brief allows programmatic animation instead.
 4. **Digital Earth Africa**: the course only points to its site, because the build environment could not reach it to verify its tools.
