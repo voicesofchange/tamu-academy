@@ -3,10 +3,9 @@
 // every module, all 18 lessons and the final project page, plus keyboard use
 // of the NDVI calculator (including division by zero), the worksheet
 // (device-only storage), the image comparison, the self-assessed project page
-// and the draft gate, with the real server functions on the in-memory
-// database. Publication is simulated in memory only; the draft flag in
-// src/lib/dunia-yetu-tracks.js stays off, so pages are viewed as an
-// administrator (the draft overview is admin-only).
+// and catalogue placement, the homepage card, My Courses and the signed-out
+// overview, with the real server functions on the in-memory database, viewed
+// as an ordinary signed-in learner (the course is published).
 //
 //   npx vite --port 5173   (in another terminal)
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs \
@@ -35,12 +34,11 @@ const handler = async (name) => {
   }
   return H[name];
 };
-let learner = { id: 'L1', role: 'admin', full_name: 'A', learner_category: 'General Learner' };
+let learner = { id: 'L1', role: 'user', full_name: 'A', learner_category: 'General Learner' };
 const SLUG = 'dunia-yetu';
 const cfg = await import(`${R}/shared/course-template-config.js`);
 const entry = cfg.TEMPLATE_COURSE_REGISTRY[SLUG];
-entry.enrollmentOpen = true;
-for (const m of entry.modules) m.published = true;
+if (!entry.enrollmentOpen || entry.modules.some((m) => !m.published)) { console.error('Course is not published in the registry.'); process.exit(1); }
 for (let i = 1; i < 6; i += 1) db.ModuleProgress.push({ id: `P${i}`, learner_id: 'L1', course_slug: SLUG, module_slug: `module-${i}`, status: 'completed', completed_at: '2027-01-01T00:00:00Z' });
 db.CourseEnrollment.push({ id: `E-${SLUG}`, learner_id: 'L1', course_slug: SLUG, status: 'active', enrolled_at: '2027-01-01T00:00:00Z' });
 const matches = (row, q) => Object.entries(q || {}).every(([k, v]) => (v && typeof v === 'object' && '$in' in v ? v.$in.includes(row[k]) : row[k] === v));
@@ -52,12 +50,12 @@ const b = await chromium.launch();
 
 async function open(url, viewport, opts = {}) {
   const ctx = await b.newContext({ viewport, reducedMotion: opts.reducedMotion || 'no-preference' });
-  await ctx.addInitScript(() => { try { localStorage.setItem('base44_access_token', 't'); } catch (e) { /* no storage */ } });
+  if (!opts.signedOut) await ctx.addInitScript(() => { try { localStorage.setItem('base44_access_token', 't'); } catch (e) { /* no storage */ } });
   await ctx.route(/^https:\/\/([a-z0-9-]+\.)*(base44\.com|youtube\.com|youtube-nocookie\.com|ytimg\.com|vimeo\.com)\//, (r) => r.abort());
   await ctx.route(/\/api\/apps\//, async (r) => {
     const req = r.request(); const u = new URL(req.url());
     const j = (o, s = 200) => r.fulfill({ status: s, contentType: 'application/json', body: JSON.stringify(o) });
-    if (/\/entities\/User\/me/.test(u.pathname)) return j(learner);
+    if (/\/entities\/User\/me/.test(u.pathname)) return learner ? j(learner) : j({}, 401);
     const f = (u.pathname.match(/\/functions\/(\w+)/) || [])[1];
     if (f) {
       const h = await handler(f); if (!h) return j({});
@@ -159,14 +157,42 @@ if (!ONLY || ONLY === 'interact') {
     check('project page: no script errors', errors.length === 0, errors.join(' | '));
     await ctx.close();
   }
-  // Draft gate for an ordinary learner.
+  // Catalogue, discovery and canonical links.
   {
-    learner = { ...learner, role: 'user' };
-    const { ctx, p } = await open(overviewUrl, vp(1024));
-    const txt = await p.evaluate(() => document.body.innerText);
-    check('draft: an ordinary learner does not see the course syllabus', !/Reading the Earth\u2019s Signals/.test(txt), txt.replace(/\s+/g, ' ').slice(0, 160));
+    const { ctx, p, errors } = await open('/courses', vp(1366));
+    const areaLinks = await p.$$eval('#learning-areas [id]', (areas) => areas.map((a) => ({ id: a.id, n: a.querySelectorAll('a[href="/courses/dunia-yetu"]').length })).filter((a) => a.n > 0));
+    const stray = await p.$$eval('a[href*="dunia-yetu"]', (as) => as.map((a) => a.getAttribute('href')).filter((h) => !/^\/courses\/dunia-yetu(\/(module-[1-6]|capstone))?([?#].*)?$/.test(h)));
+    const ids = areaLinks.map((a) => a.id);
+    check('catalogue: listed in Learning Area 03 and cross-listed in 02, one card each', ids.includes('ai-technology-and-digital-futures') && ids.includes('economics-and-development') && areaLinks.every((a) => a.n === 1), JSON.stringify(areaLinks));
+    check('catalogue: every link goes to the canonical /courses/dunia-yetu', stray.length === 0, stray.join(', '));
+    check('catalogue: no "In preparation" or "Coming soon" label on the card', !(await p.$$eval('a[href="/courses/dunia-yetu"]', (as) => as.map((a) => (a.closest('li') || a).innerText).join(' '))).match(/In preparation|Coming soon|Not yet open/i));
+    check('catalogue: no script errors', errors.length === 0, errors.join(' | '));
     await ctx.close();
-    learner = { ...learner, role: 'admin' };
+  }
+  {
+    const { ctx, p } = await open('/', vp(1366));
+    check('homepage: the course appears in the course catalogue', (await p.$$('a[href="/courses/dunia-yetu"]')).length >= 1);
+    await ctx.close();
+  }
+  {
+    const { ctx, p } = await open('/my-courses', vp(390));
+    const txt = await p.evaluate(() => document.body.innerText);
+    check('My Courses: the enrolled course is listed', /Dunia Yetu/.test(txt), txt.replace(/\s+/g, ' ').slice(0, 160));
+    await ctx.close();
+  }
+  // Signed-out visitor: overview readable, modules need sign-in.
+  {
+    const saved = learner; learner = null;
+    const { ctx, p, errors } = await open(overviewUrl, vp(390), { signedOut: true });
+    const txt = await p.evaluate(() => document.body.innerText);
+    check('signed out: the overview page and syllabus are readable', /Reading the Earth\u2019s Signals|Reading the Earth's Signals/.test(txt) && !/page not found/i.test(txt), txt.replace(/\s+/g, ' ').slice(0, 160));
+    check('signed out: no script errors', errors.length === 0, errors.join(' | '));
+    await ctx.close();
+    const m = await open(`/courses/${SLUG}/module-1`, vp(390), { signedOut: true });
+    const mt = await m.p.evaluate(() => document.body.innerText);
+    check('signed out: a module asks the visitor to sign in instead of showing lessons', /sign in/i.test(mt) && !/Lesson 1\.2/.test(mt), mt.replace(/\s+/g, ' ').slice(0, 160));
+    await m.ctx.close();
+    learner = saved;
   }
 }
 

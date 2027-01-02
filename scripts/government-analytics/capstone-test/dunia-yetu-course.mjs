@@ -1,5 +1,5 @@
 // Dunia Yetu: content structure, sources, media, downloads, translation
-// safety, draft gating, grading, completion, the self-assessed final project
+// safety, publication and access, grading, completion, the self-assessed final project
 // and the certificate, through the real handlers on an in-memory database.
 //   node --experimental-strip-types --import ./scripts/government-analytics/capstone-test/register.mjs scripts/government-analytics/capstone-test/dunia-yetu-course.mjs
 import fs from 'fs';
@@ -46,9 +46,9 @@ db.User.push({ ...learner }, { ...other }, { ...admin });
 const routes = Object.keys(C);
 
 // ── Structure ───────────────────────────────────────────────────────────────
-check('draft flag is off', TRACKS.DUNIA_YETU_PUBLISHED === false);
-check('registry: draft, six chained unpublished modules', entry && entry.enrollmentOpen === false && entry.modules.length === 6
-  && entry.modules.every((m, i) => m.published === false && m.prerequisite === (i === 0 ? null : `module-${i}`)));
+check('published flag is on; course shows as available and open', TRACKS.DUNIA_YETU_PUBLISHED === true && TRACKS.DUNIA_YETU_COURSE.status === 'Available now' && TRACKS.DUNIA_YETU_COURSE.access === 'Open');
+check('registry: enrollment open, six chained published modules', entry && entry.enrollmentOpen === true && entry.modules.length === 6
+  && entry.modules.every((m, i) => m.published === true && m.prerequisite === (i === 0 ? null : `module-${i}`)));
 check('curriculum registered under the slug', curriculum.TEMPLATE_CURRICULUM?.[SLUG] === C || (curriculum.default || {})[SLUG] === C);
 check('6 modules, 18 lessons', routes.length === 6 && routes.every((r) => C[r].lessons.length === 3));
 const lessons = routes.flatMap((r) => C[r].lessons);
@@ -91,22 +91,20 @@ check('every lesson that mentions Amani labels Amani as fictional', lessons.map(
 check('no answer keys in the learner dump script output fields', !fs.readFileSync(path.join(ROOT, 'scripts/dunia-yetu/dump_content.mjs'), 'utf8').includes('correctIndex'));
 check('storageId is structural (not translated)', T.STRUCTURAL_KEYS?.has ? T.STRUCTURAL_KEYS.has('storageId') : fs.readFileSync(`${R}/shared/course-translation.js`, 'utf8').includes("'storageId'"));
 
-// ── Draft gating ────────────────────────────────────────────────────────────
-let r = await call(enroll, { courseSlug: SLUG }, learner);
-check('draft: learner cannot enrol', r.status >= 400, `status ${r.status}`);
-r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-1' }, learner);
-check('draft: learner cannot open a module', r.status >= 400, `status ${r.status}`);
+// ── Access (published) ──────────────────────────────────────────────────────
+let r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-1' }, null);
+check('signed-out visitor cannot open a module (platform rule: overview only)', r.status >= 400, `status ${r.status}`);
+r = await call(enroll, { courseSlug: SLUG }, null);
+check('signed-out visitor cannot enrol', r.status >= 400, `status ${r.status}`);
 r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-4' }, admin);
-check('draft: administrator can preview a module without answer keys', r.status === 200 && !JSON.stringify(r.body).includes('correctIndex'), `status ${r.status}`);
+check('administrator can preview a module without answer keys', r.status === 200 && !JSON.stringify(r.body).includes('correctIndex'), `status ${r.status}`);
 r = await call(getCap, { courseSlug: SLUG }, learner);
-check('draft: capstone refused to a learner', r.status === 403);
-r = await call(getCap, { courseSlug: SLUG }, admin);
-check('draft: administrator can read the project brief', r.status === 200 && r.body.capstone.sections.length === 12);
-
-// ── Simulated publication (in memory only) ──────────────────────────────────
-entry.enrollmentOpen = true;
-for (const m of entry.modules) m.published = true;
+check('project refused before enrolment and Module 5', r.status === 403);
 r = await call(enroll, { courseSlug: SLUG }, learner);
+check('a signed-in learner can enrol', r.status < 300, `status ${r.status}`);
+r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-1' }, learner);
+const payload = JSON.stringify(r.body.module || {});
+check('module 1 opens for the learner with three lessons and no answer keys or explanations', r.status === 200 && r.body.module.lessons.length === 3 && !/correctIndex|"explanation"|"feedback"/.test(payload), `status ${r.status}`);
 await call(enroll, { courseSlug: SLUG }, learner);
 check('one enrollment after a repeated request', db.CourseEnrollment.filter((e) => e.learner_id === learner.id && e.course_slug === SLUG).length === 1);
 r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-2' }, learner);
@@ -134,6 +132,12 @@ for (const route of routes.slice(0, 5)) {
   r = await call(completeModule, { courseSlug: SLUG, moduleRoute: route }, learner);
   check(`${route}: completes`, r.body.completed === true, JSON.stringify(r.body.missing || r.body.error || ''));
 }
+
+// Resuming: a fresh request (new session/device) sees earlier work as done.
+r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-3' }, learner);
+check('resume: a completed module, its three lessons and all steps still read as done on a later visit', r.status === 200 && r.body.module?.progress?.completed === true && r.body.module.progress.lessonsCompleted.length === 3 && r.body.module.progress.outstandingSteps.length === 0, JSON.stringify(r.body.module?.progress?.lessonsCompleted || r.body.error || ''));
+r = await call(getModule, { courseSlug: SLUG, moduleRoute: 'module-6' }, learner);
+check('resume: the next module is open after earlier ones are complete', r.status === 200 && !r.body.module?.locked, `status ${r.status}`);
 
 // Module 6 without the capstone
 const m6 = C['module-6'];

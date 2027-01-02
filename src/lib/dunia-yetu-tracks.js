@@ -10,12 +10,14 @@
  * Community from Space" project, which the learner saves privately and
  * self-assesses against the published rubric.
  *
- * DUNIA_YETU_PUBLISHED stays false until publication is authorised: the
- * course is then hidden from the catalog, enrollment is closed and only
- * administrators can open the overview and modules for review.
+ * Published (January 2027): listed in the catalog, open for enrollment, and
+ * every module is open in order. Setting DUNIA_YETU_PUBLISHED back to false
+ * hides the course again (catalog, sitemap and My Courses entries are gated
+ * on it); the registry's enrollmentOpen and module published flags in
+ * base44/shared/course-template-config.js control server access.
  */
 
-export const DUNIA_YETU_PUBLISHED = false;
+export const DUNIA_YETU_PUBLISHED = true;
 
 export const DUNIA_YETU_COURSE = {
   slug: 'dunia-yetu',
