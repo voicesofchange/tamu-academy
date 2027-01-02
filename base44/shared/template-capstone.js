@@ -14,11 +14,23 @@
  *   revision_requested  reviewed below the pass mark or returned for changes; editable
  *   approved            reviewed at or above the pass mark; final
  *
+ * Self-assessed capstones (config.selfAssessed: true). No one reviews them:
+ * the learner saves the project privately and, once every section is
+ * complete, marks it complete. "submitted" then means "completed by the
+ * learner"; it stays editable (edits must keep every section complete), it
+ * never enters the review queue, and it is never scored.
+ *
  * Server-side only. Never import this file from src/.
  */
 import { getTemplateCapstoneConfig } from './course-template-config.js';
 
 export const CAPSTONE_EDITABLE_STATUSES = new Set(['draft', 'revision_requested']);
+
+/** Whether a learner may still edit a capstone in this status. */
+export function capstoneEditable(config, status) {
+  if (!status || CAPSTONE_EDITABLE_STATUSES.has(status)) return true;
+  return !!(config && config.selfAssessed && status === 'submitted');
+}
 
 /** The learner's capstone row for a course, or null. */
 export async function findCapstone(base44, learnerId, courseSlug) {
@@ -155,6 +167,7 @@ export async function capstoneCertificateStatus(base44, learnerId, courseSlug) {
   if (!config) return { ok: true, missing: [] };
   const row = await findCapstone(base44, learnerId, courseSlug);
   if (!row || row.status === 'draft') return { ok: false, missing: ['capstone_not_submitted'] };
+  if (config.selfAssessed) return row.status === 'submitted' ? { ok: true, missing: [] } : { ok: false, missing: ['capstone_not_submitted'] };
   if (row.status === 'submitted') return { ok: false, missing: ['capstone_under_review'] };
   if (row.status === 'revision_requested') return { ok: false, missing: ['capstone_revision_requested'] };
   if (row.status === 'approved' && Number(row.total_score) >= config.passingScore) return { ok: true, missing: [] };

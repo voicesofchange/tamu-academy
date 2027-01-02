@@ -89,6 +89,8 @@ const STRUCTURAL_KEYS = new Set([
   // Lists of identifiers (for example the options a calculator overlap names)
   // and unit symbols shown beside numbers.
   'ids',
+  // Interactive worksheets: the device-storage key.
+  'storageId',
   'unitSymbol',
   // Data That Tells a Story: identifiers and file paths inside lesson media,
   // figures and interactive demonstrations.

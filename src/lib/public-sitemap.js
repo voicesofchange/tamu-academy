@@ -23,6 +23,7 @@ import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks.js';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from './power-policy-tracks.js';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from './ubuntu-tracks.js';
 import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from './data-story-tracks.js';
+import { DUNIA_YETU_COURSE, DUNIA_YETU_PUBLISHED } from './dunia-yetu-tracks.js';
 
 export const SITE_ORIGIN = 'https://tamuacademy.org';
 
@@ -39,6 +40,7 @@ export const PUBLIC_COURSES = [
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
   ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
   ...(DATA_STORY_COURSE_PUBLISHED ? [DATA_STORY_COURSE] : []),
+  ...(DUNIA_YETU_PUBLISHED ? [DUNIA_YETU_COURSE] : []),
 ];
 
 const STATIC_PAGES = [

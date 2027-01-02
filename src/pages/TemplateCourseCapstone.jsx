@@ -51,6 +51,15 @@ const UI_TEXT = {
   choosePathway: 'Choose a pathway before saving.',
   saveFailed: 'We could not save your project just now. Your text is still on this page; please try again.',
   previewNote: 'Administrator preview: you are not enrolled, so nothing is saved.',
+  // Self-assessed projects (no reviewer).
+  selfStatusSubmitted: 'Completed (self-assessed)',
+  selfSubmittedNote: 'You have marked your project complete. It stays private to you and nobody reviews or scores it. You can still improve it: every section must stay complete when you save.',
+  selfSubmit: 'Mark my project complete',
+  selfSaveChanges: 'Save changes',
+  selfSubmittedOk: 'Marked complete. Your project is saved privately and the final module’s project step is done.',
+  selfConfirmSubmit: 'Mark your project complete? It stays private and you can keep editing it afterwards.',
+  selfRubricHeading: 'Assess your project yourself against this rubric',
+  selfPrivacy: 'Your project is saved to your account and only you can see it. Name a general area, never an exact home address.',
   notEnrolledHeading: 'Enroll to start your project',
   notEnrolledBody: 'The project is part of the course. Enroll from the course page to begin.',
   lockedHeading: 'Your project opens after {module}',
@@ -130,7 +139,8 @@ export default function TemplateCourseCapstone() {
 
   const save = useCallback(async (submit) => {
     if (!pathway) { setMessage({ type: 'error', text: t.choosePathway }); return; }
-    if (submit && typeof window !== 'undefined' && !window.confirm(t.confirmSubmit)) return;
+    const self = !!(state.data && state.data.capstone && state.data.capstone.selfAssessed);
+    if (submit && typeof window !== 'undefined' && !window.confirm(self ? t.selfConfirmSubmit : t.confirmSubmit)) return;
     setBusy(true);
     setMessage(null);
     setHighlight([]);
@@ -141,7 +151,7 @@ export default function TemplateCourseCapstone() {
         setMessage({ type: 'info', text: t.previewNote });
       } else if (data && data.saved) {
         setState((prev) => ({ ...prev, data: { ...prev.data, submission: data.submission } }));
-        setMessage({ type: 'ok', text: submit ? t.submittedOk : t.saved });
+        setMessage({ type: 'ok', text: submit ? (self ? t.selfSubmittedOk : t.submittedOk) : t.saved });
       }
     } catch (err) {
       const code = err && err.response && err.response.status;
@@ -155,7 +165,7 @@ export default function TemplateCourseCapstone() {
     } finally {
       setBusy(false);
     }
-  }, [courseSlug, pathway, title, sections, t]);
+  }, [courseSlug, pathway, title, sections, t, state.data]);
 
   if (state.status === 'notfound') return <PageNotFound />;
   const coursePath = `/courses/${courseSlug}`;
@@ -202,8 +212,9 @@ export default function TemplateCourseCapstone() {
 
   const { capstone, submission, canSave, course } = state.data;
   const status = submission ? submission.status : null;
-  const editable = canSave && (!status || status === 'draft' || status === 'revision_requested');
-  const statusText = { draft: t.statusDraft, submitted: t.statusSubmitted, revision_requested: t.statusRevision, approved: t.statusApproved }[status] || t.statusNone;
+  const selfAssessed = !!capstone.selfAssessed;
+  const editable = canSave && (!status || status === 'draft' || status === 'revision_requested' || (selfAssessed && status === 'submitted'));
+  const statusText = { draft: t.statusDraft, submitted: selfAssessed ? t.selfStatusSubmitted : t.statusSubmitted, revision_requested: t.statusRevision, approved: t.statusApproved }[status] || t.statusNone;
   const reviewed = submission && (status === 'approved' || status === 'revision_requested') && submission.totalScore !== null;
 
   return (
@@ -218,7 +229,8 @@ export default function TemplateCourseCapstone() {
         <div style={{ ...card, borderColor: 'rgba(232,184,91,0.35)' }} role="status">
           <span className="font-body" style={eyebrow}>{t.statusLabel}</span>
           <p className="font-body" style={{ ...bodyText, color: '#f8f0df', margin: 0 }}>{statusText}</p>
-          {status === 'submitted' && <p className="font-body" style={{ ...bodyText, margin: '0.5rem 0 0' }}>{t.submittedNote}</p>}
+          {status === 'submitted' && <p className="font-body" style={{ ...bodyText, margin: '0.5rem 0 0' }}>{selfAssessed ? t.selfSubmittedNote : t.submittedNote}</p>}
+          {selfAssessed && <p className="font-body" style={{ ...bodyText, margin: '0.5rem 0 0' }}>{t.selfPrivacy}</p>}
           {status === 'revision_requested' && <p className="font-body" style={{ ...bodyText, margin: '0.5rem 0 0' }}>{t.revisionNote}</p>}
           {status === 'approved' && (
             <p className="font-body" style={{ ...bodyText, margin: '0.5rem 0 0' }}>
@@ -313,8 +325,8 @@ export default function TemplateCourseCapstone() {
 
         {editable && (
           <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap', alignItems: 'center', margin: '0.5rem 0 1.5rem' }}>
-            <button type="button" style={{ ...secondaryButton, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => save(false)}>{busy ? t.saving : t.saveDraft}</button>
-            <button type="button" style={{ ...primaryButton, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => save(true)}>{t.submit}</button>
+            <button type="button" style={{ ...secondaryButton, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => save(false)}>{busy ? t.saving : (selfAssessed && status === 'submitted' ? t.selfSaveChanges : t.saveDraft)}</button>
+            {!(selfAssessed && status === 'submitted') && <button type="button" style={{ ...primaryButton, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => save(true)}>{selfAssessed ? t.selfSubmit : t.submit}</button>}
           </div>
         )}
         {message && (
@@ -324,7 +336,7 @@ export default function TemplateCourseCapstone() {
         )}
 
         <details style={card}>
-          <summary className="font-body" style={{ color: '#e8b85b', cursor: 'pointer' }}>{t.rubricHeading}</summary>
+          <summary className="font-body" style={{ color: '#e8b85b', cursor: 'pointer' }}>{selfAssessed ? t.selfRubricHeading : t.rubricHeading}</summary>
           <ul style={{ listStyle: 'none', margin: '1rem 0 0', padding: 0 }}>
             {capstone.rubric.map((criterion) => (
               <li key={criterion.id} style={{ marginBottom: '0.85rem' }}>

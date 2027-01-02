@@ -287,18 +287,18 @@ export function LessonMedia({ media, labels }) {
 /**
  * An original illustration hosted with the site, with its text alternative.
  * It loads lazily and opens at full size in a new tab for small screens.
- *   figure: { src: '/media/…png', alt, caption? }
+ *   figure: { src: '/media/…png', alt, caption?, width?, height? } (pixel size, to reserve space)
  */
 function LessonFigure({ figure, labels }) {
   if (!isHosted(figure.src)) return null;
   return (
     <figure style={{ margin: '1.25rem 0' }}>
       <a href={figure.src} target="_blank" rel="noopener noreferrer" aria-label={`${labels.openFullSize}: ${figure.alt}`}>
-        <img src={figure.src} alt={figure.alt} loading="lazy" width="1600" height="900"
+        <img src={figure.src} alt={figure.alt} loading="lazy" width={figure.width || 1600} height={figure.height || 900}
           style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '4px', border: '1px solid rgba(243,234,216,0.12)' }} />
       </a>
       <figcaption className="font-body" style={{ ...bodyText, fontSize: '0.82rem', marginTop: '0.4rem' }}>
-        {figure.caption ? `${figure.caption} ` : ''}<a href={figure.src} target="_blank" rel="noopener noreferrer" style={{ color: '#e8b85b' }}>{labels.openFullSize}</a>
+        {figure.caption ? `${figure.caption} ` : ''}<a href={figure.src} target="_blank" rel="noopener noreferrer" style={{ color: '#e8b85b', textDecoration: 'underline', textUnderlineOffset: '3px' }}>{labels.openFullSize}</a>
       </figcaption>
     </figure>
   );

@@ -29,6 +29,7 @@
 import { GOVERNMENT_ANALYTICS_CAPSTONE } from './government-analytics-capstone.js';
 import { ENERGY_CAPSTONE } from './energy-capstone.js';
 import { POWER_POLICY_CAPSTONE } from './power-policy-capstone.js';
+import { DUNIA_YETU_CAPSTONE } from './dunia-yetu-capstone.js';
 
 /**
  * The steps a module can require, and the ModuleProgress field each one
@@ -59,7 +60,7 @@ export const COMPLETION_STEP_LABELS = {
   scenario: 'Work through the scenario and write your position.',
   knowledge_check: 'Pass the knowledge check.',
   reflection: 'Write your reflection.',
-  capstone: 'Submit your project for review.',
+  capstone: 'Complete your project on the project page (submit it, or mark it complete if it is self-assessed).',
 };
 
 export const KNOWLEDGE_CHECK_STEP = 'knowledge_check';
@@ -332,6 +333,38 @@ export const TEMPLATE_COURSE_REGISTRY = {
       { route: 'module-4', number: 'Module 4', title: 'Designing Clear and Trustworthy Visualizations', published: true, prerequisite: 'module-3' },
       { route: 'module-5', number: 'Module 5', title: 'Maps, Dashboards and Infographics', published: true, prerequisite: 'module-4' },
       { route: 'module-6', number: 'Module 6', title: 'Data Storytelling for Public Impact', published: true, prerequisite: 'module-5' },
+    ],
+  },
+
+  // Dunia Yetu: Understanding Africa Through Earth Observation (Learning Area
+  // 03, also Economics & Development). DRAFT: enrollment closed and every
+  // module unpublished until publication is authorised; administrators can
+  // review. Completion: graded lessons and a knowledge check in every module,
+  // activities, and the self-assessed final project (selfAssessed capstone:
+  // saved privately, never reviewed), which records the Module 6 step.
+  'dunia-yetu': {
+    slug: 'dunia-yetu',
+    title: 'Dunia Yetu: Understanding Africa Through Earth Observation',
+    pillar: 'AI, Technology and Digital Futures',
+    track: 'Climate, Science, Technology and Sustainable Development',
+    completionStatement:
+      'This certifies that the learner named below has completed every module of Dunia Yetu: Understanding Africa Through Earth Observation, a Tamu Academy course: eighteen lessons with graded knowledge questions, six module knowledge checks, practical activities, and the final project My Community from Space, which the learner self-assessed against the published rubric. The project was not reviewed or graded by Tamu Academy. This certificate confirms completion of an introductory course in environmental and scientific literacy and is not a professional or accredited qualification.',
+    enrollmentOpen: false,
+    certificate: {
+      includeEnrollmentId: true,
+      verificationCode: true,
+      requiresCompletedEnrollment: false,
+      extraRequirements: 'none',
+      finalizesEnrollment: true,
+    },
+    capstone: DUNIA_YETU_CAPSTONE,
+    modules: [
+      { route: 'module-1', number: 'Module 1', title: 'Our Earth, Our Communities', published: false, prerequisite: null },
+      { route: 'module-2', number: 'Module 2', title: 'Africa from Above', published: false, prerequisite: 'module-1' },
+      { route: 'module-3', number: 'Module 3', title: 'Reading the Earth\u2019s Signals', published: false, prerequisite: 'module-2' },
+      { route: 'module-4', number: 'Module 4', title: 'Land, Water and Food', published: false, prerequisite: 'module-3' },
+      { route: 'module-5', number: 'Module 5', title: 'Understanding a Changing Africa', published: false, prerequisite: 'module-4' },
+      { route: 'module-6', number: 'Module 6', title: 'Knowledge into Community Action', published: false, prerequisite: 'module-5' },
     ],
   },
 };

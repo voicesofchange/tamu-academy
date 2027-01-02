@@ -13,6 +13,7 @@ import {
   BarChart,
   GraduationCap,
   Banknote,
+  Globe2,
   ArrowRight,
 } from 'lucide-react';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -23,7 +24,7 @@ const UI_TEXT = {
   progress: '{v0} progress',
 };
 
-const ICONS = { Heart, TrendingUp, Cpu, Landmark, Scroll, Store, Layers, Clock, BarChart, GraduationCap, Banknote };
+const ICONS = { Heart, TrendingUp, Cpu, Landmark, Scroll, Store, Layers, Clock, BarChart, GraduationCap, Banknote, Globe2 };
 
 const primaryAction = {
   display: 'inline-flex',

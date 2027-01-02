@@ -41,7 +41,11 @@ export default async function (req: Request): Promise<Response> {
       for (const key of Object.keys(body)) {
         if (!allowedKeys.has(key)) return Response.json({ error: 'Unsupported field: ' + key }, { status: 400 });
       }
-      const courseSlugs = Object.keys(TEMPLATE_COURSE_REGISTRY).filter((slug) => getTemplateCapstoneConfig(slug));
+      // Self-assessed capstones are never reviewed, so they never enter the queue.
+      const courseSlugs = Object.keys(TEMPLATE_COURSE_REGISTRY).filter((slug) => {
+        const config = getTemplateCapstoneConfig(slug);
+        return !!config && !config.selfAssessed;
+      });
       const wanted = typeof body.courseSlug === 'string' && body.courseSlug ? [body.courseSlug] : courseSlugs;
       if (wanted.some((slug) => !courseSlugs.includes(slug))) return Response.json({ error: 'Not found' }, { status: 404 });
       const status = typeof body.status === 'string' && STATUSES.has(body.status) ? body.status : null;
@@ -99,6 +103,7 @@ export default async function (req: Request): Promise<Response> {
       if (row.status !== 'submitted') return Response.json({ error: 'Only submitted projects can be reviewed' }, { status: 409 });
 
       const config = getTemplateCapstoneConfig(row.course_slug);
+      if (config && config.selfAssessed) return Response.json({ error: 'Self-assessed projects are not reviewed' }, { status: 400 });
       if (!config) return Response.json({ error: 'Not found' }, { status: 404 });
       const scored = scoreReview(config, body.scores);
       if (!scored.ok) return Response.json({ error: scored.error }, { status: 400 });

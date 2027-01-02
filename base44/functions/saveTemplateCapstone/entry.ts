@@ -1,7 +1,7 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
 import { TEMPLATE_COURSE_CONFIGS } from '../../shared/course-template-config.js';
 import {
-  CAPSTONE_EDITABLE_STATUSES,
+  capstoneEditable,
   checkCapstoneAccess,
   capstoneView,
   countWords,
@@ -26,7 +26,9 @@ import {
  *     the capstone step on the opening module's progress row so the module
  *     can complete. Only the reviewer can approve.
  *   - A submitted or approved capstone cannot be edited; a draft or a
- *     capstone returned for revision can.
+ *     capstone returned for revision can. A self-assessed capstone
+ *     (config.selfAssessed) stays editable after the learner marks it
+ *     complete, as long as every section stays complete.
  *   - Administrators without an enrollment get a preview response; nothing
  *     is written.
  */
@@ -93,8 +95,16 @@ export default async function (req: Request): Promise<Response> {
     }
 
     const existing = await findCapstone(base44, user.id, courseSlug);
-    if (existing && !CAPSTONE_EDITABLE_STATUSES.has(existing.status)) {
+    if (existing && !capstoneEditable(config, existing.status)) {
       return Response.json({ error: existing.status === 'approved' ? 'Already approved' : 'Under review' }, { status: 409 });
+    }
+    // A self-assessed project the learner has already marked complete stays
+    // complete: an edit must keep the title and every section complete.
+    if (config.selfAssessed && existing && existing.status === 'submitted' && !submit) {
+      const stillIncomplete = incompleteSections(config, sections);
+      if (!title || stillIncomplete.length > 0) {
+        return Response.json({ error: 'Incomplete', missingTitle: !title, incompleteSections: stillIncomplete, minWordsPerSection: config.minWordsPerSection }, { status: 422 });
+      }
     }
 
     const now = new Date().toISOString();
@@ -105,7 +115,7 @@ export default async function (req: Request): Promise<Response> {
       word_count: countWords([title, ...Object.values(sections)].join(' ')),
       status: submit ? 'submitted' : (existing ? existing.status : 'draft'),
       updated_at: now,
-      ...(submit ? { submitted_at: now } : {}),
+      ...(submit && !(existing && existing.submitted_at && config.selfAssessed) ? { submitted_at: now } : {}),
     };
     const saved = existing
       ? await base44.asServiceRole.entities.TemplateCapstoneSubmission.update(existing.id, record)

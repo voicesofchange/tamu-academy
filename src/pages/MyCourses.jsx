@@ -17,6 +17,7 @@ import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from '@/lib/data-story-tracks';
+import { DUNIA_YETU_COURSE, DUNIA_YETU_PUBLISHED } from '@/lib/dunia-yetu-tracks';
 import { TEMPLATE_COURSES } from '@/lib/template-courses';
 import { buildCourseProgress } from '@/lib/learner-progress';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
@@ -52,6 +53,7 @@ const COURSE_META = {
   ...(POWER_POLICY_PUBLISHED ? { [POWER_POLICY_COURSE.slug]: POWER_POLICY_COURSE } : {}),
   ...(UBUNTU_COURSE_PUBLISHED ? { [UBUNTU_COURSE.slug]: UBUNTU_COURSE } : {}),
   ...(DATA_STORY_COURSE_PUBLISHED ? { [DATA_STORY_COURSE.slug]: DATA_STORY_COURSE } : {}),
+  ...(DUNIA_YETU_PUBLISHED ? { [DUNIA_YETU_COURSE.slug]: DUNIA_YETU_COURSE } : {}),
 };
 
 const ALL_COURSES = [
@@ -66,6 +68,7 @@ const ALL_COURSES = [
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
   ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
   ...(DATA_STORY_COURSE_PUBLISHED ? [DATA_STORY_COURSE] : []),
+  ...(DUNIA_YETU_PUBLISHED ? [DUNIA_YETU_COURSE] : []),
 ];
 
 /**
@@ -141,6 +144,15 @@ const COURSE_VISUALS = {
       { icon: 'Layers', label: '8 modules' },
       { icon: 'Clock', label: 'Self-paced' },
       { icon: 'BarChart', label: 'Beginner to intermediate' },
+    ],
+  },
+  'dunia-yetu': {
+    icon: 'Globe2',
+    accent: 'rgba(79,140,110,0.30)',
+    meta: [
+      { icon: 'Layers', label: '6 modules' },
+      { icon: 'Clock', label: 'Self-paced' },
+      { icon: 'BarChart', label: 'Beginner' },
     ],
   },
   'data-that-tells-a-story': {
