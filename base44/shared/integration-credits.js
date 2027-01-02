@@ -12,7 +12,7 @@
  *
  * Flip INTEGRATION_CREDITS_PAUSED to false to let the app spend again.
  */
-export const INTEGRATION_CREDITS_PAUSED = true;
+export const INTEGRATION_CREDITS_PAUSED = false;
 
 export function integrationCreditsPaused() {
   return INTEGRATION_CREDITS_PAUSED;
