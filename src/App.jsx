@@ -95,6 +95,7 @@ import {
   PowerPolicyPublicGood,
   UbuntuPublicGood,
   DataStoryCourse,
+  DuniaYetuCourse,
   WaiyakiCertificate,
   WaiyakiCourseCompletion,
   WaiyakiModule,
@@ -171,6 +172,7 @@ const AuthenticatedApp = () => {
       <Route path="/courses/ubuntu-and-the-public-good" element={<UbuntuPublicGood />} />
       {/* Data That Tells a Story (Learning Area 02). */}
       <Route path="/courses/data-that-tells-a-story" element={<DataStoryCourse />} />
+      <Route path="/courses/dunia-yetu" element={<DuniaYetuCourse />} />
       <Route path="/courses/sauti-za-soko/peer-facilitator" element={<SokoLabelsProvider><SokoPeerFacilitator /></SokoLabelsProvider>} />
       {/* Public certificate verification — no login. /verify?code=TAMU-… is what
           each certificate's QR code opens; /soko-certificate?id=TAMU-… shows the

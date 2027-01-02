@@ -15,6 +15,7 @@ import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from '@/lib/energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from '@/lib/power-policy-tracks';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from '@/lib/ubuntu-tracks';
 import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from '@/lib/data-story-tracks';
+import { DUNIA_YETU_COURSE, DUNIA_YETU_PUBLISHED } from '@/lib/dunia-yetu-tracks';
 
 /**
  * Course data in the learner's language, for every screen that shows a
@@ -51,9 +52,10 @@ export function useLocalizedCourses() {
   const powerPolicy = useLocalizedCourse(POWER_POLICY_PUBLISHED ? POWER_POLICY_COURSE : null);
   const ubuntu = useLocalizedCourse(UBUNTU_COURSE_PUBLISHED ? UBUNTU_COURSE : null);
   const dataStory = useLocalizedCourse(DATA_STORY_COURSE_PUBLISHED ? DATA_STORY_COURSE : null);
+  const duniaYetu = useLocalizedCourse(DUNIA_YETU_PUBLISHED ? DUNIA_YETU_COURSE : null);
   return useMemo(
-    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu, dataStory].filter(Boolean).map((c) => [c.slug, c])),
-    [mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu, dataStory],
+    () => Object.fromEntries([mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu, dataStory, duniaYetu].filter(Boolean).map((c) => [c.slug, c])),
+    [mentalHealth, economics, wealth, soko, diaspora, waiyaki, governmentAnalytics, energy, powerPolicy, ubuntu, dataStory, duniaYetu],
   );
 }
 

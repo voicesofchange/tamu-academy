@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap, GraduationCap,
+  Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap, Globe2, GraduationCap,
   Layers, Clock, BadgeCheck, ArrowRight,
 } from 'lucide-react';
 import StartCourseButton from '@/components/courses/StartCourseButton';
@@ -9,7 +9,7 @@ import LearningAreaBadge from '@/components/courses/shared/LearningAreaBadge';
 import { useCourseFactText } from '@/components/courses/shared/useCourseFacts';
 import { useTranslatedContent } from '@/lib/i18n/useTranslatedContent';
 
-const ICONS = { Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap };
+const ICONS = { Heart, TrendingUp, Users, Store, Banknote, Scroll, Cpu, Landmark, Zap, Globe2 };
 
 const CONTENT = {
   viewSyllabus: 'View Syllabus',

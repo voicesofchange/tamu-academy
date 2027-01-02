@@ -20,6 +20,7 @@ import { ENERGY_COURSE, ENERGY_COURSE_PUBLISHED } from './energy-tracks';
 import { POWER_POLICY_COURSE, POWER_POLICY_PUBLISHED } from './power-policy-tracks';
 import { UBUNTU_COURSE, UBUNTU_COURSE_PUBLISHED } from './ubuntu-tracks';
 import { DATA_STORY_COURSE, DATA_STORY_COURSE_PUBLISHED } from './data-story-tracks';
+import { DUNIA_YETU_COURSE, DUNIA_YETU_PUBLISHED } from './dunia-yetu-tracks';
 
 /** Every course a learner can hold progress in. */
 export const LEARNER_COURSES = [
@@ -35,6 +36,7 @@ export const LEARNER_COURSES = [
   ...(POWER_POLICY_PUBLISHED ? [POWER_POLICY_COURSE] : []),
   ...(UBUNTU_COURSE_PUBLISHED ? [UBUNTU_COURSE] : []),
   ...(DATA_STORY_COURSE_PUBLISHED ? [DATA_STORY_COURSE] : []),
+  ...(DUNIA_YETU_PUBLISHED ? [DUNIA_YETU_COURSE] : []),
 ];
 
 /** How a course reads to a learner who has not finished it yet. */

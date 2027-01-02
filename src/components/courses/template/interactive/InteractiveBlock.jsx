@@ -10,6 +10,25 @@ const DEMOS = {
   binExplorer: lazy(() => import('./BinExplorer')),
   chartEditor: lazy(() => import('./ChartEditor')),
   dashboard: lazy(() => import('./IndicatorDashboard')),
+  // Earth observation demonstrations (first used by Dunia Yetu). Each is
+  // generic: its words and values come from the lesson block.
+  earthSystems: lazy(() => import('./EarthSystemsExplorer')),
+  spectrum: lazy(() => import('./SpectrumExplorer')),
+  waveDemo: lazy(() => import('./WaveDemo')),
+  spectralSignatures: lazy(() => import('./SpectralSignatures')),
+  orbits: lazy(() => import('./OrbitExplorer')),
+  sensing: lazy(() => import('./SensingSimulator')),
+  rgbComposite: lazy(() => import('./RgbExplorer')),
+  spatialResolution: lazy(() => import('./SpatialResolution')),
+  temporalResolution: lazy(() => import('./TemporalResolution')),
+  radiometric: lazy(() => import('./RadiometricExplorer')),
+  ndvi: lazy(() => import('./NdviCalculator')),
+  imageCompare: lazy(() => import('./ImageCompare')),
+  caseStudies: lazy(() => import('./CaseStudyMap')),
+  evidenceScenario: lazy(() => import('./EvidenceScenario')),
+  worksheet: lazy(() => import('./ObservationWorksheet')),
+  stepAnimation: lazy(() => import('./StepAnimation')),
+  seasonCycle: lazy(() => import('./SeasonCycle')),
 };
 
 export const INTERACTIVE_KEYS = Object.keys(DEMOS);
